@@ -788,15 +788,15 @@
     {
       "name": "Second Coat: London",
       "filename": "PPSA99020.zip",
-      "url": "https://github.com/SecondCoat/second-coat-london/releases/download/v0.5.0/getaway-ps5-PPSA99020.zip",
-      "local_path": "downloads/apps/homebrew_page/game/PPSA99020/0.5.0/PPSA99020.zip",
+      "url": "https://github.com/SecondCoat/second-coat-london/releases/download/v0.6.0/getaway-ps5-PPSA99020.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA99020/0.6.0/PPSA99020.zip",
       "description": "The Getaway (PS2) remastered with modern graphics, reworked controls and driving, mods and online free roam; you bring your own disc image.",
-      "version": "0.5.0",
+      "version": "0.6.0",
       "category": "Games",
       "kind": "game",
       "titleid": "PPSA99020",
       "author": "Second Coat",
-      "checksum": "225f1c895174f0a8cc17d3279e748eeab90be278016e17c927c940811e2b4f11",
+      "checksum": "497fb3caa04b17b9bb0355c21a21bc499abbb5bbb894e038838c32b160d7de9a",
       "source": "https://github.com/SecondCoat/second-coat-london"
     },
     {
@@ -1488,15 +1488,15 @@
     {
       "name": "New Blitz 2027",
       "filename": "PPSA99961.zip",
-      "url": "https://github.com/blitzrecomp/newblitz/releases/download/v1.0.5/PPSA99961.zip",
-      "local_path": "downloads/apps/homebrew_page/game/PPSA99961/v1.0.5/PPSA99961.zip",
+      "url": "https://github.com/blitzrecomp/newblitz/releases/download/v1.0.7/PPSA99961.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA99961/v1.0.7/PPSA99961.zip",
       "description": "Native PS5 port of New Blitz 2027, a recompilation of NFL Blitz 2000 (N64). Needs your own USA v1.1 ROM; no game data included. 1.0.2 was tested on a PS5; newer builds aren't yet. Testers wanted!",
-      "version": "v1.0.5",
+      "version": "v1.0.7",
       "category": "Games",
       "kind": "game",
       "titleid": "PPSA99961",
       "author": "Blitz Recomp",
-      "checksum": "f4028a0052c1ea8fb56616d5b301748f9b9e4a3d5c86fda9c8f21e87cad24327",
+      "checksum": "943e575771bc95094694f3c009e64f66a8dbcecaa56153888848b6816da459b1",
       "source": "https://github.com/blitzrecomp/newblitz"
     },
     {

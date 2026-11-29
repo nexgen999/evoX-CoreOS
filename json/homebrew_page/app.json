@@ -16,46 +16,18 @@
       "source": "https://github.com/leolobato/playden-ps5"
     },
     {
-      "name": "PS5Term",
-      "filename": "FAKE99260.zip",
-      "url": "https://github.com/phantomptr/ps5term/releases/download/00.001.005/PS5Term-00.001.005.zip",
-      "local_path": "downloads/apps/homebrew_page/app/FAKE99260/00.001.005/FAKE99260.zip",
-      "description": "Terminal for jailbroken PS5: a built-in shell, SSH and SFTP, optional Alpine or Ubuntu Linux, and PS5 programs. Controller, keyboard or mouse.",
-      "version": "00.001.005",
-      "category": "Apps",
-      "kind": "app",
-      "titleid": "FAKE99260",
-      "author": "phantomptr",
-      "checksum": "148c7327d84a742c3da6596eb5f0b35932b42f8a90e1ecc6fea1b4acc464e96a",
-      "source": "https://github.com/phantomptr/ps5term"
-    },
-    {
       "name": "PS5Upload Play",
       "filename": "FAKE99261.zip",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.0/PS5Upload-Play-FAKE99261-13.0.0.zip",
-      "local_path": "downloads/apps/homebrew_page/app/FAKE99261/13.0.0/FAKE99261.zip",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.6/PS5Upload-Play-FAKE99261-13.0.6.zip",
+      "local_path": "downloads/apps/homebrew_page/app/FAKE99261/13.0.6/FAKE99261.zip",
       "description": "Play a friend's PS5 game on your own PS5 with your controller. Open or join Play Rooms, chat and talk with the room, and set up Remote Play from the couch.",
-      "version": "13.0.0",
+      "version": "13.0.6",
       "category": "Apps",
       "kind": "app",
       "titleid": "FAKE99261",
       "author": "phantomptr",
-      "checksum": "5419ae4bbcc7b61ed232da3506af6a672438c752a7ef42f2841fcf0dda7a47d3",
+      "checksum": "3b54ac11f287c79d77ec2bba64e259a204817e3c85c75843b2cc9754149f7c11",
       "source": "https://github.com/phantomptr/ps5upload"
-    },
-    {
-      "name": "EliVier Explorer",
-      "filename": "LAPY69432.zip",
-      "url": "https://github.com/Marice/ps5-elivier-explorer/releases/download/v00.003.000/LAPY69432.zip",
-      "local_path": "downloads/apps/homebrew_page/app/LAPY69432/00.003.000/LAPY69432.zip",
-      "description": "A dual-pane file explorer for the controller: copy, move and delete with a safety net, and viewers for text, pictures (also DDS), hex and MP3 with playlists.",
-      "version": "00.003.000",
-      "category": "Apps",
-      "kind": "app",
-      "titleid": "LAPY69432",
-      "author": "Marice",
-      "checksum": "f415991bafc710788b93b1a4bc19becfe9afaa4150a60b932667fb3b57818b47",
-      "source": "https://github.com/Marice/ps5-elivier-explorer"
     },
     {
       "name": "Navi5",
@@ -128,20 +100,6 @@
       "source": "https://github.com/bornaradusin/PC5"
     },
     {
-      "name": "Home5",
-      "filename": "PPSA11019.zip",
-      "url": "https://github.com/bornaradusin/Home5/releases/download/1.0.3/PPSA11019.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA11019/1.0.3/PPSA11019.zip",
-      "description": "Home Assistant on the PS5: your own rooms of lights, blinds, thermostats, scenes and sensors, with the DualSense. L2/R2 dim lights and the light bar follows them.",
-      "version": "1.0.3",
-      "category": "Apps",
-      "kind": "app",
-      "titleid": "PPSA11019",
-      "author": "bornaradusin",
-      "checksum": "ac97390d6fb853334f4ed85226842dd24d40ff68edbc605b53047c2158f33a1d",
-      "source": "https://github.com/bornaradusin/Home5"
-    },
-    {
       "name": "SymphonyStation5",
       "filename": "PPSA17641.zip",
       "url": "https://github.com/TsvetomirGT/SymphonyStation5/releases/download/v0.1.0/SymphonyStation5-v0.1.0.zip",
@@ -186,15 +144,15 @@
     {
       "name": "ProsperoSunshine",
       "filename": "PPSA47989.zip",
-      "url": "https://github.com/Darkatek7/ProsperoSunshine/releases/download/v0.6.9/PPSA47989.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA47989/0.6.9/PPSA47989.zip",
+      "url": "https://github.com/Darkatek7/ProsperoSunshine/releases/download/v0.6.10/PPSA47989.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA47989/0.6.10/PPSA47989.zip",
       "description": "Sunshine-compatible game-stream host: play your PS5 on any Moonlight client in your LAN, with picture, game audio, controller, keyboard and mouse input, and a friend can join as a second player.",
-      "version": "0.6.9",
+      "version": "0.6.10",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA47989",
       "author": "Darkatek7",
-      "checksum": "d3e42a156720ba66d049196b0234fa1225611a7d821076705ab1ee53f112932d",
+      "checksum": "17f456b7d1a7556ee0b2d6981a10abdbdbc13d7bbb7ff905bec08ce5e470be6c",
       "source": "https://github.com/Darkatek7/ProsperoSunshine"
     },
     {
@@ -210,6 +168,20 @@
       "author": "BrinooTk",
       "checksum": "230359c2638f99add3972147e1690e62d8984a37c00181501680bdda7c1096c8",
       "source": "https://github.com/BrinooTk/PS5X360"
+    },
+    {
+      "name": "PX360",
+      "filename": "PPSA50360.zip",
+      "url": "https://github.com/suckerpunchjj/PX360/releases/download/v3.2.3/PX360-v3.2.3-PPSA50360-ProsperoStore.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA50360/3.2.3/PPSA50360.zip",
+      "description": "Xbox 360 emulator for PS5 homebrew, based on PS5X360 1.2.0.",
+      "version": "3.2.3",
+      "category": "Apps",
+      "kind": "app",
+      "titleid": "PPSA50360",
+      "author": "SuckerPunchj",
+      "checksum": "d02babc23d8f49ea817febbb7306713b2289bd0abe223cd5d3ad51dbe7b75596",
+      "source": "https://github.com/suckerpunchjj/PX360"
     },
     {
       "name": "fceuxs5",
@@ -254,20 +226,6 @@
       "source": "https://github.com/M0S4YSH3LL0/mediathek-ps5"
     },
     {
-      "name": "PayLoader",
-      "filename": "PPSA67670.zip",
-      "url": "https://github.com/Marice/ps5-payloader/releases/download/v00.001.004/PPSA67670.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA67670/00.001.004/PPSA67670.zip",
-      "description": "A controller front-end for Payload Manager (pldmgr), which it brings: start, install and update payloads, edit your boot chain with a USB safety net, and install the Signal suite.",
-      "version": "00.001.004",
-      "category": "Apps",
-      "kind": "app",
-      "titleid": "PPSA67670",
-      "author": "Marice",
-      "checksum": "eaf901598b0a2334f27b0d556dc789b881f2927ed4798d8dbeb9daa1be317126",
-      "source": "https://github.com/Marice/ps5-payloader"
-    },
-    {
       "name": "Ruffle Flash",
       "filename": "PPSA68091.zip",
       "url": "https://github.com/ZiZc3/Ruffle-Flash-PS5/releases/download/v1.3.0/PPSA68091.zip",
@@ -282,34 +240,6 @@
       "source": "https://github.com/ZiZc3/Ruffle-Flash-PS5"
     },
     {
-      "name": "Signal Companion",
-      "filename": "PPSA69426.zip",
-      "url": "https://github.com/Marice/ps5-signal-companion/releases/download/v00.006.000/PPSA69426.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA69426/00.006.000/PPSA69426.zip",
-      "description": "Set your PS5's light colour and ps5-signal's startup tune, and manage the suite: start, update and autoload ps5-signal, ps5-exporter and ps5-homeassistant, and link the PS5 to Home Assistant.",
-      "version": "00.006.000",
-      "category": "Apps",
-      "kind": "app",
-      "titleid": "PPSA69426",
-      "author": "Marice",
-      "checksum": "b8d03e1d96ed081d7edbd21c6bb7c392b8b1f4e72ac74821ab6900d916cf0343",
-      "source": "https://github.com/Marice/ps5-signal-companion"
-    },
-    {
-      "name": "Pixel Museum",
-      "filename": "PPSA70421.zip",
-      "url": "https://github.com/LoZazaMastro/Pixel-Museum/releases/download/v0.1.8/PPSA70421.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA70421/0.1.8/PPSA70421.zip",
-      "description": "An interactive museum of video game history and culture, with illustrated stories, soundtracks, collectible pins, playable experiences and creative workshops.",
-      "version": "0.1.8",
-      "category": "Apps",
-      "kind": "app",
-      "titleid": "PPSA70421",
-      "author": "LoZazaMastro",
-      "checksum": "53e5966f70d2c3173c3c566850695985408c5921f064675817d33158b46f6d19",
-      "source": "https://github.com/LoZazaMastro/Pixel-Museum"
-    },
-    {
       "name": "Stremio Plus",
       "filename": "PPSA74126.zip",
       "url": "https://github.com/LoZazaMastro/Stremio-Plus/releases/download/0.6.00/PPSA74126.zip",
@@ -322,48 +252,6 @@
       "author": "LoZazaMastro",
       "checksum": "dd3156a660abf15f4ceea299c4e439765cce5a2a0b97e79284c2793ce5f453b0",
       "source": "https://github.com/LoZazaMastro/Stremio-Plus"
-    },
-    {
-      "name": "Jewel Case",
-      "filename": "PPSA75837.zip",
-      "url": "https://github.com/SkaRift/JewelCase/releases/download/v1.1.1/PPSA75837.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA75837/1.1.1/PPSA75837.zip",
-      "description": "Home-screen ROM launcher that shows every system's games as cartridges and discs with box art and starts each in the right emulator.",
-      "version": "1.1.1",
-      "category": "Apps",
-      "kind": "app",
-      "titleid": "PPSA75837",
-      "author": "SkaRift",
-      "checksum": "4d908862fcb4d4dbb5c9d6d950beeef46fe2755a01c30291cfea9a99ec462fb2",
-      "source": "https://github.com/SkaRift/JewelCase"
-    },
-    {
-      "name": "RommPS",
-      "filename": "PPSA76677.zip",
-      "url": "https://github.com/s0liton/RommPS/releases/download/v1.4.4/PPSA76677.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA76677/1.4.4/PPSA76677.zip",
-      "description": "Syncs your emulator saves and states with a RomM server and downloads games from your RomM library.",
-      "version": "1.4.4",
-      "category": "Apps",
-      "kind": "app",
-      "titleid": "PPSA76677",
-      "author": "s0liton",
-      "checksum": "2cdde7825052718a10d652aa1862ec303e54cd3c36125e58a10d3dc62c5386eb",
-      "source": "https://github.com/s0liton/RommPS"
-    },
-    {
-      "name": "RipperPS",
-      "filename": "PPSA76700.zip",
-      "url": "https://github.com/s0liton/RipperPS/releases/download/v0.1.0/PPSA76700.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA76700/0.1.0/PPSA76700.zip",
-      "description": "Rip your game, movie and music discs right on your PS5. Still experimental and getting better over time, and you can help by running the drive test in Settings with different kinds of discs.",
-      "version": "0.1.0",
-      "category": "Apps",
-      "kind": "app",
-      "titleid": "PPSA76700",
-      "author": "s0liton",
-      "checksum": "75dcdd48ab936c9f4c97e50cddb5112c75884a9fe76bef33033e7ae9d5050d70",
-      "source": "https://github.com/s0liton/RipperPS"
     },
     {
       "name": "Stremio",
@@ -396,15 +284,15 @@
     {
       "name": "TrinityXSX",
       "filename": "PPSA83601.zip",
-      "url": "https://github.com/grzegorz2047/TrinityXSX/releases/download/v0.2.20/PPSA83601.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA83601/v0.2.20/PPSA83601.zip",
+      "url": "https://github.com/grzegorz2047/TrinityXSX/releases/download/v0.2.21/PPSA83601.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA83601/v0.2.21/PPSA83601.zip",
       "description": "Standalone Xbox Series X|S (GDK) & DRM-free PC/GOG game library and runtime for PS5 with on-console GOG installer, Wine Mono, Touchpad HUD & Mouse+KB toggle, LAN PC input, Web Companion & FrameGen.",
-      "version": "v0.2.20",
+      "version": "v0.2.21",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA83601",
       "author": "grzegorz2047",
-      "checksum": "2fa878407223562d5223bb2fd28ee9339d034f67847fef35187b9487c6cab50f",
+      "checksum": "96ae9e74120799022e20abfc3e294a9267ed64b9e524a8c59259f0bfc156e359",
       "source": "https://github.com/grzegorz2047/TrinityXSX"
     },
     {
@@ -436,34 +324,6 @@
       "source": "https://github.com/ZiZc3/VLC"
     },
     {
-      "name": "Prospero Themes",
-      "filename": "PPSA90210.zip",
-      "url": "https://github.com/Darkatek7/ProsperoThemes/releases/download/01.000.043/PPSA90210.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA90210/01.000.043/PPSA90210.zip",
-      "description": "Theme manager for the PS5 home screen: download community themes, preview and apply .p5theme packs, import them from USB and restore the originals.",
-      "version": "01.000.043",
-      "category": "Apps",
-      "kind": "app",
-      "titleid": "PPSA90210",
-      "author": "Darkatek7",
-      "checksum": "72411848fec3bc22fce4e0958b4083a447fd21da0af7ee1842129967966945fe",
-      "source": "https://github.com/Darkatek7/ProsperoThemes"
-    },
-    {
-      "name": "RecompStore",
-      "filename": "PPSA92000.zip",
-      "url": "https://github.com/elripalda/RecompStore/releases/download/v2.7.4/PPSA92000.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA92000/2.7.4/PPSA92000.zip",
-      "description": "RecompStore: the free homebrew app store for jailbroken PS5. Installs and updates recompiled game ports, emulators, apps and tools from the console. Bring your own disc.",
-      "version": "2.7.4",
-      "category": "Apps",
-      "kind": "app",
-      "titleid": "PPSA92000",
-      "author": "Ripalda",
-      "checksum": "2c7a58ef65d08974cb43a0045388be457b21a1fde3f98d6ecfd77eae6d309601",
-      "source": "https://github.com/elripalda/RecompStore"
-    },
-    {
       "name": "Capy Mobile",
       "filename": "PPSA92280.zip",
       "url": "https://github.com/khalifa007/CapyMobile/releases/download/v0.5.0/CapyMobile-00.005.000.zip",
@@ -476,34 +336,6 @@
       "author": "Khalifa Al-Khatri",
       "checksum": "80b14507838cd835fca794a493cde6b4cf0e7ca923afafaa1bc37c08f8fca6ec",
       "source": "https://github.com/khalifa007/CapyMobile"
-    },
-    {
-      "name": "Breeze",
-      "filename": "PPSA92878.zip",
-      "url": "https://github.com/MiladRTX/Breeze/releases/download/v1.9.1/PPSA92878.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA92878/1.9.1/PPSA92878.zip",
-      "description": "Custom fan curve for the PS5: choose how fast the fan runs at each temperature, with live readings, 24-hour history and presets.",
-      "version": "1.9.1",
-      "category": "Apps",
-      "kind": "app",
-      "titleid": "PPSA92878",
-      "author": "Milad",
-      "checksum": "1feb0321a4b79c965b86e8ebd3b7b6a7294a19ef311df5ba831a642dd4dd527e",
-      "source": "https://github.com/MiladRTX/Breeze"
-    },
-    {
-      "name": "Prospero Disk",
-      "filename": "PPSA93475.zip",
-      "url": "https://github.com/leolobato/prospero-disk/releases/download/v1.1.0/prospero-disk-1.1.0-PPSA93475.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA93475/1.1.0/PPSA93475.zip",
-      "description": "Shows what is using your PS5's storage as an interactive sunburst and a sorted list, with game names and icons, and never changes anything.",
-      "version": "1.1.0",
-      "category": "Apps",
-      "kind": "app",
-      "titleid": "PPSA93475",
-      "author": "leolobato",
-      "checksum": "720590dc04d75844108315a45c59a60958a909958452fd0c7083740cd8a03692",
-      "source": "https://github.com/leolobato/prospero-disk"
     },
     {
       "name": "XPSemu",
@@ -532,20 +364,6 @@
       "author": "SynoPiia",
       "checksum": "8904a734f99ecd837071f78167214cb2fa867870936afe996f6f3c95f7b4af60",
       "source": "https://github.com/SynoPiia/PSXS5"
-    },
-    {
-      "name": "MKWII Retro Rewind Patcher",
-      "filename": "PPSA97531.zip",
-      "url": "https://github.com/melvindevries/Retro-Rewind-PS5-Patcher/releases/download/01.000.004/PPSA97531.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA97531/01.000.004/PPSA97531.zip",
-      "description": "Installs and updates Retro Rewind and patches your own Mario Kart Wii image directly on the console, with a controller.",
-      "version": "01.000.004",
-      "category": "Apps",
-      "kind": "app",
-      "titleid": "PPSA97531",
-      "author": "Melvin de Vries",
-      "checksum": "0308a44c2f441f15fd743657c7fc68e0bef5af4b903190f360d1efc3f2d65fcc",
-      "source": "https://github.com/melvindevries/Retro-Rewind-PS5-Patcher"
     },
     {
       "name": "TubeBlock",
@@ -632,20 +450,6 @@
       "source": "https://github.com/Papyszoo/botw-bettervr-ps5"
     },
     {
-      "name": "ProsperoStore",
-      "filename": "PPSA99000.zip",
-      "url": "https://github.com/darkxex/ProsperoStore/releases/download/v1.000.120/PPSA99000.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA99000/1.000.120/PPSA99000.zip",
-      "description": "Native app store for PS5 homebrew: browse this catalog, install apps and keep them up to date.",
-      "version": "1.000.120",
-      "category": "Apps",
-      "kind": "app",
-      "titleid": "PPSA99000",
-      "author": "AngelXex",
-      "checksum": "c12198317bead3ca9e91cd6a488093e1248499f47b8cdf535da654a565a8213f",
-      "source": "https://github.com/darkxex/ProsperoStore"
-    },
-    {
       "name": "ProsperoRadio",
       "filename": "PPSA99001.zip",
       "url": "https://github.com/bornaradusin/ProsperoRadio/releases/download/01.000.010/PPSA99001.zip",
@@ -688,48 +492,6 @@
       "source": "https://github.com/ThatGuyKalvin/ProsperoTV"
     },
     {
-      "name": "ProsperoAI",
-      "filename": "PPSA99004.zip",
-      "url": "https://github.com/quatrixone/ProsperoAI/releases/download/01.007.000/PPSA99004.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA99004/01.007.000/PPSA99004.zip",
-      "description": "Local LLM chat app for PS5.",
-      "version": "01.007.000",
-      "category": "Apps",
-      "kind": "app",
-      "titleid": "PPSA99004",
-      "author": "BlackBearReloaded",
-      "checksum": "68759ee86af6a018c3a1b4203aa97b80ee12fcd9472f673ef177d3fb1dacc7aa",
-      "source": "https://github.com/quatrixone/ProsperoAI"
-    },
-    {
-      "name": "PS5 OpenGL Showcase",
-      "filename": "PPSA99005.zip",
-      "url": "https://github.com/BlackBearRevived/ps5-opengl/releases/download/v1.0.4/ps5-opengl-showcase-1.0.4-PPSA99005.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA99005/1.0.4/PPSA99005.zip",
-      "description": "Watch particles trace a glowing knot above a field of gems in this OpenGL 4.6 demo, with live frame-rate and resolution readouts.",
-      "version": "1.0.4",
-      "category": "Apps",
-      "kind": "app",
-      "titleid": "PPSA99005",
-      "author": "BlackBearReloaded",
-      "checksum": "2b00e567901e88eebfec8f50dcd512621d7482cfcbb52ed6512a34a1575d889c",
-      "source": "https://github.com/BlackBearRevived/ps5-opengl"
-    },
-    {
-      "name": "PS5 FSR4 Showcase",
-      "filename": "PPSA99011.zip",
-      "url": "https://github.com/BlackBearRevived/ps5-fsr4/releases/download/v01.000.012/ps5-fsr4-showcase-01.000.012-PPSA99011.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA99011/01.000.012/PPSA99011.zip",
-      "description": "Explore a city at dusk and compare FSR4 upscaling with native and bilinear rendering in split-screen views at 1080p, 1440p and 4K.",
-      "version": "01.000.012",
-      "category": "Apps",
-      "kind": "app",
-      "titleid": "PPSA99011",
-      "author": "BlackBearReloaded",
-      "checksum": "3441ac0e0214c4e9c2c3019054695c8d6023c70fb69fd9577624d12bcd259386",
-      "source": "https://github.com/BlackBearRevived/ps5-fsr4"
-    },
-    {
       "name": "Media Player Classic PS5",
       "filename": "PPSA99015.zip",
       "url": "https://github.com/MisterTemaki/MediaPlayerClassicPS5/releases/download/v1.7.1/MediaPlayerClassicPS5-v1.7.1-PPSA99015.zip",
@@ -758,20 +520,6 @@
       "source": "https://github.com/heydemoura/ProsperoEden"
     },
     {
-      "name": "Forever Launcher",
-      "filename": "PPSA99030.zip",
-      "url": "https://github.com/bizkut/ps5-forever/releases/download/01.000.024/PPSA99030.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA99030/01.000.024/PPSA99030.zip",
-      "description": "Battle.net launcher for World of Warcraft (Retail, Classic and Forever) with a built-in add-on manager; press Options for the Forever menu and L3+R3 for the on-screen keyboard.",
-      "version": "01.000.024",
-      "category": "Apps",
-      "kind": "app",
-      "titleid": "PPSA99030",
-      "author": "bizkut",
-      "checksum": "c09d43d0c84d9fc1bc976a1691ef22f0ebdcda7539f45af34fe1abdcb4ff4fdb",
-      "source": "https://github.com/bizkut/ps5-forever"
-    },
-    {
       "name": "EVO Player",
       "filename": "PPSA99039.zip",
       "url": "https://github.com/sainsaji/EVO-PLAYER-PS5/releases/download/v0.13.7/EVOPlayer-v0.13.7-PPSA99039.zip",
@@ -786,34 +534,6 @@
       "source": "https://github.com/sainsaji/EVO-PLAYER-PS5"
     },
     {
-      "name": "Homebrew UI Lab",
-      "filename": "PPSA99050.zip",
-      "url": "https://github.com/BlackBearRevived/ps5-homebrew-ui/releases/download/1.000.020/PPSA99050.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA99050/1.000.020/PPSA99050.zip",
-      "description": "Explore themes and animated widgets for PS5 homebrew apps with your controller, from browsing the Cinema Library shelves to picking a country on the World Atlas.",
-      "version": "1.000.020",
-      "category": "Apps",
-      "kind": "app",
-      "titleid": "PPSA99050",
-      "author": "BlackBearReloaded",
-      "checksum": "c8dc58374cde36e1e6c365a01bfd9c0a7b28e331d7ba002ab9146cc917e672b5",
-      "source": "https://github.com/BlackBearRevived/ps5-homebrew-ui"
-    },
-    {
-      "name": "Surround Sound Studio",
-      "filename": "PPSA99051.zip",
-      "url": "https://github.com/sainsaji/PS5-Audio-Passthrough-Research/releases/download/01.000.003/PPSA99051.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA99051/01.000.003/PPSA99051.zip",
-      "description": "Sends Dolby Digital, Dolby Digital Plus, DTS, AAC and TrueHD to your receiver untouched over HDMI, plus a speaker test lab with a 3D sound field.",
-      "version": "01.000.003",
-      "category": "Apps",
-      "kind": "app",
-      "titleid": "PPSA99051",
-      "author": "sain.saji",
-      "checksum": "fcb4e3cb794d36b30b9dee9ed86f0eea317e7c0071d193c18d9a07734e7beb69",
-      "source": "https://github.com/sainsaji/PS5-Audio-Passthrough-Research"
-    },
-    {
       "name": "Spot5",
       "filename": "PPSA99061.zip",
       "url": "https://github.com/abhi245y/spot5/releases/download/v1.1.0/PPSA99061.zip",
@@ -826,20 +546,6 @@
       "author": "abhi245y",
       "checksum": "af10d43f274db036ba2835dbc5f429cab416c028a6247023c8f6bd7076600c6c",
       "source": "https://github.com/abhi245y/spot5"
-    },
-    {
-      "name": "ORION Media Center",
-      "filename": "PPSA99062.zip",
-      "url": "https://github.com/XeN-Made/Orion-Media-Center/releases/download/01.107.000/PPSA99062.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA99062/01.107.000/PPSA99062.zip",
-      "description": "A launcher that shows your PS5 and PS4 games, homebrew, media apps and emulated games in one library, with box art, tabs, themes and autoboot.",
-      "version": "01.107.000",
-      "category": "Apps",
-      "kind": "app",
-      "titleid": "PPSA99062",
-      "author": "XeN-Made",
-      "checksum": "e38f72806f902e661dd5687a2ba4a622f3b8e6f31bbddcd73d5f23dc93f61246",
-      "source": "https://github.com/XeN-Made/Orion-Media-Center"
     },
     {
       "name": "Mupen64Plus PS5",
@@ -882,20 +588,6 @@
       "author": "xfangfang, carlchina",
       "checksum": "e9a9c2e69863b3f5c5fba207421aabcd32fa2f90f46bb7a3ae5efe68a6f278a4",
       "source": "https://github.com/carlchina/wiliwili"
-    },
-    {
-      "name": "Codex PS5 - Prototype",
-      "filename": "PPSA99105.zip",
-      "url": "https://github.com/Portablelle/Codex-PS5/releases/download/v0.0.5/codex-ps5-0.0.5-Folder.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA99105/0.0.5/PPSA99105.zip",
-      "description": "Native PS5 assistant with controller input, local voice transcription and console tools; requires a separate service payload.",
-      "version": "0.0.5",
-      "category": "Apps",
-      "kind": "app",
-      "titleid": "PPSA99105",
-      "author": "Portablelle",
-      "checksum": "b753329c05f89d1ae295981ce9d8d3aa4e90badf5253e2ecd3b31e76563ae5c2",
-      "source": "https://github.com/Portablelle/Codex-PS5"
     },
     {
       "name": "PSP5",
@@ -968,20 +660,6 @@
       "source": "https://github.com/mihawk-99/PS5_MihawkOS"
     },
     {
-      "name": "PKG Folderizer",
-      "filename": "PPSA99180.zip",
-      "url": "https://github.com/desstannsoftware/ps5-pkg-folderizer/releases/download/01.101.000/PPSA99180.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA99180/01.101.000/PPSA99180.zip",
-      "description": "Converts PS5 and PS4 debug .pkg files on the console into ShadowMount folders or .ffpkg / .ffpfs / .ffpfsc / .exfat images.",
-      "version": "01.101.000",
-      "category": "Apps",
-      "kind": "app",
-      "titleid": "PPSA99180",
-      "author": "desstannsoft",
-      "checksum": "79f232e2067d6ff54ffc0a6758608c5220ae559d4b4c708d2ea8ae6a439dccb5",
-      "source": "https://github.com/desstannsoftware/ps5-pkg-folderizer"
-    },
-    {
       "name": "ForgeNX – Switch Emulator",
       "filename": "PPSA99186.zip",
       "url": "https://github.com/KernelForgeLabs/ProsperoEden-Switch-UI/releases/download/v6.000.000/ProsperoEden-v6.000.000.zip",
@@ -996,20 +674,6 @@
       "source": "https://github.com/KernelForgeLabs/ProsperoEden-Switch-UI"
     },
     {
-      "name": "PSCord",
-      "filename": "PPSA99190.zip",
-      "url": "https://github.com/desstannsoftware/pscord/releases/download/v01.000.010/PPSA99190.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA99190/01.000.010/PPSA99190.zip",
-      "description": "A native Discord client for jailbroken PS5: servers, direct messages, voice chat and a built-in unblock.",
-      "version": "01.000.010",
-      "category": "Apps",
-      "kind": "app",
-      "titleid": "PPSA99190",
-      "author": "desstannsoft",
-      "checksum": "6c92a0c5d1464172bb9ca12271a7b99b40082b0bd4ea595a4126bde07fec6faf",
-      "source": "https://github.com/desstannsoftware/pscord"
-    },
-    {
       "name": "PS5SX2",
       "filename": "PPSA99203.zip",
       "url": "https://github.com/Swordpdf/PS5SX2/releases/download/vk-285-345/PS5SX2-vk-285-345.zip",
@@ -1022,20 +686,6 @@
       "author": "Sword",
       "checksum": "c85d4636f5d9cec182ad7173b1b566b02aef3bdce64ba247cd1b3eecd13a973f",
       "source": "https://github.com/Swordpdf/PS5SX2"
-    },
-    {
-      "name": "Parallax Browser",
-      "filename": "PPSA99207.zip",
-      "url": "https://github.com/rikleigh/parallax-browser/releases/download/v0.5.1/parallax-browser-0.5.1.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA99207/0.5.1/PPSA99207.zip",
-      "description": "A fast Web browser for the PS5 with WebGL, WebGPU, Gamepad API, hardware video decoding up to 8K, and PS VR2 video playback.",
-      "version": "0.5.1",
-      "category": "Apps",
-      "kind": "app",
-      "titleid": "PPSA99207",
-      "author": "Rik Leigh",
-      "checksum": "3882e056b6f5892f261ef06616b528891ad72b9f0a358108f24c582837188396",
-      "source": "https://github.com/rikleigh/parallax-browser"
     },
     {
       "name": "PSFlyCast",
@@ -1068,15 +718,15 @@
     {
       "name": "Crux2",
       "filename": "PPSA99249.zip",
-      "url": "https://github.com/Press5elect/Crux2/releases/download/v1.0.24/Crux2-v1.0.24.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA99249/v1.0.24/PPSA99249.zip",
+      "url": "https://github.com/Press5elect/Crux2/releases/download/v1.0.25/Crux2-v1.0.25.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA99249/v1.0.25/PPSA99249.zip",
       "description": "PCSX2 (PlayStation 2) as a standalone PS5 title on RADV, with a controller-first Big Picture library, network shares, USB disc drives and RetroAchievements.",
-      "version": "v1.0.24",
+      "version": "v1.0.25",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA99249",
       "author": "Press5elect",
-      "checksum": "051448bbe04c767f29ad057db8f4f1359bebd1d7c49f40c866c3c543b1d5b173",
+      "checksum": "720030c54c31277af49a8e27c4dcb6ba1eb7990b545034c81c7f499acf28b453",
       "source": "https://github.com/Press5elect/Crux2"
     },
     {
@@ -1094,31 +744,17 @@
       "source": "https://github.com/Press5elect/OGBox"
     },
     {
-      "name": "PS5 Browser",
-      "filename": "PPSA99257.zip",
-      "url": "https://github.com/Vibe-Code-Jesus/PS5Browser-Releases/releases/download/native-v01.000.011/PS5Browser-Native-01.000.011-Preview.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA99257/native-v01.000.011/PPSA99257.zip",
-      "description": "A PS5 web browser with tabbed browsing, a download manager, archive extraction, supported exFAT conversion, TorBox integration, media playback, CAPTCHA tools and in-app updates.",
-      "version": "native-v01.000.011",
-      "category": "Apps",
-      "kind": "app",
-      "titleid": "PPSA99257",
-      "author": "Vibe-Code-Jesus",
-      "checksum": "9e1e98b22a54832ce52f14ae570e6b6ebf0759f00bc822b906ae074ebaacbf38",
-      "source": "https://github.com/Vibe-Code-Jesus/PS5Browser-Releases"
-    },
-    {
       "name": "PSGopher",
       "filename": "PPSA99280.zip",
-      "url": "https://github.com/Press5elect/PSGopher/releases/download/v0.0.1/PSGopher-v0.0.1.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA99280/0.0.1/PPSA99280.zip",
+      "url": "https://github.com/Press5elect/PSGopher/releases/download/v0.0.2/PSGopher-v0.0.2.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA99280/0.0.2/PPSA99280.zip",
       "description": "An N64 emulator for PlayStation 5, powered by Gopher64.",
-      "version": "0.0.1",
+      "version": "0.0.2",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA99280",
       "author": "Press5elect",
-      "checksum": "abab3db675fe6865e92bb7b0e920fb9d8f4f03007a613d41bf1cf62bb44c114d",
+      "checksum": "05b1fb9a0d2e743d3be35253fafee83e018ede6d5e345cf45449f2cabd7e2193",
       "source": "https://github.com/Press5elect/PSGopher"
     },
     {
@@ -1150,31 +786,17 @@
       "source": "https://github.com/HandshakeHackin/Nuvio-maxd-releases"
     },
     {
-      "name": "Art Swap",
-      "filename": "PPSA99318.zip",
-      "url": "https://github.com/griches/PS5_ArtSwap/releases/download/v1.4.0/PS5_ArtSwap-v1.4.0.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA99318/1.4.0/PPSA99318.zip",
-      "description": "Change any title's home-screen icon, background, logo and music with SteamGridDB art or pictures from your phone, keep the originals, and move or hide home-screen tiles.",
-      "version": "1.4.0",
-      "category": "Apps",
-      "kind": "app",
-      "titleid": "PPSA99318",
-      "author": "Gary Riches",
-      "checksum": "a0cc6ec20225c72d0171cdcd9b40ca9396ab17f18e872c7abf94c4a4774213a8",
-      "source": "https://github.com/griches/PS5_ArtSwap"
-    },
-    {
       "name": "Steam Remote Play",
       "filename": "PPSA99350.zip",
-      "url": "https://github.com/jmelovich/Steam-Link-PS5/releases/download/v1.1.0/PPSA99350.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA99350/1.1.0/PPSA99350.zip",
+      "url": "https://github.com/jmelovich/Steam-Link-PS5/releases/download/v1.2.0/PPSA99350.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA99350/1.2.0/PPSA99350.zip",
       "description": "An unofficial Steam Remote Play client for PS5.",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA99350",
       "author": "jmelovich",
-      "checksum": "df43bb26798bad8a6f14fb66c5b91723ecb05f5ab5029f6d8f858c8828888bb2",
+      "checksum": "2d728ab455ddba3b66b713cc0f0ec5db6f2742596fda1cfaa397c4d1d0e382ec",
       "source": "https://github.com/jmelovich/Steam-Link-PS5"
     },
     {
@@ -1222,15 +844,15 @@
     {
       "name": "Jelly5",
       "filename": "PPSA99505.zip",
-      "url": "https://github.com/02dnot/Jelly5/releases/download/v0.7.0/Jelly5-00.007.000.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA99505/0.7.0/PPSA99505.zip",
+      "url": "https://github.com/02dnot/Jelly5/releases/download/v0.8.0/Jelly5-00.008.000.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA99505/0.8.0/PPSA99505.zip",
       "description": "A native Jellyfin client for jailbroken PS5: its own liquid-glass interface, hardware-decoded 4K HDR",
-      "version": "0.7.0",
+      "version": "0.8.0",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA99505",
       "author": "02dnot",
-      "checksum": "559e067239646ba160be370b9b91de2bee69565c154584f00de2a87adae95a57",
+      "checksum": "ae6f31ba261e2e8f0ee83a054fa9d53110e13f3bb5fbcfb72228be4af7ca65cc",
       "source": "https://github.com/02dnot/Jelly5"
     },
     {
@@ -1262,104 +884,6 @@
       "source": "https://github.com/viviandsx/regie5"
     },
     {
-      "name": "isShelf",
-      "filename": "PPSA99541.zip",
-      "url": "https://github.com/Iswebro/console-shelf-ps5/releases/download/v0.1.1/PPSA99541.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA99541/v0.1.1/PPSA99541.zip",
-      "description": "A native PS5 library front end with 52 system categories, saved layouts and clearly labelled emulator launch routes.",
-      "version": "v0.1.1",
-      "category": "Apps",
-      "kind": "app",
-      "titleid": "PPSA99541",
-      "author": "Iswebro",
-      "checksum": "4e3ee2b5932f72c01ffe267a3e333d447a8e49f13be53ce08446b31cd165cc5b",
-      "source": "https://github.com/Iswebro/console-shelf-ps5"
-    },
-    {
-      "name": "TokenStation5",
-      "filename": "PPSA99555.zip",
-      "url": "https://github.com/ThatRetiredDude/TokenStation5/releases/download/01.004.001/PPSA99555.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA99555/01.004.001/PPSA99555.zip",
-      "description": "Private AI server on your PS5: Qwen, Llama, Mistral and Gemma on its GPU behind an OpenAI-compatible API, with API keys, Tailscale, voice in and out, chat on the TV and Hugging Face downloads.",
-      "version": "01.004.001",
-      "category": "Apps",
-      "kind": "app",
-      "titleid": "PPSA99555",
-      "author": "ThatRetiredDude",
-      "checksum": "07071e4ea9b799f9909cc4e2df31e7d53391b2025ef4f3d5b18604383a10daf5",
-      "source": "https://github.com/ThatRetiredDude/TokenStation5"
-    },
-    {
-      "name": "PS5LM",
-      "filename": "PPSA99575.zip",
-      "url": "https://github.com/cobanov/PS5LM/releases/download/v0.11.0/ps5lm-app-v0.11.0.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA99575/0.11.0/PPSA99575.zip",
-      "description": "Runs language and decision models on the PS5's GPU with llama.cpp and serves them to your network over OpenAI and Anthropic APIs. Decision models powered by Ollaya.",
-      "version": "0.11.0",
-      "category": "Apps",
-      "kind": "app",
-      "titleid": "PPSA99575",
-      "author": "Mert Cobanov",
-      "checksum": "5421748f70080d212dfe99cfedb6bee3bc465eaea7883588497574490df5b42b",
-      "source": "https://github.com/cobanov/PS5LM"
-    },
-    {
-      "name": "PS5SD",
-      "filename": "PPSA99576.zip",
-      "url": "https://github.com/Darkatek7/PS5SD/releases/download/v1.8.5/PPSA99576.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA99576/1.8.5/PPSA99576.zip",
-      "description": "Stable Diffusion, SDXL and FLUX image generation on the PS5 GPU, with a web UI, A1111 and OpenAI compatible APIs and a built-in model downloader.",
-      "version": "1.8.5",
-      "category": "Apps",
-      "kind": "app",
-      "titleid": "PPSA99576",
-      "author": "Darkatek7",
-      "checksum": "90da12138142605f43c6685454ff1f7864ec6105ff16d4730421a425e86cc35a",
-      "source": "https://github.com/Darkatek7/PS5SD"
-    },
-    {
-      "name": "PS5MG",
-      "filename": "PPSA99577.zip",
-      "url": "https://github.com/nikay99/PS5MG/releases/download/v0.2.4/PPSA99577.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA99577/0.2.4/PPSA99577.zip",
-      "description": "Picture to textured 3D mesh (TRELLIS.2) on the PS5 GPU, with a web page and TV dashboard. Model files not included: one command on your PC fetches and copies them, see the README.",
-      "version": "0.2.4",
-      "category": "Apps",
-      "kind": "app",
-      "titleid": "PPSA99577",
-      "author": "nikay99",
-      "checksum": "6bbd909e7ae2a43b6514909cbc0aec26e0c8d51e005ac42cba88229fd496d263",
-      "source": "https://github.com/nikay99/PS5MG"
-    },
-    {
-      "name": "PS5LM Plus",
-      "filename": "PPSA99581.zip",
-      "url": "https://github.com/abhi245y/PS5LM-Plus/releases/download/v0.8.4/ps5lm-plus-v0.8.4.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA99581/0.8.4/PPSA99581.zip",
-      "description": "Runs local language models (GGUF, llama.cpp) on the PS5's GPU, with a dashboard on the TV, model downloads, and a chat and OpenAI-compatible API for your network.",
-      "version": "0.8.4",
-      "category": "Apps",
-      "kind": "app",
-      "titleid": "PPSA99581",
-      "author": "Abhiram",
-      "checksum": "5f4b4aad87c3b9e4b29a9bafd056e510e7805cf87522af1a34a4d01be1b628d2",
-      "source": "https://github.com/abhi245y/PS5LM-Plus"
-    },
-    {
-      "name": "Alembic",
-      "filename": "PPSA99594.zip",
-      "url": "https://github.com/fthdgn-gh/Alembic/releases/download/v0.7.2/alembic-app-v0.7.2.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA99594/0.7.2/PPSA99594.zip",
-      "description": "Converts PS5 and PS4 packages and game dumps between FPKG, exFAT, FFPKG, FFPFS and FFPFSC images, on the console or with a PC, also on SMB, NFS, WebDAV and FTP servers.",
-      "version": "0.7.2",
-      "category": "Apps",
-      "kind": "app",
-      "titleid": "PPSA99594",
-      "author": "Fatih Doğan",
-      "checksum": "bdaab6208496d0b65f9e39e0c96f2bd067d615775686bf76d58db35d605e1de6",
-      "source": "https://github.com/fthdgn-gh/Alembic"
-    },
-    {
       "name": "Cloud Play",
       "filename": "PPSA99600.zip",
       "url": "https://github.com/tertiumndatur/ps5-cloud-play/releases/download/v1.0.1/CloudPlay-PS5.zip",
@@ -1372,20 +896,6 @@
       "author": "tertiumndatur",
       "checksum": "2ae7c27112dd3740db192a8ef6d565a13674b2e5f804cacad31466f325a6106d",
       "source": "https://github.com/tertiumndatur/ps5-cloud-play"
-    },
-    {
-      "name": "Machete AI Studio",
-      "filename": "PPSA99699.zip",
-      "url": "https://github.com/VenezuelanBiggie24/Machete-PS5SD-IMG-and-VID/releases/download/v1.2.4/PPSA99699.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA99699/1.2.4/PPSA99699.zip",
-      "description": "Machete AI Studio: Local Video, Image and Audio generation (Sana, Kokoro, SD 3.5, Wan 2.2, LTX-Video, SDXL, FLUX) on PS5 GPU with Web UI, DualSense controls and TV dashboard.",
-      "version": "1.2.4",
-      "category": "Apps",
-      "kind": "app",
-      "titleid": "PPSA99699",
-      "author": "VenezuelanBiggie24 & Darkatek7",
-      "checksum": "4a2f71155950d4f56b168ae52ddd847af2d9c1d7a1a1d78e0c3b70b22102c5b2",
-      "source": "https://github.com/VenezuelanBiggie24/Machete-PS5SD-IMG-and-VID"
     },
     {
       "name": "Punktfunk",
@@ -1416,34 +926,6 @@
       "source": "https://github.com/elripalda/Porpoise-Dolphin-Emulator-for-PS5"
     },
     {
-      "name": "Photo Splat VR",
-      "filename": "PPSA99770.zip",
-      "url": "https://github.com/Papyszoo/photo-splat-vr/releases/download/v0.7.0/photo-splat-vr-v0.7.0.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA99770/0.7.0/PPSA99770.zip",
-      "description": "Turns your photos into 3D Gaussian splat scenes on the console and lets you view them in PSVR2. Works offline; photos and scenes can also live on SMB or NFS shares.",
-      "version": "0.7.0",
-      "category": "Apps",
-      "kind": "app",
-      "titleid": "PPSA99770",
-      "author": "Papyszoo",
-      "checksum": "1655f5873abd3f33e7f520147665237b5051924423888081e87efabaef2c348b",
-      "source": "https://github.com/Papyszoo/photo-splat-vr"
-    },
-    {
-      "name": "PShare",
-      "filename": "PPSA99773.zip",
-      "url": "https://github.com/StonedModder/PShare/releases/download/1.0/PPSA99773.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA99773/1.0/PPSA99773.zip",
-      "description": "Native PS5 homebrew app that sends media gallery items to Discord, Telegram, catbox.moe, a USB drive, a shared folder on your PC or a dozen other places, automatically",
-      "version": "1.0",
-      "category": "Apps",
-      "kind": "app",
-      "titleid": "PPSA99773",
-      "author": "StonedModder",
-      "checksum": "a9a07cdeac7b6ab6d6ce5faebb1e128d232ce9c173b976170a77abecdb8be807",
-      "source": "https://github.com/StonedModder/PShare"
-    },
-    {
       "name": "PICO-8 for PS5",
       "filename": "PPSA99808.zip",
       "url": "https://github.com/RafaelNGP/pico8-ps5/releases/download/v0.1.2/PPSA99808.zip",
@@ -1470,48 +952,6 @@
       "author": "RafaelNGP",
       "checksum": "4af29961753b293ad44f7ac69d6f01839f93995f28db9b27c3225cb949d7ee02",
       "source": "https://github.com/RafaelNGP/psbox-cloud-gaming"
-    },
-    {
-      "name": "Estante",
-      "filename": "PPSA99841.zip",
-      "url": "https://github.com/kauansilvalopes/estante/releases/download/v0.5.8/Estante-v0.5.8-PPSA99841.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA99841/0.5.8/PPSA99841.zip",
-      "description": "Native PS5 library organizer: 3D shelf and catalogue, collections, favourites and emulator libraries with covers. EN/PT/ES.",
-      "version": "0.5.8",
-      "category": "Apps",
-      "kind": "app",
-      "titleid": "PPSA99841",
-      "author": "kauansilvalopes",
-      "checksum": "26907f385288d675c07fdd70f1a113a2dc9cee31cbe26aa84c802d470913f8a4",
-      "source": "https://github.com/kauansilvalopes/estante"
-    },
-    {
-      "name": "Trophy Manager",
-      "filename": "PPSA99842.zip",
-      "url": "https://github.com/kauansilvalopes/trophy/releases/download/v0.1.1/Trophy-Manager-v0.1.1-PPSA99842.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA99842/0.1.1/PPSA99842.zip",
-      "description": "Needs Elf Arsenal running. Native PS5 trophy manager: see, unlock, lock and back up your trophies from the console, with the controller. EN/PT/ES.",
-      "version": "0.1.1",
-      "category": "Apps",
-      "kind": "app",
-      "titleid": "PPSA99842",
-      "author": "kauansilvalopes",
-      "checksum": "efab591241e986df3e7d0221cc8036c888b1fbfe8dbc9780bd60b9667d45aaa3",
-      "source": "https://github.com/kauansilvalopes/trophy"
-    },
-    {
-      "name": "Vitrine",
-      "filename": "PPSA99850.zip",
-      "url": "https://github.com/kauansilvalopes/vitrine/releases/download/ps5-v0.4.2/PPSA99850.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA99850/ps5-v0.4.2/PPSA99850.zip",
-      "description": "Needs Elf Arsenal running. A native PS5 shelf of 3D game cases, one tab per platform, with real box art and your emulator libraries. Based on Boxshelf. EN/PT/ES.",
-      "version": "ps5-v0.4.2",
-      "category": "Apps",
-      "kind": "app",
-      "titleid": "PPSA99850",
-      "author": "kauansilvalopes",
-      "checksum": "313e7f1f3c5efca5cff56c3960e7edd7431f3539845f6b4f6a9e692a248f9522",
-      "source": "https://github.com/kauansilvalopes/vitrine"
     },
     {
       "name": "Genesis Plus GX PS5",
@@ -1612,20 +1052,6 @@
       "source": "https://github.com/HandshakeHackin/youtube-maxd"
     },
     {
-      "name": "Prospero Win",
-      "filename": "PPSA99995.zip",
-      "url": "https://github.com/mpereiraesaa/prospero-win/releases/download/v0.3.0/prospero-win-v0.3.0.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA99995/0.3.0/PPSA99995.zip",
-      "description": "Windows compatibility runtime for native PlayStation 5 homebrew.",
-      "version": "0.3.0",
-      "category": "Apps",
-      "kind": "app",
-      "titleid": "PPSA99995",
-      "author": "mpereiraesaa",
-      "checksum": "b17c5daf19e5053edfbc1ce2588db403ae553592cced39ca92a337bfe1f8eb41",
-      "source": "https://github.com/mpereiraesaa/prospero-win"
-    },
-    {
       "name": "Nuvio Pro",
       "filename": "PPSA99996.zip",
       "url": "https://github.com/speed-y/nuvio-pro-ps5/releases/download/v0.2.0-alpha.7/PPSA99996.zip",
@@ -1654,32 +1080,18 @@
       "source": "https://github.com/bilawalriaz/nuvio-ps5-homebrew"
     },
     {
-      "name": "ProsperoWeb",
-      "filename": "PRWB00001.zip",
-      "url": "https://github.com/kvaps/ProsperoWeb/releases/download/v0.3.1/PRWB00001.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PRWB00001/0.3.1/PRWB00001.zip",
-      "description": "A WebKit web browser for the PS5, driven by the controller: tabs, bookmarks, video playback, an ad blocker and SponsorBlock.",
-      "version": "0.3.1",
+      "name": "YTMS",
+      "filename": "YTMS00000.zip",
+      "url": "https://github.com/MounirHero/YTMS/releases/download/v1.08/YTMS00000.zip",
+      "local_path": "downloads/apps/homebrew_page/app/YTMS00000/1.08/YTMS00000.zip",
+      "description": "YouTube and YouTube Music in one app: no ads, SponsorBlock, up to 4K and 60 fps, captions, picture-in-picture, one sign-in with a code or QR, 14 languages.",
+      "version": "1.08",
       "category": "Apps",
       "kind": "app",
-      "titleid": "PRWB00001",
-      "author": "kvaps",
-      "checksum": "3d5a85f2cc86a891de46d1b6e9a70a8b8b3806ee3b176fe46791d791c038c2f9",
-      "source": "https://github.com/kvaps/ProsperoWeb"
-    },
-    {
-      "name": "PS Play 3.0",
-      "filename": "PSPL47000.zip",
-      "url": "https://github.com/MounirHero/PS-PLAY-3.0/releases/download/v1.005-beta-build106/PSPL47000.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PSPL47000/1.005-beta-build106/PSPL47000.zip",
-      "description": "All-in-one media, cloud gaming and homebrew hub for the PS5: YouTube, Spotify, Plex, Shop, Android Link, Xbox Cloud and VNC, emulators, file tools and PS Play Social in one app.",
-      "version": "1.005-beta-build106",
-      "category": "Apps",
-      "kind": "app",
-      "titleid": "PSPL47000",
+      "titleid": "YTMS00000",
       "author": "InsideMatrixDEV",
-      "checksum": "c84244204ff98eada063148d3cfa160bfee15a0cf495fafcfe24638eb7672a49",
-      "source": "https://github.com/MounirHero/PS-PLAY-3.0"
+      "checksum": "fbdec5176a44dbbc730bffb54b4536b3a36993578b4d01b1fee9716dade346c3",
+      "source": "https://github.com/MounirHero/YTMS"
     }
   ]
 }

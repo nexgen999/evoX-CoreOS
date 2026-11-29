@@ -1,5 +1,32 @@
 # 📜 Journal des Mises à Jour (Changelog)
 
+## Build du 29/11/2026 à 05:56
+* **PAYLOADS**
+  * `Ps5Library-Agent` (v0.2.109) - *Mise à jour (Précédent: v0.2.92)*
+  * `Pldmgr V0.6.4` (v0.6.4) - *Nouveau*
+* **APPS**
+  * `Ppsa99000` (v1.000.121) - *Mise à jour (Précédent: v1.000.120)*
+* **HOMEBREW_PAGE**
+  * `Droid Station 5` (0.1-test35) - *Nouveau*
+  * `Chromium PS5` (1.0-b70) - *Nouveau*
+  * `PS5Upload Play` (13.0.6) - *Mise à jour (Précédent: 13.0.0)*
+  * `ProsperoSunshine` (0.6.10) - *Mise à jour (Précédent: 0.6.9)*
+  * `PX360` (3.2.3) - *Nouveau*
+  * `multiMAN` (01.00) - *Nouveau*
+  * `TrinityXSX` (v0.2.21) - *Mise à jour (Précédent: v0.2.20)*
+  * `FuckDLPSGame Store` (1.0.2) - *Nouveau*
+  * `ProsperoStore` (1.000.121) - *Mise à jour (Précédent: 1.000.120)*
+  * `Second Coat: London` (0.6.0) - *Mise à jour (Précédent: 0.5.0)*
+  * `Parallax Browser` (0.5.2) - *Mise à jour (Précédent: 0.5.1)*
+  * `Crux2` (v1.0.25) - *Mise à jour (Précédent: v1.0.24)*
+  * `PS5 Browser` (native-v01.000.012) - *Mise à jour (Précédent: native-v01.000.011)*
+  * `PSGopher` (0.0.2) - *Mise à jour (Précédent: 0.0.1)*
+  * `Steam Remote Play` (1.2.0) - *Mise à jour (Précédent: 1.1.0)*
+  * `Jelly5` (0.8.0) - *Mise à jour (Précédent: 0.7.0)*
+  * `PS5SD` (1.8.6) - *Mise à jour (Précédent: 1.8.5)*
+  * `New Blitz 2027` (v1.0.7) - *Mise à jour (Précédent: v1.0.5)*
+  * `YTMS` (1.08) - *Nouveau*
+
 ## Build du 28/11/2026 à 15:24
 * **HOMEBREW_PAGE**
   * `PS5Upload Play` (13.0.0) - *Nouveau*
