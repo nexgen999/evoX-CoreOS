@@ -90,7 +90,7 @@
     <outline text="Ghost-Toothapi" title="Ghost-Toothapi" type="rss" xmlUrl="https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_pad_utility/ghost-toothAPI/Source-Fixe/ghost-toothAPI.elf" description="ghost-toothAPI."/>
     <outline text="Pad2C V2.1.0" title="Pad2C V2.1.0" type="rss" xmlUrl="https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_pad_utility/pad2c/v2.1.0/pad2c_v2.1.0.elf" description="Use the 8BitDo Ultimate 2C Wireless controller on a jailbroken PS5 as a second DualSense, through its 2.4G USB dongle - no Bluetooth."/>
     <outline text="Anypad-Ps5 V0.6.0" title="Anypad-Ps5 V0.6.0" type="rss" xmlUrl="https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_pad_utility/Any-Pad-ps5/Source-Fixe/AnyPad-PS5_v0.6.0.elf" description="Connect your Bluetooth controllers to your PS5 console."/>
-    <outline text="Ps5Debug-Ng V1.3.2" title="Ps5Debug-Ng V1.3.2" type="rss" xmlUrl="https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_sdk_debug/ps5debug-NG/1.3.2/ps5debug-NG_v1.3.2.elf" description="Next generation debugger payload for PS5."/>
+    <outline text="Ps5Debug-Ng V1.3.3" title="Ps5Debug-Ng V1.3.3" type="rss" xmlUrl="https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_sdk_debug/ps5debug-NG/1.3.3/ps5debug-NG_v1.3.3.elf" description="Next generation debugger payload for PS5."/>
     <outline text="Ps5-Fw-Spoof" title="Ps5-Fw-Spoof" type="rss" xmlUrl="https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_sdk_debug/ps5-fw-spoof/26616621599/ps5-fw-spoof.elf" description="Firmware spoofer utility for PS5."/>
     <outline text="Ps5-Self-Pager-System-Common-Lib" title="Ps5-Self-Pager-System-Common-Lib" type="rss" xmlUrl="https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_sdk_debug/ps5-self-pager/v1.2/ps5-self-pager-system-common-lib.elf" description="SELF pager payload tool."/>
     <outline text="Ps5-Self-Pager-Game" title="Ps5-Self-Pager-Game" type="rss" xmlUrl="https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_sdk_debug/ps5-self-pager/v1.2/ps5-self-pager-game.elf" description="SELF pager payload tool."/>
@@ -113,9 +113,6 @@
     <outline text="Onionhen V0.9.0" title="Onionhen V0.9.0" type="rss" xmlUrl="https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_hen_loader/onionHEN/v0.9.0/onionHEN_v0.9.0.elf" description="An all-in-one HEN and Toolbox for PlayStation 5."/>
     <outline text="Etahen-2.6B" title="Etahen-2.6B" type="rss" xmlUrl="https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_hen_loader/etaHEN-Beta/Source-Fixe/etaHEN-2.6B.bin" description="etahen beta version experimental."/>
     <outline text="Prosperomgr" title="Prosperomgr" type="rss" xmlUrl="https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_hen_loader/ProsperoMgr/v1.2.1/ProsperoMgr.elf" description="A Web-Based All-In-One homebrew manager for your PlayStation 5"/>
-    <outline text="Np-Fake-Signin-Ps5" title="Np-Fake-Signin-Ps5" type="rss" xmlUrl="https://nexgen999.github.io/evoX-CoreOS/payloads/PS5_Activation/np-fake-signin/v1.4/np-fake-signin-ps5.elf" description="Fake activate PS5 without PSN."/>
-    <outline text="Garlic-Savemgr V2.0" title="Garlic-Savemgr V2.0" type="rss" xmlUrl="https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_saves/garlic-savemgr/v2.0/garlic-savemgr_v2.0.elf" description="Save manager utility hosted on Forgejo."/>
-    <outline text="Garlic-Worker V1.5.6" title="Garlic-Worker V1.5.6" type="rss" xmlUrl="https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_saves/garlic-worker/v1.5.6/garlic-worker_v1.5.6.elf" description="Garlic worker payload component."/>
     <outline text="Savemnt-Offset-Dumper V1.0.0" title="Savemnt-Offset-Dumper V1.0.0" type="rss" xmlUrl="https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_saves/savemnt-offset-dumper/1.0.0/savemnt-offset-dumper_v1.0.0.elf" description="Offset dumper for save mounting utilities."/>
     <outline text="Web-File-Mgr-V1.14" title="Web-File-Mgr-V1.14" type="rss" xmlUrl="" description="Récupéré depuis le stockage local (Interne / Fallback)"/>
     <outline text="Web-File-Mgr V1.9" title="Web-File-Mgr V1.9" type="rss" xmlUrl="" description="Récupéré depuis le stockage local (Interne / Fallback)"/>
@@ -126,6 +123,8 @@
     <outline text="Web-File-Mgr-V1.11B" title="Web-File-Mgr-V1.11B" type="rss" xmlUrl="" description="Récupéré depuis le stockage local (Interne / Fallback)"/>
     <outline text="Web-File-Mgr-V1.13-Rc2" title="Web-File-Mgr-V1.13-Rc2" type="rss" xmlUrl="" description="Récupéré depuis le stockage local (Interne / Fallback)"/>
     <outline text="Web-File-Mgr-V1.11" title="Web-File-Mgr-V1.11" type="rss" xmlUrl="" description="Récupéré depuis le stockage local (Interne / Fallback)"/>
+    <outline text="Garlic-Worker V1.5.6" title="Garlic-Worker V1.5.6" type="rss" xmlUrl="" description="Récupéré depuis le stockage local (Interne / Fallback)"/>
+    <outline text="Garlic-Savemgr V2.0" title="Garlic-Savemgr V2.0" type="rss" xmlUrl="" description="Récupéré depuis le stockage local (Interne / Fallback)"/>
     <outline text="Zftpd-Ps5-V1.7.0" title="Zftpd-Ps5-V1.7.0" type="rss" xmlUrl="" description="Récupéré depuis le stockage local (Interne / Fallback)"/>
     <outline text="Zftpd-Ps5-Zhttp-V1.7.0" title="Zftpd-Ps5-Zhttp-V1.7.0" type="rss" xmlUrl="" description="Récupéré depuis le stockage local (Interne / Fallback)"/>
     <outline text="Zftpd-Ps5-Zhttp-V1.6.0" title="Zftpd-Ps5-Zhttp-V1.6.0" type="rss" xmlUrl="" description="Récupéré depuis le stockage local (Interne / Fallback)"/>

@@ -521,10 +521,10 @@
       <pubDate>Source-Fixe</pubDate>
     </item>
     <item>
-      <title>[Payloads] Ps5Debug-Ng V1.3.2</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_sdk_debug/ps5debug-NG/1.3.2/ps5debug-NG_v1.3.2.elf</link>
+      <title>[Payloads] Ps5Debug-Ng V1.3.3</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_sdk_debug/ps5debug-NG/1.3.3/ps5debug-NG_v1.3.3.elf</link>
       <description>Next generation debugger payload for PS5.</description>
-      <pubDate>1.3.2</pubDate>
+      <pubDate>1.3.3</pubDate>
     </item>
     <item>
       <title>[Payloads] Ps5-Fw-Spoof</title>
@@ -659,24 +659,6 @@
       <pubDate>v1.2.1</pubDate>
     </item>
     <item>
-      <title>[Payloads] Np-Fake-Signin-Ps5</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/PS5_Activation/np-fake-signin/v1.4/np-fake-signin-ps5.elf</link>
-      <description>Fake activate PS5 without PSN.</description>
-      <pubDate>v1.4</pubDate>
-    </item>
-    <item>
-      <title>[Payloads] Garlic-Savemgr V2.0</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_saves/garlic-savemgr/v2.0/garlic-savemgr_v2.0.elf</link>
-      <description>Save manager utility hosted on Forgejo.</description>
-      <pubDate>v2.0</pubDate>
-    </item>
-    <item>
-      <title>[Payloads] Garlic-Worker V1.5.6</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_saves/garlic-worker/v1.5.6/garlic-worker_v1.5.6.elf</link>
-      <description>Garlic worker payload component.</description>
-      <pubDate>v1.5.6</pubDate>
-    </item>
-    <item>
       <title>[Payloads] Savemnt-Offset-Dumper V1.0.0</title>
       <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_saves/savemnt-offset-dumper/1.0.0/savemnt-offset-dumper_v1.0.0.elf</link>
       <description>Offset dumper for save mounting utilities.</description>
@@ -735,6 +717,18 @@
       <link/>
       <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
       <pubDate>ps5-web-file-manager</pubDate>
+    </item>
+    <item>
+      <title>[Payloads] Garlic-Worker V1.5.6</title>
+      <link/>
+      <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
+      <pubDate>garlic-worker</pubDate>
+    </item>
+    <item>
+      <title>[Payloads] Garlic-Savemgr V2.0</title>
+      <link/>
+      <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
+      <pubDate>garlic-savemgr</pubDate>
     </item>
     <item>
       <title>[Payloads] Zftpd-Ps5-V1.7.0</title>
@@ -1172,7 +1166,7 @@
       <title>[ProsperoStore] Cyberworld Endless</title>
       <link>https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless</link>
       <description>A Battle Network roguelike: a new net every run, with viruses, Navis and chips from BN4, BN5 and BN6, and the Net Square online. It plays the original games from your own ROMs.</description>
-      <pubDate>0.24.1</pubDate>
+      <pubDate>0.24.2</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] Playden</title>
@@ -1190,7 +1184,7 @@
       <title>[ProsperoStore] PS5Upload Play</title>
       <link>https://github.com/phantomptr/ps5upload</link>
       <description>Play a friend's PS5 game on your own PS5 with your controller. Open or join Play Rooms, chat and talk with the room, and set up Remote Play from the couch.</description>
-      <pubDate>13.0.6</pubDate>
+      <pubDate>13.0.7</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] Forgotten Warrior Remastered</title>
@@ -1250,7 +1244,7 @@
       <title>[ProsperoStore] PC5</title>
       <link>https://github.com/bornaradusin/PC5</link>
       <description>Launcher for your own PC games via Wine, DXVK and VKD3D-Proton: console or USB installs, Steam emulator, covers, DualSense, up to four players, web page, crash reports and updates.</description>
-      <pubDate>2.5.5</pubDate>
+      <pubDate>2.5.8</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] Home5</title>
@@ -1377,6 +1371,12 @@
       <link>https://github.com/RedHotBallBag/lantern-miner-ps5</link>
       <description>Lantern Miner: a cosy Manic Miner-style cavern platformer for jailbroken PS5 (beta)</description>
       <pubDate>0.10.0-beta</pubDate>
+    </item>
+    <item>
+      <title>[ProsperoStore] Furry5ZX</title>
+      <link>https://github.com/RedHotBallBag/furry5zx-ps5</link>
+      <description>A ZX Spectrum for jailbroken PS5, with USB keyboard support</description>
+      <pubDate>0.9.0-beta</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] ccleste</title>
@@ -1507,8 +1507,8 @@
     <item>
       <title>[ProsperoStore] Parasite Eve 2 PS5</title>
       <link>https://github.com/GUMMIBRI/parasite-eve-ii-pc</link>
-      <description>Discord: https://discord.gg/Yg88tHYXK. PS5 beta with save-reading fix. Requires your own USA discs and writable USB. Setup instructions and known limitations are in the release notes.</description>
-      <pubDate>v0.3.9.1-ps5-beta</pubDate>
+      <description>Discord: https://discord.gg/Yg88tHYXK. PS5 beta; guarded exit update. Requires own USA discs. Internal installs need writable USB0 for saves/settings. See release notes; preserve existing saves.</description>
+      <pubDate>v0.3.9.2-ps5-beta</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] The 3rd Birthday</title>
@@ -1553,10 +1553,16 @@
       <pubDate>v0.2.21</pubDate>
     </item>
     <item>
+      <title>[ProsperoStore] PS5Buddy</title>
+      <link>https://github.com/grzegorz2047/PS5Buddy</link>
+      <description>Standalone full-duplex voice AI companion running Haru-4B and Qwen3-ASR locally on the PS5 GPU, with a TV HUD, QR setup, smartphone browser calls and built-in model downloads.</description>
+      <pubDate>v1.0.1</pubDate>
+    </item>
+    <item>
       <title>[ProsperoStore] FLEX</title>
       <link>https://github.com/MrRobotto512/FLEX</link>
       <description>Player for the movies and TV shows on your own Windows PC running the FLEX media server (required): poster grid, themed home rows, search, resume, and updates from the PC.</description>
-      <pubDate>0.8.5</pubDate>
+      <pubDate>0.9.2</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] VLC</title>
@@ -1655,6 +1661,12 @@
       <pubDate>1.0.0</pubDate>
     </item>
     <item>
+      <title>[ProsperoStore] XPS360</title>
+      <link>https://github.com/ZiZc3/XPS360</link>
+      <description>Xbox 360 emulator for PS5, based on Xenia Edge.</description>
+      <pubDate>v1.1</pubDate>
+    </item>
+    <item>
       <title>[ProsperoStore] Prospero Disk</title>
       <link>https://github.com/leolobato/prospero-disk</link>
       <description>Shows what is using your PS5's storage as an interactive sunburst and a sorted list, with game names and icons, and never changes anything.</description>
@@ -1703,6 +1715,12 @@
       <pubDate>01.000.004</pubDate>
     </item>
     <item>
+      <title>[ProsperoStore] TorBox Downloader</title>
+      <link>https://github.com/roieeedouek/torbox-ps5</link>
+      <description>TorBox, Real-Debrid, AllDebrid browser and downloader for jailbroken PS5 (web UI, multi-connection downloads, resume, pkg installer)</description>
+      <pubDate>1.2.0</pubDate>
+    </item>
+    <item>
       <title>[ProsperoStore] Home Screen Manager</title>
       <link>https://github.com/lazyboy6791/PS5HomeScreenManager</link>
       <description>It only does everything you want with your PS5 home screen. Create Folders, Wallpapers, Edit &amp; Modify App/Game Icons &amp; Backgrounds, Change App/Game Names, Hide Apps/Games, Rearrange Tiles and much mor</description>
@@ -1718,7 +1736,7 @@
       <title>[ProsperoStore] TubeBlock</title>
       <link>https://github.com/animatian112/ytps5-sponsorblock</link>
       <description>YouTube client in the style of SmartTube, built on ytps5, with SponsorBlock, channel pages, multiple accounts, shuffle and casting from the YouTube phone app.</description>
-      <pubDate>01.000.216</pubDate>
+      <pubDate>01.000.218</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] CD Player</title>
@@ -1868,7 +1886,7 @@
       <title>[ProsperoStore] Second Coat: London</title>
       <link>https://github.com/SecondCoat/second-coat-london</link>
       <description>The Getaway (PS2) remastered with modern graphics, reworked controls and driving, mods and online free roam; you bring your own disc image.</description>
-      <pubDate>0.6.0</pubDate>
+      <pubDate>0.6.1</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] reSOT (Prince of Persia: The Sands of Time)</title>
@@ -1973,6 +1991,12 @@
       <pubDate>v1.000.100</pubDate>
     </item>
     <item>
+      <title>[ProsperoStore] Garlic Save Companion</title>
+      <link>https://github.com/earthonion/garlic-save-companion</link>
+      <description>Controller-first PS5 save backup and restore with encrypted and decrypted USB exports, artwork, and account switching.</description>
+      <pubDate>01.000.012</pubDate>
+    </item>
+    <item>
       <title>[ProsperoStore] Mortalfin</title>
       <link>https://github.com/mortaljinx/mortalfin</link>
       <description>A native Jellyfin client for the PS5 with a cover-wheel interface, HDR and surround sound passthrough. Beta.</description>
@@ -2024,7 +2048,7 @@
       <title>[ProsperoStore] PS5SX2</title>
       <link>https://github.com/Swordpdf/PS5SX2</link>
       <description>PCSX2 port for PS5 that runs PS2 games natively with a Vulkan renderer, up to 6x resolution and settings from your phone. Bring your own BIOS and games.</description>
-      <pubDate>vk-285-345</pubDate>
+      <pubDate>vk-285-355</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] Parallax Browser</title>
@@ -2306,7 +2330,7 @@
       <title>[ProsperoStore] PS5SD</title>
       <link>https://github.com/Darkatek7/PS5SD</link>
       <description>Stable Diffusion, SDXL and FLUX image generation on the PS5 GPU, with a web UI, A1111 and OpenAI compatible APIs and a built-in model downloader.</description>
-      <pubDate>1.8.6</pubDate>
+      <pubDate>1.10.0</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] PS5MG</title>
@@ -2516,7 +2540,7 @@
       <title>[ProsperoStore] Genesis Plus GX PS5</title>
       <link>https://github.com/MisterTemaki/genplusgxPS5</link>
       <description>Genesis Plus GX (Mega Drive, Sega CD, Master System, Game Gear) as a native PS5 app.</description>
-      <pubDate>v2.2.1</pubDate>
+      <pubDate>v2.2.2</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] Snes9x PS5</title>
@@ -2607,6 +2631,12 @@
       <link>https://github.com/kvaps/ProsperoWeb</link>
       <description>A WebKit web browser for the PS5, driven by the controller: tabs, bookmarks, video playback, an ad blocker and SponsorBlock.</description>
       <pubDate>0.3.1</pubDate>
+    </item>
+    <item>
+      <title>[ProsperoStore] PS5 Cleanup</title>
+      <link>https://github.com/xXBneutzerNameXx/PS5-Cleanup</link>
+      <description>Cleans up a jailbroken PS5 like new without a reinstall: finds leftovers of games, homebrew and payloads and deletes only what you confirm.</description>
+      <pubDate>1.4</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] PS Play 3.0</title>

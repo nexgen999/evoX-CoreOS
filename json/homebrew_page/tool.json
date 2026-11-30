@@ -184,6 +184,20 @@
       "source": "https://github.com/XxZer0ModZxX/PS5multiMAN"
     },
     {
+      "name": "PS5Buddy",
+      "filename": "PPSA83602.zip",
+      "url": "https://github.com/grzegorz2047/PS5Buddy/releases/download/v1.0.1/PPSA83602.zip",
+      "local_path": "downloads/apps/homebrew_page/tool/PPSA83602/v1.0.1/PPSA83602.zip",
+      "description": "Standalone full-duplex voice AI companion running Haru-4B and Qwen3-ASR locally on the PS5 GPU, with a TV HUD, QR setup, smartphone browser calls and built-in model downloads.",
+      "version": "v1.0.1",
+      "category": "Tools",
+      "kind": "tool",
+      "titleid": "PPSA83602",
+      "author": "grzegorz2047",
+      "checksum": "713f6dd4fb4dff73813cc5cb3b102e72bc58c906c3476052ab1ab1832fd12a7b",
+      "source": "https://github.com/grzegorz2047/PS5Buddy"
+    },
+    {
       "name": "Prospero Themes",
       "filename": "PPSA90210.zip",
       "url": "https://github.com/Darkatek7/ProsperoThemes/releases/download/01.000.043/PPSA90210.zip",
@@ -266,6 +280,20 @@
       "author": "Melvin de Vries",
       "checksum": "0308a44c2f441f15fd743657c7fc68e0bef5af4b903190f360d1efc3f2d65fcc",
       "source": "https://github.com/melvindevries/Retro-Rewind-PS5-Patcher"
+    },
+    {
+      "name": "TorBox Downloader",
+      "filename": "PPSA97630.zip",
+      "url": "https://github.com/roieeedouek/torbox-ps5/releases/download/v1.2.0/PPSA97630-title.zip",
+      "local_path": "downloads/apps/homebrew_page/tool/PPSA97630/1.2.0/PPSA97630.zip",
+      "description": "TorBox, Real-Debrid, AllDebrid browser and downloader for jailbroken PS5 (web UI, multi-connection downloads, resume, pkg installer)",
+      "version": "1.2.0",
+      "category": "Tools",
+      "kind": "tool",
+      "titleid": "PPSA97630",
+      "author": "roieeedouek",
+      "checksum": "22c0322aace81c5f6ab68e1c97e2e13db541379d832a8b6bfe7d01e2039427bf",
+      "source": "https://github.com/roieeedouek/torbox-ps5"
     },
     {
       "name": "Home Screen Manager",
@@ -592,15 +620,15 @@
     {
       "name": "PS5SD",
       "filename": "PPSA99576.zip",
-      "url": "https://github.com/Darkatek7/PS5SD/releases/download/v1.8.6/PPSA99576.zip",
-      "local_path": "downloads/apps/homebrew_page/tool/PPSA99576/1.8.6/PPSA99576.zip",
+      "url": "https://github.com/Darkatek7/PS5SD/releases/download/v1.10.0/PPSA99576.zip",
+      "local_path": "downloads/apps/homebrew_page/tool/PPSA99576/1.10.0/PPSA99576.zip",
       "description": "Stable Diffusion, SDXL and FLUX image generation on the PS5 GPU, with a web UI, A1111 and OpenAI compatible APIs and a built-in model downloader.",
-      "version": "1.8.6",
+      "version": "1.10.0",
       "category": "Tools",
       "kind": "tool",
       "titleid": "PPSA99576",
       "author": "Darkatek7",
-      "checksum": "62970009b867bbac91c88787b2d0a46fbfb31e3eb9534898af0b44a8430e06f8",
+      "checksum": "bc3feba3898a1083b1f4cdbbd7f7c81c2fcf17ea50359142b1b71d7bb16e68ff",
       "source": "https://github.com/Darkatek7/PS5SD"
     },
     {
@@ -812,6 +840,20 @@
       "author": "kvaps",
       "checksum": "3d5a85f2cc86a891de46d1b6e9a70a8b8b3806ee3b176fe46791d791c038c2f9",
       "source": "https://github.com/kvaps/ProsperoWeb"
+    },
+    {
+      "name": "PS5 Cleanup",
+      "filename": "PSCL00001.zip",
+      "url": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.4/PS5Cleanup_App_1.4.zip",
+      "local_path": "downloads/apps/homebrew_page/tool/PSCL00001/1.4/PSCL00001.zip",
+      "description": "Cleans up a jailbroken PS5 like new without a reinstall: finds leftovers of games, homebrew and payloads and deletes only what you confirm.",
+      "version": "1.4",
+      "category": "Tools",
+      "kind": "tool",
+      "titleid": "PSCL00001",
+      "author": "da_Chris86",
+      "checksum": "23d53216bee6f47f5860b516d0b1614aa02ae118d1ac858a6b9a5910773d497b",
+      "source": "https://github.com/xXBneutzerNameXx/PS5-Cleanup"
     },
     {
       "name": "PS Play 3.0",

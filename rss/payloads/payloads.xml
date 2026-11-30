@@ -521,10 +521,10 @@
       <pubDate>Source-Fixe</pubDate>
     </item>
     <item>
-      <title>Ps5Debug-Ng V1.3.2</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_sdk_debug/ps5debug-NG/1.3.2/ps5debug-NG_v1.3.2.elf</link>
+      <title>Ps5Debug-Ng V1.3.3</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_sdk_debug/ps5debug-NG/1.3.3/ps5debug-NG_v1.3.3.elf</link>
       <description>Next generation debugger payload for PS5.</description>
-      <pubDate>1.3.2</pubDate>
+      <pubDate>1.3.3</pubDate>
     </item>
     <item>
       <title>Ps5-Fw-Spoof</title>
@@ -659,24 +659,6 @@
       <pubDate>v1.2.1</pubDate>
     </item>
     <item>
-      <title>Np-Fake-Signin-Ps5</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/PS5_Activation/np-fake-signin/v1.4/np-fake-signin-ps5.elf</link>
-      <description>Fake activate PS5 without PSN.</description>
-      <pubDate>v1.4</pubDate>
-    </item>
-    <item>
-      <title>Garlic-Savemgr V2.0</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_saves/garlic-savemgr/v2.0/garlic-savemgr_v2.0.elf</link>
-      <description>Save manager utility hosted on Forgejo.</description>
-      <pubDate>v2.0</pubDate>
-    </item>
-    <item>
-      <title>Garlic-Worker V1.5.6</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_saves/garlic-worker/v1.5.6/garlic-worker_v1.5.6.elf</link>
-      <description>Garlic worker payload component.</description>
-      <pubDate>v1.5.6</pubDate>
-    </item>
-    <item>
       <title>Savemnt-Offset-Dumper V1.0.0</title>
       <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_saves/savemnt-offset-dumper/1.0.0/savemnt-offset-dumper_v1.0.0.elf</link>
       <description>Offset dumper for save mounting utilities.</description>
@@ -735,6 +717,18 @@
       <link/>
       <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
       <pubDate>ps5-web-file-manager</pubDate>
+    </item>
+    <item>
+      <title>Garlic-Worker V1.5.6</title>
+      <link/>
+      <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
+      <pubDate>garlic-worker</pubDate>
+    </item>
+    <item>
+      <title>Garlic-Savemgr V2.0</title>
+      <link/>
+      <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
+      <pubDate>garlic-savemgr</pubDate>
     </item>
     <item>
       <title>Zftpd-Ps5-V1.7.0</title>

@@ -18,15 +18,15 @@
     {
       "name": "Cyberworld Endless",
       "filename": "CWEN00001.zip",
-      "url": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.24.1/cyberworld-endless-ps5.zip",
-      "local_path": "downloads/apps/homebrew_page/game/CWEN00001/0.24.1/CWEN00001.zip",
+      "url": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.24.2/cyberworld-endless-ps5.zip",
+      "local_path": "downloads/apps/homebrew_page/game/CWEN00001/0.24.2/CWEN00001.zip",
       "description": "A Battle Network roguelike: a new net every run, with viruses, Navis and chips from BN4, BN5 and BN6, and the Net Square online. It plays the original games from your own ROMs.",
-      "version": "0.24.1",
+      "version": "0.24.2",
       "category": "Games",
       "kind": "game",
       "titleid": "CWEN00001",
       "author": "Saschb2b",
-      "checksum": "bfab4c6ddecf8acca5e8a4cb3a8474301f19d7ba2c325dd2f7ff1a54e6ee8f46",
+      "checksum": "22e1a9421aeb6808d3b2e63d7399713f981f389f8b19a73b8ae544a291604b29",
       "source": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless"
     },
     {
@@ -410,15 +410,15 @@
     {
       "name": "Parasite Eve 2 PS5",
       "filename": "PPSA77023.zip",
-      "url": "https://github.com/GUMMIBRI/parasite-eve-ii-pc/releases/download/v0.3.9.1-ps5-beta/Parasite-Eve-2-PS5-0.3.9.1-beta.zip",
-      "local_path": "downloads/apps/homebrew_page/game/PPSA77023/v0.3.9.1-ps5-beta/PPSA77023.zip",
-      "description": "Discord: https://discord.gg/Yg88tHYXK. PS5 beta with save-reading fix. Requires your own USA discs and writable USB. Setup instructions and known limitations are in the release notes.",
-      "version": "v0.3.9.1-ps5-beta",
+      "url": "https://github.com/GUMMIBRI/parasite-eve-ii-pc/releases/download/v0.3.9.2-ps5-beta/Parasite-Eve-2-PS5-0.3.9.2-beta.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA77023/v0.3.9.2-ps5-beta/PPSA77023.zip",
+      "description": "Discord: https://discord.gg/Yg88tHYXK. PS5 beta; guarded exit update. Requires own USA discs. Internal installs need writable USB0 for saves/settings. See release notes; preserve existing saves.",
+      "version": "v0.3.9.2-ps5-beta",
       "category": "Games",
       "kind": "game",
       "titleid": "PPSA77023",
       "author": "GUMMIBRI",
-      "checksum": "3d4ca32c7df957c635654c4eee4e3ff3caa00e84de51cdd13682c1fdaf2fe491",
+      "checksum": "15dc0934f67ba2e3513cc84e4d98aad66eaefb6492df445f2b7aefc64c44d4ce",
       "source": "https://github.com/GUMMIBRI/parasite-eve-ii-pc"
     },
     {
@@ -788,15 +788,15 @@
     {
       "name": "Second Coat: London",
       "filename": "PPSA99020.zip",
-      "url": "https://github.com/SecondCoat/second-coat-london/releases/download/v0.6.0/getaway-ps5-PPSA99020.zip",
-      "local_path": "downloads/apps/homebrew_page/game/PPSA99020/0.6.0/PPSA99020.zip",
+      "url": "https://github.com/SecondCoat/second-coat-london/releases/download/v0.6.1/getaway-ps5-PPSA99020.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA99020/0.6.1/PPSA99020.zip",
       "description": "The Getaway (PS2) remastered with modern graphics, reworked controls and driving, mods and online free roam; you bring your own disc image.",
-      "version": "0.6.0",
+      "version": "0.6.1",
       "category": "Games",
       "kind": "game",
       "titleid": "PPSA99020",
       "author": "Second Coat",
-      "checksum": "497fb3caa04b17b9bb0355c21a21bc499abbb5bbb894e038838c32b160d7de9a",
+      "checksum": "49ff727b378f564279629d24b1853e6c2ccd5e4b6552743f6de7b024bc564bf5",
       "source": "https://github.com/SecondCoat/second-coat-london"
     },
     {

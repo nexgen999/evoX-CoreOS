@@ -3,6 +3,98 @@
   "version": 1,
   "packages": [
     {
+      "titleId": "PPSA25414",
+      "title": "Nine Sols",
+      "createdAt": "2026-11-29T15:46:52.864Z",
+      "version": "v01.600",
+      "category": "game",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/360cc1ab79d29757ee422ee5dee7cab965170ed80d6dcd0058a5285594880cc8",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/360cc1ab79d29757ee422ee5dee7cab965170ed80d6dcd0058a5285594880cc8",
+      "description": "Builds: Dump, Fpkg\nTags: PPSA25414, v01.600, JPN, 4.xx BackPort\nSize: 28GB\nCredits: Files: Niall; Backport: DecKerr97 GUI\nHow to play: FPKG atm is only working up to 13.60, use Dump if you are above. About Dump: SDK is 9.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated Original Files PKG included, optional.",
+      "downloadSource": "https://pippo26442999.github.io/.exFAT/exFAT.json?v=1780302680008",
+      "downloadLinks": [
+        {
+          "name": "Dump - DataNodes",
+          "url": "https://link-vault.org/c/txO9AN-f#DataNodes"
+        },
+        {
+          "name": "Dump - FileKeeper",
+          "url": "https://link-vault.org/c/txO9AN-f#FileKeeper"
+        },
+        {
+          "name": "Dump - AkiraBox",
+          "url": "https://link-vault.org/c/txO9AN-f#AkiraBox"
+        },
+        {
+          "name": "Dump - VikingFile",
+          "url": "https://link-vault.org/c/txO9AN-f#VikingFile"
+        },
+        {
+          "name": "Fpkg - AkiraBox",
+          "url": "https://link-vault.org/c/7wKFVPGx#AkiraBox"
+        },
+        {
+          "name": "Fpkg - VikingFile",
+          "url": "https://link-vault.org/c/7wKFVPGx#VikingFile"
+        },
+        {
+          "name": "Fpkg - DataNodes",
+          "url": "https://link-vault.org/c/7wKFVPGx#DataNodes"
+        },
+        {
+          "name": "Fpkg - FileKeeper",
+          "url": "https://link-vault.org/c/7wKFVPGx#FileKeeper"
+        }
+      ],
+      "sizeBytes": 30064771072
+    },
+    {
+      "titleId": "PPSA17008",
+      "title": "Grounded Fully Yoked Edition",
+      "createdAt": "2026-11-29T15:46:52.864Z",
+      "version": "v02.000.018",
+      "category": "game",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/6d299ff6c7c7537ec052cd9b4197da286042f8008c3194660d5232bb078cf4c4",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/6d299ff6c7c7537ec052cd9b4197da286042f8008c3194660d5232bb078cf4c4",
+      "description": "Builds: Dump, Fpkg\nTags: PPSA17008, v02.000.018, EUR, DLCs Merged, 4.xx BackPort\nSize: 23GB\nCredits: Files: Barquillo; Backport: DecKerr97 GUI\nHow to play: FPKG atm is only working up to 13.60, use Dump if you are above. About Dump: SDK is 9.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated Original Files PKG included, optional.",
+      "downloadSource": "https://pippo26442999.github.io/.exFAT/exFAT.json?v=1780302680008",
+      "downloadLinks": [
+        {
+          "name": "Dump - DataNodes",
+          "url": "https://link-vault.org/c/KNmRNuuq#DataNodes"
+        },
+        {
+          "name": "Dump - FileKeeper",
+          "url": "https://link-vault.org/c/KNmRNuuq#FileKeeper"
+        },
+        {
+          "name": "Dump - AkiraBox",
+          "url": "https://link-vault.org/c/KNmRNuuq#AkiraBox"
+        },
+        {
+          "name": "Dump - VikingFile",
+          "url": "https://link-vault.org/c/KNmRNuuq#VikingFile"
+        },
+        {
+          "name": "Fpkg - AkiraBox",
+          "url": "https://link-vault.org/c/c1e14V_b#AkiraBox"
+        },
+        {
+          "name": "Fpkg - VikingFile",
+          "url": "https://link-vault.org/c/c1e14V_b#VikingFile"
+        },
+        {
+          "name": "Fpkg - DataNodes",
+          "url": "https://link-vault.org/c/c1e14V_b#DataNodes"
+        },
+        {
+          "name": "Fpkg - FileKeeper",
+          "url": "https://link-vault.org/c/c1e14V_b#FileKeeper"
+        }
+      ],
+      "sizeBytes": 24696061952
+    },
+    {
       "titleId": "PPSA08035",
       "title": "Monster Hunter Rise + Sunbreak Deluxe",
       "createdAt": "2026-11-26T02:39:42.121Z",

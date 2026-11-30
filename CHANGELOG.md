@@ -1,5 +1,28 @@
 # 📜 Journal des Mises à Jour (Changelog)
 
+## Build du 30/11/2026 à 00:12
+* **PAYLOADS**
+  * `Ps5Debug-Ng V1.3.3` (1.3.3) - *Nouveau*
+  * `Garlic-Worker V1.5.6` (garlic-worker) - *Mise à jour (Précédent: v1.5.6)*
+  * `Garlic-Savemgr V2.0` (garlic-savemgr) - *Mise à jour (Précédent: v2.0)*
+* **HOMEBREW_PAGE**
+  * `Cyberworld Endless` (0.24.2) - *Mise à jour (Précédent: 0.24.1)*
+  * `PS5Upload Play` (13.0.7) - *Mise à jour (Précédent: 13.0.6)*
+  * `PC5` (2.5.8) - *Mise à jour (Précédent: 2.5.5)*
+  * `Furry5ZX` (0.9.0-beta) - *Nouveau*
+  * `Parasite Eve 2 PS5` (v0.3.9.2-ps5-beta) - *Mise à jour (Précédent: v0.3.9.1-ps5-beta)*
+  * `PS5Buddy` (v1.0.1) - *Nouveau*
+  * `FLEX` (0.9.2) - *Mise à jour (Précédent: 0.8.5)*
+  * `XPS360` (v1.1) - *Nouveau*
+  * `TorBox Downloader` (1.2.0) - *Nouveau*
+  * `TubeBlock` (01.000.218) - *Mise à jour (Précédent: 01.000.216)*
+  * `Second Coat: London` (0.6.1) - *Mise à jour (Précédent: 0.6.0)*
+  * `Garlic Save Companion` (01.000.012) - *Nouveau*
+  * `PS5SX2` (vk-285-355) - *Mise à jour (Précédent: vk-285-345)*
+  * `PS5SD` (1.10.0) - *Mise à jour (Précédent: 1.8.6)*
+  * `Genesis Plus GX PS5` (v2.2.2) - *Mise à jour (Précédent: v2.2.1)*
+  * `PS5 Cleanup` (1.4) - *Nouveau*
+
 ## Build du 29/11/2026 à 05:56
 * **PAYLOADS**
   * `Ps5Library-Agent` (v0.2.109) - *Mise à jour (Précédent: v0.2.92)*

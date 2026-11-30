@@ -46,15 +46,15 @@
     {
       "name": "Cyberworld Endless",
       "filename": "CWEN00001.zip",
-      "url": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.24.1/cyberworld-endless-ps5.zip",
-      "local_path": "downloads/apps/homebrew_page/game/CWEN00001/0.24.1/CWEN00001.zip",
+      "url": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.24.2/cyberworld-endless-ps5.zip",
+      "local_path": "downloads/apps/homebrew_page/game/CWEN00001/0.24.2/CWEN00001.zip",
       "description": "A Battle Network roguelike: a new net every run, with viruses, Navis and chips from BN4, BN5 and BN6, and the Net Square online. It plays the original games from your own ROMs.",
-      "version": "0.24.1",
+      "version": "0.24.2",
       "category": "Games",
       "kind": "game",
       "titleid": "CWEN00001",
       "author": "Saschb2b",
-      "checksum": "bfab4c6ddecf8acca5e8a4cb3a8474301f19d7ba2c325dd2f7ff1a54e6ee8f46",
+      "checksum": "22e1a9421aeb6808d3b2e63d7399713f981f389f8b19a73b8ae544a291604b29",
       "source": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless"
     },
     {
@@ -88,15 +88,15 @@
     {
       "name": "PS5Upload Play",
       "filename": "FAKE99261.zip",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.6/PS5Upload-Play-FAKE99261-13.0.6.zip",
-      "local_path": "downloads/apps/homebrew_page/app/FAKE99261/13.0.6/FAKE99261.zip",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.7/PS5Upload-Play-FAKE99261-13.0.7.zip",
+      "local_path": "downloads/apps/homebrew_page/app/FAKE99261/13.0.7/FAKE99261.zip",
       "description": "Play a friend's PS5 game on your own PS5 with your controller. Open or join Play Rooms, chat and talk with the room, and set up Remote Play from the couch.",
-      "version": "13.0.6",
+      "version": "13.0.7",
       "category": "Apps",
       "kind": "app",
       "titleid": "FAKE99261",
       "author": "phantomptr",
-      "checksum": "3b54ac11f287c79d77ec2bba64e259a204817e3c85c75843b2cc9754149f7c11",
+      "checksum": "45d50c4039152b48969ea56c1aaf5f836833c9a4be57de327ed4dedd3b052a37",
       "source": "https://github.com/phantomptr/ps5upload"
     },
     {
@@ -228,15 +228,15 @@
     {
       "name": "PC5",
       "filename": "PPSA11018.zip",
-      "url": "https://github.com/bornaradusin/PC5/releases/download/v2.5.5/PPSA11018.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA11018/2.5.5/PPSA11018.zip",
+      "url": "https://github.com/bornaradusin/PC5/releases/download/v2.5.8/PPSA11018.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA11018/2.5.8/PPSA11018.zip",
       "description": "Launcher for your own PC games via Wine, DXVK and VKD3D-Proton: console or USB installs, Steam emulator, covers, DualSense, up to four players, web page, crash reports and updates.",
-      "version": "2.5.5",
+      "version": "2.5.8",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA11018",
       "author": "bornaradusin",
-      "checksum": "4004ce27d7969a22b3cb5bf23d279db448b4c44a52d87f2aa0424fbaf9df1179",
+      "checksum": "3aacfa48317de4439179b8660383cd5b91781803465fb1d83ed20549105338ed",
       "source": "https://github.com/bornaradusin/PC5"
     },
     {
@@ -532,6 +532,20 @@
       "author": "Superfurry",
       "checksum": "5f8d1c9a1dc4d8765c9cb8e4079e1d147ca00d01c93740a44db159dc7ebe8574",
       "source": "https://github.com/RedHotBallBag/lantern-miner-ps5"
+    },
+    {
+      "name": "Furry5ZX",
+      "filename": "PPSA58201.zip",
+      "url": "https://github.com/RedHotBallBag/furry5zx-ps5/releases/download/v0.9.0-beta/Furry5ZX-v0.9.0-beta.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA58201/0.9.0-beta/PPSA58201.zip",
+      "description": "A ZX Spectrum for jailbroken PS5, with USB keyboard support",
+      "version": "0.9.0-beta",
+      "category": "Apps",
+      "kind": "app",
+      "titleid": "PPSA58201",
+      "author": "Superfurry",
+      "checksum": "b4b1e2b472d6941321c74e1e979c6abac01471c62a5abbb1dcd13df7be8e3c91",
+      "source": "https://github.com/RedHotBallBag/furry5zx-ps5"
     },
     {
       "name": "ccleste",
@@ -830,15 +844,15 @@
     {
       "name": "Parasite Eve 2 PS5",
       "filename": "PPSA77023.zip",
-      "url": "https://github.com/GUMMIBRI/parasite-eve-ii-pc/releases/download/v0.3.9.1-ps5-beta/Parasite-Eve-2-PS5-0.3.9.1-beta.zip",
-      "local_path": "downloads/apps/homebrew_page/game/PPSA77023/v0.3.9.1-ps5-beta/PPSA77023.zip",
-      "description": "Discord: https://discord.gg/Yg88tHYXK. PS5 beta with save-reading fix. Requires your own USA discs and writable USB. Setup instructions and known limitations are in the release notes.",
-      "version": "v0.3.9.1-ps5-beta",
+      "url": "https://github.com/GUMMIBRI/parasite-eve-ii-pc/releases/download/v0.3.9.2-ps5-beta/Parasite-Eve-2-PS5-0.3.9.2-beta.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA77023/v0.3.9.2-ps5-beta/PPSA77023.zip",
+      "description": "Discord: https://discord.gg/Yg88tHYXK. PS5 beta; guarded exit update. Requires own USA discs. Internal installs need writable USB0 for saves/settings. See release notes; preserve existing saves.",
+      "version": "v0.3.9.2-ps5-beta",
       "category": "Games",
       "kind": "game",
       "titleid": "PPSA77023",
       "author": "GUMMIBRI",
-      "checksum": "3d4ca32c7df957c635654c4eee4e3ff3caa00e84de51cdd13682c1fdaf2fe491",
+      "checksum": "15dc0934f67ba2e3513cc84e4d98aad66eaefb6492df445f2b7aefc64c44d4ce",
       "source": "https://github.com/GUMMIBRI/parasite-eve-ii-pc"
     },
     {
@@ -940,17 +954,31 @@
       "source": "https://github.com/grzegorz2047/TrinityXSX"
     },
     {
+      "name": "PS5Buddy",
+      "filename": "PPSA83602.zip",
+      "url": "https://github.com/grzegorz2047/PS5Buddy/releases/download/v1.0.1/PPSA83602.zip",
+      "local_path": "downloads/apps/homebrew_page/tool/PPSA83602/v1.0.1/PPSA83602.zip",
+      "description": "Standalone full-duplex voice AI companion running Haru-4B and Qwen3-ASR locally on the PS5 GPU, with a TV HUD, QR setup, smartphone browser calls and built-in model downloads.",
+      "version": "v1.0.1",
+      "category": "Tools",
+      "kind": "tool",
+      "titleid": "PPSA83602",
+      "author": "grzegorz2047",
+      "checksum": "713f6dd4fb4dff73813cc5cb3b102e72bc58c906c3476052ab1ab1832fd12a7b",
+      "source": "https://github.com/grzegorz2047/PS5Buddy"
+    },
+    {
       "name": "FLEX",
       "filename": "PPSA84840.zip",
-      "url": "https://github.com/MrRobotto512/FLEX/releases/download/v0.8.5/PPSA84840.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA84840/0.8.5/PPSA84840.zip",
+      "url": "https://github.com/MrRobotto512/FLEX/releases/download/v0.9.2/PPSA84840.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA84840/0.9.2/PPSA84840.zip",
       "description": "Player for the movies and TV shows on your own Windows PC running the FLEX media server (required): poster grid, themed home rows, search, resume, and updates from the PC.",
-      "version": "0.8.5",
+      "version": "0.9.2",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA84840",
       "author": "MrRobotto512",
-      "checksum": "e976149985477926b3e1b2a5be256724e1aa2f520ef51d412578f89c1a2b2dc0",
+      "checksum": "1ac3bcfc091f26d374325dfd6327d07deebaff973ec1b2b89e313cda3fbf7bca",
       "source": "https://github.com/MrRobotto512/FLEX"
     },
     {
@@ -1178,6 +1206,20 @@
       "source": "https://github.com/damiantw/sfiii-ps5"
     },
     {
+      "name": "XPS360",
+      "filename": "PPSA93442.zip",
+      "url": "https://github.com/ZiZc3/XPS360/releases/download/v1.1/PPSA93442.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA93442/v1.1/PPSA93442.zip",
+      "description": "Xbox 360 emulator for PS5, based on Xenia Edge.",
+      "version": "v1.1",
+      "category": "Apps",
+      "kind": "app",
+      "titleid": "PPSA93442",
+      "author": "AZiZ",
+      "checksum": "a930112f48dfc84d989cd8b9a11639d989fdab672adf56c54bb288c702a05665",
+      "source": "https://github.com/ZiZc3/XPS360"
+    },
+    {
       "name": "Prospero Disk",
       "filename": "PPSA93475.zip",
       "url": "https://github.com/leolobato/prospero-disk/releases/download/v1.1.0/prospero-disk-1.1.0-PPSA93475.zip",
@@ -1290,6 +1332,20 @@
       "source": "https://github.com/melvindevries/Retro-Rewind-PS5-Patcher"
     },
     {
+      "name": "TorBox Downloader",
+      "filename": "PPSA97630.zip",
+      "url": "https://github.com/roieeedouek/torbox-ps5/releases/download/v1.2.0/PPSA97630-title.zip",
+      "local_path": "downloads/apps/homebrew_page/tool/PPSA97630/1.2.0/PPSA97630.zip",
+      "description": "TorBox, Real-Debrid, AllDebrid browser and downloader for jailbroken PS5 (web UI, multi-connection downloads, resume, pkg installer)",
+      "version": "1.2.0",
+      "category": "Tools",
+      "kind": "tool",
+      "titleid": "PPSA97630",
+      "author": "roieeedouek",
+      "checksum": "22c0322aace81c5f6ab68e1c97e2e13db541379d832a8b6bfe7d01e2039427bf",
+      "source": "https://github.com/roieeedouek/torbox-ps5"
+    },
+    {
       "name": "Home Screen Manager",
       "filename": "PPSA97979.zip",
       "url": "https://github.com/lazyboy6791/PS5HomeScreenManager/releases/download/v2.2.6/PPSA97979.zip",
@@ -1320,15 +1376,15 @@
     {
       "name": "TubeBlock",
       "filename": "PPSA98260.zip",
-      "url": "https://github.com/animatian112/ytps5-sponsorblock/releases/download/01.000.216/SmartTube-PPSA98260.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA98260/01.000.216/PPSA98260.zip",
+      "url": "https://github.com/animatian112/ytps5-sponsorblock/releases/download/01.000.218/SmartTube-PPSA98260.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA98260/01.000.218/PPSA98260.zip",
       "description": "YouTube client in the style of SmartTube, built on ytps5, with SponsorBlock, channel pages, multiple accounts, shuffle and casting from the YouTube phone app.",
-      "version": "01.000.216",
+      "version": "01.000.218",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA98260",
       "author": "animatian112",
-      "checksum": "a52737eaa905fe0e93d47e92dac698d8483c07dcf411c47b2d52696db7d67147",
+      "checksum": "b6911e5a05e14cefa57a081c2ba4a4613dfa0e277eb58db68fb519ea779961e4",
       "source": "https://github.com/animatian112/ytps5-sponsorblock"
     },
     {
@@ -1670,15 +1726,15 @@
     {
       "name": "Second Coat: London",
       "filename": "PPSA99020.zip",
-      "url": "https://github.com/SecondCoat/second-coat-london/releases/download/v0.6.0/getaway-ps5-PPSA99020.zip",
-      "local_path": "downloads/apps/homebrew_page/game/PPSA99020/0.6.0/PPSA99020.zip",
+      "url": "https://github.com/SecondCoat/second-coat-london/releases/download/v0.6.1/getaway-ps5-PPSA99020.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA99020/0.6.1/PPSA99020.zip",
       "description": "The Getaway (PS2) remastered with modern graphics, reworked controls and driving, mods and online free roam; you bring your own disc image.",
-      "version": "0.6.0",
+      "version": "0.6.1",
       "category": "Games",
       "kind": "game",
       "titleid": "PPSA99020",
       "author": "Second Coat",
-      "checksum": "497fb3caa04b17b9bb0355c21a21bc499abbb5bbb894e038838c32b160d7de9a",
+      "checksum": "49ff727b378f564279629d24b1853e6c2ccd5e4b6552743f6de7b024bc564bf5",
       "source": "https://github.com/SecondCoat/second-coat-london"
     },
     {
@@ -1920,6 +1976,20 @@
       "source": "https://github.com/tsuramatsu1/psp5"
     },
     {
+      "name": "Garlic Save Companion",
+      "filename": "PPSA99137.zip",
+      "url": "https://github.com/earthonion/garlic-save-companion/releases/download/01.000.012/PPSA99137.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA99137/01.000.012/PPSA99137.zip",
+      "description": "Controller-first PS5 save backup and restore with encrypted and decrypted USB exports, artwork, and account switching.",
+      "version": "01.000.012",
+      "category": "Apps",
+      "kind": "app",
+      "titleid": "PPSA99137",
+      "author": "earthonion",
+      "checksum": "533a98d3bad2b68dccc1c4563d0e38d016d2a22aa39f580df1f5c664afd3f0a2",
+      "source": "https://github.com/earthonion/garlic-save-companion"
+    },
+    {
       "name": "Mortalfin",
       "filename": "PPSA99141.zip",
       "url": "https://github.com/mortaljinx/mortalfin/releases/download/1.0.0-beta.5/Mortalfin-1.0.0-beta.5.zip",
@@ -2034,15 +2104,15 @@
     {
       "name": "PS5SX2",
       "filename": "PPSA99203.zip",
-      "url": "https://github.com/Swordpdf/PS5SX2/releases/download/vk-285-345/PS5SX2-vk-285-345.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA99203/vk-285-345/PPSA99203.zip",
+      "url": "https://github.com/Swordpdf/PS5SX2/releases/download/vk-285-355/PS5SX2-vk-285-355.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA99203/vk-285-355/PPSA99203.zip",
       "description": "PCSX2 port for PS5 that runs PS2 games natively with a Vulkan renderer, up to 6x resolution and settings from your phone. Bring your own BIOS and games.",
-      "version": "vk-285-345",
+      "version": "vk-285-355",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA99203",
       "author": "Sword",
-      "checksum": "c85d4636f5d9cec182ad7173b1b566b02aef3bdce64ba247cd1b3eecd13a973f",
+      "checksum": "ebd1eec529c7ea2fe846c880e7f2edcd189efc22d8b1318f226a4cc047d8eab5",
       "source": "https://github.com/Swordpdf/PS5SX2"
     },
     {
@@ -2692,15 +2762,15 @@
     {
       "name": "PS5SD",
       "filename": "PPSA99576.zip",
-      "url": "https://github.com/Darkatek7/PS5SD/releases/download/v1.8.6/PPSA99576.zip",
-      "local_path": "downloads/apps/homebrew_page/tool/PPSA99576/1.8.6/PPSA99576.zip",
+      "url": "https://github.com/Darkatek7/PS5SD/releases/download/v1.10.0/PPSA99576.zip",
+      "local_path": "downloads/apps/homebrew_page/tool/PPSA99576/1.10.0/PPSA99576.zip",
       "description": "Stable Diffusion, SDXL and FLUX image generation on the PS5 GPU, with a web UI, A1111 and OpenAI compatible APIs and a built-in model downloader.",
-      "version": "1.8.6",
+      "version": "1.10.0",
       "category": "Tools",
       "kind": "tool",
       "titleid": "PPSA99576",
       "author": "Darkatek7",
-      "checksum": "62970009b867bbac91c88787b2d0a46fbfb31e3eb9534898af0b44a8430e06f8",
+      "checksum": "bc3feba3898a1083b1f4cdbbd7f7c81c2fcf17ea50359142b1b71d7bb16e68ff",
       "source": "https://github.com/Darkatek7/PS5SD"
     },
     {
@@ -3182,15 +3252,15 @@
     {
       "name": "Genesis Plus GX PS5",
       "filename": "PPSA99921.zip",
-      "url": "https://github.com/MisterTemaki/genplusgxPS5/releases/download/v2.2.1/GenesisPlusGXPS5-v2.2.1-PPSA99921.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA99921/v2.2.1/PPSA99921.zip",
+      "url": "https://github.com/MisterTemaki/genplusgxPS5/releases/download/v2.2.2/GenesisPlusGXPS5-v2.2.2-PPSA99921.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA99921/v2.2.2/PPSA99921.zip",
       "description": "Genesis Plus GX (Mega Drive, Sega CD, Master System, Game Gear) as a native PS5 app.",
-      "version": "v2.2.1",
+      "version": "v2.2.2",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA99921",
       "author": "MisterTemaki",
-      "checksum": "762cff710c536a2d961e7015d6f58f5cbdaa7674d2d8ebbcf1dc73fb4855593b",
+      "checksum": "8c2b7224a3bef5e6ba3756d5b8a6a088ae72fe51adeb316a311de9c4b88b4ed9",
       "source": "https://github.com/MisterTemaki/genplusgxPS5"
     },
     {
@@ -3402,6 +3472,20 @@
       "author": "kvaps",
       "checksum": "3d5a85f2cc86a891de46d1b6e9a70a8b8b3806ee3b176fe46791d791c038c2f9",
       "source": "https://github.com/kvaps/ProsperoWeb"
+    },
+    {
+      "name": "PS5 Cleanup",
+      "filename": "PSCL00001.zip",
+      "url": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.4/PS5Cleanup_App_1.4.zip",
+      "local_path": "downloads/apps/homebrew_page/tool/PSCL00001/1.4/PSCL00001.zip",
+      "description": "Cleans up a jailbroken PS5 like new without a reinstall: finds leftovers of games, homebrew and payloads and deletes only what you confirm.",
+      "version": "1.4",
+      "category": "Tools",
+      "kind": "tool",
+      "titleid": "PSCL00001",
+      "author": "da_Chris86",
+      "checksum": "23d53216bee6f47f5860b516d0b1614aa02ae118d1ac858a6b9a5910773d497b",
+      "source": "https://github.com/xXBneutzerNameXx/PS5-Cleanup"
     },
     {
       "name": "PS Play 3.0",
