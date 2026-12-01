@@ -1,4 +1,4 @@
-### 🚀 Synthèse de la mise à jour (v2026.11.30-0012)
+### 🚀 Synthèse de la mise à jour (v2026.12.01-1430)
 
 Le store PlayStation 5 a été mis à jour avec succès.
 
@@ -149,7 +149,7 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `Chukei_DNS_v0.9.0.elf`
   * `etaHEN_v2.5B.bin`
   * `PS5_Unified_Autoloader_v0.1.7-abc3b82.elf`
-  * `pldmgr_v0.6.4.elf`
+  * `pldmgr_v0.6.5.elf`
   * `ELF_Arsenal_v1.6.23.elf`
   * `PIZZA-HEN_v2.00.elf`
   * `onionHEN_v0.9.0.elf`
@@ -230,8 +230,8 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `PPSA97358-EvoX.zip`
   * `PPSA97358.zip`
   * `castation-0.4.0.zip`
-  * `Porpoise-4.5-source.zip`
-  * `Porpoise-4.5.zip`
+  * `Porpoise-5.0.zip`
+  * `Source-Code-Porpoise-5.0.zip`
   * `PPSA19111.zip`
   * `PPSA99666.zip`
   * `PPSA99808.zip`
@@ -335,6 +335,7 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `PPSA83602.zip`
   * `PPSA84840.zip`
   * `PPSA85300.zip`
+  * `PPSA87500.zip`
   * `PPSA90210.zip`
   * `PPSA90212.zip`
   * `PPSA90505.zip`
@@ -354,6 +355,8 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `PPSA94002.zip`
   * `PPSA94003.zip`
   * `PPSA94004.zip`
+  * `PPSA94202.zip`
+  * `PPSA95454.zip`
   * `PPSA96024.zip`
   * `PPSA97358.zip`
   * `PPSA97510.zip`

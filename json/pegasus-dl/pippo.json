@@ -3,6 +3,152 @@
   "version": 1,
   "packages": [
     {
+      "titleId": "PPSA20560",
+      "title": "DOOM The Dark Ages Premium Edition",
+      "createdAt": "2026-11-30T20:48:05.555Z",
+      "version": "v01.016",
+      "category": "game",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/801eb86e469c95204d3faa3761fc44da3070d14fd74a0e41e86f3787ea0b361a",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/09798205069bddcab8673647a2ea2b980c99e47bdcf7d6ed9e13efa711163c44",
+      "description": "Builds: DLC, Dump, Fpkg\nTags: PPSA20560, v01.016, USA, 4.xx BackPort\nSize: 210GB\nCredits: Files: DUPLEX; Backport: DecKerr97 GUI; DLC: DUPLEX\nHow to play: FPKG atm is only working up to 13.60, use Dump if you are above. About Dump: SDK is 10.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated Pro Fix &amp; Original Files PKG included.",
+      "downloadSource": "https://pippo26442999.github.io/.exFAT/exFAT.json?v=1780302680008",
+      "downloadLinks": [
+        {
+          "name": "DLC - DataNodes",
+          "url": "https://link-vault.org/c/y9S7KEEG#DataNodes"
+        },
+        {
+          "name": "DLC - DataVaults",
+          "url": "https://link-vault.org/c/y9S7KEEG#DataVaults"
+        },
+        {
+          "name": "Dump - DataNodes",
+          "url": "https://link-vault.org/c/DC-j0ceP#DataNodes"
+        },
+        {
+          "name": "Dump - FileKeeper",
+          "url": "https://link-vault.org/c/DC-j0ceP#FileKeeper"
+        },
+        {
+          "name": "Dump - AkiraBox",
+          "url": "https://link-vault.org/c/DC-j0ceP#AkiraBox"
+        },
+        {
+          "name": "Dump - VikingFile",
+          "url": "https://link-vault.org/c/DC-j0ceP#VikingFile"
+        },
+        {
+          "name": "Fpkg - AkiraBox",
+          "url": "https://link-vault.org/c/EhLIlzYj#AkiraBox"
+        },
+        {
+          "name": "Fpkg - VikingFile",
+          "url": "https://link-vault.org/c/EhLIlzYj#VikingFile"
+        },
+        {
+          "name": "Fpkg - DataNodes",
+          "url": "https://link-vault.org/c/EhLIlzYj#DataNodes"
+        },
+        {
+          "name": "Fpkg - FileKeeper",
+          "url": "https://link-vault.org/c/EhLIlzYj#FileKeeper"
+        }
+      ],
+      "sizeBytes": 225485783040
+    },
+    {
+      "titleId": "PPSA08591",
+      "title": "Disney Dreamlight Valley",
+      "createdAt": "2026-11-30T20:48:05.555Z",
+      "version": "v25.000",
+      "category": "game",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/50086b62ed7bf1e341992a1491a537c5c5904ad93cdb075f6c42075ad73a5e8e",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/50086b62ed7bf1e341992a1491a537c5c5904ad93cdb075f6c42075ad73a5e8e",
+      "description": "Builds: Dump, Fpkg\nTags: PPSA08591, v25.000, EUR, 4.xx BackPort\nSize: 28GB\nCredits: Files: Barquillo; Backport: DecKerr97 GUI\nHow to play: FPKG atm is only working up to 13.60, use Dump if you are above. About Dump: SDK is 10.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated Original Files PKG included, optional.",
+      "downloadSource": "https://pippo26442999.github.io/.exFAT/exFAT.json?v=1780302680008",
+      "downloadLinks": [
+        {
+          "name": "Dump - DataNodes",
+          "url": "https://link-vault.org/c/m11Gv3Su#DataNodes"
+        },
+        {
+          "name": "Dump - FileKeeper",
+          "url": "https://link-vault.org/c/m11Gv3Su#FileKeeper"
+        },
+        {
+          "name": "Dump - AkiraBox",
+          "url": "https://link-vault.org/c/m11Gv3Su#AkiraBox"
+        },
+        {
+          "name": "Dump - VikingFile",
+          "url": "https://link-vault.org/c/m11Gv3Su#VikingFile"
+        },
+        {
+          "name": "Fpkg - AkiraBox",
+          "url": "https://link-vault.org/c/cJa-FlX2#AkiraBox"
+        },
+        {
+          "name": "Fpkg - VikingFile",
+          "url": "https://link-vault.org/c/cJa-FlX2#VikingFile"
+        },
+        {
+          "name": "Fpkg - DataNodes",
+          "url": "https://link-vault.org/c/cJa-FlX2#DataNodes"
+        },
+        {
+          "name": "Fpkg - FileKeeper",
+          "url": "https://link-vault.org/c/cJa-FlX2#FileKeeper"
+        }
+      ],
+      "sizeBytes": 30064771072
+    },
+    {
+      "titleId": "PPSA06139",
+      "title": "F1 Manager 2022",
+      "createdAt": "2026-11-30T20:48:05.555Z",
+      "version": "v01.013",
+      "category": "game",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/d92231940ed2c042b054c32d196a9a103006314779653890b78ca6d6885efdc4",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/d92231940ed2c042b054c32d196a9a103006314779653890b78ca6d6885efdc4",
+      "description": "Builds: Dump, Fpkg\nTags: PPSA06139, v01.013, EUR, 4.xx and beyond\nSize: 36GB\nCredits: Files: Curi\nHow to play: FPKG atm is only working up to 13.60, use Dump if you are above.",
+      "downloadSource": "https://pippo26442999.github.io/.exFAT/exFAT.json?v=1780302680008",
+      "downloadLinks": [
+        {
+          "name": "Dump - DataNodes",
+          "url": "https://link-vault.org/c/5NLZi9qf#DataNodes"
+        },
+        {
+          "name": "Dump - FileKeeper",
+          "url": "https://link-vault.org/c/5NLZi9qf#FileKeeper"
+        },
+        {
+          "name": "Dump - AkiraBox",
+          "url": "https://link-vault.org/c/5NLZi9qf#AkiraBox"
+        },
+        {
+          "name": "Dump - VikingFile",
+          "url": "https://link-vault.org/c/5NLZi9qf#VikingFile"
+        },
+        {
+          "name": "Fpkg - AkiraBox",
+          "url": "https://link-vault.org/c/LBkPkRdO#AkiraBox"
+        },
+        {
+          "name": "Fpkg - VikingFile",
+          "url": "https://link-vault.org/c/LBkPkRdO#VikingFile"
+        },
+        {
+          "name": "Fpkg - DataNodes",
+          "url": "https://link-vault.org/c/LBkPkRdO#DataNodes"
+        },
+        {
+          "name": "Fpkg - FileKeeper",
+          "url": "https://link-vault.org/c/LBkPkRdO#FileKeeper"
+        }
+      ],
+      "sizeBytes": 38654705664
+    },
+    {
       "titleId": "PPSA25414",
       "title": "Nine Sols",
       "createdAt": "2026-11-29T15:46:52.864Z",
@@ -25476,48 +25622,6 @@
         }
       ],
       "sizeBytes": 24696061952
-    },
-    {
-      "titleId": "PPSA20560",
-      "title": "DOOM The Dark Ages",
-      "createdAt": "2026-10-16T21:48:35.923Z",
-      "version": "v01.011",
-      "category": "game",
-      "posterUrl": "https://pegasus-dl.dev/api/posters/801eb86e469c95204d3faa3761fc44da3070d14fd74a0e41e86f3787ea0b361a",
-      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/09798205069bddcab8673647a2ea2b980c99e47bdcf7d6ed9e13efa711163c44",
-      "description": "Builds: DLC\nTags: PPSA20560, v01.011, USA, 4.xx BackPort\nSize: 163GB\nCredits: Files: High-Speed007; Backport: DecKerr97; DLC: DUPLEX\nHow to play: DLC Revelations need higher patch (13+).",
-      "downloadSource": "https://pippo26442999.github.io/.exFAT/exFAT.json?v=1780302680008",
-      "downloadLinks": [
-        {
-          "name": "AkiraBox",
-          "url": "https://akirabox.com/0KezkRe9o3D1/file"
-        },
-        {
-          "name": "VikingFile",
-          "url": "https://vikingfile.com/f/9HG0Po3w1X"
-        },
-        {
-          "name": "DataNodes",
-          "url": "https://datanodes.to/r4f6nzdwwm88"
-        },
-        {
-          "name": "Filek",
-          "url": "https://filekeeper.net/faucibmzhpge"
-        },
-        {
-          "name": "Vault",
-          "url": "https://datavaults.co/xdjm6s2oh2mu"
-        },
-        {
-          "name": "DLC - DataNodes",
-          "url": "https://datanodes.to/l1fih874evlv"
-        },
-        {
-          "name": "DLC - Filek",
-          "url": "https://filekeeper.net/r1uu78l264n7"
-        }
-      ],
-      "sizeBytes": 175019917312
     },
     {
       "titleId": "PPSA21840",

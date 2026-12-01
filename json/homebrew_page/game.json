@@ -18,15 +18,15 @@
     {
       "name": "Cyberworld Endless",
       "filename": "CWEN00001.zip",
-      "url": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.24.2/cyberworld-endless-ps5.zip",
-      "local_path": "downloads/apps/homebrew_page/game/CWEN00001/0.24.2/CWEN00001.zip",
+      "url": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.25.0/cyberworld-endless-ps5.zip",
+      "local_path": "downloads/apps/homebrew_page/game/CWEN00001/0.25.0/CWEN00001.zip",
       "description": "A Battle Network roguelike: a new net every run, with viruses, Navis and chips from BN4, BN5 and BN6, and the Net Square online. It plays the original games from your own ROMs.",
-      "version": "0.24.2",
+      "version": "0.25.0",
       "category": "Games",
       "kind": "game",
       "titleid": "CWEN00001",
       "author": "Saschb2b",
-      "checksum": "22e1a9421aeb6808d3b2e63d7399713f981f389f8b19a73b8ae544a291604b29",
+      "checksum": "6d5de8dd3429ff0848be13589711061f6b5fa94187665670e43f7d4e180c4269",
       "source": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless"
     },
     {
@@ -242,15 +242,15 @@
     {
       "name": "Lantern Miner",
       "filename": "PPSA58001.zip",
-      "url": "https://github.com/RedHotBallBag/lantern-miner-ps5/releases/download/v0.10.0-beta/LanternMiner-v0.10.0-beta.zip",
-      "local_path": "downloads/apps/homebrew_page/game/PPSA58001/0.10.0-beta/PPSA58001.zip",
+      "url": "https://github.com/RedHotBallBag/lantern-miner-ps5/releases/download/v0.11.0-beta/LanternMiner-v0.11.0-beta.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA58001/0.11.0-beta/PPSA58001.zip",
       "description": "Lantern Miner: a cosy Manic Miner-style cavern platformer for jailbroken PS5 (beta)",
-      "version": "0.10.0-beta",
+      "version": "0.11.0-beta",
       "category": "Games",
       "kind": "game",
       "titleid": "PPSA58001",
       "author": "Superfurry",
-      "checksum": "5f8d1c9a1dc4d8765c9cb8e4079e1d147ca00d01c93740a44db159dc7ebe8574",
+      "checksum": "a9af7b699c634e7b7d46f6d094559ef012d7d391ed80fed5958b6ad8dc8a080d",
       "source": "https://github.com/RedHotBallBag/lantern-miner-ps5"
     },
     {
@@ -410,15 +410,15 @@
     {
       "name": "Parasite Eve 2 PS5",
       "filename": "PPSA77023.zip",
-      "url": "https://github.com/GUMMIBRI/parasite-eve-ii-pc/releases/download/v0.3.9.2-ps5-beta/Parasite-Eve-2-PS5-0.3.9.2-beta.zip",
-      "local_path": "downloads/apps/homebrew_page/game/PPSA77023/v0.3.9.2-ps5-beta/PPSA77023.zip",
-      "description": "Discord: https://discord.gg/Yg88tHYXK. PS5 beta; guarded exit update. Requires own USA discs. Internal installs need writable USB0 for saves/settings. See release notes; preserve existing saves.",
-      "version": "v0.3.9.2-ps5-beta",
+      "url": "https://github.com/GUMMIBRI/parasite-eve-ii-pc/releases/download/v0.3.9.7-ps5-beta/Parasite-Eve-2-PS5-0.3.9.7-beta.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA77023/v0.3.9.7-ps5-beta/PPSA77023.zip",
+      "description": "Discord: https://discord.gg/Yg88tHYXK. PS5 beta with Mods, optional HD rooms and app-local saves. Requires own USA discs. Console downloads remain experimental; see release notes.",
+      "version": "v0.3.9.7-ps5-beta",
       "category": "Games",
       "kind": "game",
       "titleid": "PPSA77023",
       "author": "GUMMIBRI",
-      "checksum": "15dc0934f67ba2e3513cc84e4d98aad66eaefb6492df445f2b7aefc64c44d4ce",
+      "checksum": "e12d1e84103ce01a50b998c8f8bc341597d9ac29f5ac733821c87b44d63eb635",
       "source": "https://github.com/GUMMIBRI/parasite-eve-ii-pc"
     },
     {
@@ -550,15 +550,15 @@
     {
       "name": "Brogue CE",
       "filename": "PPSA92043.zip",
-      "url": "https://github.com/plutobox/ps5-BrogueCE/releases/download/02.000.000/PPSA92043.zip",
-      "local_path": "downloads/apps/homebrew_page/game/PPSA92043/02.000.000/PPSA92043.zip",
+      "url": "https://github.com/plutobox/ps5-BrogueCE/releases/download/02.001.000/PPSA92043.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA92043/02.001.000/PPSA92043.zip",
       "description": "Brogue is a single-player strategy game set in the halls of a mysterious and randomly-generated dungeon.",
-      "version": "02.000.000",
+      "version": "02.001.000",
       "category": "Games",
       "kind": "game",
       "titleid": "PPSA92043",
       "author": "plutobox",
-      "checksum": "f388c0df84f17f5c04461bb86ebc008d8c5195064eec7193a9bc40d07332d5ea",
+      "checksum": "d088d858bdae2006d4a2cc54d8dffdabbde31c60ec3516d0f17fd18321a5f497",
       "source": "https://github.com/plutobox/ps5-BrogueCE"
     },
     {
@@ -658,6 +658,34 @@
       "author": "Ruben Ripalda",
       "checksum": "b716a8328cc7358abf23452d94e447296edd2cf132d1703aeb5586e109c066aa",
       "source": "https://github.com/elripalda/gta4-ps5"
+    },
+    {
+      "name": "Ninja Gaiden II",
+      "filename": "PPSA94202.zip",
+      "url": "https://github.com/YaibaKamikaze/ninjas-dawn-ps5/releases/download/v0.1.4-alpha/ninjas-dawn-ps5-v0.1.4-alpha.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA94202/0.1.4-alpha/PPSA94202.zip",
+      "description": "Ninja Gaiden II (Xbox 360) statically recompiled for PS5 homebrew - a PS5 port of Ninja's Dawn. Bring your own copy of the game.",
+      "version": "0.1.4-alpha",
+      "category": "Games",
+      "kind": "game",
+      "titleid": "PPSA94202",
+      "author": "YaibaKamikaze",
+      "checksum": "b6a74d4e0311a8ef64658802d0163f5f495cbbf7e1af30cbd87b52b3b817a917",
+      "source": "https://github.com/YaibaKamikaze/ninjas-dawn-ps5"
+    },
+    {
+      "name": "Max Payne 3 RePrescribed",
+      "filename": "PPSA95454.zip",
+      "url": "https://github.com/ChaosTheory1075/mp3-ps5/releases/download/1.0.5/MaxPayne3-RePrescribed-1.0.5.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA95454/1.0.5/PPSA95454.zip",
+      "description": "Max Payne 3 RePrescribed: Max Payne 3 (Xbox 360) recompiled to run natively on the PS5 at 60 FPS, with HD textures, DLC, saves and trophies",
+      "version": "1.0.5",
+      "category": "Games",
+      "kind": "game",
+      "titleid": "PPSA95454",
+      "author": "ChaosTheory",
+      "checksum": "9b7308cf93096d03b0192bce28791d790754886a29d962729a0cf5cb217f5f20",
+      "source": "https://github.com/ChaosTheory1075/mp3-ps5"
     },
     {
       "name": "PokeMMO Prospero",
@@ -788,15 +816,15 @@
     {
       "name": "Second Coat: London",
       "filename": "PPSA99020.zip",
-      "url": "https://github.com/SecondCoat/second-coat-london/releases/download/v0.6.1/getaway-ps5-PPSA99020.zip",
-      "local_path": "downloads/apps/homebrew_page/game/PPSA99020/0.6.1/PPSA99020.zip",
+      "url": "https://github.com/SecondCoat/second-coat-london/releases/download/v0.6.2/getaway-ps5-PPSA99020.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA99020/0.6.2/PPSA99020.zip",
       "description": "The Getaway (PS2) remastered with modern graphics, reworked controls and driving, mods and online free roam; you bring your own disc image.",
-      "version": "0.6.1",
+      "version": "0.6.2",
       "category": "Games",
       "kind": "game",
       "titleid": "PPSA99020",
       "author": "Second Coat",
-      "checksum": "49ff727b378f564279629d24b1853e6c2ccd5e4b6552743f6de7b024bc564bf5",
+      "checksum": "8535e4db78c965634ab48d146f866735819e44ecbccdf96ee09da60cfdad2f64",
       "source": "https://github.com/SecondCoat/second-coat-london"
     },
     {
@@ -872,15 +900,15 @@
     {
       "name": "Lost Odyssey",
       "filename": "PPSA99212.zip",
-      "url": "https://github.com/dragonscales123/LostOdysseyRecompPS5/releases/download/v0.2.0-beta.5/LostOdyssey-PS5.zip",
-      "local_path": "downloads/apps/homebrew_page/game/PPSA99212/0.2.0-beta.5/PPSA99212.zip",
+      "url": "https://github.com/dragonscales123/LostOdysseyRecompPS5/releases/download/v0.2.0-beta.6/LostOdyssey-PS5.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA99212/0.2.0-beta.6/PPSA99212.zip",
       "description": "PS5 port of Lost Odyssey using static recompilation. No game assets included.",
-      "version": "0.2.0-beta.5",
+      "version": "0.2.0-beta.6",
       "category": "Games",
       "kind": "game",
       "titleid": "PPSA99212",
       "author": "Dragonscales",
-      "checksum": "cb7c9e336c3a7a02533720c1526474bfd933b50a024cf4d69cc7bb9d4b057abb",
+      "checksum": "1d563335678f2440d8014e9dd7a34f08f5dd510fa5cdf87c4e41eecb895afd8f",
       "source": "https://github.com/dragonscales123/LostOdysseyRecompPS5"
     },
     {
@@ -914,15 +942,15 @@
     {
       "name": "BattleShip Remix",
       "filename": "PPSA99264.zip",
-      "url": "https://github.com/lucasliet/BattleShip-remix/releases/download/v2.0.1-port.14/BattleShip-Remix-ps5-PPSA99264.zip",
-      "local_path": "downloads/apps/homebrew_page/game/PPSA99264/v2.0.1-port.14/PPSA99264.zip",
+      "url": "https://github.com/lucasliet/BattleShip-remix/releases/download/v2.0.1-port.15/BattleShip-Remix-ps5-PPSA99264.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA99264/v2.0.1-port.15/PPSA99264.zip",
       "description": "Native PS5 port of Smash Remix, the Super Smash Bros. 64 mod, built on the SSB64 decompilation and libultraship. Bring your own Smash Remix ROM.",
-      "version": "v2.0.1-port.14",
+      "version": "v2.0.1-port.15",
       "category": "Games",
       "kind": "game",
       "titleid": "PPSA99264",
       "author": "Lucas Oliveira",
-      "checksum": "f53471c52f945f97c16d05d0d66c951fd35bc5af0b59ce26e8b52eca8078cace",
+      "checksum": "3531c4aea59bdd83d267131fdef781d44f2b59c2bca80dc61ee907ba5bb746cd",
       "source": "https://github.com/lucasliet/BattleShip-remix"
     },
     {
@@ -1180,15 +1208,15 @@
     {
       "name": "Halo: Combat Evolved",
       "filename": "PPSA99500.zip",
-      "url": "https://github.com/thelinkin3000/SlipstreamCE/releases/download/build-143/halo-ps5-release.zip",
-      "local_path": "downloads/apps/homebrew_page/game/PPSA99500/build-143/PPSA99500.zip",
+      "url": "https://github.com/thelinkin3000/SlipstreamCE/releases/download/build-144/halo-ps5-release.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA99500/build-144/PPSA99500.zip",
       "description": "Halo: Combat Evolved, built from the decompilation of the Xbox game. Needs your own disc image.",
-      "version": "build-143",
+      "version": "build-144",
       "category": "Games",
       "kind": "game",
       "titleid": "PPSA99500",
       "author": "thelinkin3000",
-      "checksum": "9e7e207e6d84d83f650129c9387b871f9eb2e63a3d7db866486209be294a2918",
+      "checksum": "852ee699c1989b7fcc728db76373192503ce492ff496128e11e099ade6d74cbf",
       "source": "https://github.com/thelinkin3000/SlipstreamCE"
     },
     {
@@ -1488,15 +1516,15 @@
     {
       "name": "New Blitz 2027",
       "filename": "PPSA99961.zip",
-      "url": "https://github.com/blitzrecomp/newblitz/releases/download/v1.0.7/PPSA99961.zip",
-      "local_path": "downloads/apps/homebrew_page/game/PPSA99961/v1.0.7/PPSA99961.zip",
+      "url": "https://github.com/blitzrecomp/newblitz/releases/download/v1.0.8/PPSA99961.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA99961/v1.0.8/PPSA99961.zip",
       "description": "Native PS5 port of New Blitz 2027, a recompilation of NFL Blitz 2000 (N64). Needs your own USA v1.1 ROM; no game data included. 1.0.2 was tested on a PS5; newer builds aren't yet. Testers wanted!",
-      "version": "v1.0.7",
+      "version": "v1.0.8",
       "category": "Games",
       "kind": "game",
       "titleid": "PPSA99961",
       "author": "Blitz Recomp",
-      "checksum": "943e575771bc95094694f3c009e64f66a8dbcecaa56153888848b6816da459b1",
+      "checksum": "21f4939a5da8a2079ebe5d8979682b79aea3d863bff15f839bb760faf4891b60",
       "source": "https://github.com/blitzrecomp/newblitz"
     },
     {

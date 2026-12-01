@@ -26,7 +26,7 @@
       <title>Cyberworld Endless</title>
       <link>https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless</link>
       <description>A Battle Network roguelike: a new net every run, with viruses, Navis and chips from BN4, BN5 and BN6, and the Net Square online. It plays the original games from your own ROMs.</description>
-      <pubDate>0.24.2</pubDate>
+      <pubDate>0.25.0</pubDate>
     </item>
     <item>
       <title>Playden</title>
@@ -44,7 +44,7 @@
       <title>PS5Upload Play</title>
       <link>https://github.com/phantomptr/ps5upload</link>
       <description>Play a friend's PS5 game on your own PS5 with your controller. Open or join Play Rooms, chat and talk with the room, and set up Remote Play from the couch.</description>
-      <pubDate>13.0.7</pubDate>
+      <pubDate>13.0.16</pubDate>
     </item>
     <item>
       <title>Forgotten Warrior Remastered</title>
@@ -104,7 +104,7 @@
       <title>PC5</title>
       <link>https://github.com/bornaradusin/PC5</link>
       <description>Launcher for your own PC games via Wine, DXVK and VKD3D-Proton: console or USB installs, Steam emulator, covers, DualSense, up to four players, web page, crash reports and updates.</description>
-      <pubDate>2.5.8</pubDate>
+      <pubDate>2.6.1</pubDate>
     </item>
     <item>
       <title>Home5</title>
@@ -188,7 +188,7 @@
       <title>ProsperoSunshine</title>
       <link>https://github.com/Darkatek7/ProsperoSunshine</link>
       <description>Sunshine-compatible game-stream host: play your PS5 on any Moonlight client in your LAN, with picture, game audio, controller, keyboard and mouse input, and a friend can join as a second player.</description>
-      <pubDate>0.6.10</pubDate>
+      <pubDate>0.7.0</pubDate>
     </item>
     <item>
       <title>SudokuZen</title>
@@ -230,7 +230,7 @@
       <title>Lantern Miner</title>
       <link>https://github.com/RedHotBallBag/lantern-miner-ps5</link>
       <description>Lantern Miner: a cosy Manic Miner-style cavern platformer for jailbroken PS5 (beta)</description>
-      <pubDate>0.10.0-beta</pubDate>
+      <pubDate>0.11.0-beta</pubDate>
     </item>
     <item>
       <title>Furry5ZX</title>
@@ -367,8 +367,8 @@
     <item>
       <title>Parasite Eve 2 PS5</title>
       <link>https://github.com/GUMMIBRI/parasite-eve-ii-pc</link>
-      <description>Discord: https://discord.gg/Yg88tHYXK. PS5 beta; guarded exit update. Requires own USA discs. Internal installs need writable USB0 for saves/settings. See release notes; preserve existing saves.</description>
-      <pubDate>v0.3.9.2-ps5-beta</pubDate>
+      <description>Discord: https://discord.gg/Yg88tHYXK. PS5 beta with Mods, optional HD rooms and app-local saves. Requires own USA discs. Console downloads remain experimental; see release notes.</description>
+      <pubDate>v0.3.9.7-ps5-beta</pubDate>
     </item>
     <item>
       <title>The 3rd Birthday</title>
@@ -431,6 +431,12 @@
       <pubDate>0.6.1</pubDate>
     </item>
     <item>
+      <title>Game Shop</title>
+      <link>https://github.com/MrRobotto512/GameLib</link>
+      <description>A storefront for your own game backups: browse your library on the PS5 and download titles to the console over your home network.</description>
+      <pubDate>01.000.000</pubDate>
+    </item>
+    <item>
       <title>Prospero Themes</title>
       <link>https://github.com/Darkatek7/ProsperoThemes</link>
       <description>Theme manager for the PS5 home screen: download community themes, preview and apply .p5theme packs, import them from USB and restore the originals.</description>
@@ -452,7 +458,7 @@
       <title>RecompStore</title>
       <link>https://github.com/elripalda/RecompStore</link>
       <description>RecompStore: the free homebrew app store for jailbroken PS5. Installs and updates recompiled game ports, emulators, apps and tools from the console. Bring your own disc.</description>
-      <pubDate>2.7.4</pubDate>
+      <pubDate>3.0.0</pubDate>
     </item>
     <item>
       <title>Xerenge (Burnout Revenge)</title>
@@ -482,7 +488,7 @@
       <title>Brogue CE</title>
       <link>https://github.com/plutobox/ps5-BrogueCE</link>
       <description>Brogue is a single-player strategy game set in the halls of a mysterious and randomly-generated dungeon.</description>
-      <pubDate>02.000.000</pubDate>
+      <pubDate>02.001.000</pubDate>
     </item>
     <item>
       <title>Towelket</title>
@@ -551,6 +557,18 @@
       <pubDate>1.5</pubDate>
     </item>
     <item>
+      <title>Ninja Gaiden II</title>
+      <link>https://github.com/YaibaKamikaze/ninjas-dawn-ps5</link>
+      <description>Ninja Gaiden II (Xbox 360) statically recompiled for PS5 homebrew - a PS5 port of Ninja's Dawn. Bring your own copy of the game.</description>
+      <pubDate>0.1.4-alpha</pubDate>
+    </item>
+    <item>
+      <title>Max Payne 3 RePrescribed</title>
+      <link>https://github.com/ChaosTheory1075/mp3-ps5</link>
+      <description>Max Payne 3 RePrescribed: Max Payne 3 (Xbox 360) recompiled to run natively on the PS5 at 60 FPS, with HD textures, DLC, saves and trophies</description>
+      <pubDate>1.0.5</pubDate>
+    </item>
+    <item>
       <title>Chiral-FTP</title>
       <link>https://github.com/Herbrax/Chiral-FTP</link>
       <description>File manager, FTP server, FTP/SFTP client and browser web app for the PS5, with Quick connect to chiral-ftp on your Switch, Mac, Windows or Linux.</description>
@@ -583,7 +601,7 @@
     <item>
       <title>Home Screen Manager</title>
       <link>https://github.com/lazyboy6791/PS5HomeScreenManager</link>
-      <description>It only does everything you want with your PS5 home screen. Create Folders, Wallpapers, Edit &amp; Modify App/Game Icons &amp; Backgrounds, Change App/Game Names, Hide Apps/Games, Rearrange Tiles and much mor</description>
+      <description>It only does everything on your PS5 home screen. Create Folders; Custom System Fonts, Music, Avatars, Tile Icons &amp; Wallpapers; Rearrange, Rename &amp; Hide any Tile and much more...</description>
       <pubDate>2.2.6</pubDate>
     </item>
     <item>
@@ -641,10 +659,10 @@
       <pubDate>1.000.004</pubDate>
     </item>
     <item>
-      <title>FuckDLPSGame Store</title>
-      <link>https://github.com/ProsperoApps/FuckDLPSGame-Store</link>
-      <description>FuckDLPSGame Store is a scraper for DLPSGame.</description>
-      <pubDate>1.0.2</pubDate>
+      <title>FuckDLPSTeam</title>
+      <link>https://github.com/ProsperoApps/FuckDLPSTeam</link>
+      <description>FuckDLPSTeam is a scraper for DLPSGame.</description>
+      <pubDate>1.0.3</pubDate>
     </item>
     <item>
       <title>CannonBall PS5</title>
@@ -746,7 +764,7 @@
       <title>Second Coat: London</title>
       <link>https://github.com/SecondCoat/second-coat-london</link>
       <description>The Getaway (PS2) remastered with modern graphics, reworked controls and driving, mods and online free roam; you bring your own disc image.</description>
-      <pubDate>0.6.1</pubDate>
+      <pubDate>0.6.2</pubDate>
     </item>
     <item>
       <title>reSOT (Prince of Persia: The Sands of Time)</title>
@@ -914,13 +932,13 @@
       <title>Parallax Browser</title>
       <link>https://github.com/rikleigh/parallax-browser</link>
       <description>A fast Web browser for the PS5 with WebGL, WebGPU, Gamepad API, hardware video decoding up to 8K, and PS VR2 video playback.</description>
-      <pubDate>0.5.2</pubDate>
+      <pubDate>0.6.0</pubDate>
     </item>
     <item>
       <title>Lost Odyssey</title>
       <link>https://github.com/dragonscales123/LostOdysseyRecompPS5</link>
       <description>PS5 port of Lost Odyssey using static recompilation. No game assets included.</description>
-      <pubDate>0.2.0-beta.5</pubDate>
+      <pubDate>0.2.0-beta.6</pubDate>
     </item>
     <item>
       <title>Blue Dragon</title>
@@ -938,13 +956,13 @@
       <title>PSFlyCast</title>
       <link>https://github.com/Press5elect/PSFlycast</link>
       <description>Flycast (Dreamcast, NAOMI and Atomiswave) as a standalone PS5 title on RADV, with a controller-only interface.</description>
-      <pubDate>1.4.1</pubDate>
+      <pubDate>1.4.3</pubDate>
     </item>
     <item>
       <title>PSSwanStation</title>
       <link>https://github.com/Press5elect/PSSwanStation</link>
       <description>A PlayStation (PS1) emulator built on SwanStation, with a controller-first library, ES-DE themes and game videos, network shares, USB disc drives, CRT shaders and RetroAchievements.</description>
-      <pubDate>build28</pubDate>
+      <pubDate>build29</pubDate>
     </item>
     <item>
       <title>Crux2</title>
@@ -956,7 +974,7 @@
       <title>OGBox</title>
       <link>https://github.com/Press5elect/OGBox</link>
       <description>XBOX emulator for PS5</description>
-      <pubDate>1.0.4</pubDate>
+      <pubDate>1.0.6</pubDate>
     </item>
     <item>
       <title>PS5 Browser</title>
@@ -968,13 +986,13 @@
       <title>BattleShip Remix</title>
       <link>https://github.com/lucasliet/BattleShip-remix</link>
       <description>Native PS5 port of Smash Remix, the Super Smash Bros. 64 mod, built on the SSB64 decompilation and libultraship. Bring your own Smash Remix ROM.</description>
-      <pubDate>v2.0.1-port.14</pubDate>
+      <pubDate>v2.0.1-port.15</pubDate>
     </item>
     <item>
       <title>PSGopher</title>
       <link>https://github.com/Press5elect/PSGopher</link>
       <description>An N64 emulator for PlayStation 5, powered by Gopher64.</description>
-      <pubDate>0.0.2</pubDate>
+      <pubDate>0.0.3</pubDate>
     </item>
     <item>
       <title>Prospero Hi-Fi</title>
@@ -986,7 +1004,7 @@
       <title>Nuvio Max'd</title>
       <link>https://github.com/HandshakeHackin/Nuvio-maxd-releases</link>
       <description>Experimental PS5 media app with profiles, IPTV, media servers and an optional privileged USB reader. Updated playback/network/text dependencies need console confirmation.</description>
-      <pubDate>1.0.1.0-native</pubDate>
+      <pubDate>1.0.1.4-native-experimental</pubDate>
     </item>
     <item>
       <title>Spider-Man: Edge of Time</title>
@@ -1130,13 +1148,13 @@
       <title>Halo: Combat Evolved</title>
       <link>https://github.com/thelinkin3000/SlipstreamCE</link>
       <description>Halo: Combat Evolved, built from the decompilation of the Xbox game. Needs your own disc image.</description>
-      <pubDate>build-143</pubDate>
+      <pubDate>build-144</pubDate>
     </item>
     <item>
       <title>Jelly5</title>
       <link>https://github.com/02dnot/Jelly5</link>
       <description>A native Jellyfin client for jailbroken PS5: its own liquid-glass interface, hardware-decoded 4K HDR</description>
-      <pubDate>0.8.0</pubDate>
+      <pubDate>0.9.0</pubDate>
     </item>
     <item>
       <title>GyroAim</title>
@@ -1190,7 +1208,7 @@
       <title>PS5SD</title>
       <link>https://github.com/Darkatek7/PS5SD</link>
       <description>Stable Diffusion, SDXL and FLUX image generation on the PS5 GPU, with a web UI, A1111 and OpenAI compatible APIs and a built-in model downloader.</description>
-      <pubDate>1.10.0</pubDate>
+      <pubDate>1.11.0</pubDate>
     </item>
     <item>
       <title>PS5MG</title>
@@ -1334,7 +1352,7 @@
       <title>Porpoise</title>
       <link>https://github.com/elripalda/Porpoise-Dolphin-Emulator-for-PS5</link>
       <description>A native GameCube and Wii emulator for jailbroken PS5, powered by Dolphin. Cover-flow library, box art, memory cards, original music.</description>
-      <pubDate>4.5</pubDate>
+      <pubDate>5.0</pubDate>
     </item>
     <item>
       <title>Photo Splat VR</title>
@@ -1358,7 +1376,7 @@
       <title>PSBox Cloud Gaming</title>
       <link>https://github.com/RafaelNGP/psbox-cloud-gaming</link>
       <description>Unofficial Xbox Cloud Gaming client: stream the cloud catalog, your own games and your own Xbox (Remote Play) at 1080p60 with sound, using the DualSense as an Xbox controller.</description>
-      <pubDate>1.8.0</pubDate>
+      <pubDate>1.9.0</pubDate>
     </item>
     <item>
       <title>Estante</title>
@@ -1448,7 +1466,7 @@
       <title>New Blitz 2027</title>
       <link>https://github.com/blitzrecomp/newblitz</link>
       <description>Native PS5 port of New Blitz 2027, a recompilation of NFL Blitz 2000 (N64). Needs your own USA v1.1 ROM; no game data included. 1.0.2 was tested on a PS5; newer builds aren't yet. Testers wanted!</description>
-      <pubDate>v1.0.7</pubDate>
+      <pubDate>v1.0.8</pubDate>
     </item>
     <item>
       <title>Arcade Gallery</title>

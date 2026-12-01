@@ -1,5 +1,40 @@
 # 📜 Journal des Mises à Jour (Changelog)
 
+## Build du 01/12/2026 à 14:30
+* **PAYLOADS**
+  * `Pldmgr V0.6.5` (v0.6.5) - *Nouveau*
+* **APPS**
+  * `Porpoise-5.0` (v5.0) - *Nouveau*
+  * `Source-Code-Porpoise-5.0` (v5.0) - *Nouveau*
+* **HOMEBREW_PAGE**
+  * `Cyberworld Endless` (0.25.0) - *Mise à jour (Précédent: 0.24.2)*
+  * `PS5Upload Play` (13.0.16) - *Mise à jour (Précédent: 13.0.7)*
+  * `PC5` (2.6.1) - *Mise à jour (Précédent: 2.5.8)*
+  * `ProsperoSunshine` (0.7.0) - *Mise à jour (Précédent: 0.6.10)*
+  * `Lantern Miner` (0.11.0-beta) - *Mise à jour (Précédent: 0.10.0-beta)*
+  * `Parasite Eve 2 PS5` (v0.3.9.7-ps5-beta) - *Mise à jour (Précédent: v0.3.9.2-ps5-beta)*
+  * `Game Shop` (01.000.000) - *Nouveau*
+  * `RecompStore` (3.0.0) - *Mise à jour (Précédent: 2.7.4)*
+  * `Brogue CE` (02.001.000) - *Mise à jour (Précédent: 02.000.000)*
+  * `Ninja Gaiden II` (0.1.4-alpha) - *Nouveau*
+  * `Max Payne 3 RePrescribed` (1.0.5) - *Nouveau*
+  * `FuckDLPSTeam` (1.0.3) - *Nouveau*
+  * `Second Coat: London` (0.6.2) - *Mise à jour (Précédent: 0.6.1)*
+  * `Parallax Browser` (0.6.0) - *Mise à jour (Précédent: 0.5.2)*
+  * `Lost Odyssey` (0.2.0-beta.6) - *Mise à jour (Précédent: 0.2.0-beta.5)*
+  * `PSFlyCast` (1.4.3) - *Mise à jour (Précédent: 1.4.1)*
+  * `PSSwanStation` (build29) - *Mise à jour (Précédent: build28)*
+  * `OGBox` (1.0.6) - *Mise à jour (Précédent: 1.0.4)*
+  * `BattleShip Remix` (v2.0.1-port.15) - *Mise à jour (Précédent: v2.0.1-port.14)*
+  * `PSGopher` (0.0.3) - *Mise à jour (Précédent: 0.0.2)*
+  * `Nuvio Max'd` (1.0.1.4-native-experimental) - *Mise à jour (Précédent: 1.0.1.0-native)*
+  * `Halo: Combat Evolved` (build-144) - *Mise à jour (Précédent: build-143)*
+  * `Jelly5` (0.9.0) - *Mise à jour (Précédent: 0.8.0)*
+  * `PS5SD` (1.11.0) - *Mise à jour (Précédent: 1.10.0)*
+  * `Porpoise` (5.0) - *Mise à jour (Précédent: 4.5)*
+  * `PSBox Cloud Gaming` (1.9.0) - *Mise à jour (Précédent: 1.8.0)*
+  * `New Blitz 2027` (v1.0.8) - *Mise à jour (Précédent: v1.0.7)*
+
 ## Build du 30/11/2026 à 00:12
 * **PAYLOADS**
   * `Ps5Debug-Ng V1.3.3` (1.3.3) - *Nouveau*

@@ -198,6 +198,20 @@
       "source": "https://github.com/grzegorz2047/PS5Buddy"
     },
     {
+      "name": "Game Shop",
+      "filename": "PPSA87500.zip",
+      "url": "https://github.com/MrRobotto512/GameLib/releases/download/01.000.000/PPSA87500.zip",
+      "local_path": "downloads/apps/homebrew_page/tool/PPSA87500/01.000.000/PPSA87500.zip",
+      "description": "A storefront for your own game backups: browse your library on the PS5 and download titles to the console over your home network.",
+      "version": "01.000.000",
+      "category": "Tools",
+      "kind": "tool",
+      "titleid": "PPSA87500",
+      "author": "MrRobotto512",
+      "checksum": "402f08b63d0e76668cd5f271f71fab12d9bd5fb95b166e0c7457f2a4cdfd852e",
+      "source": "https://github.com/MrRobotto512/GameLib"
+    },
+    {
       "name": "Prospero Themes",
       "filename": "PPSA90210.zip",
       "url": "https://github.com/Darkatek7/ProsperoThemes/releases/download/01.000.043/PPSA90210.zip",
@@ -214,15 +228,15 @@
     {
       "name": "RecompStore",
       "filename": "PPSA92000.zip",
-      "url": "https://github.com/elripalda/RecompStore/releases/download/v2.7.4/PPSA92000.zip",
-      "local_path": "downloads/apps/homebrew_page/tool/PPSA92000/2.7.4/PPSA92000.zip",
+      "url": "https://github.com/elripalda/RecompStore/releases/download/v3.0.0/PPSA92000.zip",
+      "local_path": "downloads/apps/homebrew_page/tool/PPSA92000/3.0.0/PPSA92000.zip",
       "description": "RecompStore: the free homebrew app store for jailbroken PS5. Installs and updates recompiled game ports, emulators, apps and tools from the console. Bring your own disc.",
-      "version": "2.7.4",
+      "version": "3.0.0",
       "category": "Tools",
       "kind": "tool",
       "titleid": "PPSA92000",
       "author": "Ripalda",
-      "checksum": "2c7a58ef65d08974cb43a0045388be457b21a1fde3f98d6ecfd77eae6d309601",
+      "checksum": "a9be9680c91a324eb6f417be7c9ffc4c334138936270af1f98a295b629f8b29e",
       "source": "https://github.com/elripalda/RecompStore"
     },
     {
@@ -300,7 +314,7 @@
       "filename": "PPSA97979.zip",
       "url": "https://github.com/lazyboy6791/PS5HomeScreenManager/releases/download/v2.2.6/PPSA97979.zip",
       "local_path": "downloads/apps/homebrew_page/tool/PPSA97979/2.2.6/PPSA97979.zip",
-      "description": "It only does everything you want with your PS5 home screen. Create Folders, Wallpapers, Edit & Modify App/Game Icons & Backgrounds, Change App/Game Names, Hide Apps/Games, Rearrange Tiles and much mor",
+      "description": "It only does everything on your PS5 home screen. Create Folders; Custom System Fonts, Music, Avatars, Tile Icons & Wallpapers; Rearrange, Rename & Hide any Tile and much more...",
       "version": "2.2.6",
       "category": "Tools",
       "kind": "tool",
@@ -310,18 +324,18 @@
       "source": "https://github.com/lazyboy6791/PS5HomeScreenManager"
     },
     {
-      "name": "FuckDLPSGame Store",
+      "name": "FuckDLPSTeam",
       "filename": "PPSA98520.zip",
-      "url": "https://github.com/ProsperoApps/FuckDLPSGame-Store/releases/download/v1.0.2/PPSA98520.zip",
-      "local_path": "downloads/apps/homebrew_page/tool/PPSA98520/1.0.2/PPSA98520.zip",
-      "description": "FuckDLPSGame Store is a scraper for DLPSGame.",
-      "version": "1.0.2",
+      "url": "https://github.com/ProsperoApps/FuckDLPSTeam/releases/download/v1.0.3/PPSA98520.zip",
+      "local_path": "downloads/apps/homebrew_page/tool/PPSA98520/1.0.3/PPSA98520.zip",
+      "description": "FuckDLPSTeam is a scraper for DLPSGame.",
+      "version": "1.0.3",
       "category": "Tools",
       "kind": "tool",
       "titleid": "PPSA98520",
       "author": "AngelXex",
-      "checksum": "aa401b4972b4c0ebc0bf4b250b3500f6d0c77ca0896586e7a1fd1c32f90711f0",
-      "source": "https://github.com/ProsperoApps/FuckDLPSGame-Store"
+      "checksum": "5e9db81369a98e346e7f683a6de0dde8b5e95ea6356412fe6b21cf293eae0a9b",
+      "source": "https://github.com/ProsperoApps/FuckDLPSTeam"
     },
     {
       "name": "DriftCheck",
@@ -492,6 +506,20 @@
       "source": "https://github.com/SvenGDK/Prospero-Multi-Tools"
     },
     {
+      "name": "Garlic Save Companion",
+      "filename": "PPSA99137.zip",
+      "url": "https://github.com/earthonion/garlic-save-companion/releases/download/01.000.012/PPSA99137.zip",
+      "local_path": "downloads/apps/homebrew_page/tool/PPSA99137/01.000.012/PPSA99137.zip",
+      "description": "Controller-first PS5 save backup and restore with encrypted and decrypted USB exports, artwork, and account switching.",
+      "version": "01.000.012",
+      "category": "Tools",
+      "kind": "tool",
+      "titleid": "PPSA99137",
+      "author": "earthonion",
+      "checksum": "533a98d3bad2b68dccc1c4563d0e38d016d2a22aa39f580df1f5c664afd3f0a2",
+      "source": "https://github.com/earthonion/garlic-save-companion"
+    },
+    {
       "name": "PKG Folderizer",
       "filename": "PPSA99180.zip",
       "url": "https://github.com/desstannsoftware/ps5-pkg-folderizer/releases/download/01.101.000/PPSA99180.zip",
@@ -522,15 +550,15 @@
     {
       "name": "Parallax Browser",
       "filename": "PPSA99207.zip",
-      "url": "https://github.com/rikleigh/parallax-browser/releases/download/v0.5.2/parallax-browser-0.5.2.zip",
-      "local_path": "downloads/apps/homebrew_page/tool/PPSA99207/0.5.2/PPSA99207.zip",
+      "url": "https://github.com/rikleigh/parallax-browser/releases/download/v0.6.0/parallax-browser-0.6.0.zip",
+      "local_path": "downloads/apps/homebrew_page/tool/PPSA99207/0.6.0/PPSA99207.zip",
       "description": "A fast Web browser for the PS5 with WebGL, WebGPU, Gamepad API, hardware video decoding up to 8K, and PS VR2 video playback.",
-      "version": "0.5.2",
+      "version": "0.6.0",
       "category": "Tools",
       "kind": "tool",
       "titleid": "PPSA99207",
       "author": "Rik Leigh",
-      "checksum": "7de1962a22e127049a42b0ddffb0afeb82a8216d73a0c6f98bf40b8728cbf8f3",
+      "checksum": "6e5962b1081b262308c9abd691993870af969796b9d4728cb573a0567388b318",
       "source": "https://github.com/rikleigh/parallax-browser"
     },
     {
@@ -620,15 +648,15 @@
     {
       "name": "PS5SD",
       "filename": "PPSA99576.zip",
-      "url": "https://github.com/Darkatek7/PS5SD/releases/download/v1.10.0/PPSA99576.zip",
-      "local_path": "downloads/apps/homebrew_page/tool/PPSA99576/1.10.0/PPSA99576.zip",
+      "url": "https://github.com/Darkatek7/PS5SD/releases/download/v1.11.0/PPSA99576.zip",
+      "local_path": "downloads/apps/homebrew_page/tool/PPSA99576/1.11.0/PPSA99576.zip",
       "description": "Stable Diffusion, SDXL and FLUX image generation on the PS5 GPU, with a web UI, A1111 and OpenAI compatible APIs and a built-in model downloader.",
-      "version": "1.10.0",
+      "version": "1.11.0",
       "category": "Tools",
       "kind": "tool",
       "titleid": "PPSA99576",
       "author": "Darkatek7",
-      "checksum": "bc3feba3898a1083b1f4cdbbd7f7c81c2fcf17ea50359142b1b71d7bb16e68ff",
+      "checksum": "1a1259f219c62ac2cd9c68da1add523654d3a2b9fad254499174480973b8d4de",
       "source": "https://github.com/Darkatek7/PS5SD"
     },
     {

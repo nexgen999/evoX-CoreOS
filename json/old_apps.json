@@ -82,23 +82,23 @@
             "category": "Applications"
         },
         {
-            "name": "Porpoise-4.5-Source",
-            "filename": "Porpoise-4.5-source.zip",
-            "url": "https://github.com/elripalda/Porpoise-Dolphin-Emulator-for-PS5/releases/download/v4.5/Porpoise-4.5-source.zip",
-            "local_path": "apps/Porpoise/v4.5/Porpoise-4.5-source.zip",
+            "name": "Porpoise-5.0",
+            "filename": "Porpoise-5.0.zip",
+            "url": "https://github.com/elripalda/Porpoise-Dolphin-Emulator-for-PS5/releases/download/v5.0/Porpoise-5.0.zip",
+            "local_path": "apps/Porpoise/v5.0/Porpoise-5.0.zip",
             "description": "GameCube and Wii Dolphin emu for ps5",
-            "version": "v4.5",
-            "checksum": "236252b9a7fb85a50a216f87ae79d1023622b2c3809a9ce82fdbf3622dd0f802",
+            "version": "v5.0",
+            "checksum": "e373d6f7e83d4a892141928b9f1c25ab7918cd320db262c9fdcd1767345d5b3a",
             "category": "Applications"
         },
         {
-            "name": "Porpoise-4.5",
-            "filename": "Porpoise-4.5.zip",
-            "url": "https://github.com/elripalda/Porpoise-Dolphin-Emulator-for-PS5/releases/download/v4.5/Porpoise-4.5.zip",
-            "local_path": "apps/Porpoise/v4.5/Porpoise-4.5.zip",
+            "name": "Source-Code-Porpoise-5.0",
+            "filename": "Source-Code-Porpoise-5.0.zip",
+            "url": "https://github.com/elripalda/Porpoise-Dolphin-Emulator-for-PS5/releases/download/v5.0/Source-Code-Porpoise-5.0.zip",
+            "local_path": "apps/Porpoise/v5.0/Source-Code-Porpoise-5.0.zip",
             "description": "GameCube and Wii Dolphin emu for ps5",
-            "version": "v4.5",
-            "checksum": "e772faa79b9e9609d23ff0e82ebc7a8b2156594e97f34aed7d6ac3cbb3f8caeb",
+            "version": "v5.0",
+            "checksum": "00f4a48c35cfb3a23c933e99ab7f7137524880d90a122179f8729e624168924d",
             "category": "Applications"
         },
         {
