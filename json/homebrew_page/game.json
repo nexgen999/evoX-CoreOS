@@ -184,6 +184,34 @@
       "source": "https://github.com/ZiZc3/Infinity-Blade-PS5"
     },
     {
+      "name": "Roblox",
+      "filename": "PPSA26384.zip",
+      "url": "https://github.com/TheRealRexo/Roblox-Jailbroken-PS5/releases/download/v1.0.0/PPSA26384.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA26384/1.0.0/PPSA26384.zip",
+      "description": "Run Roblox (Android APK) on your jailbroken PS5 via Hydroid Android runtime. Needs your own APK.",
+      "version": "1.0.0",
+      "category": "Games",
+      "kind": "game",
+      "titleid": "PPSA26384",
+      "author": "TheRealRexo",
+      "checksum": "87d5026f9bdd50ba326f28d4047355e5c423e242e912c0da3a8ea1ebdd4bf7e7",
+      "source": "https://github.com/TheRealRexo/Roblox-Jailbroken-PS5"
+    },
+    {
+      "name": "Minecraft Bedrock",
+      "filename": "PPSA26385.zip",
+      "url": "https://github.com/TheRealRexo/Minecraft-Jailbroken-PS5/releases/download/v1.0.1/PPSA26385.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA26385/1.0.1/PPSA26385.zip",
+      "description": "Play Minecraft Bedrock Edition on your jailbroken PS5 via Hydroid Android runtime. Needs your own APK.",
+      "version": "1.0.1",
+      "category": "Games",
+      "kind": "game",
+      "titleid": "PPSA26385",
+      "author": "TheRealRexo",
+      "checksum": "f7b473e5d2376ffbae2aec4de1de8f746ba2d91f3548c65dfe91c520f4d816ab",
+      "source": "https://github.com/TheRealRexo/Minecraft-Jailbroken-PS5"
+    },
+    {
       "name": "Middle Ages Ping Pong",
       "filename": "PPSA28319.zip",
       "url": "https://github.com/STL1te/MedievalTennis/releases/download/01.000.000/PPSA28319.zip",
@@ -410,15 +438,15 @@
     {
       "name": "Parasite Eve 2 PS5",
       "filename": "PPSA77023.zip",
-      "url": "https://github.com/GUMMIBRI/parasite-eve-ii-pc/releases/download/v0.3.9.7-ps5-beta/Parasite-Eve-2-PS5-0.3.9.7-beta.zip",
-      "local_path": "downloads/apps/homebrew_page/game/PPSA77023/v0.3.9.7-ps5-beta/PPSA77023.zip",
-      "description": "Discord: https://discord.gg/Yg88tHYXK. PS5 beta with Mods, optional HD rooms and app-local saves. Requires own USA discs. Console downloads remain experimental; see release notes.",
-      "version": "v0.3.9.7-ps5-beta",
+      "url": "https://github.com/GUMMIBRI/parasite-eve-ii-pc/releases/download/v0.3.9.8-ps5-beta/Parasite-Eve-2-PS5-0.3.9.8-beta.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA77023/v0.3.9.8-ps5-beta/PPSA77023.zip",
+      "description": "Discord: https://discord.gg/Yg88tHYXK. PS5 beta: Modern screen-relative stick/D-pad movement, Classic selectable, optional HD rooms and app-local saves. Requires own USA discs.",
+      "version": "v0.3.9.8-ps5-beta",
       "category": "Games",
       "kind": "game",
       "titleid": "PPSA77023",
       "author": "GUMMIBRI",
-      "checksum": "e12d1e84103ce01a50b998c8f8bc341597d9ac29f5ac733821c87b44d63eb635",
+      "checksum": "50cf9a9588932750a674a65f9ea34b9c81948f4ffd621f379ff17e9f8cde7eef",
       "source": "https://github.com/GUMMIBRI/parasite-eve-ii-pc"
     },
     {
@@ -928,15 +956,15 @@
     {
       "name": "Fable II",
       "filename": "PPSA99214.zip",
-      "url": "https://github.com/dragonscales123/Fable-2-RecompPS5/releases/download/ps5-public-build-beta2/Fable2-PS5-PPSA99214-ps5-public-build-beta2.zip",
-      "local_path": "downloads/apps/homebrew_page/game/PPSA99214/ps5-public-build-beta2/PPSA99214.zip",
+      "url": "https://github.com/dragonscales123/Fable-2-RecompPS5/releases/download/ps5-public-build-beta3/Fable2-PS5-PPSA99214-ps5-public-build-beta3.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA99214/ps5-public-build-beta3/PPSA99214.zip",
       "description": "Experimental PS5 port for Fable 2",
-      "version": "ps5-public-build-beta2",
+      "version": "ps5-public-build-beta3",
       "category": "Games",
       "kind": "game",
       "titleid": "PPSA99214",
       "author": "Dragonscales",
-      "checksum": "3941411ebf8f348d3492f044ac46b5bd7ab68f61d4119e8c591d5e6a99c9d25c",
+      "checksum": "fe1c55eeaf55bd2a97dc664ca5f750c80e062cb50330ce572f2e9b132961378e",
       "source": "https://github.com/dragonscales123/Fable-2-RecompPS5"
     },
     {

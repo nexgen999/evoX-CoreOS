@@ -1,5 +1,19 @@
 # 📜 Journal des Mises à Jour (Changelog)
 
+## Build du 02/12/2026 à 15:17
+* **HOMEBREW_PAGE**
+  * `Playden` (0.13.0-beta.1) - *Mise à jour (Précédent: 0.12.0)*
+  * `PS5Upload Play` (13.0.19) - *Mise à jour (Précédent: 13.0.16)*
+  * `Trofy` (0.3.46) - *Nouveau*
+  * `Roblox` (1.0.0) - *Nouveau*
+  * `Minecraft Bedrock` (1.0.1) - *Nouveau*
+  * `PX360` (3.3.0) - *Mise à jour (Précédent: 3.2.3)*
+  * `Parasite Eve 2 PS5` (v0.3.9.8-ps5-beta) - *Mise à jour (Précédent: v0.3.9.7-ps5-beta)*
+  * `Pulsar` (0.6.1) - *Nouveau*
+  * `GuZic` (0.9.2) - *Nouveau*
+  * `Fable II` (ps5-public-build-beta3) - *Mise à jour (Précédent: ps5-public-build-beta2)*
+  * `Crux2` (v1.0.26) - *Mise à jour (Précédent: v1.0.25)*
+
 ## Build du 01/12/2026 à 14:30
 * **PAYLOADS**
   * `Pldmgr V0.6.5` (v0.6.5) - *Nouveau*

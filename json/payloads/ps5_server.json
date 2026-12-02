@@ -86,7 +86,7 @@
       "description": "Drakmor",
       "version": "1.16-ng-stable",
       "category": "PS5 Server",
-      "checksum": "fba508465a8c892882e88e2834ac2b6c445583b81629257764725528f3f5fd6a",
+      "checksum": "6f13d230916f5278d0a348f767531e1a7ad9a81b410bbb27160d294615bf4b14",
       "source": "https://github.com/drakmor/ftpsrv/releases"
     },
     {
@@ -112,14 +112,14 @@
       "source": "https://github.com/cy33hc/ps5-ezremote-server/releases"
     },
     {
-      "name": "Ps5Upload V13.0.16",
-      "filename": "ps5upload_v13.0.16.elf",
-      "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_server/ps5upload/v13.0.16/ps5upload_v13.0.16.elf",
-      "local_path": "payloads/ps5_server/ps5upload/v13.0.16/ps5upload_v13.0.16.elf",
+      "name": "Ps5Upload V13.0.19",
+      "filename": "ps5upload_v13.0.19.elf",
+      "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_server/ps5upload/v13.0.19/ps5upload_v13.0.19.elf",
+      "local_path": "payloads/ps5_server/ps5upload/v13.0.19/ps5upload_v13.0.19.elf",
       "description": "PS5 Upload server / tool. Port: 9025",
-      "version": "v13.0.16",
+      "version": "v13.0.19",
       "category": "PS5 Server",
-      "checksum": "c3c02d7333969781eacd3415d4e404ed37048c32818f54fd4dbef690f752bd60",
+      "checksum": "8d36bc44c8c3b2306f7fea18c3ff2ef8579d1dfe2ed907cf134cac63b27ca7e4",
       "source": "https://github.com/phantomptr/ps5upload/releases"
     },
     {

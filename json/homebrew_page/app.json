@@ -4,29 +4,29 @@
     {
       "name": "Playden",
       "filename": "FAKE77031.zip",
-      "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.12.0/playden-ps5-0.12.0.zip",
-      "local_path": "downloads/apps/homebrew_page/app/FAKE77031/0.12.0/FAKE77031.zip",
+      "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.13.0-beta.1/playden-ps5-0.13.0-beta.1.zip",
+      "local_path": "downloads/apps/homebrew_page/app/FAKE77031/0.13.0-beta.1/FAKE77031.zip",
       "description": "Plays your Steam games on the PS5: sign in to Steam, download your Windows games and run each one through Wine as its own title.",
-      "version": "0.12.0",
+      "version": "0.13.0-beta.1",
       "category": "Apps",
       "kind": "app",
       "titleid": "FAKE77031",
       "author": "leolobato",
-      "checksum": "05c620fe9e6ce3b6efd08631df64a1912bf74097d21f40a57f51647070477a1f",
+      "checksum": "3506c0749c087f0ea43901dc4ad70677cc15e2d6e21c3b9ce508c686e21f34fc",
       "source": "https://github.com/leolobato/playden-ps5"
     },
     {
       "name": "PS5Upload Play",
       "filename": "FAKE99261.zip",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.16/PS5Upload-Play-FAKE99261-13.0.16.zip",
-      "local_path": "downloads/apps/homebrew_page/app/FAKE99261/13.0.16/FAKE99261.zip",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.19/PS5Upload-Play-FAKE99261-13.0.19.zip",
+      "local_path": "downloads/apps/homebrew_page/app/FAKE99261/13.0.19/FAKE99261.zip",
       "description": "Play a friend's PS5 game on your own PS5 with your controller. Open or join Play Rooms, chat and talk with the room, and set up Remote Play from the couch.",
-      "version": "13.0.16",
+      "version": "13.0.19",
       "category": "Apps",
       "kind": "app",
       "titleid": "FAKE99261",
       "author": "phantomptr",
-      "checksum": "ffc9a846a011591a34f24872428a271a0a315fbd7eb523dbae94242796206eb1",
+      "checksum": "03032c8b18b5680ba9b9cdd498e12d231e1ed2d5550e8f5aba8294d8431820a1",
       "source": "https://github.com/phantomptr/ps5upload"
     },
     {
@@ -172,15 +172,15 @@
     {
       "name": "PX360",
       "filename": "PPSA50360.zip",
-      "url": "https://github.com/suckerpunchjj/PX360/releases/download/v3.2.3/PX360-v3.2.3-PPSA50360-ProsperoStore.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA50360/3.2.3/PPSA50360.zip",
+      "url": "https://github.com/suckerpunchjj/PX360/releases/download/v3.3.0/PX360-v3.3.0-PPSA50360-ProsperoStore.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA50360/3.3.0/PPSA50360.zip",
       "description": "Xbox 360 emulator for PS5 homebrew, based on PS5X360 1.2.0.",
-      "version": "3.2.3",
+      "version": "3.3.0",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA50360",
       "author": "SuckerPunchj",
-      "checksum": "d02babc23d8f49ea817febbb7306713b2289bd0abe223cd5d3ad51dbe7b75596",
+      "checksum": "2026c57701cdf672f518d2a08fafff6128e0fcfcd8473dc71d54c37c73d71c20",
       "source": "https://github.com/suckerpunchjj/PX360"
     },
     {
@@ -282,6 +282,20 @@
       "source": "https://github.com/Sp9nky/unofficial-stremio-ps5-port"
     },
     {
+      "name": "Pulsar",
+      "filename": "PPSA78572.zip",
+      "url": "https://github.com/PulsarDesk/pulsar-embedded/releases/download/v0.6.1/pulsar-ps5-v0.6.1.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA78572/0.6.1/PPSA78572.zip",
+      "description": "Remote desktop and game streaming: play your PC or another PS5 on this console, or stream this PS5 to a PC, phone or TV, with HDR, DualSense haptics and up to four players.",
+      "version": "0.6.1",
+      "category": "Apps",
+      "kind": "app",
+      "titleid": "PPSA78572",
+      "author": "PulsarDesk",
+      "checksum": "94ca2d596d4d64c07940f80b8ae07ea0da6ed12be73273349856c274f44609ba",
+      "source": "https://github.com/PulsarDesk/pulsar-embedded"
+    },
+    {
       "name": "TrinityX360",
       "filename": "PPSA83600.zip",
       "url": "https://github.com/grzegorz2047/TrinityX360/releases/download/v1.0.7/PPSA83600.zip",
@@ -322,6 +336,20 @@
       "author": "MrRobotto512",
       "checksum": "1ac3bcfc091f26d374325dfd6327d07deebaff973ec1b2b89e313cda3fbf7bca",
       "source": "https://github.com/MrRobotto512/FLEX"
+    },
+    {
+      "name": "GuZic",
+      "filename": "PPSA84851.zip",
+      "url": "https://github.com/MrRobotto512/GUZIC/releases/download/v0.9.2/PPSA84851.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA84851/0.9.2/PPSA84851.zip",
+      "description": "A Zune-style music player for MP3 and FLAC files on the console or a USB drive, with search, lyrics and eleven visualizers, including a MilkDrop preset player.",
+      "version": "0.9.2",
+      "category": "Apps",
+      "kind": "app",
+      "titleid": "PPSA84851",
+      "author": "MrRobotto512",
+      "checksum": "cb0c488b4d40f46d70fec2dc64a1af5309f37b2789c7889c16c0aeb819371a2b",
+      "source": "https://github.com/MrRobotto512/GUZIC"
     },
     {
       "name": "VLC",
@@ -746,15 +774,15 @@
     {
       "name": "Crux2",
       "filename": "PPSA99249.zip",
-      "url": "https://github.com/Press5elect/Crux2/releases/download/v1.0.25/Crux2-v1.0.25.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA99249/v1.0.25/PPSA99249.zip",
+      "url": "https://github.com/Press5elect/Crux2/releases/download/v1.0.26/Crux2-v1.0.26.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA99249/v1.0.26/PPSA99249.zip",
       "description": "PCSX2 (PlayStation 2) as a standalone PS5 title on RADV, with a controller-first Big Picture library, network shares, USB disc drives and RetroAchievements.",
-      "version": "v1.0.25",
+      "version": "v1.0.26",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA99249",
       "author": "Press5elect",
-      "checksum": "720030c54c31277af49a8e27c4dcb6ba1eb7990b545034c81c7f499acf28b453",
+      "checksum": "c7257da4a0743487ade019a51e1d25fcc2950db06e9425689d891f38ef048c5d",
       "source": "https://github.com/Press5elect/Crux2"
     },
     {

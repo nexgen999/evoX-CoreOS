@@ -1,4 +1,4 @@
-# 🔍 État des Sources & Dépôts (01/12/2026 à 14:30)
+# 🔍 État des Sources & Dépôts (02/12/2026 à 15:17)
 
 Test de validité et de disponibilité des sources distantes intégrées dans le store.
 

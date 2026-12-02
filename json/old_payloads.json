@@ -736,7 +736,7 @@
             "description": "Drakmor",
             "version": "1.16-ng-stable",
             "category": "PS5 Server",
-            "checksum": "fba508465a8c892882e88e2834ac2b6c445583b81629257764725528f3f5fd6a",
+            "checksum": "6f13d230916f5278d0a348f767531e1a7ad9a81b410bbb27160d294615bf4b14",
             "source": "https://github.com/drakmor/ftpsrv/releases"
         },
         {
@@ -932,7 +932,7 @@
             "description": "Connect your Bluetooth controllers to your PS5 console.",
             "version": "Source-Fixe",
             "category": "PS5 Pad Utility",
-            "checksum": "26adc18893fa55940dcdf68a679b296bfc73038790939f33f1934fd438098ac9",
+            "checksum": "16e4daa4e24f1fa2ac6ec65f1a2e2ca295fe604cbd8885e6a4ad035076603138",
             "source": "https://github.com/nexgen999/evoX-CoreOS/blob/main/internal/payloads/ps5_pad_utility/AnyPad-PS5/v0.6.0/AnyPad-PS5_v0.6.0.elf"
         },
         {
@@ -1086,7 +1086,7 @@
             "description": "Un serveur DNS ultra-léger et rapide idéal pour rediriger les requêtes de la console vers votre hôte local d",
             "version": "0.4",
             "category": "PS5 Dns",
-            "checksum": "aa7e9d94e32ef866e40844146330028329f8a8a529244e2ecc319ff9d8b0f5f9",
+            "checksum": "3843adb55e6a29fc20eb36f3d89d47341d8f0daf0f5f3a28202307036ede7180",
             "source": "https://github.com/drakmor/nanoDNS/releases"
         },
         {

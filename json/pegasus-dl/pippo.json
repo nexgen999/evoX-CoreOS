@@ -3,6 +3,251 @@
   "version": 1,
   "packages": [
     {
+      "titleId": "PPSA34299",
+      "title": "WWE 2K26 Monday Night War Edition",
+      "createdAt": "2026-12-01T17:46:53.033Z",
+      "version": "v01.018",
+      "category": "game",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/a9e653486359c351857ab00288c3eaa2bb105407f70d0b71205506a4fc84c18a",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/638e00adbdad92dc3253b649ea878d2917ff7e490acc3e7cc837da50f6403bd6",
+      "description": "Builds: Dump, Fpkg\nTags: PPSA34299, v01.018, USA, DLCs Merged, 4.xx BackPort\nSize: 336GB\nCredits: Files: DecKerr97; Backport: DecKerr97; DLC: DecKerr97\nHow to play: FPKG atm is only working up to 13.60, use Dump if you are above. About Dump: SDK is 4.xx, BackPort already included. About FPKG: 4.xx BackPort already included on Base.",
+      "downloadSource": "https://pippo26442999.github.io/.exFAT/exFAT.json?v=1780302680008",
+      "downloadLinks": [
+        {
+          "name": "Dump - DataNodes",
+          "url": "https://link-vault.org/c/mHlUI91v#DataNodes"
+        },
+        {
+          "name": "Dump - AkiraBox",
+          "url": "https://link-vault.org/c/mHlUI91v#AkiraBox"
+        },
+        {
+          "name": "Dump - FileKeeper",
+          "url": "https://link-vault.org/c/mHlUI91v#FileKeeper"
+        },
+        {
+          "name": "Dump - VikingFile",
+          "url": "https://link-vault.org/c/mHlUI91v#VikingFile"
+        },
+        {
+          "name": "Fpkg - AkiraBox",
+          "url": "https://link-vault.org/c/KrybhxZq#AkiraBox"
+        },
+        {
+          "name": "Fpkg - VikingFile",
+          "url": "https://link-vault.org/c/KrybhxZq#VikingFile"
+        },
+        {
+          "name": "Fpkg - DataNodes",
+          "url": "https://link-vault.org/c/KrybhxZq#DataNodes"
+        },
+        {
+          "name": "Fpkg - FileKeeper",
+          "url": "https://link-vault.org/c/KrybhxZq#FileKeeper"
+        }
+      ],
+      "sizeBytes": 360777252864
+    },
+    {
+      "titleId": "PPSA99180",
+      "title": "Port World (Unofficial Port)",
+      "createdAt": "2026-12-01T17:46:53.033Z",
+      "version": "v01.000",
+      "category": "game",
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/Port_World.jpg",
+      "description": "Builds: Dump, Fpkg\nTags: PPSA99180, v01.000, EUR, 4.xx and beyond\nSize: 24GB\nCredits: Files: Scene\nHow to play: FPKG atm is only working up to 13.60, use Dump if you are above.",
+      "downloadSource": "https://pippo26442999.github.io/.exFAT/exFAT.json?v=1780302680008",
+      "downloadLinks": [
+        {
+          "name": "AkiraBox",
+          "url": "https://link-vault.org/c/bsK4x9fv#AkiraBox"
+        },
+        {
+          "name": "VikingFile",
+          "url": "https://link-vault.org/c/bsK4x9fv#VikingFile"
+        },
+        {
+          "name": "DataNodes",
+          "url": "https://link-vault.org/c/bsK4x9fv#DataNodes"
+        },
+        {
+          "name": "FileKeeper",
+          "url": "https://link-vault.org/c/bsK4x9fv#FileKeeper"
+        },
+        {
+          "name": "Dump - DataNodes",
+          "url": "https://link-vault.org/c/8fbATSr4#DataNodes"
+        },
+        {
+          "name": "Dump - FileKeeper",
+          "url": "https://link-vault.org/c/8fbATSr4#FileKeeper"
+        },
+        {
+          "name": "Dump - AkiraBox",
+          "url": "https://link-vault.org/c/8fbATSr4#AkiraBox"
+        },
+        {
+          "name": "Dump - VikingFile",
+          "url": "https://link-vault.org/c/8fbATSr4#VikingFile"
+        },
+        {
+          "name": "Fpkg - AkiraBox",
+          "url": "https://link-vault.org/c/47ypYjQS#AkiraBox"
+        },
+        {
+          "name": "Fpkg - VikingFile",
+          "url": "https://link-vault.org/c/47ypYjQS#VikingFile"
+        },
+        {
+          "name": "Fpkg - DataNodes",
+          "url": "https://link-vault.org/c/47ypYjQS#DataNodes"
+        },
+        {
+          "name": "Fpkg - FileKeeper",
+          "url": "https://link-vault.org/c/47ypYjQS#FileKeeper"
+        }
+      ],
+      "sizeBytes": 25769803776
+    },
+    {
+      "titleId": "PPSA37142",
+      "title": "Agefield High Rock the School",
+      "createdAt": "2026-12-01T17:46:53.033Z",
+      "version": "v01.000",
+      "category": "game",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/172b5be57d4339fa2f44414c00806a315b66e59f59934032c246a8fadcb8c216",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/ec70dc099955247b57f771ce6bfb38d42dc9a6f171c3b5fc0597c29d6d9b5472",
+      "description": "Builds: Dump, Fpkg\nTags: PPSA37142, v01.000, EUR, 4.xx BackPort\nSize: 20GB\nCredits: Files: LiGHTFORCE; Backport: DecKerr97 GUI\nHow to play: FPKG atm is only working up to 13.60, use Dump if you are above. About Dump: SDK is 8.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated &amp; Original Files PKG included.",
+      "downloadSource": "https://pippo26442999.github.io/.exFAT/exFAT.json?v=1780302680008",
+      "downloadLinks": [
+        {
+          "name": "Dump - DataNodes",
+          "url": "https://link-vault.org/c/9fTHjbzM#DataNodes"
+        },
+        {
+          "name": "Dump - FileKeeper",
+          "url": "https://link-vault.org/c/9fTHjbzM#FileKeeper"
+        },
+        {
+          "name": "Dump - AkiraBox",
+          "url": "https://link-vault.org/c/9fTHjbzM#AkiraBox"
+        },
+        {
+          "name": "Dump - VikingFile",
+          "url": "https://link-vault.org/c/9fTHjbzM#VikingFile"
+        },
+        {
+          "name": "Fpkg - AkiraBox",
+          "url": "https://link-vault.org/c/GDuFa5cX#AkiraBox"
+        },
+        {
+          "name": "Fpkg - VikingFile",
+          "url": "https://link-vault.org/c/GDuFa5cX#VikingFile"
+        },
+        {
+          "name": "Fpkg - DataNodes",
+          "url": "https://link-vault.org/c/GDuFa5cX#DataNodes"
+        },
+        {
+          "name": "Fpkg - FileKeeper",
+          "url": "https://link-vault.org/c/GDuFa5cX#FileKeeper"
+        }
+      ],
+      "sizeBytes": 21474836480
+    },
+    {
+      "titleId": "PPSA26175",
+      "title": "MY HERO ACADEMIA Alls Justice Ultimate Edition",
+      "createdAt": "2026-12-01T17:46:53.033Z",
+      "version": "v01.000.007",
+      "category": "game",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/b3354a84ff5938fb7a5f26758186feafc19d7f2ed67ff196e5a177bad955361a",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/b3354a84ff5938fb7a5f26758186feafc19d7f2ed67ff196e5a177bad955361a",
+      "description": "Builds: Dump, Fpkg\nTags: PPSA26175, v01.000.007, USA, DLCs Merged, 4.xx BackPort\nSize: 45GB\nCredits: Files: Rapunzel; Backport: DecKerr97 GUI; DLC: scbae80\nHow to play: FPKG atm is only working up to 13.60, use Dump if you are above. About Dump: SDK is 10.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated &amp; Original Files PKG included.",
+      "downloadSource": "https://pippo26442999.github.io/.exFAT/exFAT.json?v=1780302680008",
+      "downloadLinks": [
+        {
+          "name": "Dump - DataNodes",
+          "url": "https://link-vault.org/c/9bYFXzUs#DataNodes"
+        },
+        {
+          "name": "Dump - FileKeeper",
+          "url": "https://link-vault.org/c/9bYFXzUs#FileKeeper"
+        },
+        {
+          "name": "Dump - AkiraBox",
+          "url": "https://link-vault.org/c/9bYFXzUs#AkiraBox"
+        },
+        {
+          "name": "Dump - VikingFile",
+          "url": "https://link-vault.org/c/9bYFXzUs#VikingFile"
+        },
+        {
+          "name": "Fpkg - AkiraBox",
+          "url": "https://link-vault.org/c/4YF5XbqD#AkiraBox"
+        },
+        {
+          "name": "Fpkg - VikingFile",
+          "url": "https://link-vault.org/c/4YF5XbqD#VikingFile"
+        },
+        {
+          "name": "Fpkg - DataNodes",
+          "url": "https://link-vault.org/c/4YF5XbqD#DataNodes"
+        },
+        {
+          "name": "Fpkg - FileKeeper",
+          "url": "https://link-vault.org/c/4YF5XbqD#FileKeeper"
+        }
+      ],
+      "sizeBytes": 48318382080
+    },
+    {
+      "titleId": "PPSA20153",
+      "title": "Slime Rancher 2",
+      "createdAt": "2026-12-01T17:46:53.033Z",
+      "version": "v01.010",
+      "category": "game",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/453dbe55eecef21a9362363d53dc2313bdff5d711145237926ab2767cc3e69cb",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/453dbe55eecef21a9362363d53dc2313bdff5d711145237926ab2767cc3e69cb",
+      "description": "Builds: Dump, Fpkg\nTags: PPSA20153, v01.010, USA, 4.xx BackPort\nSize: 4GB\nCredits: Files: Barquillo; Backport: DecKerr97 GUI\nHow to play: FPKG atm is only working up to 13.60, use Dump if you are above. About Dump: SDK is 11.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated &amp; Original Files PKG included.",
+      "downloadSource": "https://pippo26442999.github.io/.exFAT/exFAT.json?v=1780302680008",
+      "downloadLinks": [
+        {
+          "name": "Dump - DataNodes",
+          "url": "https://link-vault.org/c/Vcn7ZOLp#DataNodes"
+        },
+        {
+          "name": "Dump - FileKeeper",
+          "url": "https://link-vault.org/c/Vcn7ZOLp#FileKeeper"
+        },
+        {
+          "name": "Dump - AkiraBox",
+          "url": "https://link-vault.org/c/Vcn7ZOLp#AkiraBox"
+        },
+        {
+          "name": "Dump - VikingFile",
+          "url": "https://link-vault.org/c/Vcn7ZOLp#VikingFile"
+        },
+        {
+          "name": "Fpkg - AkiraBox",
+          "url": "https://link-vault.org/c/nmlRwM7T#AkiraBox"
+        },
+        {
+          "name": "Fpkg - VikingFile",
+          "url": "https://link-vault.org/c/nmlRwM7T#VikingFile"
+        },
+        {
+          "name": "Fpkg - DataNodes",
+          "url": "https://link-vault.org/c/nmlRwM7T#DataNodes"
+        },
+        {
+          "name": "Fpkg - FileKeeper",
+          "url": "https://link-vault.org/c/nmlRwM7T#FileKeeper"
+        }
+      ],
+      "sizeBytes": 4294967296
+    },
+    {
       "titleId": "PPSA20560",
       "title": "DOOM The Dark Ages Premium Edition",
       "createdAt": "2026-11-30T20:48:05.555Z",
@@ -14221,60 +14466,6 @@
         }
       ],
       "sizeBytes": 315680096256
-    },
-    {
-      "titleId": "PPSA34299",
-      "title": "WWE 2K26",
-      "createdAt": "2026-10-16T21:48:35.923Z",
-      "version": "v01.006",
-      "category": "game",
-      "posterUrl": "https://pegasus-dl.dev/api/posters/a9e653486359c351857ab00288c3eaa2bb105407f70d0b71205506a4fc84c18a",
-      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/638e00adbdad92dc3253b649ea878d2917ff7e490acc3e7cc837da50f6403bd6",
-      "description": "Builds: Fpkg\nTags: PPSA34299, v01.006, USA, DLCs Merged, 4.xx BackPort\nSize: 286GB\nCredits: Files: High-Speed007; Backport: DecKerr97; DLC: High-Speed007\nHow to play: Ringside Pass DLCs require Internet Connection instead all other DLCs are unlocked, included Pre-Order. Commentary now is working with v01.006+. FPKG atm is only working up to 13.60, use exFAT if you are above.",
-      "downloadSource": "https://pippo26442999.github.io/.exFAT/exFAT.json?v=1780302680008",
-      "downloadLinks": [
-        {
-          "name": "AkiraBox",
-          "url": "https://akirabox.com/k0emb0wklzVb/file"
-        },
-        {
-          "name": "VikingFile",
-          "url": "https://vikingfile.com/f/ZQFLCyrx90"
-        },
-        {
-          "name": "DataNodes",
-          "url": "https://datanodes.to/ngk8kfsdes18"
-        },
-        {
-          "name": "Filek",
-          "url": "https://filekeeper.net/9pwocp1lghiw"
-        },
-        {
-          "name": "Vault",
-          "url": "https://datavaults.co/88xebe7ingnz"
-        },
-        {
-          "name": "Fpkg - AkiraBox",
-          "url": "https://akirabox.com/EL73g74YY39B/file"
-        },
-        {
-          "name": "Fpkg - VikingFile",
-          "url": "https://vikingfile.com/f/0taM3RwXG7"
-        },
-        {
-          "name": "Fpkg - DataNodes",
-          "url": "https://datanodes.to/cb88l8fsfnh9"
-        },
-        {
-          "name": "Fpkg - Filek",
-          "url": "https://filekeeper.net/lvdn0izp2gyo"
-        },
-        {
-          "name": "Fpkg - Vault",
-          "url": "https://datavaults.co/r42uo6drg8ic"
-        }
-      ],
-      "sizeBytes": 307090161664
     },
     {
       "titleId": "PPSA07570",

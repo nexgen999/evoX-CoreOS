@@ -60,15 +60,15 @@
         {
             "name": "Playden",
             "filename": "FAKE77031.zip",
-            "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.12.0/playden-ps5-0.12.0.zip",
-            "local_path": "downloads/apps/homebrew_page/app/FAKE77031/0.12.0/FAKE77031.zip",
+            "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.13.0-beta.1/playden-ps5-0.13.0-beta.1.zip",
+            "local_path": "downloads/apps/homebrew_page/app/FAKE77031/0.13.0-beta.1/FAKE77031.zip",
             "description": "Plays your Steam games on the PS5: sign in to Steam, download your Windows games and run each one through Wine as its own title.",
-            "version": "0.12.0",
+            "version": "0.13.0-beta.1",
             "category": "Apps",
             "kind": "app",
             "titleid": "FAKE77031",
             "author": "leolobato",
-            "checksum": "05c620fe9e6ce3b6efd08631df64a1912bf74097d21f40a57f51647070477a1f",
+            "checksum": "3506c0749c087f0ea43901dc4ad70677cc15e2d6e21c3b9ce508c686e21f34fc",
             "source": "https://github.com/leolobato/playden-ps5"
         },
         {
@@ -88,15 +88,15 @@
         {
             "name": "PS5Upload Play",
             "filename": "FAKE99261.zip",
-            "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.16/PS5Upload-Play-FAKE99261-13.0.16.zip",
-            "local_path": "downloads/apps/homebrew_page/app/FAKE99261/13.0.16/FAKE99261.zip",
+            "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.19/PS5Upload-Play-FAKE99261-13.0.19.zip",
+            "local_path": "downloads/apps/homebrew_page/app/FAKE99261/13.0.19/FAKE99261.zip",
             "description": "Play a friend's PS5 game on your own PS5 with your controller. Open or join Play Rooms, chat and talk with the room, and set up Remote Play from the couch.",
-            "version": "13.0.16",
+            "version": "13.0.19",
             "category": "Apps",
             "kind": "app",
             "titleid": "FAKE99261",
             "author": "phantomptr",
-            "checksum": "ffc9a846a011591a34f24872428a271a0a315fbd7eb523dbae94242796206eb1",
+            "checksum": "03032c8b18b5680ba9b9cdd498e12d231e1ed2d5550e8f5aba8294d8431820a1",
             "source": "https://github.com/phantomptr/ps5upload"
         },
         {
@@ -224,6 +224,20 @@
             "author": "dannyboyjaros",
             "checksum": "27a5f02f0048763a56ad747fd2ba969a03df179d270e3b9a128f5af7e00a5534",
             "source": "https://github.com/dannyboyjaros/ps5classof09theflipside"
+        },
+        {
+            "name": "Trofy",
+            "filename": "PPSA09111.zip",
+            "url": "https://github.com/eudanh/Trofy/releases/download/v0.3.46/PPSA09111.zip",
+            "local_path": "downloads/apps/homebrew_page/tool/PPSA09111/0.3.46/PPSA09111.zip",
+            "description": "Browse your PS5 game library, play time, trophies, platinums, and capture gallery, and download your screenshots and clips to your phone or PC.",
+            "version": "0.3.46",
+            "category": "Tools",
+            "kind": "tool",
+            "titleid": "PPSA09111",
+            "author": "eudanh",
+            "checksum": "b2c8d61c10d3829bfd338d8a86dfdf835081a6f18d21a75c8876bd606b1d51d4",
+            "source": "https://github.com/eudanh/Trofy"
         },
         {
             "name": "PC5",
@@ -366,6 +380,34 @@
             "source": "https://github.com/ZiZc3/Infinity-Blade-PS5"
         },
         {
+            "name": "Roblox",
+            "filename": "PPSA26384.zip",
+            "url": "https://github.com/TheRealRexo/Roblox-Jailbroken-PS5/releases/download/v1.0.0/PPSA26384.zip",
+            "local_path": "downloads/apps/homebrew_page/game/PPSA26384/1.0.0/PPSA26384.zip",
+            "description": "Run Roblox (Android APK) on your jailbroken PS5 via Hydroid Android runtime. Needs your own APK.",
+            "version": "1.0.0",
+            "category": "Games",
+            "kind": "game",
+            "titleid": "PPSA26384",
+            "author": "TheRealRexo",
+            "checksum": "87d5026f9bdd50ba326f28d4047355e5c423e242e912c0da3a8ea1ebdd4bf7e7",
+            "source": "https://github.com/TheRealRexo/Roblox-Jailbroken-PS5"
+        },
+        {
+            "name": "Minecraft Bedrock",
+            "filename": "PPSA26385.zip",
+            "url": "https://github.com/TheRealRexo/Minecraft-Jailbroken-PS5/releases/download/v1.0.1/PPSA26385.zip",
+            "local_path": "downloads/apps/homebrew_page/game/PPSA26385/1.0.1/PPSA26385.zip",
+            "description": "Play Minecraft Bedrock Edition on your jailbroken PS5 via Hydroid Android runtime. Needs your own APK.",
+            "version": "1.0.1",
+            "category": "Games",
+            "kind": "game",
+            "titleid": "PPSA26385",
+            "author": "TheRealRexo",
+            "checksum": "f7b473e5d2376ffbae2aec4de1de8f746ba2d91f3548c65dfe91c520f4d816ab",
+            "source": "https://github.com/TheRealRexo/Minecraft-Jailbroken-PS5"
+        },
+        {
             "name": "Middle Ages Ping Pong",
             "filename": "PPSA28319.zip",
             "url": "https://github.com/STL1te/MedievalTennis/releases/download/01.000.000/PPSA28319.zip",
@@ -466,15 +508,15 @@
         {
             "name": "PX360",
             "filename": "PPSA50360.zip",
-            "url": "https://github.com/suckerpunchjj/PX360/releases/download/v3.2.3/PX360-v3.2.3-PPSA50360-ProsperoStore.zip",
-            "local_path": "downloads/apps/homebrew_page/app/PPSA50360/3.2.3/PPSA50360.zip",
+            "url": "https://github.com/suckerpunchjj/PX360/releases/download/v3.3.0/PX360-v3.3.0-PPSA50360-ProsperoStore.zip",
+            "local_path": "downloads/apps/homebrew_page/app/PPSA50360/3.3.0/PPSA50360.zip",
             "description": "Xbox 360 emulator for PS5 homebrew, based on PS5X360 1.2.0.",
-            "version": "3.2.3",
+            "version": "3.3.0",
             "category": "Apps",
             "kind": "app",
             "titleid": "PPSA50360",
             "author": "SuckerPunchj",
-            "checksum": "d02babc23d8f49ea817febbb7306713b2289bd0abe223cd5d3ad51dbe7b75596",
+            "checksum": "2026c57701cdf672f518d2a08fafff6128e0fcfcd8473dc71d54c37c73d71c20",
             "source": "https://github.com/suckerpunchjj/PX360"
         },
         {
@@ -844,15 +886,15 @@
         {
             "name": "Parasite Eve 2 PS5",
             "filename": "PPSA77023.zip",
-            "url": "https://github.com/GUMMIBRI/parasite-eve-ii-pc/releases/download/v0.3.9.7-ps5-beta/Parasite-Eve-2-PS5-0.3.9.7-beta.zip",
-            "local_path": "downloads/apps/homebrew_page/game/PPSA77023/v0.3.9.7-ps5-beta/PPSA77023.zip",
-            "description": "Discord: https://discord.gg/Yg88tHYXK. PS5 beta with Mods, optional HD rooms and app-local saves. Requires own USA discs. Console downloads remain experimental; see release notes.",
-            "version": "v0.3.9.7-ps5-beta",
+            "url": "https://github.com/GUMMIBRI/parasite-eve-ii-pc/releases/download/v0.3.9.8-ps5-beta/Parasite-Eve-2-PS5-0.3.9.8-beta.zip",
+            "local_path": "downloads/apps/homebrew_page/game/PPSA77023/v0.3.9.8-ps5-beta/PPSA77023.zip",
+            "description": "Discord: https://discord.gg/Yg88tHYXK. PS5 beta: Modern screen-relative stick/D-pad movement, Classic selectable, optional HD rooms and app-local saves. Requires own USA discs.",
+            "version": "v0.3.9.8-ps5-beta",
             "category": "Games",
             "kind": "game",
             "titleid": "PPSA77023",
             "author": "GUMMIBRI",
-            "checksum": "e12d1e84103ce01a50b998c8f8bc341597d9ac29f5ac733821c87b44d63eb635",
+            "checksum": "50cf9a9588932750a674a65f9ea34b9c81948f4ffd621f379ff17e9f8cde7eef",
             "source": "https://github.com/GUMMIBRI/parasite-eve-ii-pc"
         },
         {
@@ -910,6 +952,20 @@
             "author": "Argyris Vazaios",
             "checksum": "eec6ef7d9a173fce4e0fdca8521e57a9d789742cb1257262d23bc834c3ef4fa7",
             "source": "https://github.com/Sp9nky/unofficial-stremio-ps5-port"
+        },
+        {
+            "name": "Pulsar",
+            "filename": "PPSA78572.zip",
+            "url": "https://github.com/PulsarDesk/pulsar-embedded/releases/download/v0.6.1/pulsar-ps5-v0.6.1.zip",
+            "local_path": "downloads/apps/homebrew_page/app/PPSA78572/0.6.1/PPSA78572.zip",
+            "description": "Remote desktop and game streaming: play your PC or another PS5 on this console, or stream this PS5 to a PC, phone or TV, with HDR, DualSense haptics and up to four players.",
+            "version": "0.6.1",
+            "category": "Apps",
+            "kind": "app",
+            "titleid": "PPSA78572",
+            "author": "PulsarDesk",
+            "checksum": "94ca2d596d4d64c07940f80b8ae07ea0da6ed12be73273349856c274f44609ba",
+            "source": "https://github.com/PulsarDesk/pulsar-embedded"
         },
         {
             "name": "multiMAN",
@@ -980,6 +1036,20 @@
             "author": "MrRobotto512",
             "checksum": "1ac3bcfc091f26d374325dfd6327d07deebaff973ec1b2b89e313cda3fbf7bca",
             "source": "https://github.com/MrRobotto512/FLEX"
+        },
+        {
+            "name": "GuZic",
+            "filename": "PPSA84851.zip",
+            "url": "https://github.com/MrRobotto512/GUZIC/releases/download/v0.9.2/PPSA84851.zip",
+            "local_path": "downloads/apps/homebrew_page/app/PPSA84851/0.9.2/PPSA84851.zip",
+            "description": "A Zune-style music player for MP3 and FLAC files on the console or a USB drive, with search, lyrics and eleven visualizers, including a MilkDrop preset player.",
+            "version": "0.9.2",
+            "category": "Apps",
+            "kind": "app",
+            "titleid": "PPSA84851",
+            "author": "MrRobotto512",
+            "checksum": "cb0c488b4d40f46d70fec2dc64a1af5309f37b2789c7889c16c0aeb819371a2b",
+            "source": "https://github.com/MrRobotto512/GUZIC"
         },
         {
             "name": "VLC",
@@ -2202,15 +2272,15 @@
         {
             "name": "Fable II",
             "filename": "PPSA99214.zip",
-            "url": "https://github.com/dragonscales123/Fable-2-RecompPS5/releases/download/ps5-public-build-beta2/Fable2-PS5-PPSA99214-ps5-public-build-beta2.zip",
-            "local_path": "downloads/apps/homebrew_page/game/PPSA99214/ps5-public-build-beta2/PPSA99214.zip",
+            "url": "https://github.com/dragonscales123/Fable-2-RecompPS5/releases/download/ps5-public-build-beta3/Fable2-PS5-PPSA99214-ps5-public-build-beta3.zip",
+            "local_path": "downloads/apps/homebrew_page/game/PPSA99214/ps5-public-build-beta3/PPSA99214.zip",
             "description": "Experimental PS5 port for Fable 2",
-            "version": "ps5-public-build-beta2",
+            "version": "ps5-public-build-beta3",
             "category": "Games",
             "kind": "game",
             "titleid": "PPSA99214",
             "author": "Dragonscales",
-            "checksum": "3941411ebf8f348d3492f044ac46b5bd7ab68f61d4119e8c591d5e6a99c9d25c",
+            "checksum": "fe1c55eeaf55bd2a97dc664ca5f750c80e062cb50330ce572f2e9b132961378e",
             "source": "https://github.com/dragonscales123/Fable-2-RecompPS5"
         },
         {
@@ -2244,15 +2314,15 @@
         {
             "name": "Crux2",
             "filename": "PPSA99249.zip",
-            "url": "https://github.com/Press5elect/Crux2/releases/download/v1.0.25/Crux2-v1.0.25.zip",
-            "local_path": "downloads/apps/homebrew_page/app/PPSA99249/v1.0.25/PPSA99249.zip",
+            "url": "https://github.com/Press5elect/Crux2/releases/download/v1.0.26/Crux2-v1.0.26.zip",
+            "local_path": "downloads/apps/homebrew_page/app/PPSA99249/v1.0.26/PPSA99249.zip",
             "description": "PCSX2 (PlayStation 2) as a standalone PS5 title on RADV, with a controller-first Big Picture library, network shares, USB disc drives and RetroAchievements.",
-            "version": "v1.0.25",
+            "version": "v1.0.26",
             "category": "Apps",
             "kind": "app",
             "titleid": "PPSA99249",
             "author": "Press5elect",
-            "checksum": "720030c54c31277af49a8e27c4dcb6ba1eb7990b545034c81c7f499acf28b453",
+            "checksum": "c7257da4a0743487ade019a51e1d25fcc2950db06e9425689d891f38ef048c5d",
             "source": "https://github.com/Press5elect/Crux2"
         },
         {
