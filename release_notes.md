@@ -1,4 +1,4 @@
-### 🚀 Synthèse de la mise à jour (v2026.12.02-1517)
+### 🚀 Synthèse de la mise à jour (v2026.12.03-1946)
 
 Le store PlayStation 5 a été mis à jour avec succès.
 
@@ -35,6 +35,7 @@ Le store PlayStation 5 a été mis à jour avec succès.
 - `prosperostore-game_aio_part3_latest.zip`
 - `prosperostore-game_aio_part4_latest.zip`
 - `prosperostore-game_aio_part5_latest.zip`
+- `prosperostore-game_aio_part6_latest.zip`
 - `prosperostore-tool_aio_part1_latest.zip`
 - `prosperostore-tool_aio_part2_latest.zip`
 - `prosperostore-tool_aio_part3_latest.zip`
@@ -131,7 +132,7 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `OmniPad-PS5_v1.0.4-hotfix1.elf`
   * `FGG-XSense_v1.1.elf`
   * `ghost-toothAPI.elf`
-  * `pad2c_v2.1.0.elf`
+  * `pad2c_v2.2.0.elf`
   * `AnyPad-PS5_v0.6.0.elf`
   * `ps5debug-NG_v1.3.3.elf`
   * `ps5-fw-spoof.elf`
@@ -153,7 +154,7 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `pldmgr_v0.6.5.elf`
   * `ELF_Arsenal_v1.6.23.elf`
   * `PIZZA-HEN_v2.00.elf`
-  * `onionHEN_v0.9.0.elf`
+  * `onionHEN_v1.0.0-beta2.elf`
   * `etaHEN-2.6B.bin`
   * `ProsperoMgr.elf`
   * `savemnt-offset-dumper_v1.0.0.elf`
@@ -284,6 +285,7 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `PPSA09111.zip`
   * `PPSA11018.zip`
   * `PPSA11019.zip`
+  * `PPSA11453.zip`
   * `PPSA17641.zip`
   * `PPSA19111.zip`
   * `PPSA20040.zip`
@@ -292,8 +294,6 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `PPSA26381.zip`
   * `PPSA26382.zip`
   * `PPSA26383.zip`
-  * `PPSA26384.zip`
-  * `PPSA26385.zip`
   * `PPSA28319.zip`
   * `PPSA39410.zip`
   * `PPSA47402.zip`
@@ -382,6 +382,9 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `PPSA98537.zip`
   * `PPSA98538.zip`
   * `PPSA98567.zip`
+  * `PPSA98642.zip`
+  * `PPSA98643.zip`
+  * `PPSA98646.zip`
   * `PPSA98720.zip`
   * `PPSA98766.zip`
   * `PPSA99000.zip`
@@ -520,6 +523,7 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `PRWB00001.zip`
   * `PSCL00001.zip`
   * `PSPL47000.zip`
+  * `PTDL00000.zip`
   * `YTMS00000.zip`
 
 </details>

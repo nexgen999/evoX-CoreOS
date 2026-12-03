@@ -509,10 +509,10 @@
       <pubDate>Source-Fixe</pubDate>
     </item>
     <item>
-      <title>[Payloads] Pad2C V2.1.0</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_pad_utility/pad2c/v2.1.0/pad2c_v2.1.0.elf</link>
+      <title>[Payloads] Pad2C V2.2.0</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_pad_utility/pad2c/v2.2.0/pad2c_v2.2.0.elf</link>
       <description>Use the 8BitDo Ultimate 2C Wireless controller on a jailbroken PS5 as a second DualSense, through its 2.4G USB dongle - no Bluetooth.</description>
-      <pubDate>v2.1.0</pubDate>
+      <pubDate>v2.2.0</pubDate>
     </item>
     <item>
       <title>[Payloads] Anypad-Ps5 V0.6.0</title>
@@ -641,10 +641,10 @@
       <pubDate>v2.00</pubDate>
     </item>
     <item>
-      <title>[Payloads] Onionhen V0.9.0</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_hen_loader/onionHEN/v0.9.0/onionHEN_v0.9.0.elf</link>
+      <title>[Payloads] Onionhen V1.0.0-Beta2</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_hen_loader/onionHEN/v1.0.0-beta2/onionHEN_v1.0.0-beta2.elf</link>
       <description>An all-in-one HEN and Toolbox for PlayStation 5.</description>
-      <pubDate>v0.9.0</pubDate>
+      <pubDate>v1.0.0-beta2</pubDate>
     </item>
     <item>
       <title>[Payloads] Etahen-2.6B</title>
@@ -1172,7 +1172,7 @@
       <title>[ProsperoStore] Playden</title>
       <link>https://github.com/leolobato/playden-ps5</link>
       <description>Plays your Steam games on the PS5: sign in to Steam, download your Windows games and run each one through Wine as its own title.</description>
-      <pubDate>0.13.0-beta.1</pubDate>
+      <pubDate>0.13.0-beta.2</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] PS5Term</title>
@@ -1184,7 +1184,7 @@
       <title>[ProsperoStore] PS5Upload Play</title>
       <link>https://github.com/phantomptr/ps5upload</link>
       <description>Play a friend's PS5 game on your own PS5 with your controller. Open or join Play Rooms, chat and talk with the room, and set up Remote Play from the couch.</description>
-      <pubDate>13.0.19</pubDate>
+      <pubDate>13.0.22</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] Forgotten Warrior Remastered</title>
@@ -1202,7 +1202,7 @@
       <title>[ProsperoStore] Navi5</title>
       <link>https://github.com/willindiana/navi5</link>
       <description>Navidrome/OpenSubsonic music client for jailbroken PS5, featuring a minimalist liquid-glass UI, artist, album and playlist browsing, search, and gapless playback.</description>
-      <pubDate>v0.8.0-beta.1</pubDate>
+      <pubDate>1.0.2</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] PlayKaraoke</title>
@@ -1259,6 +1259,12 @@
       <pubDate>1.0.3</pubDate>
     </item>
     <item>
+      <title>[ProsperoStore] BlackBox</title>
+      <link>https://github.com/D3ATHLY/blackbox</link>
+      <description>BlackBox is a homebrew storefront and download manager developed for PS5 consoles.</description>
+      <pubDate>2.1.3</pubDate>
+    </item>
+    <item>
       <title>[ProsperoStore] SymphonyStation5</title>
       <link>https://github.com/TsvetomirGT/SymphonyStation5</link>
       <description>A native Navidrome music client for the PlayStation 5.</description>
@@ -1305,18 +1311,6 @@
       <link>https://github.com/ZiZc3/Infinity-Blade-PS5</link>
       <description>Infinity Blade for PS5 at 60 fps with controller support. Needs your own .ipa (1.4.3, 64-bit).</description>
       <pubDate>1.0.0</pubDate>
-    </item>
-    <item>
-      <title>[ProsperoStore] Roblox</title>
-      <link>https://github.com/TheRealRexo/Roblox-Jailbroken-PS5</link>
-      <description>Run Roblox (Android APK) on your jailbroken PS5 via Hydroid Android runtime. Needs your own APK.</description>
-      <pubDate>1.0.0</pubDate>
-    </item>
-    <item>
-      <title>[ProsperoStore] Minecraft Bedrock</title>
-      <link>https://github.com/TheRealRexo/Minecraft-Jailbroken-PS5</link>
-      <description>Play Minecraft Bedrock Edition on your jailbroken PS5 via Hydroid Android runtime. Needs your own APK.</description>
-      <pubDate>1.0.1</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] Middle Ages Ping Pong</title>
@@ -1568,7 +1562,7 @@
       <title>[ProsperoStore] TrinityX360</title>
       <link>https://github.com/grzegorz2047/TrinityX360</link>
       <description>Xbox 360 emulator for PS5 on Xenia Canary, built from BrinooTk's PS5X360 source, adding Kinect for more games via a phone, 2x resolution, anti-aliasing and game fixes.</description>
-      <pubDate>v1.0.7</pubDate>
+      <pubDate>v1.0.8</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] TrinityXSX</title>
@@ -1700,7 +1694,7 @@
       <title>[ProsperoStore] XPS360</title>
       <link>https://github.com/ZiZc3/XPS360</link>
       <description>Xbox 360 emulator for PS5, based on Xenia Edge.</description>
-      <pubDate>v1.1</pubDate>
+      <pubDate>v1.3</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] Prospero Disk</title>
@@ -1853,6 +1847,24 @@
       <pubDate>0.7.4</pubDate>
     </item>
     <item>
+      <title>[ProsperoStore] YmirStation</title>
+      <link>https://github.com/JJBurtenshaw/YmirStation-PS5</link>
+      <description>A PlayStation 5 port of the Ymir Sega Saturn Emulator.</description>
+      <pubDate>1.0.0</pubDate>
+    </item>
+    <item>
+      <title>[ProsperoStore] TurboStation</title>
+      <link>https://github.com/JJBurtenshaw/TurboStation-PS5</link>
+      <description>A PC Engine / TurboGrafx-16, CD-ROM² and SuperGrafx emulator for jailbroken PS5</description>
+      <pubDate>1.0.0</pubDate>
+    </item>
+    <item>
+      <title>[ProsperoStore] CycleStation</title>
+      <link>https://github.com/JJBurtenshaw/CycleStation-PS5</link>
+      <description>A cycle-accurate Super Nintendo / Super Famicom emulator for jailbroken PS5</description>
+      <pubDate>1.0.0</pubDate>
+    </item>
+    <item>
       <title>[ProsperoStore] Breath of the Wild VR</title>
       <link>https://github.com/Papyszoo/botw-bettervr-ps5</link>
       <description>Plays your Breath of the Wild dump in PS VR2 with Sense controllers via Crementif's BetterVR 1.0.0 in Cemu (experimental; firmware 5.50, 7.61, 8.40, 9.00, 10.00, 11.60, 12.40, 13.60; tested 13.60).</description>
@@ -1878,9 +1890,9 @@
     </item>
     <item>
       <title>[ProsperoStore] ProsperoLight</title>
-      <link>https://github.com/LedyBacer/ProsperoLight</link>
+      <link>https://github.com/BlackBearRevived/ProsperoLight</link>
       <description>Unofficial Moonlight game streaming port for PS5.</description>
-      <pubDate>01.000.110</pubDate>
+      <pubDate>1.000.200</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] ProsperoTV</title>
@@ -2089,8 +2101,8 @@
     <item>
       <title>[ProsperoStore] Mario Kart World: Pit Stop</title>
       <link>https://github.com/exploitizm/mkw-pit-stop</link>
-      <description>Native PS5 port of Mario Kart World (mkw-recomp). Install this, then build the full title on your PC from your own Switch 2 dump (1.8.0 or 1.0.0) with the Pit Stop builder.</description>
-      <pubDate>ps5-0.3.0</pubDate>
+      <description>Native PS5 port of Mario Kart World (mkw-recomp). Build the full title from your own Switch 2 dump (1.8.0 or 1.0.0) on the PS5 itself (press Triangle) or on your PC.</description>
+      <pubDate>ps5-0.4.0</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] PS5SX2</title>
@@ -2108,7 +2120,7 @@
       <title>[ProsperoStore] Lost Odyssey</title>
       <link>https://github.com/dragonscales123/LostOdysseyRecompPS5</link>
       <description>PS5 port of Lost Odyssey using static recompilation. No game assets included.</description>
-      <pubDate>0.2.0-beta.6</pubDate>
+      <pubDate>0.2.0-beta.7</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] Blue Dragon</title>
@@ -2691,6 +2703,12 @@
       <link>https://github.com/MounirHero/PS-PLAY-3.0</link>
       <description>All-in-one media, cloud gaming and homebrew hub for the PS5: YouTube, Spotify, Plex, Shop, Android Link, Xbox Cloud and VNC, emulators, file tools and PS Play Social in one app.</description>
       <pubDate>1.005-beta-build106</pubDate>
+    </item>
+    <item>
+      <title>[ProsperoStore] Torrent &amp; DL</title>
+      <link>https://github.com/MounirHero/Torrent-DL</link>
+      <description>Download manager for direct links and torrents that keeps going in the background, with debrid accounts (Real-Debrid, AllDebrid and more), search and a web panel for your phone or PC.</description>
+      <pubDate>1.0-beta</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] YTMS</title>

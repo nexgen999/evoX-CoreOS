@@ -86,6 +86,20 @@
       "source": "https://github.com/bornaradusin/Home5"
     },
     {
+      "name": "BlackBox",
+      "filename": "PPSA11453.zip",
+      "url": "https://github.com/D3ATHLY/blackbox/releases/download/2.1.3/PPSA11453.zip",
+      "local_path": "downloads/apps/homebrew_page/tool/PPSA11453/2.1.3/PPSA11453.zip",
+      "description": "BlackBox is a homebrew storefront and download manager developed for PS5 consoles.",
+      "version": "2.1.3",
+      "category": "Tools",
+      "kind": "tool",
+      "titleid": "PPSA11453",
+      "author": "D3ATHLY",
+      "checksum": "46094ac0813394f2328dbf0065e4638b915308a8da34b67365262d18bc78b533",
+      "source": "https://github.com/D3ATHLY/blackbox"
+    },
+    {
       "name": "PayLoader",
       "filename": "PPSA67670.zip",
       "url": "https://github.com/Marice/ps5-payloader/releases/download/v00.001.004/PPSA67670.zip",
@@ -910,6 +924,20 @@
       "author": "InsideMatrixDEV",
       "checksum": "c84244204ff98eada063148d3cfa160bfee15a0cf495fafcfe24638eb7672a49",
       "source": "https://github.com/MounirHero/PS-PLAY-3.0"
+    },
+    {
+      "name": "Torrent & DL",
+      "filename": "PTDL00000.zip",
+      "url": "https://github.com/MounirHero/Torrent-DL/releases/download/v1.0-beta/PTDL00000.zip",
+      "local_path": "downloads/apps/homebrew_page/tool/PTDL00000/1.0-beta/PTDL00000.zip",
+      "description": "Download manager for direct links and torrents that keeps going in the background, with debrid accounts (Real-Debrid, AllDebrid and more), search and a web panel for your phone or PC.",
+      "version": "1.0-beta",
+      "category": "Tools",
+      "kind": "tool",
+      "titleid": "PTDL00000",
+      "author": "InsideMatrixDEV",
+      "checksum": "32388f14d9e63311eccf9dedabb2ded68fce470d3d6374f402f7f403cdbdbc1c",
+      "source": "https://github.com/MounirHero/Torrent-DL"
     }
   ]
 }

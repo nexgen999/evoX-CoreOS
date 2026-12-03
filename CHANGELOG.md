@@ -1,5 +1,24 @@
 # 📜 Journal des Mises à Jour (Changelog)
 
+## Build du 03/12/2026 à 19:46
+* **PAYLOADS**
+  * `Pad2C V2.2.0` (v2.2.0) - *Nouveau*
+  * `Onionhen V1.0.0-Beta2` (v1.0.0-beta2) - *Nouveau*
+* **HOMEBREW_PAGE**
+  * `Playden` (0.13.0-beta.2) - *Mise à jour (Précédent: 0.13.0-beta.1)*
+  * `PS5Upload Play` (13.0.22) - *Mise à jour (Précédent: 13.0.19)*
+  * `Navi5` (1.0.2) - *Mise à jour (Précédent: v0.8.0-beta.1)*
+  * `BlackBox` (2.1.3) - *Nouveau*
+  * `TrinityX360` (v1.0.8) - *Mise à jour (Précédent: v1.0.7)*
+  * `XPS360` (v1.3) - *Mise à jour (Précédent: v1.1)*
+  * `YmirStation` (1.0.0) - *Nouveau*
+  * `TurboStation` (1.0.0) - *Nouveau*
+  * `CycleStation` (1.0.0) - *Nouveau*
+  * `ProsperoLight` (1.000.200) - *Mise à jour (Précédent: 01.000.110)*
+  * `Mario Kart World: Pit Stop` (ps5-0.4.0) - *Mise à jour (Précédent: ps5-0.3.0)*
+  * `Lost Odyssey` (0.2.0-beta.7) - *Mise à jour (Précédent: 0.2.0-beta.6)*
+  * `Torrent & DL` (1.0-beta) - *Nouveau*
+
 ## Build du 02/12/2026 à 15:17
 * **HOMEBREW_PAGE**
   * `Playden` (0.13.0-beta.1) - *Mise à jour (Précédent: 0.12.0)*
