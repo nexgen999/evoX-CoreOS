@@ -23,10 +23,10 @@
       <pubDate>kstuff-lite_drakmor</pubDate>
     </item>
     <item>
-      <title>Kstuff-A53 Sonic V1.4</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_kstuff/kstuff-a53_SoNic/1.4/kstuff-a53_SoNic_v1.4.elf</link>
+      <title>Kstuff-A53 Sonic Vkstuffbackport</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_kstuff/kstuff-a53_SoNic/kstuffbackport/kstuff-a53_SoNic_vkstuffbackport.elf</link>
       <description>SoNic variant of kstuff-a53.</description>
-      <pubDate>1.4</pubDate>
+      <pubDate>kstuff+backport</pubDate>
     </item>
     <item>
       <title>Actremotelink Pin Notify V2.0</title>
@@ -305,10 +305,10 @@
       <pubDate>genplusgxPS5</pubDate>
     </item>
     <item>
-      <title>Ps5-Romm V1.4.4</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_emulator/ps5-romm/v1.4.4/ps5-romm_v1.4.4.elf</link>
+      <title>Ps5-Romm V1.4.5</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_emulator/ps5-romm/v1.4.5/ps5-romm_v1.4.5.elf</link>
       <description>ps5-romm for ps5</description>
-      <pubDate>v1.4.4</pubDate>
+      <pubDate>v1.4.5</pubDate>
     </item>
     <item>
       <title>Fbneo-Ps5 V2.4</title>

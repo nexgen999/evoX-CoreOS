@@ -172,15 +172,15 @@
     {
       "name": "RommPS",
       "filename": "PPSA76677.zip",
-      "url": "https://github.com/s0liton/RommPS/releases/download/v1.4.4/PPSA76677.zip",
-      "local_path": "downloads/apps/homebrew_page/tool/PPSA76677/1.4.4/PPSA76677.zip",
+      "url": "https://github.com/s0liton/RommPS/releases/download/v1.4.5/PPSA76677.zip",
+      "local_path": "downloads/apps/homebrew_page/tool/PPSA76677/1.4.5/PPSA76677.zip",
       "description": "Syncs your emulator saves and states with a RomM server and downloads games from your RomM library.",
-      "version": "1.4.4",
+      "version": "1.4.5",
       "category": "Tools",
       "kind": "tool",
       "titleid": "PPSA76677",
       "author": "s0liton",
-      "checksum": "2cdde7825052718a10d652aa1862ec303e54cd3c36125e58a10d3dc62c5386eb",
+      "checksum": "73e6209b7f115506c890d28a669cd046d1657720beeda4503cf0d0a4959e8578",
       "source": "https://github.com/s0liton/RommPS"
     },
     {
@@ -340,15 +340,15 @@
     {
       "name": "Home Screen Manager",
       "filename": "PPSA97979.zip",
-      "url": "https://github.com/lazyboy6791/PS5HomeScreenManager/releases/download/v2.2.6/PPSA97979.zip",
-      "local_path": "downloads/apps/homebrew_page/tool/PPSA97979/2.2.6/PPSA97979.zip",
+      "url": "https://github.com/lazyboy6791/PS5HomeScreenManager/releases/download/v2.3/PPSA97979.zip",
+      "local_path": "downloads/apps/homebrew_page/tool/PPSA97979/2.3/PPSA97979.zip",
       "description": "It only does everything on your PS5 home screen. Create Folders; Custom System Fonts, Music, Avatars, Tile Icons & Wallpapers; Rearrange, Rename & Hide any Tile and much more...",
-      "version": "2.2.6",
+      "version": "2.3",
       "category": "Tools",
       "kind": "tool",
       "titleid": "PPSA97979",
       "author": "lazyboy6791",
-      "checksum": "418195f361230070cf2ba0671706e95634d74cc2f1499378c75fe60978d03f2b",
+      "checksum": "8734fe4923891ef362ba7a58966c8186f3910ad1cf876121517109bcdf1d9420",
       "source": "https://github.com/lazyboy6791/PS5HomeScreenManager"
     },
     {
@@ -718,15 +718,15 @@
     {
       "name": "Alembic",
       "filename": "PPSA99594.zip",
-      "url": "https://github.com/fthdgn-gh/Alembic/releases/download/v0.7.2/alembic-app-v0.7.2.zip",
-      "local_path": "downloads/apps/homebrew_page/tool/PPSA99594/0.7.2/PPSA99594.zip",
+      "url": "https://github.com/fthdgn-gh/Alembic/releases/download/v0.8.0/alembic-app-v0.8.0.zip",
+      "local_path": "downloads/apps/homebrew_page/tool/PPSA99594/0.8.0/PPSA99594.zip",
       "description": "Converts PS5 and PS4 packages and game dumps between FPKG, exFAT, FFPKG, FFPFS and FFPFSC images, on the console or with a PC, also on SMB, NFS, WebDAV and FTP servers.",
-      "version": "0.7.2",
+      "version": "0.8.0",
       "category": "Tools",
       "kind": "tool",
       "titleid": "PPSA99594",
       "author": "Fatih Doğan",
-      "checksum": "bdaab6208496d0b65f9e39e0c96f2bd067d615775686bf76d58db35d605e1de6",
+      "checksum": "12f5e520cb1fd25172ffe15e440c03b66f446684405dda7c00fb8ed681b7f04a",
       "source": "https://github.com/fthdgn-gh/Alembic"
     },
     {
@@ -816,15 +816,15 @@
     {
       "name": "Vitrine",
       "filename": "PPSA99850.zip",
-      "url": "https://github.com/kauansilvalopes/vitrine/releases/download/ps5-v0.4.2/PPSA99850.zip",
-      "local_path": "downloads/apps/homebrew_page/tool/PPSA99850/ps5-v0.4.2/PPSA99850.zip",
+      "url": "https://github.com/kauansilvalopes/vitrine/releases/download/ps5-v0.5.1/PPSA99850.zip",
+      "local_path": "downloads/apps/homebrew_page/tool/PPSA99850/ps5-v0.5.1/PPSA99850.zip",
       "description": "Needs Elf Arsenal running. A native PS5 shelf of 3D game cases, one tab per platform, with real box art and your emulator libraries. Based on Boxshelf. EN/PT/ES.",
-      "version": "ps5-v0.4.2",
+      "version": "ps5-v0.5.1",
       "category": "Tools",
       "kind": "tool",
       "titleid": "PPSA99850",
       "author": "kauansilvalopes",
-      "checksum": "313e7f1f3c5efca5cff56c3960e7edd7431f3539845f6b4f6a9e692a248f9522",
+      "checksum": "8f3213092e6b46dabe3f31a40a33d7a4a28d176591cc1aab72c9e98bfc8f6f61",
       "source": "https://github.com/kauansilvalopes/vitrine"
     },
     {

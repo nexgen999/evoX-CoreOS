@@ -35,14 +35,14 @@
       "source": "https://github.com/drakmor/kstuff-lite/releases"
     },
     {
-      "name": "Kstuff-A53 Sonic V1.4",
-      "filename": "kstuff-a53_SoNic_v1.4.elf",
-      "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_kstuff/kstuff-a53_SoNic/1.4/kstuff-a53_SoNic_v1.4.elf",
-      "local_path": "payloads/ps5_kstuff/kstuff-a53_SoNic/1.4/kstuff-a53_SoNic_v1.4.elf",
+      "name": "Kstuff-A53 Sonic Vkstuffbackport",
+      "filename": "kstuff-a53_SoNic_vkstuffbackport.elf",
+      "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_kstuff/kstuff-a53_SoNic/kstuffbackport/kstuff-a53_SoNic_vkstuffbackport.elf",
+      "local_path": "payloads/ps5_kstuff/kstuff-a53_SoNic/kstuffbackport/kstuff-a53_SoNic_vkstuffbackport.elf",
       "description": "SoNic variant of kstuff-a53.",
-      "version": "1.4",
+      "version": "kstuff+backport",
       "category": "PS5 Kstuff",
-      "checksum": "675bef691b1bd1ee14956409aa3947ef9fd52dc36034dbd18d7c55d469e08d23",
+      "checksum": "b82a95d9bbb9de067d90d0ec36efb912f9d0b0340fe8cfb7cf2d5c727d5d0310",
       "source": "https://github.com/Soonniicc/kstuff-a53/releases"
     }
   ]

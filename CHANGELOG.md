@@ -1,5 +1,25 @@
 # 📜 Journal des Mises à Jour (Changelog)
 
+## Build du 04/12/2026 à 13:20
+* **PAYLOADS**
+  * `Kstuff-A53 Sonic Vkstuffbackport` (kstuff+backport) - *Nouveau*
+  * `Ps5-Romm V1.4.5` (v1.4.5) - *Nouveau*
+* **HOMEBREW_PAGE**
+  * `PS5Upload Play` (13.1.2) - *Mise à jour (Précédent: 13.0.22)*
+  * `fceuxs5` (01.002.000) - *Mise à jour (Précédent: 01.001.000)*
+  * `RommPS` (1.4.5) - *Mise à jour (Précédent: 1.4.4)*
+  * `Home Screen Manager` (2.3) - *Mise à jour (Précédent: 2.2.6)*
+  * `YmirPS5` (0.7.5) - *Mise à jour (Précédent: 0.7.4)*
+  * `Breath of the Wild VR` (0.8.0) - *Mise à jour (Précédent: 0.7.0)*
+  * `Second Coat: London` (0.6.3) - *Mise à jour (Précédent: 0.6.2)*
+  * `Mario Kart World: Pit Stop` (ps5-0.4.3) - *Mise à jour (Précédent: ps5-0.4.0)*
+  * `Lost Odyssey` (1.002.064) - *Mise à jour (Précédent: 0.2.0-beta.7)*
+  * `Blue Dragon` (1.004.004) - *Mise à jour (Précédent: 1.3.1-ps5-r2)*
+  * `Alembic` (0.8.0) - *Mise à jour (Précédent: 0.7.2)*
+  * `PSBox Cloud Gaming` (1.9.1) - *Mise à jour (Précédent: 1.9.0)*
+  * `Vitrine` (ps5-v0.5.1) - *Mise à jour (Précédent: ps5-v0.4.2)*
+  * `New Blitz 2027` (v1.0.9) - *Mise à jour (Précédent: v1.0.8)*
+
 ## Build du 03/12/2026 à 19:46
 * **PAYLOADS**
   * `Pad2C V2.2.0` (v2.2.0) - *Nouveau*

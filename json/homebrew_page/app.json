@@ -18,15 +18,15 @@
     {
       "name": "PS5Upload Play",
       "filename": "FAKE99261.zip",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.22/PS5Upload-Play-FAKE99261-13.0.22.zip",
-      "local_path": "downloads/apps/homebrew_page/app/FAKE99261/13.0.22/FAKE99261.zip",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.2/PS5Upload-Play-FAKE99261-13.1.2.zip",
+      "local_path": "downloads/apps/homebrew_page/app/FAKE99261/13.1.2/FAKE99261.zip",
       "description": "Play a friend's PS5 game on your own PS5 with your controller. Open or join Play Rooms, chat and talk with the room, and set up Remote Play from the couch.",
-      "version": "13.0.22",
+      "version": "13.1.2",
       "category": "Apps",
       "kind": "app",
       "titleid": "FAKE99261",
       "author": "phantomptr",
-      "checksum": "b0f15368384ba49343b48ae68af0f6b44d9b80a7b319c81dd7893c38c13c9e56",
+      "checksum": "163a8e4f800dc3438bccf5ba542bb85c36e10ced96c47354c329646acdf41c1f",
       "source": "https://github.com/phantomptr/ps5upload"
     },
     {
@@ -186,15 +186,15 @@
     {
       "name": "fceuxs5",
       "filename": "PPSA51855.zip",
-      "url": "https://github.com/Richie133/fceuxs5/releases/download/01.001.000/fceuxs5-v1.1-PPSA51855.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA51855/01.001.000/PPSA51855.zip",
+      "url": "https://github.com/Richie133/fceuxs5/releases/download/01.002.000/fceuxs5-v1.2-PPSA51855.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA51855/01.002.000/PPSA51855.zip",
       "description": "Nes emulator for ps5. Based on fceux",
-      "version": "01.001.000",
+      "version": "01.002.000",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA51855",
       "author": "Richie133",
-      "checksum": "b3bd749cd3bd2c4df9cbb5e1c86a73844acf878ba5f41cbc070bd7b28e77b1d3",
+      "checksum": "c1179846d7ad37d9b2eb67cef2b1aed9d79044bd16f9d9f18d17c07b12b6f3cf",
       "source": "https://github.com/Richie133/fceuxs5"
     },
     {
@@ -480,15 +480,15 @@
     {
       "name": "YmirPS5",
       "filename": "PPSA98567.zip",
-      "url": "https://github.com/Wamphyre/YmirPS5/releases/download/v0.7.4/YmirPS5-0.7.4-PPSA98567.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA98567/0.7.4/PPSA98567.zip",
+      "url": "https://github.com/Wamphyre/YmirPS5/releases/download/v0.7.5/YmirPS5-0.7.5-PPSA98567.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA98567/0.7.5/PPSA98567.zip",
       "description": "Play Sega Saturn games on PS5 with original CD support via an external USB optical drive, Vulkan rendering, FSR 1 upscaling, FSR 3 frame generation, built-in cheats, RAM expansion, and save states.",
-      "version": "0.7.4",
+      "version": "0.7.5",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA98567",
       "author": "Wamphyre",
-      "checksum": "f6e23d5840966281661c14aab87224ce95970d9bfbd9a999ab0ac7f13fc5353f",
+      "checksum": "341679651b5504ea757d782c9a639287742fd2cb6548991d81f7460352d26bf9",
       "source": "https://github.com/Wamphyre/YmirPS5"
     },
     {
@@ -536,15 +536,15 @@
     {
       "name": "Breath of the Wild VR",
       "filename": "PPSA98720.zip",
-      "url": "https://github.com/Papyszoo/botw-bettervr-ps5/releases/download/v0.7.0/BotW-VR-v0.7.0.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA98720/0.7.0/PPSA98720.zip",
+      "url": "https://github.com/Papyszoo/botw-bettervr-ps5/releases/download/v0.8.0/BotW-VR-v0.8.0.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA98720/0.8.0/PPSA98720.zip",
       "description": "Plays your Breath of the Wild dump in PS VR2 with Sense controllers via Crementif's BetterVR 1.0.0 in Cemu (experimental; firmware 5.50, 7.61, 8.40, 9.00, 10.00, 11.60, 12.40, 13.60; tested 13.60).",
-      "version": "0.7.0",
+      "version": "0.8.0",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA98720",
       "author": "Papyszoo",
-      "checksum": "500fd07e2c6d3a453ef0fdaccefec2d11cb0f7f83794d0e41fdf490ccaa92cca",
+      "checksum": "702bcda4f8d16fe74ad099b8cc2cb91fff7191c3a00e0be0b65c7502b10f3463",
       "source": "https://github.com/Papyszoo/botw-bettervr-ps5"
     },
     {
@@ -1040,15 +1040,15 @@
     {
       "name": "PSBox Cloud Gaming",
       "filename": "PPSA99810.zip",
-      "url": "https://github.com/RafaelNGP/psbox-cloud-gaming/releases/download/v1.9.0/PPSA99810.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA99810/1.9.0/PPSA99810.zip",
+      "url": "https://github.com/RafaelNGP/psbox-cloud-gaming/releases/download/v1.9.1/PPSA99810.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA99810/1.9.1/PPSA99810.zip",
       "description": "Unofficial Xbox Cloud Gaming client: stream the cloud catalog, your own games and your own Xbox (Remote Play) at 1080p60 with sound, using the DualSense as an Xbox controller.",
-      "version": "1.9.0",
+      "version": "1.9.1",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA99810",
       "author": "RafaelNGP",
-      "checksum": "0b35fccc3bb53ae45481db5778330215a047bc4a41b04a0273978d0c3c056bb6",
+      "checksum": "bf404fdf33fe1d80490be8f6a9a272c18dcfd1c459b08f33df3600d6eaa2c45b",
       "source": "https://github.com/RafaelNGP/psbox-cloud-gaming"
     },
     {
