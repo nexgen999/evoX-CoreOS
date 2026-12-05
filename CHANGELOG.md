@@ -1,5 +1,20 @@
 # 📜 Journal des Mises à Jour (Changelog)
 
+## Build du 05/12/2026 à 01:09
+* **PAYLOADS**
+  * `Pldmgr V0.6.6` (v0.6.6) - *Nouveau*
+* **HOMEBREW_PAGE**
+  * `Playden` (0.13.0-beta.3) - *Mise à jour (Précédent: 0.13.0-beta.2)*
+  * `PS5Upload Play` (13.1.3) - *Mise à jour (Précédent: 13.1.2)*
+  * `Pulsar` (0.6.2) - *Mise à jour (Précédent: 0.6.1)*
+  * `TrinityX360` (v1.0.9) - *Mise à jour (Précédent: v1.0.8)*
+  * `XPS360` (v1.4) - *Mise à jour (Précédent: v1.3)*
+  * `Engstrom` (0.1.0) - *Nouveau*
+  * `OpenNOW PS5 - Prototype` (0.3.3) - *Mise à jour (Précédent: 0.3.1)*
+  * `Twispero` (1.2.0-beta.1) - *Mise à jour (Précédent: 1.1.0)*
+  * `RadioPS5` (01.000.000) - *Nouveau*
+  * `PSBox Cloud Gaming` (1.9.2) - *Mise à jour (Précédent: 1.9.1)*
+
 ## Build du 04/12/2026 à 13:20
 * **PAYLOADS**
   * `Kstuff-A53 Sonic Vkstuffbackport` (kstuff+backport) - *Nouveau*

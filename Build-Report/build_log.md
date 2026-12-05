@@ -1,4 +1,4 @@
-# 📋 Journal d'exécution de la Build (04/12/2026 à 13:20)
+# 📋 Journal d'exécution de la Build (05/12/2026 à 01:09)
 
 > *Statut global du pipeline : **Succès 🚀***
 
@@ -12,7 +12,7 @@ Ce rapport résume l'état de la dernière exécution du pipeline de mise à jou
 | `pkg` | Packages PKG | **16** |
 | `ffpfsc` | Fichiers FFPFSC | **3** |
 | `apps` | Applications | **35** |
-| `homebrew_page` | ProsperoStore | **262** |
+| `homebrew_page` | ProsperoStore | **263** |
 
-* **Total cumulé des éléments traités** : `452`
+* **Total cumulé des éléments traités** : `453`
 

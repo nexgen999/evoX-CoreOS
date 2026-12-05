@@ -1,4 +1,4 @@
-### 🚀 Synthèse de la mise à jour (v2026.12.04-1320)
+### 🚀 Synthèse de la mise à jour (v2026.12.05-0109)
 
 Le store PlayStation 5 a été mis à jour avec succès.
 
@@ -15,7 +15,6 @@ Le store PlayStation 5 a été mis à jour avec succès.
 - `PS5_ultimate_pack_part13_latest.zip`
 - `PS5_ultimate_pack_part14_latest.zip`
 - `PS5_ultimate_pack_part15_latest.zip`
-- `PS5_ultimate_pack_part16_latest.zip`
 - `PS5_ultimate_pack_part1_latest.zip`
 - `PS5_ultimate_pack_part2_latest.zip`
 - `PS5_ultimate_pack_part3_latest.zip`
@@ -151,7 +150,7 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `Chukei_DNS_v0.9.0.elf`
   * `etaHEN_v2.5B.bin`
   * `PS5_Unified_Autoloader_v0.1.7-abc3b82.elf`
-  * `pldmgr_v0.6.5.elf`
+  * `pldmgr_v0.6.6.elf`
   * `ELF_Arsenal_v1.6.23.elf`
   * `PIZZA-HEN_v2.00.elf`
   * `onionHEN_v1.0.0-beta2.elf`
@@ -283,7 +282,6 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `PPSA09010.zip`
   * `PPSA09011.zip`
   * `PPSA09111.zip`
-  * `PPSA11018.zip`
   * `PPSA11019.zip`
   * `PPSA11453.zip`
   * `PPSA17641.zip`
@@ -371,6 +369,7 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `PPSA97979.zip`
   * `PPSA98001.zip`
   * `PPSA98260.zip`
+  * `PPSA98371.zip`
   * `PPSA98427.zip`
   * `PPSA98510.zip`
   * `PPSA98511.zip`
@@ -461,6 +460,7 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `PPSA99420.zip`
   * `PPSA99429.zip`
   * `PPSA99474.zip`
+  * `PPSA99480.zip`
   * `PPSA99500.zip`
   * `PPSA99505.zip`
   * `PPSA99510.zip`

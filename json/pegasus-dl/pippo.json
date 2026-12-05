@@ -3,6 +3,98 @@
   "version": 1,
   "packages": [
     {
+      "titleId": "PPSA28158",
+      "title": "Spiritfall",
+      "createdAt": "2026-12-04T18:07:06.853Z",
+      "version": "v01.001",
+      "category": "game",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/725a065c9fc43fa8396d18e94a780f3ef8c0750f3d51f77dc7a9061cca61f4a4",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/14b43ceda94467b583bc2d020095766b527a90000bec9a69e8c6af0a5de1de51",
+      "description": "Builds: Dump, Fpkg\nTags: PPSA28158, v01.001, USA, 4.xx BackPort\nSize: 8GB\nCredits: Files: Niall; Backport: DecKerr97 GUI\nHow to play: FPKG atm is only working up to 13.60, use Dump if you are above. About Dump: SDK is 10.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated &amp; Original Files PKG included.",
+      "downloadSource": "https://pippo26442999.github.io/.exFAT/exFAT.json?v=1780302680008",
+      "downloadLinks": [
+        {
+          "name": "Dump - DataNodes",
+          "url": "https://link-vault.org/c/7IjqYNSf#DataNodes"
+        },
+        {
+          "name": "Dump - FileKeeper",
+          "url": "https://link-vault.org/c/7IjqYNSf#FileKeeper"
+        },
+        {
+          "name": "Dump - AkiraBox",
+          "url": "https://link-vault.org/c/7IjqYNSf#AkiraBox"
+        },
+        {
+          "name": "Dump - VikingFile",
+          "url": "https://link-vault.org/c/7IjqYNSf#VikingFile"
+        },
+        {
+          "name": "Fpkg - AkiraBox",
+          "url": "https://link-vault.org/c/gvUoFrTD#AkiraBox"
+        },
+        {
+          "name": "Fpkg - VikingFile",
+          "url": "https://link-vault.org/c/gvUoFrTD#VikingFile"
+        },
+        {
+          "name": "Fpkg - DataNodes",
+          "url": "https://link-vault.org/c/gvUoFrTD#DataNodes"
+        },
+        {
+          "name": "Fpkg - FileKeeper",
+          "url": "https://link-vault.org/c/gvUoFrTD#FileKeeper"
+        }
+      ],
+      "sizeBytes": 8589934592
+    },
+    {
+      "titleId": "PPSA03329",
+      "title": "Disco Elysium The Final Cut",
+      "createdAt": "2026-12-04T18:07:06.853Z",
+      "version": "v01.025",
+      "category": "game",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/36880257e267dcdd799fcfff529818d521280122db70fb5947ddcc779f77bf15",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/57630d29eae787aa6726a4fe28ae93ab1b50c27d069c24be66bdef3f59ac7a9e",
+      "description": "Builds: Dump, Fpkg\nTags: PPSA03329, v01.025, EUR, 4.xx and beyond\nSize: 9GB\nCredits: Files: Zhengpai Yanba\nHow to play: FPKG atm is only working up to 13.60, use Dump if you are above.",
+      "downloadSource": "https://pippo26442999.github.io/.exFAT/exFAT.json?v=1780302680008",
+      "downloadLinks": [
+        {
+          "name": "Dump - DataNodes",
+          "url": "https://link-vault.org/c/zlbPvMV9#DataNodes"
+        },
+        {
+          "name": "Dump - FileKeeper",
+          "url": "https://link-vault.org/c/zlbPvMV9#FileKeeper"
+        },
+        {
+          "name": "Dump - AkiraBox",
+          "url": "https://link-vault.org/c/zlbPvMV9#AkiraBox"
+        },
+        {
+          "name": "Dump - VikingFile",
+          "url": "https://link-vault.org/c/zlbPvMV9#VikingFile"
+        },
+        {
+          "name": "Fpkg - AkiraBox",
+          "url": "https://link-vault.org/c/oQ0dKlhp#AkiraBox"
+        },
+        {
+          "name": "Fpkg - VikingFile",
+          "url": "https://link-vault.org/c/oQ0dKlhp#VikingFile"
+        },
+        {
+          "name": "Fpkg - DataNodes",
+          "url": "https://link-vault.org/c/oQ0dKlhp#DataNodes"
+        },
+        {
+          "name": "Fpkg - FileKeeper",
+          "url": "https://link-vault.org/c/oQ0dKlhp#FileKeeper"
+        }
+      ],
+      "sizeBytes": 9663676416
+    },
+    {
       "titleId": "PPSA08586",
       "title": "DRAGON BALL XENOVERSE 2 Special Edition",
       "createdAt": "2026-12-03T14:34:45.696Z",
@@ -115,8 +207,8 @@
       "createdAt": "2026-12-02T17:04:17.681Z",
       "version": "v01.050",
       "category": "game",
-      "posterUrl": "https://pegasus-dl.dev/api/posters/b5c42916072ff93f8ebf9179f52feef4c0f3ef929eb718e810f1b6c0cacb7c6b",
-      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/b5c42916072ff93f8ebf9179f52feef4c0f3ef929eb718e810f1b6c0cacb7c6b",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/c6256fd6aae9cd13e3902e03c71f4c17ddb675ac671e70edf3f3720dad6fa981",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/bd35f63b54b864285ac43d620e597f578967ecd77be1033597611c957c664066",
       "description": "Builds: Dump, Fpkg\nTags: PPSA31885, v01.050, EUR, 4.xx BackPort\nSize: 1GB\nCredits: Files: Rapunzel; Backport: DecKerr97 GUI\nHow to play: FPKG atm is only working up to 13.60, use Dump if you are above. About Dump: SDK is 11.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated &amp; Original Files PKG included.",
       "downloadSource": "https://pippo26442999.github.io/.exFAT/exFAT.json?v=1780302680008",
       "downloadLinks": [
@@ -161,7 +253,8 @@
       "createdAt": "2026-12-02T17:04:17.681Z",
       "version": "v01.200",
       "category": "game",
-      "posterUrl": "https://cdn.prosperopatches.com/titles/PPSA13245_41b81e37d0445380cfe5465e5b04ab98fd939893903aae6cd482d2398f09c8c3/icon0.webp",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/8d5083f644b620a9b7a4a0371f2dc768c3f8f06d8832e2ac480fd8df9080847a",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/64aab925529f68c4fa3d43bab705dd4a2097db90ff862be2d0d712f24864e3b2",
       "description": "Builds: Dump, Fpkg\nTags: PPSA13245, v01.200, EUR, 4.xx BackPort\nSize: 39GB\nCredits: Files: Zhengpai Yanba; Backport: DecKerr97 GUI\nHow to play: Note: Own ZSTD Extractor. FPKG atm is only working up to 13.60, use Dump if you are above. About Dump: SDK is 9.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated &amp; Original Files PKG included.",
       "downloadSource": "https://pippo26442999.github.io/.exFAT/exFAT.json?v=1780302680008",
       "downloadLinks": [
@@ -466,8 +559,8 @@
       "createdAt": "2026-12-01T17:46:53.033Z",
       "version": "v01.000.007",
       "category": "game",
-      "posterUrl": "https://pegasus-dl.dev/api/posters/b3354a84ff5938fb7a5f26758186feafc19d7f2ed67ff196e5a177bad955361a",
-      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/b3354a84ff5938fb7a5f26758186feafc19d7f2ed67ff196e5a177bad955361a",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/72e8398b2c06367a0c9d1a041727237c8377008a8072fbccbf31c498a87f637f",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/2a28b9018182077335e26483e29c9bd2c3bfc5ae499baada9d58bbb797649356",
       "description": "Builds: Dump, Fpkg\nTags: PPSA26175, v01.000.007, USA, DLCs Merged, 4.xx BackPort\nSize: 45GB\nCredits: Files: Rapunzel; Backport: DecKerr97 GUI; DLC: scbae80\nHow to play: FPKG atm is only working up to 13.60, use Dump if you are above. About Dump: SDK is 10.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated &amp; Original Files PKG included.",
       "downloadSource": "https://pippo26442999.github.io/.exFAT/exFAT.json?v=1780302680008",
       "downloadLinks": [
@@ -512,8 +605,8 @@
       "createdAt": "2026-12-01T17:46:53.033Z",
       "version": "v01.010",
       "category": "game",
-      "posterUrl": "https://pegasus-dl.dev/api/posters/453dbe55eecef21a9362363d53dc2313bdff5d711145237926ab2767cc3e69cb",
-      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/453dbe55eecef21a9362363d53dc2313bdff5d711145237926ab2767cc3e69cb",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/aa2f78eb325b6f6321038df456bbc36f4853408456d11068f39592836b84cfc0",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/20c1087d8b683b02ebb7104d9d06c9f22652a7d69f07a6f1ff2441bb46f05bbc",
       "description": "Builds: Dump, Fpkg\nTags: PPSA20153, v01.010, USA, 4.xx BackPort\nSize: 4GB\nCredits: Files: Barquillo; Backport: DecKerr97 GUI\nHow to play: FPKG atm is only working up to 13.60, use Dump if you are above. About Dump: SDK is 11.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated &amp; Original Files PKG included.",
       "downloadSource": "https://pippo26442999.github.io/.exFAT/exFAT.json?v=1780302680008",
       "downloadLinks": [
@@ -612,8 +705,8 @@
       "createdAt": "2026-11-30T20:48:05.555Z",
       "version": "v25.000",
       "category": "game",
-      "posterUrl": "https://pegasus-dl.dev/api/posters/50086b62ed7bf1e341992a1491a537c5c5904ad93cdb075f6c42075ad73a5e8e",
-      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/50086b62ed7bf1e341992a1491a537c5c5904ad93cdb075f6c42075ad73a5e8e",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/c5dd2c308fa2bf889478c211aca1d231139b7f04e95928853e3b620182a4d615",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/faa5c25d7da0194b079c1a19f1045280b52db11465db1f39702fe365683b16a6",
       "description": "Builds: Dump, Fpkg\nTags: PPSA08591, v25.000, EUR, 4.xx BackPort\nSize: 28GB\nCredits: Files: Barquillo; Backport: DecKerr97 GUI\nHow to play: FPKG atm is only working up to 13.60, use Dump if you are above. About Dump: SDK is 10.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated Original Files PKG included, optional.",
       "downloadSource": "https://pippo26442999.github.io/.exFAT/exFAT.json?v=1780302680008",
       "downloadLinks": [
@@ -658,8 +751,8 @@
       "createdAt": "2026-11-30T20:48:05.555Z",
       "version": "v01.013",
       "category": "game",
-      "posterUrl": "https://pegasus-dl.dev/api/posters/d92231940ed2c042b054c32d196a9a103006314779653890b78ca6d6885efdc4",
-      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/d92231940ed2c042b054c32d196a9a103006314779653890b78ca6d6885efdc4",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/e928ec19e3fbea802308e610a608c4bb1adff7adb5a8a2290dc99939d5458cc7",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/d3f5cff3d706f349fd7822414877fdb39f37cf72fe55e518f673df79a21f5c7b",
       "description": "Builds: Dump, Fpkg\nTags: PPSA06139, v01.013, EUR, 4.xx and beyond\nSize: 36GB\nCredits: Files: Curi\nHow to play: FPKG atm is only working up to 13.60, use Dump if you are above.",
       "downloadSource": "https://pippo26442999.github.io/.exFAT/exFAT.json?v=1780302680008",
       "downloadLinks": [
@@ -704,8 +797,8 @@
       "createdAt": "2026-11-29T15:46:52.864Z",
       "version": "v01.600",
       "category": "game",
-      "posterUrl": "https://pegasus-dl.dev/api/posters/360cc1ab79d29757ee422ee5dee7cab965170ed80d6dcd0058a5285594880cc8",
-      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/360cc1ab79d29757ee422ee5dee7cab965170ed80d6dcd0058a5285594880cc8",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/e37d12a5b6780711d62c714c25829b131aa83c9a5e802c75fe7657825b839784",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/43125166d772fe3545a505e8e7b924806d9b29b9e22732769e251e44c202fc64",
       "description": "Builds: Dump, Fpkg\nTags: PPSA25414, v01.600, JPN, 4.xx BackPort\nSize: 28GB\nCredits: Files: Niall; Backport: DecKerr97 GUI\nHow to play: FPKG atm is only working up to 13.60, use Dump if you are above. About Dump: SDK is 9.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated Original Files PKG included, optional.",
       "downloadSource": "https://pippo26442999.github.io/.exFAT/exFAT.json?v=1780302680008",
       "downloadLinks": [
@@ -750,8 +843,8 @@
       "createdAt": "2026-11-29T15:46:52.864Z",
       "version": "v02.000.018",
       "category": "game",
-      "posterUrl": "https://pegasus-dl.dev/api/posters/6d299ff6c7c7537ec052cd9b4197da286042f8008c3194660d5232bb078cf4c4",
-      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/6d299ff6c7c7537ec052cd9b4197da286042f8008c3194660d5232bb078cf4c4",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/e8c3979c6fcce51621b894a292f106a9bdb05a3cf90eb57d90f76b757b32e00d",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/3174ee290bedd6139623dfdbbf45450618a24508a7ec20e76f3fd9c4cc9dca7a",
       "description": "Builds: Dump, Fpkg\nTags: PPSA17008, v02.000.018, EUR, DLCs Merged, 4.xx BackPort\nSize: 23GB\nCredits: Files: Barquillo; Backport: DecKerr97 GUI\nHow to play: FPKG atm is only working up to 13.60, use Dump if you are above. About Dump: SDK is 9.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated Original Files PKG included, optional.",
       "downloadSource": "https://pippo26442999.github.io/.exFAT/exFAT.json?v=1780302680008",
       "downloadLinks": [
@@ -796,7 +889,7 @@
       "createdAt": "2026-11-26T02:39:42.121Z",
       "version": "v16.000.002",
       "category": "game",
-      "posterUrl": "https://pegasus-dl.dev/api/posters/08bf8c69d7ccc8b033d0a557e02b3d2ef9c9fb64acecdf78c62a3eccce4624f0",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/4d066460efcd3c24f964cb4c693183b4614f9d550107f53d03cfe1d6b2ff63ef",
       "originalPosterUrl": "https://pegasus-dl.dev/api/posters/08bf8c69d7ccc8b033d0a557e02b3d2ef9c9fb64acecdf78c62a3eccce4624f0",
       "description": "Builds: Dump, Fpkg\nTags: PPSA08035, v16.000.002, EUR, DLCs Merged, 4.xx BackPort\nSize: 56GB\nCredits: Files: Barquillo; Backport: DecKerr97 GUI; DLC: Barquillo\nHow to play: FPKG atm is only working up to 13.60, use Dump if you are above. About Dump: SDK is 5.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated Original Files PKG included, optional.",
       "downloadSource": "https://pippo26442999.github.io/.exFAT/exFAT.json?v=1780302680008",
@@ -996,8 +1089,8 @@
       "createdAt": "2026-11-23T13:49:59.089Z",
       "version": "v01.002",
       "category": "game",
-      "posterUrl": "https://pegasus-dl.dev/api/posters/7d1a7548346b2ae4a561f98853adb64ad1ce66198649ff6e3d0980d9f2cd2c39",
-      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/7d1a7548346b2ae4a561f98853adb64ad1ce66198649ff6e3d0980d9f2cd2c39",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/50ed7b72a93d9d79a8e25e99abd8e64e32141fa0904622149505714500e0ecdd",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/d2b3e844649ea702ace7f16ab9fc94fe7e1224cd4fc0338df182b0e883935e1d",
       "description": "Builds: Dump, Fpkg\nTags: PPSA24326, v01.002, USA, DLCs Merged, 4.xx BackPort\nSize: 47GB\nCredits: Files: DUPLEX; Backport: DecKerr97 GUI; DLC: DUPLEX\nHow to play: FPKG atm is only working up to 13.60, use Dump if you are above. About Dump: SDK is 5.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated Original Files PKG included, optional.",
       "downloadSource": "https://pippo26442999.github.io/.exFAT/exFAT.json?v=1780302680008",
       "downloadLinks": [
@@ -1150,8 +1243,8 @@
       "createdAt": "2026-11-22T11:22:26.196Z",
       "version": "v02.000.001",
       "category": "game",
-      "posterUrl": "https://pegasus-dl.dev/api/posters/a091f7d49b863c1fead79684e09e060e60da4fbb9c6eb0b7a2e28e41ab54366a",
-      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/a091f7d49b863c1fead79684e09e060e60da4fbb9c6eb0b7a2e28e41ab54366a",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/710855e540aabfa3d0157bd4991deec74ea3f7709e51bf5cc6ccd2ebe084c62f",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/64ccec9c0e1509b31c40c1a2313e46629b6ef9758d35e19c65c389e7075c8b1c",
       "description": "Builds: Dump, Fpkg\nTags: PPSA18431, v02.000.001, USA, 4.xx BackPort\nSize: 4GB\nCredits: Files: Desesperado3; Backport: DecKerr97 GUI\nHow to play: FPKG atm is only working up to 13.60, use Dump if you are above. About Dump: SDK is 9.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated Original Files PKG included, optional.",
       "downloadSource": "https://pippo26442999.github.io/.exFAT/exFAT.json?v=1780302680008",
       "downloadLinks": [
@@ -1350,8 +1443,8 @@
       "createdAt": "2026-11-21T11:24:06.389Z",
       "version": "v01.001",
       "category": "game",
-      "posterUrl": "https://pegasus-dl.dev/api/posters/5c1f58a4f426451694d37c13db5729c10d8ee1ca88ddec66f2d41a958ede11f3",
-      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/5c1f58a4f426451694d37c13db5729c10d8ee1ca88ddec66f2d41a958ede11f3",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/4940c31d4a4384a1f9c341e64ae736fb5249be6700329809d61f899f06b111f6",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/e008fe59ed76f7943032ef976f4c31dc1a9586698559e54cf36ae9a9a35646b9",
       "description": "Builds: DLC, Dump, Fpkg\nTags: PPSA07528, v01.001, EUR, 4.xx BackPort\nSize: 9GB\nCredits: Files: Xan; Backport: DecKerr97 GUI; DLC: Pippo\nHow to play: FPKG atm is only working up to 13.60, use Dump if you are above. About Dump: SDK is 5.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated Original Files PKG included, optional.",
       "downloadSource": "https://pippo26442999.github.io/.exFAT/exFAT.json?v=1780302680008",
       "downloadLinks": [
@@ -1504,8 +1597,8 @@
       "createdAt": "2026-11-19T10:02:41.643Z",
       "version": "v03.001",
       "category": "game",
-      "posterUrl": "https://pegasus-dl.dev/api/posters/e3adddc3015e6734654f605bffd6865c78f5da3c70714068217c5369286edf6c",
-      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/e3adddc3015e6734654f605bffd6865c78f5da3c70714068217c5369286edf6c",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/b704954f5bfef7f7501f9e2241ad315fbf001a920768fece0fdf6ef0bbfe278c",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/96a9c7b307d9f0760910b618e24828c83512c8cd6a028baf53397e50d2fb529e",
       "description": "Builds: Dump, Fpkg\nTags: PPSA16439, v03.001, USA, 4.xx BackPort\nSize: 15GB\nCredits: Files: Xan; Backport: DecKerr97 GUI\nHow to play: FPKG atm is only working up to 13.60, use Dump if you are above. About Dump: SDK is 6.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated Original Files PKG included, optional.",
       "downloadSource": "https://pippo26442999.github.io/.exFAT/exFAT.json?v=1780302680008",
       "downloadLinks": [
@@ -1650,8 +1743,8 @@
       "createdAt": "2026-11-18T11:25:39.556Z",
       "version": "v01.300",
       "category": "game",
-      "posterUrl": "https://pegasus-dl.dev/api/posters/4bff419a7ba5e49c0e5fc8cf461c293fbb395bb76955d5b826ab8f3cb0d80452",
-      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/4bff419a7ba5e49c0e5fc8cf461c293fbb395bb76955d5b826ab8f3cb0d80452",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/e130f3395b118fecb14d9ecdb77c9ad71544513754801c143fef98e54e8024a8",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/4eebbddb5c745163e88f06f0df5491af13b7d0783cf24cdbd70466ddc9e1d0ed",
       "description": "Builds: Dump, Fpkg\nTags: PPSA36301, v01.300, USA, 4.xx BackPort\nSize: 6GB\nCredits: Files: Xan; Backport: DecKerr97 GUI\nHow to play: FPKG atm is only working up to 13.60, use Dump if you are above. About Dump: SDK is 12.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated Original Files PKG included, optional.",
       "downloadSource": "https://pippo26442999.github.io/.exFAT/exFAT.json?v=1780302680008",
       "downloadLinks": [
@@ -1980,8 +2073,8 @@
       "createdAt": "2026-11-17T13:50:00.064Z",
       "version": "v02.000.001",
       "category": "game",
-      "posterUrl": "https://pegasus-dl.dev/api/posters/35167bcce0e6f71ba5684a5466e679239a9714c2122f86efd3ef71bd8563bc2d",
-      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/35167bcce0e6f71ba5684a5466e679239a9714c2122f86efd3ef71bd8563bc2d",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/152d49bd26ebacfcfcda856c17e4fa290a64fac80c5f0a737d9227e75a79e087",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/269137d48ccb9111ef439cff576343b2b16eb0f21ab580c8fde45d47cf1276fb",
       "description": "Builds: Dump, Fpkg\nTags: PPSA03463, v02.000.001, EUR, 4.xx and beyond\nSize: 224MB\nCredits: Files: b0mba1992\nHow to play: FPKG atm is only working up to 13.60, use Dump if you are above.",
       "downloadSource": "https://pippo26442999.github.io/.exFAT/exFAT.json?v=1780302680008",
       "downloadLinks": [
@@ -2644,8 +2737,8 @@
       "createdAt": "2026-11-13T11:48:58.638Z",
       "version": "v01.000",
       "category": "game",
-      "posterUrl": "https://pegasus-dl.dev/api/posters/eb36d8498a77c1e88cbd9a3378acb9fafa2b39a15fa073b0814535e1fccf840f",
-      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/eb36d8498a77c1e88cbd9a3378acb9fafa2b39a15fa073b0814535e1fccf840f",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/f37e244579ee938da05dac55917132d5770f1af94536460923af75c4cc41e2e5",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/0de49e0991fb585f749409fb39d8418891ecf97fbc6bde7055a1f7191e22c446",
       "description": "Builds: Dump, Fpkg\nTags: PPSA35245, v01.000, USA, 4.xx BackPort + 5.xx BackPort\nSize: 10GB\nCredits: Files: DespairOfHarmony; Backport: DecKerr97 GUI\nHow to play: FPKG atm is only working up to 13.60, use Dump if you are above. About Dump: SDK is 12.xx, separated BackPorts Folder included. About FPKG: 5.xx BackPort already included on Base, 4.xx BackPort Only &amp; Original Files PKG included.",
       "downloadSource": "https://pippo26442999.github.io/.exFAT/exFAT.json?v=1780302680008",
       "downloadLinks": [
@@ -2966,8 +3059,8 @@
       "createdAt": "2026-11-12T13:21:58.063Z",
       "version": "v01.0017",
       "category": "game",
-      "posterUrl": "https://pegasus-dl.dev/api/posters/a337c8fe2a8b4e3775b4d5535b82876396f0bfc164f9242780b1e8f26e99752f",
-      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/a337c8fe2a8b4e3775b4d5535b82876396f0bfc164f9242780b1e8f26e99752f",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/d93df37471dcd2f6224fdb2fffa5fe9e5e8d58f402463de17aa107079c433ffa",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/5807748432b75e8f60cb3eb985b0b0bac0eed0775a7fb20594ca63bdb8c4a9fc",
       "description": "Builds: Dump, Fpkg\nTags: PPSA26145, v01.0017, EUR, 4.xx BackPort\nSize: 45GB\nCredits: Files: Xan; Backport: DecKerr97 GUI\nHow to play: FPKG atm is only working up to 13.60, use Dump if you are above. About Dump: SDK is 10.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated Original Files PKG included, optional.",
       "downloadSource": "https://pippo26442999.github.io/.exFAT/exFAT.json?v=1780302680008",
       "downloadLinks": [
@@ -3322,7 +3415,8 @@
       "createdAt": "2026-11-10T10:16:56.226Z",
       "version": "v02.000.005",
       "category": "game",
-      "posterUrl": "https://cdn.prosperopatches.com/titles/PPSA32559_482aa8b7550e13463fdff92536164d2d98022f18dfe4c7ad12ce8d5085d42c10/icon0.webp",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/8db0d2ce398608c7262034954e5ed8d50f50dd60fb426a930fb4f1d5d8ba3534",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/a873f68f6632596f743efcb02094e4a2eb7b2cf47f0db443be90e1eb75a1534c",
       "description": "Builds: Dump, Fpkg\nTags: PPSA32559, v02.000.005, EUR, DLCs Merged, 4.xx BackPort + 5.xx BackPort\nSize: 13GB\nCredits: Files: DUPLEX; Backport: DecKerr97 GUI\nHow to play: FPKG atm is only working up to 13.60, use Dump if you are above. About Dump: SDK is 11.xx, separated BackPort Folder included. About FPKG: 5.xx BackPort already included on Base, 4.xx BackPort Only &amp; Original Files PKG included.",
       "downloadSource": "https://pippo26442999.github.io/.exFAT/exFAT.json?v=1780302680008",
       "downloadLinks": [
@@ -3551,7 +3645,8 @@
       "createdAt": "2026-11-09T11:48:42.429Z",
       "version": "v01.100",
       "category": "game",
-      "posterUrl": "https://cdn.prosperopatches.com/titles/PPSA30552_04718fa11aa447c3f967e1ff90a079e06bfc8e1a9f18f1ddb60a256dc9bcf72f/icon0.webp",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/244663ff4bfd387db0b8d21b46c93e1cdb9e6950a548ffd3d5b40186adba5133",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/77c5bf2602d038153dfa45345b9460f90d5be7a88dd989030c98ab4bab696e57",
       "description": "Builds: Dump, Fpkg\nTags: PPSA30552, v01.100, EUR, 4.xx BackPort\nSize: 970MB\nCredits: Files: vincenzoz85; Backport: DecKerr97 GUI\nHow to play: FPKG atm is only working up to 13.60, use Dump if you are above. About Dump: SDK is 10.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated Original Files PKG included, optional.",
       "downloadSource": "https://pippo26442999.github.io/.exFAT/exFAT.json?v=1780302680008",
       "downloadLinks": [
@@ -3596,7 +3691,8 @@
       "createdAt": "2026-11-09T11:48:42.429Z",
       "version": "v01.007",
       "category": "game",
-      "posterUrl": "https://cdn.prosperopatches.com/titles/PPSA30454_080246e6a54f48310c80139fb7470ed958ecd8f0830b7eb9beefe741bb6c99d9/icon0.webp",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/401737ee0e6dcddaf2d0ebb424b31a7c9d30c5ee821a0f367187f18b1f5bb570",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/b6fc894512159ce86c5b86e7f2f1d130bb8f7ef9bfa10091c4a64349358038ab",
       "description": "Builds: Dump, Fpkg\nTags: PPSA30454, v01.007, USA, 4.xx BackPort\nSize: 12GB\nCredits: Files: DUPLEX; Backport: DecKerr97 GUI\nHow to play: FPKG atm is only working up to 13.60, use Dump if you are above. About Dump: SDK is 12.xx, separated BackPorts Folder included. About FPKG: 5.xx BackPort already included on Base, 4.xx BackPort Only &amp; Original Files PKG included.",
       "downloadSource": "https://pippo26442999.github.io/.exFAT/exFAT.json?v=1780302680008",
       "downloadLinks": [
@@ -4255,8 +4351,8 @@
       "createdAt": "2026-11-05T12:58:28.934Z",
       "version": "v01.003",
       "category": "game",
-      "posterUrl": "https://pegasus-dl.dev/api/posters/f83aa827cb4910483675b39e1478a76f966d1c1428b2a40779355f11530fa115",
-      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/f83aa827cb4910483675b39e1478a76f966d1c1428b2a40779355f11530fa115",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/ffa9c44e5dc9e2657b7d383a63931d5ffad1001adfba28b68e9d0e04052fe817",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/ea7f5838b143a1645641065de392dc785bc9bdf2daa13d17a33f7a2e20c75bcf",
       "description": "Builds: Dump, Fpkg\nTags: PPSA13446, v01.003, USA, 4.xx BackPort\nSize: 52GB\nCredits: Files: vincenzoz85; Backport: DecKerr97 GUI\nHow to play: Note: Own ZSTD Extractor. FPKG atm is only working up to 13.60, use Dump if you are above. About Dump: SDK is 12.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated Original Files PKG included, optional.",
       "downloadSource": "https://pippo26442999.github.io/.exFAT/exFAT.json?v=1780302680008",
       "downloadLinks": [
@@ -4439,8 +4535,8 @@
       "createdAt": "2026-11-04T11:27:36.796Z",
       "version": "v01.000.009",
       "category": "game",
-      "posterUrl": "https://pegasus-dl.dev/api/posters/39e219417458bb5f99a9bc87520b62f94a337d3dea992c1f7746c6ecfb8bcb02",
-      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/39e219417458bb5f99a9bc87520b62f94a337d3dea992c1f7746c6ecfb8bcb02",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/cda53cc6c9a436fa2ffbd24e1c438d47de6c8b577932700103d652605abd2f1b",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/2ecf081295a642d20d6d455e0f1d2869d54b73371830fe66a4c019c03487b1b8",
       "description": "Builds: DLC, Dump, Fpkg\nTags: PPSA30391, v01.000.009, EUR, 4.xx BackPort\nSize: 58GB\nCredits: Files: Desesperado3; Backport: DecKerr97 GUI; DLC: Pippo\nHow to play: Note: Own ZSTD Extractor. FPKG atm is only working up to 13.60, use Dump if you are above. About Dump: SDK is 10.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated Original Files PKG included, optional.",
       "downloadSource": "https://pippo26442999.github.io/.exFAT/exFAT.json?v=1780302680008",
       "downloadLinks": [
@@ -4547,7 +4643,8 @@
       "createdAt": "2026-11-04T11:27:36.796Z",
       "version": "v01.000.103",
       "category": "game",
-      "posterUrl": "https://pegasus-dl.dev/api/posters/9ec41f56d9628cec6b0d366de3b5dc8b50a58e9afae1c6a5cc32f60db81939e8",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/3215c29bb2612cb524c341f33fd8c048f1780fc8b44e2b7cf3f9e2a7126a919a",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/d2e50d369c6469f41b456f96057665367cd07feefec8b79024eab0554cee5b80",
       "description": "Builds: Dump, Fpkg\nTags: PPSA21120, v01.000.103, USA, DLCs Merged, 4.xx BackPort\nSize: 19GB\nCredits: Files: ChestCakes; Backport: DecKerr97 GUI\nHow to play: FPKG atm is only working up to 13.60, use Dump if you are above. About Dump: SDK is 8.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated Original Files PKG included, optional.",
       "downloadSource": "https://pippo26442999.github.io/.exFAT/exFAT.json?v=1780302680008",
       "downloadLinks": [
@@ -4962,7 +5059,8 @@
       "createdAt": "2026-11-02T14:30:50.687Z",
       "version": "v01.018",
       "category": "game",
-      "posterUrl": "https://pegasus-dl.dev/api/posters/de6719eef851f0281a4ade529043e8c8e17251d343cf92c6034353f360ea2118",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/d07ed37fedf6c2d5bc77b9dbe04529c9a0fca76dee2a426fb24ab2b823d4ebc0",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/06d119ddc1c9e7d9a50e7157895a47ce14e0e9c96c2240f196d9bc1bd7e823a9",
       "description": "Builds: Dump, Fpkg\nTags: PPSA30630, v01.018, USA, 4.xx BackPort\nSize: 310GB\nCredits: Files: DecKerr97; Backport: DecKerr97\nHow to play: FPKG atm is only working up to 13.60, use Dump if you are above. About Dump: SDK is 12.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated Original Files PKG included, optional.",
       "downloadSource": "https://pippo26442999.github.io/.exFAT/exFAT.json?v=1780302680008",
       "downloadLinks": [
@@ -5007,7 +5105,8 @@
       "createdAt": "2026-11-02T14:30:50.687Z",
       "version": "v01.008",
       "category": "game",
-      "posterUrl": "https://cdn.prosperopatches.com/titles/PPSA25843_dc179dfcd9eb73ffbe49c79088b337d25d2a1213982673f5bd37b68de3c5ae8f/icon0.webp",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/454d0fc0a0188a58417d6efce2ec9f8cbb6a96db85534f2b899a3a46a32e2f90",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/b617bd3833ed0651235eb38afd65e23606b50eda568ca4d70e9aa03c1df0fb8c",
       "description": "Builds: Dump, Fpkg\nTags: PPSA25843, v01.008, USA, 4.xx BackPort\nSize: 3GB\nCredits: Files: High-Speed007; Backport: DecKerr97\nHow to play: FPKG atm is only working up to 13.60, use Dump if you are above. About Dump: SDK is 10.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated Original Files PKG included, optional.",
       "downloadSource": "https://pippo26442999.github.io/.exFAT/exFAT.json?v=1780302680008",
       "downloadLinks": [
@@ -5198,8 +5297,8 @@
       "createdAt": "2026-11-01T13:00:36.784Z",
       "version": "v02.100",
       "category": "game",
-      "posterUrl": "https://pegasus-dl.dev/api/posters/23f2f2154ffd2a7a6fd204c89ef82ec39a251400407318313485b8260bac344d",
-      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/23f2f2154ffd2a7a6fd204c89ef82ec39a251400407318313485b8260bac344d",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/7286e292751c6c7e99950d89336ed9a84853fb3eebc5cfd19bf2f074588229e5",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/105083c793ef3b7db49f3b49e37fc45157a03f8d634590fcb9f5684b35a864c7",
       "description": "Builds: DLC, Dump, Fpkg\nTags: PPSA23559, v02.100, EUR, 6.xx BackPort\nSize: 130GB\nCredits: Files: Karner; Backport: DecKerr97 GUI; DLC: Karner\nHow to play: FPKG atm is only working up to 13.60, use Dump if you are above. About Dump: SDK is 11.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated Original Files PKG included, optional.",
       "downloadSource": "https://pippo26442999.github.io/.exFAT/exFAT.json?v=1780302680008",
       "downloadLinks": [
@@ -5390,7 +5489,8 @@
       "createdAt": "2026-10-31T12:33:09.955Z",
       "version": "v01.113.001",
       "category": "game",
-      "posterUrl": "https://cdn.prosperopatches.com/titles/PPSA16263_873d785d13879812e9c86c0f98f0b330c2b04602199deba808b9d6f1843efa06/icon0.webp",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/caf5307ffa3af367f04242143702178f706a76a526f468d56620cba2405d7050",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/c7a087e4a3935e88114ca794ac8ebea8419cfa591e832c0dbe9e4199133ca589",
       "description": "Builds: Dump, Fpkg\nTags: PPSA16263, v01.113.001, USA, 4.xx BackPort\nSize: 16GB\nCredits: Files: High-Speed007; Backport: DecKerr97\nHow to play: FPKG atm is only working up to 13.60, use Dump if you are above. About Dump: SDK is 10.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated Original Files PKG included, optional.",
       "downloadSource": "https://pippo26442999.github.io/.exFAT/exFAT.json?v=1780302680008",
       "downloadLinks": [
@@ -5965,7 +6065,8 @@
       "createdAt": "2026-10-28T12:11:32.299Z",
       "version": "v01.005",
       "category": "game",
-      "posterUrl": "https://pegasus-dl.dev/api/posters/e729405d70cb559714afeba59f01e5fee36944ecb6a77f9297f65458d3b7e165",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/5bbc15d2c713d3ec623fddd059ddd51e8c2f33de0a031002d6ec1771a5891717",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/8eb37ba79b57f98566069665d26a08c51642f900dfdc74fb4aa64fe5632d8a9c",
       "description": "Builds: Dump, Fpkg\nTags: PPSA22715, v01.005, JPN, 4.xx BackPort\nSize: 15GB\nCredits: Files: UchihaDareNial; Backport: DecKerr97 GUI\nHow to play: FPKG atm is only working up to 13.60, use Dump if you are above. About Dump: SDK is 10.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated Original Files PKG included, optional.",
       "downloadSource": "https://pippo26442999.github.io/.exFAT/exFAT.json?v=1780302680008",
       "downloadLinks": [
@@ -6010,7 +6111,8 @@
       "createdAt": "2026-10-28T12:11:32.299Z",
       "version": "v02.000",
       "category": "game",
-      "posterUrl": "https://pegasus-dl.dev/api/posters/01583ba873e8dc29aaea1368b128829847974c1e4ab237cd0979fb9bfb01c906",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/afa9c9601c971609af962442e6296e602da2229e0ca9aa6258298ff6a2edc719",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/9e0ac67b0467f2ba9847b6ade421c11dcbe3300207ffeb3150b629394aa9d38c",
       "description": "Builds: Dump, Fpkg\nTags: PPSA04075, v02.000, USA, 3.xx and beyond\nSize: 5GB\nCredits: Files: Biogames; Backport: DecKerr97 GUI\nHow to play: FPKG atm is only working up to 13.60, use Dump if you are above.",
       "downloadSource": "https://pippo26442999.github.io/.exFAT/exFAT.json?v=1780302680008",
       "downloadLinks": [
@@ -6101,7 +6203,8 @@
       "createdAt": "2026-10-27T10:41:40.083Z",
       "version": "v01.000.008",
       "category": "game",
-      "posterUrl": "https://pegasus-dl.dev/api/posters/7e261f62ff6faa4135f22d7a1b6e7181f536dbc13a5ffb210ebe6b7f2d5329bd",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/eb1857736285cb620eb1551538a0d481ed64e405e556686634d4d0beea5f81e3",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/c00d4bf0b6d2a318433b79bb6f4c24c387fe3531eac654bae3df265aace5f349",
       "description": "Builds: Dump, Fpkg\nTags: PPSA24249, v01.000.008, EUR, 4.xx BackPort\nSize: 50GB\nCredits: Files: ChestCakes; Backport: DecKerr97 GUI\nHow to play: FPKG atm is only working up to 13.60, use Dump if you are above. About Dump: SDK is 11.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated Original Files PKG included, optional.",
       "downloadSource": "https://pippo26442999.github.io/.exFAT/exFAT.json?v=1780302680008",
       "downloadLinks": [
@@ -6146,8 +6249,8 @@
       "createdAt": "2026-10-27T10:41:40.083Z",
       "version": "v01.092",
       "category": "game",
-      "posterUrl": "https://pegasus-dl.dev/api/posters/58f9bc0c527afb470f57f8616b93efb59fdeae4c355ef45151f6403bf78e93fa",
-      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/58f9bc0c527afb470f57f8616b93efb59fdeae4c355ef45151f6403bf78e93fa",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/f8baedbf9c10d3f6ca7745abc4b38fb48a46d9598d5eadd7e58b7e3792f23a46",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/dac3ea0ad220de7212ac309e4dc2a3b4139d0263a143448040850504f9b26bbf",
       "description": "Builds: DLC, Dump, Fpkg\nTags: PPSA06094, v01.092, USA, 4.xx BackPort\nSize: 28GB\nCredits: Files: UchihaDareNial; Backport: DecKerr97 GUI; DLC: Pippo\nHow to play: FPKG atm is only working up to 13.60, use Dump if you are above. About Dump: SDK is 6.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated Original Files PKG included, optional.",
       "downloadSource": "https://pippo26442999.github.io/.exFAT/exFAT.json?v=1780302680008",
       "downloadLinks": [
@@ -6246,7 +6349,8 @@
       "createdAt": "2026-10-27T10:41:40.083Z",
       "version": "v01.041",
       "category": "game",
-      "posterUrl": "https://cdn.prosperopatches.com/titles/PPSA19115_8eef40812e21f816cb4d374f7f204b217c764d1ec715b7ff0d8ed6810fd31df3/icon0.webp",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/6691829052736b7f4a4e9eaf86f936b6de3497cb86df8fd960cee3bfe8ed6839",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/f598b06b1b978d8aa6be93107107a125fde741e44de637c61405941bc173c96c",
       "description": "Builds: DLC, Dump, Fpkg\nTags: PPSA19115, v01.041, USA, 4.xx BackPort\nSize: 5GB\nCredits: Files: Scene; Backport: DecKerr97 GUI; DLC: Pippo\nHow to play: FPKG atm is only working up to 13.60, use Dump if you are above. About Dump: SDK is 11.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated Original Files PKG included, optional.",
       "downloadSource": "https://pippo26442999.github.io/.exFAT/exFAT.json?v=1780302680008",
       "downloadLinks": [
@@ -6828,8 +6932,8 @@
       "createdAt": "2026-10-24T11:19:19.286Z",
       "version": "v01.001",
       "category": "game",
-      "posterUrl": "https://pegasus-dl.dev/api/posters/21dd9e7d520160684687cc84787f51fb132c8fa4b690c0caf1033333df776f76",
-      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/b741bda67d5272b91986e0557819eb829ade3332708196f9b37106baadaa018f",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/679ae3bf87573a1f87050cc8563f3e806a127fc29adc60e8bb52de7780326f9e",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/86b99c025ff253541a6a08b25cdc6981f1451fa29affaa9dce562d5a843c4900",
       "description": "Builds: Dump, Fpkg\nTags: PPSA29642, v01.001, USA, 4.xx BackPort\nSize: 59GB\nCredits: Files: DUPLEX; Backport: DecKerr97\nHow to play: FPKG atm is only working up to 13.60, use Dump if you are above. About Dump: SDK is 11.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated Original Files PKG included, optional.",
       "downloadSource": "https://pippo26442999.github.io/.exFAT/exFAT.json?v=1780302680008",
       "downloadLinks": [
@@ -7074,7 +7178,8 @@
       "createdAt": "2026-10-22T21:36:42.495Z",
       "version": "v01.009.002",
       "category": "game",
-      "posterUrl": "https://cdn.prosperopatches.com/titles/PPSA18026_3cc203a0378c9468919afc462907ee526ec39927e6bb5431ab37949fa513e658/icon0.webp",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/5db60e956613b45e8db566fd771aa1488d5af58e0e02c5463a9c0ebe816bf63e",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/02fe4bdd19e451824c637baa4e402bf0d8061508d39f418cdadaae8774d58d20",
       "description": "Builds: DLC, Dump, Fpkg\nTags: PPSA18026, v01.009.002, EUR, 4.xx BackPort\nSize: 38GB\nCredits: Files: DecKerr97; Backport: DecKerr97; DLC: Pippo\nHow to play: FPKG atm is only working up to 13.60, use Dump if you are above. About Dump: SDK is 7.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated Original Files PKG included, optional.",
       "downloadSource": "https://pippo26442999.github.io/.exFAT/exFAT.json?v=1780302680008",
       "downloadLinks": [
@@ -7188,7 +7293,8 @@
       "createdAt": "2026-10-22T13:19:19.021Z",
       "version": "v01.510",
       "category": "game",
-      "posterUrl": "https://cdn.prosperopatches.com/titles/PPSA29802_8a2ba380c37d5be7546e0954a43884e0395b498f4e0ba58a5a1f9db446b57ce3/icon0.webp",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/c142eba58dcc584451b5ec159f696e7396e343171b603c58b369a6965a02fa0d",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/2ec09f4a0591017af02eaccd01c5f520b5eb7e57ff5a5bd895ae57d5d1fc91cf",
       "description": "Builds: Dump, Fpkg\nTags: PPSA29802, v01.510, USA, 4.xx BackPort\nSize: 4GB\nCredits: Files: High-Speed007; Backport: DecKerr97\nHow to play: FPKG atm is only working up to 13.60, use Dump if you are above. About Dump: SDK is 10.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated Original Files PKG included, optional.",
       "downloadSource": "https://pippo26442999.github.io/.exFAT/exFAT.json?v=1780302680008",
       "downloadLinks": [
@@ -9143,8 +9249,8 @@
       "createdAt": "2026-10-16T21:48:35.923Z",
       "version": "v01.301",
       "category": "game",
-      "posterUrl": "https://pegasus-dl.dev/api/posters/ca95ac763fb536902128cb88a66b2fabc12a7f4a2b26973d824279b3cadd5311",
-      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/3e109ba444941af7790ee3ae3f2b72ba69946d54bd8805364e2b0bd1fced5668",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/11b0835854f0ae13e3f65f037c316fa18e293a6958501215005886bcdb9084bf",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/f2b4bec0e4a7f55863f9c8c4c6213e891c757e9e52c73964824fa7453d0b339e",
       "description": "Builds: Dump, Fpkg\nTags: PPSA31872, v01.301, USA, 4.xx BackPort\nSize: 595MB\nCredits: Files: DecKerr97 &amp; vincenzoz85; Backport: DecKerr97 &amp; vincenzoz85\nHow to play: FPKG atm is only working up to 13.60, use Dump if you are above. About Dump: SDK is 11.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated Original Files PKG included, optional.",
       "downloadSource": "https://pippo26442999.github.io/.exFAT/exFAT.json?v=1780302680008",
       "downloadLinks": [
@@ -11252,7 +11358,8 @@
       "createdAt": "2026-10-16T21:48:35.923Z",
       "version": "v01.005",
       "category": "game",
-      "posterUrl": "https://cdn.prosperopatches.com/titles/PPSA02873_ae282fa42dfbd79f856f9c500fe1dc74db1884f0aac4f6e1f6855b88d771d577/icon0.webp",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/eb26c24754d06aa488e494dec20ab957cddf8ac708292196f03d3f8e24ffdea5",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/1f2f890bbdad0cf2dfef93a95a90d034d7ffb2f6a6ce56f2a826f569fc339a1c",
       "description": "Builds: Dump, Fpkg\nTags: PPSA02873, v01.005, USA, 3.xx and beyond\nSize: 48GB\nCredits: Files: DUPLEX; Backport: DecKerr97\nHow to play: FPKG atm is only working up to 13.60, use Dump if you are above.",
       "downloadSource": "https://pippo26442999.github.io/.exFAT/exFAT.json?v=1780302680008",
       "downloadLinks": [
@@ -13070,8 +13177,8 @@
       "createdAt": "2026-10-16T21:48:35.923Z",
       "version": "v01.013",
       "category": "game",
-      "posterUrl": "https://pegasus-dl.dev/api/posters/ff5ef9bbbd7a8d10308c37cae7d1bd9c328f36ac8fe9397fe909b1245fad75ce",
-      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/c7c17f0873ff3f870480c70c83aad5c0e27e69673d6468dd27fb9af712a90fe6",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/bc0bdbb739a03f6ec43142c2231bbfe1cdfd8833649d1c6443f2ec9cc518ccf2",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/4526368c4ce577745b1f5e9caa58102e50a397e19d87aada6c1de7d525d5db4e",
       "description": "Builds: Fpkg\nTags: PPSA02015, v01.013, USA, 4.xx BackPork\nSize: 159GB\nCredits: Files: High-Speed007; Backport: Kira &amp; BestPig\nHow to play: FPKG atm is only working up to 13.60, use exFAT if you are above.",
       "downloadSource": "https://pippo26442999.github.io/.exFAT/exFAT.json?v=1780302680008",
       "downloadLinks": [
@@ -23595,8 +23702,8 @@
       "createdAt": "2026-10-16T21:48:35.923Z",
       "version": "v02.011",
       "category": "game",
-      "posterUrl": "https://pegasus-dl.dev/api/posters/983f0c1aa41006e4623e5bb638dda8cacd3eba2c09c8c9ba83693baf8509ee59",
-      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/d710b6a5477c96f8055d6c3b04d770b1368dff1dc1dd2bbbfe9218dda307aa99",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/2dfaa87935d92cf8c7835e21ed540e73c18c4746821e98b9a5969bf0216eeaf4",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/423f6bc4ea25132724f46259d60835455411eaa7a294bf8c1ff044a94ae52368",
       "description": "Tags: PPSA08427, v02.011, USA, 4.xx BackPort\nSize: 44GB\nCredits: Files: High-Speed007; Backport: DecKerr97",
       "downloadSource": "https://pippo26442999.github.io/.exFAT/exFAT.json?v=1780302680008",
       "downloadLinks": [
@@ -23935,8 +24042,8 @@
       "createdAt": "2026-10-16T21:48:35.923Z",
       "version": "v01.600.001",
       "category": "game",
-      "posterUrl": "https://pegasus-dl.dev/api/posters/dff422e9daa325735be46ba5062cf1abba665b5d739cccfbfd6247f561f6c86e",
-      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/2182cb19ec11107ae69fc1fd8437915f1f1a1a64341ede1e588cf388f0edf555",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/e859acccfa7b4c9eb88862cb73ca95e2159993859195a2c6f29d0e60e3b906c4",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/4620b1271613aa8746b68f5a82b302be2c630b4bbf5a28b67f6084b187da0db7",
       "description": "Tags: PPSA07906, v01.600.001, USA, DLCs Merged, 4.xx BackPort\nSize: 20GB\nCredits: Files: High-Speed007; Backport: DecKerr97; DLC: Pippo\nHow to play: Sirens Rest DLC is included.",
       "downloadSource": "https://pippo26442999.github.io/.exFAT/exFAT.json?v=1780302680008",
       "downloadLinks": [
@@ -34949,8 +35056,8 @@
       "createdAt": "2026-10-16T21:48:35.923Z",
       "version": "v01.000",
       "category": "game",
-      "posterUrl": "https://pegasus-dl.dev/api/posters/5d710b3a102d114520ac6ea0b42279ca1b32072ffd78c6a8162726bd50e06ac2",
-      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/028d997f51eaf78af4bda2961e58327588b6a4d0b77c622175edf1dad0d7a7ce",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/5a2f2b5f3e92628dca0af7651d37595d844e421c91fbd727791f38476f514b96",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/d1d93752b59e8fe39b0975bc204daa978630724d278777a8c6b9778203d63297",
       "description": "Builds: DLC\nTags: PPSA16384, v01.000, EUR, 4.xx BackPork\nSize: 55GB\nCredits: Files: DUPLEX &amp; SiESPta; Backport: BestPig",
       "downloadSource": "https://pippo26442999.github.io/.exFAT/exFAT.json?v=1780302680008",
       "downloadLinks": [
