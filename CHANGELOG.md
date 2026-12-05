@@ -1,5 +1,23 @@
 # 📜 Journal des Mises à Jour (Changelog)
 
+## Build du 05/12/2026 à 15:30
+* **HOMEBREW_PAGE**
+  * `PS5Upload Play` (13.1.6) - *Mise à jour (Précédent: 13.1.3)*
+  * `Navi5` (1.0.3) - *Mise à jour (Précédent: 1.0.2)*
+  * `Pulsar` (0.7.0) - *Mise à jour (Précédent: 0.6.2)*
+  * `Call of Duty 3` (1.0) - *Nouveau*
+  * `OpenNOW PS5 - Prototype` (0.3.5) - *Mise à jour (Précédent: 0.3.3)*
+  * `Hell's Gate (PS5 Development)` (1.3.0) - *Nouveau*
+  * `Kid Icarus Uprising` (1.2) - *Nouveau*
+  * `Seeker` (01.001.000) - *Nouveau*
+  * `RadioPS5` (01.101.000) - *Mise à jour (Précédent: 01.000.000)*
+  * `Alembic` (0.8.1) - *Mise à jour (Précédent: 0.8.0)*
+  * `sm64coopdx` (1.2) - *Nouveau*
+  * `Prospero Chain` (01.000.001) - *Nouveau*
+  * `PS5 Backup Center` (3.3.0) - *Mise à jour (Précédent: 3.2.0)*
+  * `PS5 Center` (1.0.0) - *Nouveau*
+  * `PS5 Cleanup` (1.5) - *Mise à jour (Précédent: 1.4)*
+
 ## Build du 05/12/2026 à 01:09
 * **PAYLOADS**
   * `Pldmgr V0.6.6` (v0.6.6) - *Nouveau*

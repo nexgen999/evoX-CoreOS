@@ -88,15 +88,15 @@
         {
             "name": "PS5Upload Play",
             "filename": "FAKE99261.zip",
-            "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.3/PS5Upload-Play-FAKE99261-13.1.3.zip",
-            "local_path": "downloads/apps/homebrew_page/app/FAKE99261/13.1.3/FAKE99261.zip",
+            "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.6/PS5Upload-Play-FAKE99261-13.1.6.zip",
+            "local_path": "downloads/apps/homebrew_page/app/FAKE99261/13.1.6/FAKE99261.zip",
             "description": "Play a friend's PS5 game on your own PS5 with your controller. Open or join Play Rooms, chat and talk with the room, and set up Remote Play from the couch.",
-            "version": "13.1.3",
+            "version": "13.1.6",
             "category": "Apps",
             "kind": "app",
             "titleid": "FAKE99261",
             "author": "phantomptr",
-            "checksum": "0057a0ba8fde81e9cf257d09d103cf191b7a258b84f748a0a256e84bb3d60017",
+            "checksum": "013016335ac651468a47aaf4e1b3d85a8fd34dc8aafa73cadae3e4f3345b4600",
             "source": "https://github.com/phantomptr/ps5upload"
         },
         {
@@ -130,15 +130,15 @@
         {
             "name": "Navi5",
             "filename": "NAVI00001.zip",
-            "url": "https://github.com/willindiana/navi5/releases/download/v1.0.2/Navi5-01.000.002.zip",
-            "local_path": "downloads/apps/homebrew_page/app/NAVI00001/1.0.2/NAVI00001.zip",
+            "url": "https://github.com/willindiana/navi5/releases/download/v1.0.3/Navi5-01.000.003.zip",
+            "local_path": "downloads/apps/homebrew_page/app/NAVI00001/1.0.3/NAVI00001.zip",
             "description": "Navidrome/OpenSubsonic music client for jailbroken PS5, featuring a minimalist liquid-glass UI, artist, album and playlist browsing, search, and gapless playback.",
-            "version": "1.0.2",
+            "version": "1.0.3",
             "category": "Apps",
             "kind": "app",
             "titleid": "NAVI00001",
             "author": "willindiana",
-            "checksum": "9c439dc095808519c14f929ae7fab90a6f3714c582f0617e596ef2939dd9dbd7",
+            "checksum": "43632a41b730149518ced72f83ae7fc836eef1631bb070a6abb97e40d2d324c1",
             "source": "https://github.com/willindiana/navi5"
         },
         {
@@ -928,15 +928,15 @@
         {
             "name": "Pulsar",
             "filename": "PPSA78572.zip",
-            "url": "https://github.com/PulsarDesk/pulsar-embedded/releases/download/v0.6.2/pulsar-ps5-v0.6.2.zip",
-            "local_path": "downloads/apps/homebrew_page/app/PPSA78572/0.6.2/PPSA78572.zip",
+            "url": "https://github.com/PulsarDesk/pulsar-embedded/releases/download/v0.7.0/pulsar-ps5-v0.7.0.zip",
+            "local_path": "downloads/apps/homebrew_page/app/PPSA78572/0.7.0/PPSA78572.zip",
             "description": "Remote desktop and game streaming: play your PC or another PS5 on this console, or stream this PS5 to a PC, phone or TV, with HDR, DualSense haptics and up to four players.",
-            "version": "0.6.2",
+            "version": "0.7.0",
             "category": "Apps",
             "kind": "app",
             "titleid": "PPSA78572",
             "author": "PulsarDesk",
-            "checksum": "b4703bbac37137db757ba64a4f649909f62ffa63797db2066a394a45d258245c",
+            "checksum": "d03982164f40cee9f424c94d69100d670144f29ddd74b2f71f5c483482b84b72",
             "source": "https://github.com/PulsarDesk/pulsar-embedded"
         },
         {
@@ -1050,6 +1050,20 @@
             "author": "MrRobotto512",
             "checksum": "402f08b63d0e76668cd5f271f71fab12d9bd5fb95b166e0c7457f2a4cdfd852e",
             "source": "https://github.com/MrRobotto512/GameLib"
+        },
+        {
+            "name": "Call of Duty 3",
+            "filename": "PPSA90121.zip",
+            "url": "https://github.com/KongaTime/Call-Of-Duty-3-PS5-Port/releases/download/v1.0/Call.Of.Duty.3.PS5.Port.V1.0.zip",
+            "local_path": "downloads/apps/homebrew_page/game/PPSA90121/1.0/PPSA90121.zip",
+            "description": "Call of Duty 3 on PS5: Xbox 360 recompilation with an ISO launcher, up to 4K/60, mission progression and CoD3-styled achievements",
+            "version": "1.0",
+            "category": "Games",
+            "kind": "game",
+            "titleid": "PPSA90121",
+            "author": "KongaTime",
+            "checksum": "88fb99709d4c4e1bad025aafb3fe6924a9caa57f40cf4b41286f028108441002",
+            "source": "https://github.com/KongaTime/Call-Of-Duty-3-PS5-Port"
         },
         {
             "name": "Prospero Themes",
@@ -2034,15 +2048,15 @@
         {
             "name": "OpenNOW PS5 - Prototype",
             "filename": "PPSA99082.zip",
-            "url": "https://github.com/OpenCloudGaming/OpenNOW-PS5/releases/download/0.3.3/OpenNOW-PS5-0.3.3.zip",
-            "local_path": "downloads/apps/homebrew_page/app/PPSA99082/0.3.3/PPSA99082.zip",
+            "url": "https://github.com/OpenCloudGaming/OpenNOW-PS5/releases/download/0.3.5/OpenNOW-PS5-0.3.5.zip",
+            "local_path": "downloads/apps/homebrew_page/app/PPSA99082/0.3.5/PPSA99082.zip",
             "description": "Experimental native PS5 GeForce NOW client: a working, console-tested prototype with hardware decoding and GPU presentation.",
-            "version": "0.3.3",
+            "version": "0.3.5",
             "category": "Apps",
             "kind": "app",
             "titleid": "PPSA99082",
             "author": "OpenCloudGaming",
-            "checksum": "9556c13f489e1cb30c931a9183863f874abc9b6696af38b4862daa1f0758ce80",
+            "checksum": "7c647f872c907157577216e017b75f46a03092514d992fba6728153251814187",
             "source": "https://github.com/OpenCloudGaming/OpenNOW-PS5"
         },
         {
@@ -2648,6 +2662,20 @@
             "source": "https://github.com/griches/JamesPond2RobocodRecomp"
         },
         {
+            "name": "Hell's Gate (PS5 Development)",
+            "filename": "PPSA99342.zip",
+            "url": "https://github.com/KongaTime/Dantes-Inferno-PS5-Port/releases/download/v1.3.0/Dantes.Inferno.PS5.Port.V1.3.0.zip",
+            "local_path": "downloads/apps/homebrew_page/game/PPSA99342/1.3.0/PPSA99342.zip",
+            "description": "Play Dante’s Inferno on a homebrew-enabled PS5. The port includes a native renderer, PlayStation button prompts, and a launcher that prepares game data from your own Xbox 360 disc image.",
+            "version": "1.3.0",
+            "category": "Games",
+            "kind": "game",
+            "titleid": "PPSA99342",
+            "author": "KongaTime",
+            "checksum": "51dc21ce56acbc6c081f0f39dca79ca1cba604a827d3cca69156161a2cb3c33b",
+            "source": "https://github.com/KongaTime/Dantes-Inferno-PS5-Port"
+        },
+        {
             "name": "Steam Remote Play",
             "filename": "PPSA99350.zip",
             "url": "https://github.com/jmelovich/Steam-Link-PS5/releases/download/v1.2.0/PPSA99350.zip",
@@ -2732,6 +2760,20 @@
             "source": "https://github.com/Notedop/xbmc-ps5"
         },
         {
+            "name": "Kid Icarus Uprising",
+            "filename": "PPSA99423.zip",
+            "url": "https://github.com/KongaTime/Kid-Icarus-Uprising-PS5-Port/releases/download/v1.2/PPSA99423.zip",
+            "local_path": "downloads/apps/homebrew_page/game/PPSA99423/1.2/PPSA99423.zip",
+            "description": "Kid Icarus: Uprising on a homebrew-enabled PS5 at 4K and 60 FPS, from your own copy of the game. Unofficial fan port built on UprisingHack.",
+            "version": "1.2",
+            "category": "Games",
+            "kind": "game",
+            "titleid": "PPSA99423",
+            "author": "KongaTime",
+            "checksum": "0f00b7d2e0501dc2d69725175d87ffc2726c93511079bcef1b10e63c7bbf2955",
+            "source": "https://github.com/KongaTime/Kid-Icarus-Uprising-PS5-Port"
+        },
+        {
             "name": "ApricotGS",
             "filename": "PPSA99429.zip",
             "url": "https://github.com/BaZZtian/PS5-ApricotGS/releases/download/v00.040.007/ApricotGS-v00.040.007-PS5.zip",
@@ -2760,17 +2802,31 @@
             "source": "https://github.com/unicxrn/twispero"
         },
         {
+            "name": "Seeker",
+            "filename": "PPSA99477.zip",
+            "url": "https://github.com/Richie133/SeekerPS5/releases/download/01.001.000/PPSA99477.zip",
+            "local_path": "downloads/apps/homebrew_page/app/PPSA99477/01.001.000/PPSA99477.zip",
+            "description": "Soulseek p2p for ps5 Download music and chat with others",
+            "version": "01.001.000",
+            "category": "Apps",
+            "kind": "app",
+            "titleid": "PPSA99477",
+            "author": "Richie133",
+            "checksum": "102da12db4b71faf4e3866edf3548c688a3906d320a70dd8c113bb1cdb0663c8",
+            "source": "https://github.com/Richie133/SeekerPS5"
+        },
+        {
             "name": "RadioPS5",
             "filename": "PPSA99480.zip",
-            "url": "https://github.com/Richie133/RadioPS5/releases/download/01.000.000/PPSA99480.zip",
-            "local_path": "downloads/apps/homebrew_page/app/PPSA99480/01.000.000/PPSA99480.zip",
+            "url": "https://github.com/Richie133/RadioPS5/releases/download/01.101.000/PPSA99480.zip",
+            "local_path": "downloads/apps/homebrew_page/app/PPSA99480/01.101.000/PPSA99480.zip",
             "description": "Play music on the radio via the internet on ps5",
-            "version": "01.000.000",
+            "version": "01.101.000",
             "category": "Apps",
             "kind": "app",
             "titleid": "PPSA99480",
             "author": "Richie133",
-            "checksum": "acc40898c39364f161fc4a6dcee685c47ebda1eb3d1021e3bb97a5c0edd68e1b",
+            "checksum": "2d7c4ad7f60d2d4c27d47a003a09857ac7d44dc722fcc0a87be2ef53018f4d3b",
             "source": "https://github.com/Richie133/RadioPS5"
         },
         {
@@ -2958,15 +3014,15 @@
         {
             "name": "Alembic",
             "filename": "PPSA99594.zip",
-            "url": "https://github.com/fthdgn-gh/Alembic/releases/download/v0.8.0/alembic-app-v0.8.0.zip",
-            "local_path": "downloads/apps/homebrew_page/tool/PPSA99594/0.8.0/PPSA99594.zip",
+            "url": "https://github.com/fthdgn-gh/Alembic/releases/download/v0.8.1/alembic-app-v0.8.1.zip",
+            "local_path": "downloads/apps/homebrew_page/tool/PPSA99594/0.8.1/PPSA99594.zip",
             "description": "Converts PS5 and PS4 packages and game dumps between FPKG, exFAT, FFPKG, FFPFS and FFPFSC images, on the console or with a PC, also on SMB, NFS, WebDAV and FTP servers.",
-            "version": "0.8.0",
+            "version": "0.8.1",
             "category": "Tools",
             "kind": "tool",
             "titleid": "PPSA99594",
             "author": "Fatih Doğan",
-            "checksum": "12f5e520cb1fd25172ffe15e440c03b66f446684405dda7c00fb8ed681b7f04a",
+            "checksum": "768735cf79aa66404b1c3c1813a8f350f2ad9f741ea400faf6ea3e2ac5c60096",
             "source": "https://github.com/fthdgn-gh/Alembic"
         },
         {
@@ -3108,6 +3164,20 @@
             "author": "mshivam019",
             "checksum": "8c04cb3d4e8c4158b79bfd27e63670c15433f596e1c362090ef56c20d6cd1ac1",
             "source": "https://github.com/mshivam019/ww-ps5"
+        },
+        {
+            "name": "sm64coopdx",
+            "filename": "PPSA99643.zip",
+            "url": "https://github.com/KongaTime/SM64CoopDX-PS5-Edition/releases/download/v1.2/SM64CoopDX.PS5.Edition.V1.2.zip",
+            "local_path": "downloads/apps/homebrew_page/game/PPSA99643/1.2/PPSA99643.zip",
+            "description": "SM64CoopDX on PS5: online co-op Super Mario 64 running natively at 60 fps, with a launcher, a built-in mod browser and the PS5 keyboard. No ROM included.",
+            "version": "1.2",
+            "category": "Games",
+            "kind": "game",
+            "titleid": "PPSA99643",
+            "author": "KongaTime",
+            "checksum": "77001959dd6ad8d353b731bfee10e63b2776aa2b92a71ee5e3e0d53b72d547e4",
+            "source": "https://github.com/KongaTime/SM64CoopDX-PS5-Edition"
         },
         {
             "name": "Animal Crossing for PS5",
@@ -3320,6 +3390,20 @@
             "source": "https://github.com/RafaelNGP/psbox-cloud-gaming"
         },
         {
+            "name": "Prospero Chain",
+            "filename": "PPSA99813.zip",
+            "url": "https://github.com/FSKiller/Prospero-Chain/releases/download/01.000.001/Prospero-Chain-PS5-01.000.001.zip",
+            "local_path": "downloads/apps/homebrew_page/game/PPSA99813/01.000.001/PPSA99813.zip",
+            "description": "Experimental native PS5 port of Astral Chain. Requires a private PC build from your own game files; the public ZIP is a setup shell.",
+            "version": "01.000.001",
+            "category": "Games",
+            "kind": "game",
+            "titleid": "PPSA99813",
+            "author": "FSKiller",
+            "checksum": "0d8c91aacef9348f43c2a1f8801dd4c9a103edf0c3f08713cdfabfa46b632e8e",
+            "source": "https://github.com/FSKiller/Prospero-Chain"
+        },
+        {
             "name": "Estante",
             "filename": "PPSA99841.zip",
             "url": "https://github.com/kauansilvalopes/estante/releases/download/v0.5.8/Estante-v0.5.8-PPSA99841.zip",
@@ -3504,16 +3588,30 @@
         {
             "name": "PS5 Backup Center",
             "filename": "PPSA99950.zip",
-            "url": "https://github.com/consolecenterstudio/ps5-backup-center/releases/download/v3.2.0/PPSA99950.zip",
-            "local_path": "downloads/apps/homebrew_page/tool/PPSA99950/3.2.0/PPSA99950.zip",
-            "description": "Download, install, transfer and share games via BitTorrent and shared links. Manage libraries and back up, compare and restore saves across PS5, USB, NAS and cloud, from your TV or browser.",
-            "version": "3.2.0",
+            "url": "https://github.com/consolecenterstudio/ps5-backup-center/releases/download/v3.3.0/PPSA99950.zip",
+            "local_path": "downloads/apps/homebrew_page/tool/PPSA99950/3.3.0/PPSA99950.zip",
+            "description": "Back up and restore your whole PS5: games, apps, saves, captures and settings. Automatic backups and simple transfers to USB, NAS, cloud or another PS5, from your TV or browser.",
+            "version": "3.3.0",
             "category": "Tools",
             "kind": "tool",
             "titleid": "PPSA99950",
             "author": "Console Center Studio",
-            "checksum": "f8622c81291659bbf33948f8055f287e0bd075d3fd2ab98b277d33b2d5838378",
+            "checksum": "075b33238c99ae5792dd8efeefae8a025e715e0be826cd405ba9cea6a3eaeffa",
             "source": "https://github.com/consolecenterstudio/ps5-backup-center"
+        },
+        {
+            "name": "PS5 Center",
+            "filename": "PPSA99951.zip",
+            "url": "https://github.com/consolecenterstudio/ps5-center/releases/download/v1.0.0/PPSA99951.zip",
+            "local_path": "downloads/apps/homebrew_page/tool/PPSA99951/1.0.0/PPSA99951.zip",
+            "description": "Remote play, parental controls and every PS5 in your home from your TV or browser. Install on several consoles, browse games, view activity, captures and console health.",
+            "version": "1.0.0",
+            "category": "Tools",
+            "kind": "tool",
+            "titleid": "PPSA99951",
+            "author": "Console Center Studio",
+            "checksum": "f3c349abece08eb550c724c634b71a91f0ba3fee442c3ca0f61ea6d77fa34ab4",
+            "source": "https://github.com/consolecenterstudio/ps5-center"
         },
         {
             "name": "New Blitz 2027",
@@ -3630,15 +3728,15 @@
         {
             "name": "PS5 Cleanup",
             "filename": "PSCL00001.zip",
-            "url": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.4/PS5Cleanup_App_1.4.zip",
-            "local_path": "downloads/apps/homebrew_page/tool/PSCL00001/1.4/PSCL00001.zip",
+            "url": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.5/PS5Cleanup_App_1.5.zip",
+            "local_path": "downloads/apps/homebrew_page/tool/PSCL00001/1.5/PSCL00001.zip",
             "description": "Cleans up a jailbroken PS5 like new without a reinstall: finds leftovers of games, homebrew and payloads and deletes only what you confirm.",
-            "version": "1.4",
+            "version": "1.5",
             "category": "Tools",
             "kind": "tool",
             "titleid": "PSCL00001",
             "author": "da_Chris86",
-            "checksum": "23d53216bee6f47f5860b516d0b1614aa02ae118d1ac858a6b9a5910773d497b",
+            "checksum": "6abbaddec245b15a79c04b8322d9f826ab46134daa54db0b6ae703788f0e3dc2",
             "source": "https://github.com/xXBneutzerNameXx/PS5-Cleanup"
         },
         {

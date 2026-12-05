@@ -464,6 +464,20 @@
       "source": "https://github.com/futurepr0n/PSteroid5"
     },
     {
+      "name": "Call of Duty 3",
+      "filename": "PPSA90121.zip",
+      "url": "https://github.com/KongaTime/Call-Of-Duty-3-PS5-Port/releases/download/v1.0/Call.Of.Duty.3.PS5.Port.V1.0.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA90121/1.0/PPSA90121.zip",
+      "description": "Call of Duty 3 on PS5: Xbox 360 recompilation with an ISO launcher, up to 4K/60, mission progression and CoD3-styled achievements",
+      "version": "1.0",
+      "category": "Games",
+      "kind": "game",
+      "titleid": "PPSA90121",
+      "author": "KongaTime",
+      "checksum": "88fb99709d4c4e1bad025aafb3fe6924a9caa57f40cf4b41286f028108441002",
+      "source": "https://github.com/KongaTime/Call-Of-Duty-3-PS5-Port"
+    },
+    {
       "name": "Breath of the Wild",
       "filename": "PPSA90212.zip",
       "url": "https://github.com/bizkut/SavageWindRecomp/releases/download/ps5-v0.2.1/SavageWind-PS5-ps5-v0.2.1.zip",
@@ -1164,6 +1178,20 @@
       "source": "https://github.com/griches/JamesPond2RobocodRecomp"
     },
     {
+      "name": "Hell's Gate (PS5 Development)",
+      "filename": "PPSA99342.zip",
+      "url": "https://github.com/KongaTime/Dantes-Inferno-PS5-Port/releases/download/v1.3.0/Dantes.Inferno.PS5.Port.V1.3.0.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA99342/1.3.0/PPSA99342.zip",
+      "description": "Play Dante’s Inferno on a homebrew-enabled PS5. The port includes a native renderer, PlayStation button prompts, and a launcher that prepares game data from your own Xbox 360 disc image.",
+      "version": "1.3.0",
+      "category": "Games",
+      "kind": "game",
+      "titleid": "PPSA99342",
+      "author": "KongaTime",
+      "checksum": "51dc21ce56acbc6c081f0f39dca79ca1cba604a827d3cca69156161a2cb3c33b",
+      "source": "https://github.com/KongaTime/Dantes-Inferno-PS5-Port"
+    },
+    {
       "name": "NFS Black Box",
       "filename": "PPSA99403.zip",
       "url": "https://github.com/lavavex/nfs-blackbox-ps5/releases/download/01.000.010/PPSA99403.zip",
@@ -1204,6 +1232,20 @@
       "author": "7tg",
       "checksum": "6da4e6d24f5d51579a5ee78982f1c3b238d589cdbc893f101ebc1c2eae8c3fc8",
       "source": "https://github.com/7tg/futbol13"
+    },
+    {
+      "name": "Kid Icarus Uprising",
+      "filename": "PPSA99423.zip",
+      "url": "https://github.com/KongaTime/Kid-Icarus-Uprising-PS5-Port/releases/download/v1.2/PPSA99423.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA99423/1.2/PPSA99423.zip",
+      "description": "Kid Icarus: Uprising on a homebrew-enabled PS5 at 4K and 60 FPS, from your own copy of the game. Unofficial fan port built on UprisingHack.",
+      "version": "1.2",
+      "category": "Games",
+      "kind": "game",
+      "titleid": "PPSA99423",
+      "author": "KongaTime",
+      "checksum": "0f00b7d2e0501dc2d69725175d87ffc2726c93511079bcef1b10e63c7bbf2955",
+      "source": "https://github.com/KongaTime/Kid-Icarus-Uprising-PS5-Port"
     },
     {
       "name": "ApricotGS",
@@ -1388,6 +1430,20 @@
       "source": "https://github.com/mshivam019/ww-ps5"
     },
     {
+      "name": "sm64coopdx",
+      "filename": "PPSA99643.zip",
+      "url": "https://github.com/KongaTime/SM64CoopDX-PS5-Edition/releases/download/v1.2/SM64CoopDX.PS5.Edition.V1.2.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA99643/1.2/PPSA99643.zip",
+      "description": "SM64CoopDX on PS5: online co-op Super Mario 64 running natively at 60 fps, with a launcher, a built-in mod browser and the PS5 keyboard. No ROM included.",
+      "version": "1.2",
+      "category": "Games",
+      "kind": "game",
+      "titleid": "PPSA99643",
+      "author": "KongaTime",
+      "checksum": "77001959dd6ad8d353b731bfee10e63b2776aa2b92a71ee5e3e0d53b72d547e4",
+      "source": "https://github.com/KongaTime/SM64CoopDX-PS5-Edition"
+    },
+    {
       "name": "Animal Crossing for PS5",
       "filename": "PPSA99660.zip",
       "url": "https://github.com/mshivam019/ac-ps5/releases/download/v1.0.0/PPSA99660.zip",
@@ -1484,6 +1540,20 @@
       "author": "BaZZtian",
       "checksum": "c3d080b5a92d40beb91edf0e0449a91b4d0126ca9a46bb58ced414adedcc34a7",
       "source": "https://github.com/BaZZtian/PhazonPrime-PS5"
+    },
+    {
+      "name": "Prospero Chain",
+      "filename": "PPSA99813.zip",
+      "url": "https://github.com/FSKiller/Prospero-Chain/releases/download/01.000.001/Prospero-Chain-PS5-01.000.001.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA99813/01.000.001/PPSA99813.zip",
+      "description": "Experimental native PS5 port of Astral Chain. Requires a private PC build from your own game files; the public ZIP is a setup shell.",
+      "version": "01.000.001",
+      "category": "Games",
+      "kind": "game",
+      "titleid": "PPSA99813",
+      "author": "FSKiller",
+      "checksum": "0d8c91aacef9348f43c2a1f8801dd4c9a103edf0c3f08713cdfabfa46b632e8e",
+      "source": "https://github.com/FSKiller/Prospero-Chain"
     },
     {
       "name": "Soulcalibur I PS5",

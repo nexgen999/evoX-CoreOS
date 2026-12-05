@@ -44,7 +44,7 @@
       <title>PS5Upload Play</title>
       <link>https://github.com/phantomptr/ps5upload</link>
       <description>Play a friend's PS5 game on your own PS5 with your controller. Open or join Play Rooms, chat and talk with the room, and set up Remote Play from the couch.</description>
-      <pubDate>13.1.3</pubDate>
+      <pubDate>13.1.6</pubDate>
     </item>
     <item>
       <title>Forgotten Warrior Remastered</title>
@@ -62,7 +62,7 @@
       <title>Navi5</title>
       <link>https://github.com/willindiana/navi5</link>
       <description>Navidrome/OpenSubsonic music client for jailbroken PS5, featuring a minimalist liquid-glass UI, artist, album and playlist browsing, search, and gapless playback.</description>
-      <pubDate>1.0.2</pubDate>
+      <pubDate>1.0.3</pubDate>
     </item>
     <item>
       <title>PlayKaraoke</title>
@@ -404,7 +404,7 @@
       <title>Pulsar</title>
       <link>https://github.com/PulsarDesk/pulsar-embedded</link>
       <description>Remote desktop and game streaming: play your PC or another PS5 on this console, or stream this PS5 to a PC, phone or TV, with HDR, DualSense haptics and up to four players.</description>
-      <pubDate>0.6.2</pubDate>
+      <pubDate>0.7.0</pubDate>
     </item>
     <item>
       <title>multiMAN</title>
@@ -453,6 +453,12 @@
       <link>https://github.com/MrRobotto512/GameLib</link>
       <description>A storefront for your own game backups: browse your library on the PS5 and download titles to the console over your home network.</description>
       <pubDate>01.000.000</pubDate>
+    </item>
+    <item>
+      <title>Call of Duty 3</title>
+      <link>https://github.com/KongaTime/Call-Of-Duty-3-PS5-Port</link>
+      <description>Call of Duty 3 on PS5: Xbox 360 recompilation with an ISO launcher, up to 4K/60, mission progression and CoD3-styled achievements</description>
+      <pubDate>1.0</pubDate>
     </item>
     <item>
       <title>Prospero Themes</title>
@@ -878,7 +884,7 @@
       <title>OpenNOW PS5 - Prototype</title>
       <link>https://github.com/OpenCloudGaming/OpenNOW-PS5</link>
       <description>Experimental native PS5 GeForce NOW client: a working, console-tested prototype with hardware decoding and GPU presentation.</description>
-      <pubDate>0.3.3</pubDate>
+      <pubDate>0.3.5</pubDate>
     </item>
     <item>
       <title>wiliwili</title>
@@ -1139,6 +1145,12 @@
       <pubDate>1.0.2</pubDate>
     </item>
     <item>
+      <title>Hell's Gate (PS5 Development)</title>
+      <link>https://github.com/KongaTime/Dantes-Inferno-PS5-Port</link>
+      <description>Play Dante’s Inferno on a homebrew-enabled PS5. The port includes a native renderer, PlayStation button prompts, and a launcher that prepares game data from your own Xbox 360 disc image.</description>
+      <pubDate>1.3.0</pubDate>
+    </item>
+    <item>
       <title>Steam Remote Play</title>
       <link>https://github.com/jmelovich/Steam-Link-PS5</link>
       <description>An unofficial Steam Remote Play client for PS5.</description>
@@ -1175,6 +1187,12 @@
       <pubDate>22.000.004</pubDate>
     </item>
     <item>
+      <title>Kid Icarus Uprising</title>
+      <link>https://github.com/KongaTime/Kid-Icarus-Uprising-PS5-Port</link>
+      <description>Kid Icarus: Uprising on a homebrew-enabled PS5 at 4K and 60 FPS, from your own copy of the game. Unofficial fan port built on UprisingHack.</description>
+      <pubDate>1.2</pubDate>
+    </item>
+    <item>
       <title>ApricotGS</title>
       <link>https://github.com/BaZZtian/PS5-ApricotGS</link>
       <description>Play supported German HeartGold and SoulSilver dumps on PS5. Add your own .nds file; the app prepares it locally and keeps separate saves. No game data included.</description>
@@ -1187,10 +1205,16 @@
       <pubDate>1.2.0-beta.1</pubDate>
     </item>
     <item>
+      <title>Seeker</title>
+      <link>https://github.com/Richie133/SeekerPS5</link>
+      <description>Soulseek p2p for ps5 Download music and chat with others</description>
+      <pubDate>01.001.000</pubDate>
+    </item>
+    <item>
       <title>RadioPS5</title>
       <link>https://github.com/Richie133/RadioPS5</link>
       <description>Play music on the radio via the internet on ps5</description>
-      <pubDate>01.000.000</pubDate>
+      <pubDate>01.101.000</pubDate>
     </item>
     <item>
       <title>Halo: Combat Evolved</title>
@@ -1274,7 +1298,7 @@
       <title>Alembic</title>
       <link>https://github.com/fthdgn-gh/Alembic</link>
       <description>Converts PS5 and PS4 packages and game dumps between FPKG, exFAT, FFPKG, FFPFS and FFPFSC images, on the console or with a PC, also on SMB, NFS, WebDAV and FTP servers.</description>
-      <pubDate>0.8.0</pubDate>
+      <pubDate>0.8.1</pubDate>
     </item>
     <item>
       <title>Cloud Play</title>
@@ -1335,6 +1359,12 @@
       <link>https://github.com/mshivam019/ww-ps5</link>
       <description>Native PS5 port of Wind Waker HD. Requires game files prepared from your own USA Wii U dump.</description>
       <pubDate>ps5-v0.1.2</pubDate>
+    </item>
+    <item>
+      <title>sm64coopdx</title>
+      <link>https://github.com/KongaTime/SM64CoopDX-PS5-Edition</link>
+      <description>SM64CoopDX on PS5: online co-op Super Mario 64 running natively at 60 fps, with a launcher, a built-in mod browser and the PS5 keyboard. No ROM included.</description>
+      <pubDate>1.2</pubDate>
     </item>
     <item>
       <title>Animal Crossing for PS5</title>
@@ -1427,6 +1457,12 @@
       <pubDate>1.9.2</pubDate>
     </item>
     <item>
+      <title>Prospero Chain</title>
+      <link>https://github.com/FSKiller/Prospero-Chain</link>
+      <description>Experimental native PS5 port of Astral Chain. Requires a private PC build from your own game files; the public ZIP is a setup shell.</description>
+      <pubDate>01.000.001</pubDate>
+    </item>
+    <item>
       <title>Estante</title>
       <link>https://github.com/kauansilvalopes/estante</link>
       <description>Native PS5 library organizer: 3D shelf and catalogue, collections, favourites and emulator libraries with covers. EN/PT/ES.</description>
@@ -1507,8 +1543,14 @@
     <item>
       <title>PS5 Backup Center</title>
       <link>https://github.com/consolecenterstudio/ps5-backup-center</link>
-      <description>Download, install, transfer and share games via BitTorrent and shared links. Manage libraries and back up, compare and restore saves across PS5, USB, NAS and cloud, from your TV or browser.</description>
-      <pubDate>3.2.0</pubDate>
+      <description>Back up and restore your whole PS5: games, apps, saves, captures and settings. Automatic backups and simple transfers to USB, NAS, cloud or another PS5, from your TV or browser.</description>
+      <pubDate>3.3.0</pubDate>
+    </item>
+    <item>
+      <title>PS5 Center</title>
+      <link>https://github.com/consolecenterstudio/ps5-center</link>
+      <description>Remote play, parental controls and every PS5 in your home from your TV or browser. Install on several consoles, browse games, view activity, captures and console health.</description>
+      <pubDate>1.0.0</pubDate>
     </item>
     <item>
       <title>New Blitz 2027</title>
@@ -1562,7 +1604,7 @@
       <title>PS5 Cleanup</title>
       <link>https://github.com/xXBneutzerNameXx/PS5-Cleanup</link>
       <description>Cleans up a jailbroken PS5 like new without a reinstall: finds leftovers of games, homebrew and payloads and deletes only what you confirm.</description>
-      <pubDate>1.4</pubDate>
+      <pubDate>1.5</pubDate>
     </item>
     <item>
       <title>PS Play 3.0</title>
