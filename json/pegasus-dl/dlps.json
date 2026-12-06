@@ -4,12 +4,12 @@
   "packages": [
     {
       "titleId": "PPSA34056",
-      "title": "Rayman Legends Retold Deluxe Edition (DLC)",
-      "createdAt": "2026-12-05T16:30:11.404Z",
-      "category": "dlc",
+      "title": "Rayman Legends Retold Deluxe Edition",
+      "createdAt": "2026-12-06T01:15:34.132Z",
+      "category": "game",
       "posterUrl": "https://pegasus-dl.dev/api/posters/c1189b850051228a7c7da26fe8ed9881832d6650b69aa167fe5b2681bc7a4149",
       "originalPosterUrl": "https://pegasus-dl.dev/api/posters/8f32dcae197f8197981a8eadd3c4a1937dd2e005b240bfae94542bea39b696c3",
-      "description": "Region: EUR\nRelease note: Works on 12.xx and higher Deluxe Edition and Preorder DLC are unlocked after installing all 7 pkg in _DUPLEX_ folder: Here Internet connection, Ubisoft Account and PlayStationNetwork account required to access online features.\nContributor: @DUPLEX",
+      "description": "Variant: EUR 12.xx\nRegion: EUR\nRelease note: Works on 12.xx and higher Deluxe Edition and Preorder DLC are unlocked after installing all 7 pkg in _DUPLEX_ folder: Here Internet connection, Ubisoft Account and PlayStationNetwork account required to access online features.\nContributor: @DUPLEX\n\nVariant: EUR exFAT 01.000\nRegion: EUR\nRelease note: exFAT format — FW 01.000 — 4.xx BackPort\nContributor: pippo",
       "downloadSource": "https://dlpsgame.com/rayman-legends-retold-deluxe-edition-ps5/",
       "downloadLinks": [
         {
@@ -35,6 +35,22 @@
         {
           "name": "EUR 12.xx Game (v01.000.000) (Deluxe Edition & Preorder DLC) - Vikingfile part 2",
           "url": "https://vikingfile.com/f/IihkfUW1Z0"
+        },
+        {
+          "name": "EUR exFAT 01.000 Base - AKIA (exFAT)",
+          "url": "https://link-vault.org/c/s9rtNrPS#AkiraBox"
+        },
+        {
+          "name": "EUR exFAT 01.000 Base - VIKI (exFAT)",
+          "url": "https://link-vault.org/c/s9rtNrPS#VikingFile"
+        },
+        {
+          "name": "EUR exFAT 01.000 Base - DATA (exFAT)",
+          "url": "https://link-vault.org/c/s9rtNrPS#DataNodes"
+        },
+        {
+          "name": "EUR exFAT 01.000 Base - Vault (exFAT)",
+          "url": "https://link-vault.org/c/s9rtNrPS#DataVaults"
         }
       ]
     },
@@ -20143,7 +20159,7 @@
       "category": "game",
       "posterUrl": "https://pegasus-dl.dev/api/posters/dadff1f28be52511d8a77f9ea4fcdca40ef0311415df6901127f82fb173f0dcf",
       "originalPosterUrl": "https://pegasus-dl.dev/api/posters/d4dc4541d774120cc92be552f0cb60b7b0a15370cf4c60573a277abd1d396618",
-      "description": "Variant: EUR 11.xx\nRegion: EUR\nRelease note: Works on 11.xx and higher\nPassword: DLPSGAME.COM\n\nVariant: EUR exFAT 01.007.001\nRegion: EUR\nRelease note: exFAT format — FW 01.007.001 — 4.xx BackPort\nContributor: pippo",
+      "description": "Region: EUR\nRelease note: Works on 11.xx and higher\nPassword: DLPSGAME.COM",
       "downloadSource": "https://dlpsgame.com/dying-light-the-beast-ps5/",
       "downloadLinks": [
         {
@@ -20205,22 +20221,6 @@
         {
           "name": "EUR 11.xx Base - Vikingfile part 3",
           "url": "https://vikingfile.com/f/GB4iLySVGh"
-        },
-        {
-          "name": "EUR exFAT 01.007.001 Base - DataNodes",
-          "url": "https://datanodes.to/1pzbw7mppkig"
-        },
-        {
-          "name": "EUR exFAT 01.007.001 Base - FileKeeper",
-          "url": "https://filekeeper.net/h3bv06psomq5"
-        },
-        {
-          "name": "EUR exFAT 01.007.001 Base - Akirabox",
-          "url": "https://akirabox.com/BnkmWv9Q0GR0/file"
-        },
-        {
-          "name": "EUR exFAT 01.007.001 Base - Vikingfile",
-          "url": "https://vikingfile.com/f/7WuLdf3NYF"
         }
       ]
     },
@@ -23705,6 +23705,30 @@
         {
           "name": "EUR exFAT 01.000.004 Base - Vault (exFAT)",
           "url": "https://datavaults.co/2n0yn8cusqzy"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA15959",
+      "title": "Pixel Ripped 1978 An Atari Adventure",
+      "createdAt": "2026-12-06T01:15:34.132Z",
+      "category": "game",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/dbb4cb0da11640689bfc980d172d4e35dc33f07eb3bb7a8d3ed6225a0b485835",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/2ea3a6eb7b3926ff927340298f8a601724def1bc782b59b477e7c7996f07658f",
+      "description": "Region: EUR\nRelease note: Works on 6.xx and higher\nContributor: VAiR3Z1610",
+      "downloadSource": "https://dlpsgame.com/pixel-ripped-1978-an-atari-adventure-ps5/",
+      "downloadLinks": [
+        {
+          "name": "EUR 6.xx Base - Akirabox",
+          "url": "https://akirabox.to/vgKGxBW6438Q/file"
+        },
+        {
+          "name": "EUR 6.xx Base - Rootz",
+          "url": "https://www.rootz.so/d/1X5ktk"
+        },
+        {
+          "name": "EUR 6.xx Base - Vikingfile",
+          "url": "https://vikingfile.com/f/sJGxt5ZXxK"
         }
       ]
     },
@@ -32185,6 +32209,30 @@
       ]
     },
     {
+      "titleId": "PPSA15235",
+      "title": "Pixel Ripped 1995",
+      "createdAt": "2026-12-06T01:15:34.132Z",
+      "category": "game",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/839825a23f9e7803be2dd55fdff4ff2305e4c4c54b88c015e8ac75db0c896602",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/7a62cb79c75e7406bd92c022f4b8d18bf26c4dca671091aab91d21beb4379293",
+      "description": "Region: EUR\nRelease note: Works on 7.xx and higher\nContributor: VAiR3Z1610",
+      "downloadSource": "https://dlpsgame.com/pixel-ripped-1995-ps5/",
+      "downloadLinks": [
+        {
+          "name": "EUR 7.xx Base - Akirabox",
+          "url": "https://akirabox.to/Z9dzBXELOmk1/file"
+        },
+        {
+          "name": "EUR 7.xx Base - Rootz",
+          "url": "https://www.rootz.so/d/1T3u2C"
+        },
+        {
+          "name": "EUR 7.xx Base - Vikingfile",
+          "url": "https://vikingfile.com/f/pgwLEjsOzj"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA10906",
       "title": "Atelier Marie Remake The Alchemist of Salburg Digital Deluxe Edition",
       "createdAt": "2026-10-16T21:48:35.923Z",
@@ -39297,6 +39345,30 @@
         {
           "name": "JPN to EUR Languages exFAT 01.320 Base - Vault (exFAT)",
           "url": "https://datavaults.co/thtdjoa0rggj"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA09575",
+      "title": "Startenders Intergalactic Bartending",
+      "createdAt": "2026-12-06T01:15:34.132Z",
+      "category": "game",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/45b6611a135ac235f3f56084ec96fb4858bb679d295c7292af0c58cba37fd87b",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/c8804562786b5db3a742dea17c437736e354ab02dec2cc4f5881574505f14d0d",
+      "description": "Region: EUR\nRelease note: Works on 5.xx and higher\nContributor: VAiR3Z1610",
+      "downloadSource": "https://dlpsgame.com/startenders-intergalactic-bartending-ps5/",
+      "downloadLinks": [
+        {
+          "name": "EUR 5.xx Base - Akirabox",
+          "url": "https://akirabox.to/9QWmpOkjxGEB/file"
+        },
+        {
+          "name": "EUR 5.xx Base - Rootz",
+          "url": "https://www.rootz.so/d/ORMzw"
+        },
+        {
+          "name": "EUR 5.xx Base - Vikingfile",
+          "url": "https://vikingfile.com/f/6onAQPHgcH"
         }
       ]
     },
@@ -134405,7 +134477,7 @@
       "category": "game",
       "posterUrl": "https://pegasus-dl.dev/api/posters/8418c568e1ed713c31b4f9e3de9730e29c1b2a6723a5845107e98bc6e9e345f0",
       "originalPosterUrl": "https://pegasus-dl.dev/api/posters/91884e4aaba49e00415e54aa26d505f9d154b2deeaeb8f1d66cf3de03907104c",
-      "description": "Variant: EUR\nRegion: EUR\nContributor: @DUPLEX &amp; C4our20 &amp; TRIFECTA\nPassword: DLPSGAME.COM\n\nVariant: EUR exFAT 01.000\nRegion: EUR\nRelease note: exFAT format — FW 01.000 — 4.xx BackPort\nContributor: pippo",
+      "description": "Variant: EUR\nRegion: EUR\nContributor: @DUPLEX &amp; C4our20 &amp; TRIFECTA\nPassword: DLPSGAME.COM\n\nVariant: EUR exFAT 01.005\nRegion: EUR\nRelease note: exFAT format — FW 01.005 — 4.xx BackPort\nContributor: pippo",
       "downloadSource": "https://dlpsgame.com/the-chant-ps5/",
       "downloadLinks": [
         {
@@ -134449,24 +134521,20 @@
           "url": "https://1fichier.com/?tbpowktskpwuea0ghm32"
         },
         {
-          "name": "EUR exFAT 01.000 Base - AKIA (exFAT)",
-          "url": "https://akirabox.com/qLQ36qaEPm19/file"
+          "name": "EUR exFAT 01.005 Base - AKIA (exFAT)",
+          "url": "https://link-vault.org/c/dPtZi6Bj#AkiraBox"
         },
         {
-          "name": "EUR exFAT 01.000 Base - VIKI (exFAT)",
-          "url": "https://vikingfile.com/f/c9aVfQtZjm"
+          "name": "EUR exFAT 01.005 Base - VIKI (exFAT)",
+          "url": "https://link-vault.org/c/dPtZi6Bj#VikingFile"
         },
         {
-          "name": "EUR exFAT 01.000 Base - DATA (exFAT)",
-          "url": "https://datanodes.to/m0ht91hmhtwr"
+          "name": "EUR exFAT 01.005 Base - DATA (exFAT)",
+          "url": "https://link-vault.org/c/dPtZi6Bj#DataNodes"
         },
         {
-          "name": "EUR exFAT 01.000 Base - FileK (exFAT)",
-          "url": "https://filekeeper.net/cw2o0sqpmkzv"
-        },
-        {
-          "name": "EUR exFAT 01.000 Base - Vault (exFAT)",
-          "url": "https://datavaults.co/0kaklzzsw9eg"
+          "name": "EUR exFAT 01.005 Base - Vault (exFAT)",
+          "url": "https://link-vault.org/c/dPtZi6Bj#DataVaults"
         }
       ]
     },
@@ -154849,6 +154917,35 @@
       ]
     },
     {
+      "titleId": "PPSA24003",
+      "title": "[exFAT] Dying Light The Beast Definitive Edition",
+      "createdAt": "2026-12-06T01:15:34.132Z",
+      "version": "01.007.001",
+      "category": "game",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/dadff1f28be52511d8a77f9ea4fcdca40ef0311415df6901127f82fb173f0dcf",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/d4dc4541d774120cc92be552f0cb60b7b0a15370cf4c60573a277abd1d396618",
+      "description": "Region: EUR\nRelease note: exFAT format — FW 01.007.001 — 4.xx BackPort\nContributor: pippo",
+      "downloadSource": "https://pub-d5f4def955404492b20262ad2a0dc12a.r2.dev/games_ps5_cache.json",
+      "downloadLinks": [
+        {
+          "name": "EUR exFAT 01.007.001 Base - DATA (exFAT)",
+          "url": "https://link-vault.org/c/zTP0Zksr#DataNodes"
+        },
+        {
+          "name": "EUR exFAT 01.007.001 Base - FileK (exFAT)",
+          "url": "https://link-vault.org/c/zTP0Zksr#FileKeeper"
+        },
+        {
+          "name": "EUR exFAT 01.007.001 Base - AKIA (exFAT)",
+          "url": "https://link-vault.org/c/zTP0Zksr#AkiraBox"
+        },
+        {
+          "name": "EUR exFAT 01.007.001 Base - VIKI (exFAT)",
+          "url": "https://link-vault.org/c/zTP0Zksr#VikingFile"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA08586",
       "title": "[exFAT] DRAGON BALL XENOVERSE 2 Special Edition",
       "createdAt": "2026-12-04T17:14:57.474Z",
@@ -160888,6 +160985,7 @@
       "titleId": "PPSA19936",
       "title": "[exFAT] Turok 3 Shadow of Oblivion",
       "createdAt": "2026-10-16T21:48:35.923Z",
+      "version": "01.000",
       "category": "game",
       "posterUrl": "https://pegasus-dl.dev/api/posters/caa05f7327fb10449175713409ec66a2a2bfa039a04e382c13c01377bc9f4c2b",
       "originalPosterUrl": "https://pegasus-dl.dev/api/posters/f0256d969d2b8ab0a48214d7f4ac13536366a7eac85de23322e74384d043c695",

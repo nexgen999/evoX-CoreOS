@@ -1,5 +1,21 @@
 # 📜 Journal des Mises à Jour (Changelog)
 
+## Build du 06/12/2026 à 06:04
+* **PAYLOADS**
+  * `Memdbg Vnightly-20261112-G6E31144` (MemDBG) - *Mise à jour (Précédent: nightly-20261112-g6e31144)*
+* **APPS**
+  * `Ppsa99000` (v1.000.122) - *Mise à jour (Précédent: v1.000.121)*
+* **HOMEBREW_PAGE**
+  * `Playden` (0.13.0-beta.5) - *Mise à jour (Précédent: 0.13.0-beta.4)*
+  * `PS5Upload Play` (13.1.8) - *Mise à jour (Précédent: 13.1.7)*
+  * `Zork I-II-III` (01.000.002) - *Nouveau*
+  * `ProsperoSunshine` (0.8.1) - *Mise à jour (Précédent: 0.8.0)*
+  * `ProsperoStore` (1.000.122) - *Mise à jour (Précédent: 1.000.121)*
+  * `Padrino Store` (1.57) - *Nouveau*
+  * `Orbit Store` (1.9.7) - *Nouveau*
+  * `OGBox` (1.0.7) - *Mise à jour (Précédent: 1.0.6)*
+  * `PS5SD` (1.12.1) - *Mise à jour (Précédent: 1.12.0)*
+
 ## Build du 06/12/2026 à 00:16
 * **HOMEBREW_PAGE**
   * `Playden` (0.13.0-beta.4) - *Mise à jour (Précédent: 0.13.0-beta.3)*

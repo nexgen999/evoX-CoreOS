@@ -32,7 +32,7 @@
       <title>Playden</title>
       <link>https://github.com/leolobato/playden-ps5</link>
       <description>Plays your Steam games on the PS5: sign in to Steam, download your Windows games and run each one through Wine as its own title.</description>
-      <pubDate>0.13.0-beta.4</pubDate>
+      <pubDate>0.13.0-beta.5</pubDate>
     </item>
     <item>
       <title>PS5Term</title>
@@ -44,7 +44,13 @@
       <title>PS5Upload Play</title>
       <link>https://github.com/phantomptr/ps5upload</link>
       <description>Play a friend's PS5 game on your own PS5 with your controller. Open or join Play Rooms, chat and talk with the room, and set up Remote Play from the couch.</description>
-      <pubDate>13.1.7</pubDate>
+      <pubDate>13.1.8</pubDate>
+    </item>
+    <item>
+      <title>Zork I-II-III</title>
+      <link>https://github.com/M9k/Zork-I-II-III-PS5</link>
+      <description>Infocom's original Zork I, II and III on a native Z-machine interpreter, with a game picker, a USB keyboard and controller word menus.</description>
+      <pubDate>01.000.002</pubDate>
     </item>
     <item>
       <title>Forgotten Warrior Remastered</title>
@@ -200,7 +206,7 @@
       <title>ProsperoSunshine</title>
       <link>https://github.com/Darkatek7/ProsperoSunshine</link>
       <description>Sunshine-compatible game-stream host: play your PS5 on any Moonlight client in your LAN, with picture, game audio, controller, keyboard and mouse input, and a friend can join as a second player.</description>
-      <pubDate>0.8.0</pubDate>
+      <pubDate>0.8.1</pubDate>
     </item>
     <item>
       <title>SudokuZen</title>
@@ -752,7 +758,7 @@
       <title>ProsperoStore</title>
       <link>https://github.com/darkxex/ProsperoStore</link>
       <description>Native app store for PS5 homebrew: browse this catalog, install apps and keep them up to date.</description>
-      <pubDate>1.000.121</pubDate>
+      <pubDate>1.000.122</pubDate>
     </item>
     <item>
       <title>ProsperoRadio</title>
@@ -869,6 +875,12 @@
       <pubDate>01.000.003</pubDate>
     </item>
     <item>
+      <title>Padrino Store</title>
+      <link>https://github.com/B4ckd0orl/Padrino-Store</link>
+      <description>Padrino Store es una aplicación homebrew para PS5.</description>
+      <pubDate>1.57</pubDate>
+    </item>
+    <item>
       <title>Spot5</title>
       <link>https://github.com/abhi245y/spot5</link>
       <description>Unofficial native Spotify player, not affiliated with Spotify: Home, Your Library, playlists, artists, Now Playing and more, with Spotify Connect. Needs Premium.</description>
@@ -953,6 +965,12 @@
       <pubDate>10.0.0-alpha-10</pubDate>
     </item>
     <item>
+      <title>Orbit Store</title>
+      <link>https://github.com/saawant12/orbit-store-ps5</link>
+      <description>A modern PS5 download manager with a native TV app, phone controls and Orbit Zero for Mac, Windows and Linux.</description>
+      <pubDate>1.9.7</pubDate>
+    </item>
+    <item>
       <title>PKG Folderizer</title>
       <link>https://github.com/desstannsoftware/ps5-pkg-folderizer</link>
       <description>Converts PS5 and PS4 debug .pkg files on the console into ShadowMount folders or .ffpkg / .ffpfs / .ffpfsc / .exfat images.</description>
@@ -1028,7 +1046,7 @@
       <title>OGBox</title>
       <link>https://github.com/Press5elect/OGBox</link>
       <description>XBOX emulator for PS5</description>
-      <pubDate>1.0.6</pubDate>
+      <pubDate>1.0.7</pubDate>
     </item>
     <item>
       <title>PS5 Browser</title>
@@ -1286,7 +1304,7 @@
       <title>PS5SD</title>
       <link>https://github.com/Darkatek7/PS5SD</link>
       <description>Stable Diffusion, SDXL and FLUX image generation on the PS5 GPU, with a web UI, A1111 and OpenAI compatible APIs and a built-in model downloader.</description>
-      <pubDate>1.12.0</pubDate>
+      <pubDate>1.12.1</pubDate>
     </item>
     <item>
       <title>PS5MG</title>

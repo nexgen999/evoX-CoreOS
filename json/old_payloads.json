@@ -932,7 +932,7 @@
             "description": "Connect your Bluetooth controllers to your PS5 console.",
             "version": "Source-Fixe",
             "category": "PS5 Pad Utility",
-            "checksum": "ec7a68df2de89cff4488cbeb8fa993ba54e0f74df88bae7d252e881adfea0b1a",
+            "checksum": "8c09fa5c5369e7ce8c5ff5dd44ea3ad4a16690d949d8652b5c0409b7bc338c1c",
             "source": "https://github.com/nexgen999/evoX-CoreOS/blob/main/internal/payloads/ps5_pad_utility/AnyPad-PS5/v0.6.0/AnyPad-PS5_v0.6.0.elf"
         },
         {
@@ -1055,17 +1055,6 @@
             "category": "PS5 Sdk Debug",
             "checksum": "1d611c1856dd2f4b4b6cb42ead1128a7f08a26585788f92de79fa4f67d721472",
             "source": "https://github.com/idlesauce/ps5-remoteplay-get-pin/releases"
-        },
-        {
-            "name": "Memdbg Vnightly-20261112-G6E31144",
-            "filename": "MemDBG_vnightly-20261112-g6e31144.elf",
-            "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_sdk_debug/MemDBG/nightly-20261112-g6e31144/MemDBG_vnightly-20261112-g6e31144.elf",
-            "local_path": "payloads/ps5_sdk_debug/MemDBG/nightly-20261112-g6e31144/MemDBG_vnightly-20261112-g6e31144.elf",
-            "description": "Memory debugging and inspection suite.",
-            "version": "nightly-20261112-g6e31144",
-            "category": "PS5 Sdk Debug",
-            "checksum": "d2d8565c7c83b1d1dfe5d66471b5941b164d21854eee6a1b2e1d945eed383cbb",
-            "source": "https://github.com/seregonwar/MemDBG/releases"
         },
         {
             "name": "Ps5-Hwinfo V0.1",
@@ -1351,6 +1340,15 @@
             "description": "Récupéré depuis le stockage local (Interne / Fallback)",
             "version": "PoorDS4",
             "checksum": "e1b9f257f51678a977edaeafd4ca1f8a03e9df0afda7d5dd84435841fa20795d"
+        },
+        {
+            "name": "Memdbg Vnightly-20261112-G6E31144",
+            "filename": "MemDBG_vnightly-20261112-g6e31144.elf",
+            "url": "",
+            "local_path": "payloads/ps5_sdk_debug/MemDBG/nightly-20261112-g6e31144/MemDBG_vnightly-20261112-g6e31144.elf",
+            "description": "Récupéré depuis le stockage local (Interne / Fallback)",
+            "version": "MemDBG",
+            "checksum": "d2d8565c7c83b1d1dfe5d66471b5941b164d21854eee6a1b2e1d945eed383cbb"
         },
         {
             "name": "Pegasus-Dl V1.11.0",

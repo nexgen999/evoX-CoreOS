@@ -1,4 +1,4 @@
-### 🚀 Synthèse de la mise à jour (v2026.12.06-0016)
+### 🚀 Synthèse de la mise à jour (v2026.12.06-0604)
 
 Le store PlayStation 5 a été mis à jour avec succès.
 
@@ -145,7 +145,6 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `ps5-self-decrypter-full-system.elf`
   * `ps5-self-decrypter-game.elf`
   * `ps5-remoteplay-get-pin_v0.1.1.elf`
-  * `MemDBG_vnightly-20261112-g6e31144.elf`
   * `ps5-hwinfo_v0.1.elf`
   * `nanoDNS_v0.4.elf`
   * `Chukei_DNS_v0.9.0.elf`
@@ -175,6 +174,7 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `zftpd-ps5-v1.6.0.elf`
   * `Nuvio-PS5_v1.8.0.elf`
   * `PoorDS4rc51_v0.1.0-rc51.elf`
+  * `MemDBG_vnightly-20261112-g6e31144.elf`
   * `pegasus-dl_v1.11.0.elf`
   * `PS5-PHStore_vPHStore.elf`
   * `Spectrum-Library_v1.4.8.elf`
@@ -273,6 +273,7 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `FAKE77031.zip`
   * `FAKE99260.zip`
   * `FAKE99261.zip`
+  * `FAKE99603.zip`
   * `FWRG00001.zip`
   * `LAPY69432.zip`
   * `NAVI00001.zip`
@@ -409,6 +410,7 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `PPSA99039.zip`
   * `PPSA99050.zip`
   * `PPSA99051.zip`
+  * `PPSA99059.zip`
   * `PPSA99061.zip`
   * `PPSA99062.zip`
   * `PPSA99064.zip`
@@ -423,6 +425,7 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `PPSA99142.zip`
   * `PPSA99169.zip`
   * `PPSA99170.zip`
+  * `PPSA99177.zip`
   * `PPSA99180.zip`
   * `PPSA99186.zip`
   * `PPSA99190.zip`

@@ -101,7 +101,6 @@
     <outline text="Ps5-Self-Decrypter-Full-System" title="Ps5-Self-Decrypter-Full-System" type="rss" xmlUrl="https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_sdk_debug/PS5-SELF-Decrypter/v0.5.2/ps5-self-decrypter-full-system.elf" description="SELF decrypter tool for PS5 binaries."/>
     <outline text="Ps5-Self-Decrypter-Game" title="Ps5-Self-Decrypter-Game" type="rss" xmlUrl="https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_sdk_debug/PS5-SELF-Decrypter/v0.5.2/ps5-self-decrypter-game.elf" description="SELF decrypter tool for PS5 binaries."/>
     <outline text="Ps5-Remoteplay-Get-Pin V0.1.1" title="Ps5-Remoteplay-Get-Pin V0.1.1" type="rss" xmlUrl="https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_sdk_debug/ps5-remoteplay-get-pin/v0.1.1/ps5-remoteplay-get-pin_v0.1.1.elf" description="Utility to get Remote Play PIN."/>
-    <outline text="Memdbg Vnightly-20261112-G6E31144" title="Memdbg Vnightly-20261112-G6E31144" type="rss" xmlUrl="https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_sdk_debug/MemDBG/nightly-20261112-g6e31144/MemDBG_vnightly-20261112-g6e31144.elf" description="Memory debugging and inspection suite."/>
     <outline text="Ps5-Hwinfo V0.1" title="Ps5-Hwinfo V0.1" type="rss" xmlUrl="https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_sdk_debug/ps5-hwinfo/0.1/ps5-hwinfo_v0.1.elf" description="PS5 payload for collecting hardware and runtime telemetry."/>
     <outline text="Nanodns V0.4" title="Nanodns V0.4" type="rss" xmlUrl="https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_dns/nanoDNS/0.4/nanoDNS_v0.4.elf" description="Un serveur DNS ultra-léger et rapide idéal pour rediriger les requêtes de la console vers votre hôte local d"/>
     <outline text="Chukei Dns V0.9.0" title="Chukei Dns V0.9.0" type="rss" xmlUrl="https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_dns/Chukei_DNS/0.9.0/Chukei_DNS_v0.9.0.elf" description="Serveur DNS de redirection d"/>
@@ -131,6 +130,7 @@
     <outline text="Zftpd-Ps5-V1.6.0" title="Zftpd-Ps5-V1.6.0" type="rss" xmlUrl="" description="Récupéré depuis le stockage local (Interne / Fallback)"/>
     <outline text="Nuvio-Ps5 V1.8.0" title="Nuvio-Ps5 V1.8.0" type="rss" xmlUrl="" description="Récupéré depuis le stockage local (Interne / Fallback)"/>
     <outline text="Poords4Rc51 V0.1.0-Rc51" title="Poords4Rc51 V0.1.0-Rc51" type="rss" xmlUrl="" description="Récupéré depuis le stockage local (Interne / Fallback)"/>
+    <outline text="Memdbg Vnightly-20261112-G6E31144" title="Memdbg Vnightly-20261112-G6E31144" type="rss" xmlUrl="" description="Récupéré depuis le stockage local (Interne / Fallback)"/>
     <outline text="Pegasus-Dl V1.11.0" title="Pegasus-Dl V1.11.0" type="rss" xmlUrl="" description="Récupéré depuis le stockage local (Interne / Fallback)"/>
     <outline text="Ps5-Phstore Vphstore" title="Ps5-Phstore Vphstore" type="rss" xmlUrl="" description="Récupéré depuis le stockage local (Interne / Fallback)"/>
     <outline text="Spectrum-Library V1.4.8" title="Spectrum-Library V1.4.8" type="rss" xmlUrl="" description="Récupéré depuis le stockage local (Interne / Fallback)"/>

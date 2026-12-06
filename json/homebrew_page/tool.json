@@ -620,15 +620,15 @@
     {
       "name": "PS5SD",
       "filename": "PPSA99576.zip",
-      "url": "https://github.com/Darkatek7/PS5SD/releases/download/v1.12.0/PPSA99576.zip",
-      "local_path": "downloads/apps/homebrew_page/tool/PPSA99576/1.12.0/PPSA99576.zip",
+      "url": "https://github.com/Darkatek7/PS5SD/releases/download/v1.12.1/PPSA99576.zip",
+      "local_path": "downloads/apps/homebrew_page/tool/PPSA99576/1.12.1/PPSA99576.zip",
       "description": "Stable Diffusion, SDXL and FLUX image generation on the PS5 GPU, with a web UI, A1111 and OpenAI compatible APIs and a built-in model downloader.",
-      "version": "1.12.0",
+      "version": "1.12.1",
       "category": "Tools",
       "kind": "tool",
       "titleid": "PPSA99576",
       "author": "Darkatek7",
-      "checksum": "eb3c922e0b65a3138b9aff0fff7c4db073dc4eedc34618e97b88a0967ce18cf1",
+      "checksum": "6d0a16219ed98f29f3fadef63ef19b0265ca60ccb3b8ac1483c255dcbc3a48e3",
       "source": "https://github.com/Darkatek7/PS5SD"
     },
     {
