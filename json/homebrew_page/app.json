@@ -4,29 +4,29 @@
     {
       "name": "Playden",
       "filename": "FAKE77031.zip",
-      "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.13.0-beta.3/playden-ps5-0.13.0-beta.3.zip",
-      "local_path": "downloads/apps/homebrew_page/app/FAKE77031/0.13.0-beta.3/FAKE77031.zip",
+      "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.13.0-beta.4/playden-ps5-0.13.0-beta.4.zip",
+      "local_path": "downloads/apps/homebrew_page/app/FAKE77031/0.13.0-beta.4/FAKE77031.zip",
       "description": "Plays your Steam games on the PS5: sign in to Steam, download your Windows games and run each one through Wine as its own title.",
-      "version": "0.13.0-beta.3",
+      "version": "0.13.0-beta.4",
       "category": "Apps",
       "kind": "app",
       "titleid": "FAKE77031",
       "author": "leolobato",
-      "checksum": "a00546930b70f6d5c32b681555fce2ba98eb460589aafb340307e4c0064c48d0",
+      "checksum": "662c117553e80a11967b202912d0dec4695dd9079fe4c2d49c961ec0bbc469cb",
       "source": "https://github.com/leolobato/playden-ps5"
     },
     {
       "name": "PS5Upload Play",
       "filename": "FAKE99261.zip",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.6/PS5Upload-Play-FAKE99261-13.1.6.zip",
-      "local_path": "downloads/apps/homebrew_page/app/FAKE99261/13.1.6/FAKE99261.zip",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.7/PS5Upload-Play-FAKE99261-13.1.7.zip",
+      "local_path": "downloads/apps/homebrew_page/app/FAKE99261/13.1.7/FAKE99261.zip",
       "description": "Play a friend's PS5 game on your own PS5 with your controller. Open or join Play Rooms, chat and talk with the room, and set up Remote Play from the couch.",
-      "version": "13.1.6",
+      "version": "13.1.7",
       "category": "Apps",
       "kind": "app",
       "titleid": "FAKE99261",
       "author": "phantomptr",
-      "checksum": "013016335ac651468a47aaf4e1b3d85a8fd34dc8aafa73cadae3e4f3345b4600",
+      "checksum": "5aef1e6fc408c7f031abee9e97ac9982f8d0f5025abcc31f358943525d2c0a39",
       "source": "https://github.com/phantomptr/ps5upload"
     },
     {
@@ -86,6 +86,34 @@
       "source": "https://github.com/dantaipan/PS64"
     },
     {
+      "name": "PC5",
+      "filename": "PPSA11018.zip",
+      "url": "https://github.com/bornaradusin/PC5/releases/download/v2.6.1/PPSA11018.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA11018/2.6.1/PPSA11018.zip",
+      "description": "Launcher for your own PC games via Wine, DXVK and VKD3D-Proton: console or USB installs, Steam emulator, covers, DualSense, up to four players, web page, crash reports and updates.",
+      "version": "2.6.1",
+      "category": "Apps",
+      "kind": "app",
+      "titleid": "PPSA11018",
+      "author": "bornaradusin",
+      "checksum": "7a75d2a93f8e3f5c426652776c1f97f672b094918777609e8b36c759d269a2cf",
+      "source": "https://github.com/bornaradusin/PC5"
+    },
+    {
+      "name": "BlackBox",
+      "filename": "PPSA11453.zip",
+      "url": "https://github.com/D3ATHLY/blackbox/releases/download/2.1.3/PPSA11453.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA11453/2.1.3/PPSA11453.zip",
+      "description": "BlackBox is a homebrew storefront and download manager developed for PS5 consoles.",
+      "version": "2.1.3",
+      "category": "Apps",
+      "kind": "app",
+      "titleid": "PPSA11453",
+      "author": "D3ATHLY",
+      "checksum": "46094ac0813394f2328dbf0065e4638b915308a8da34b67365262d18bc78b533",
+      "source": "https://github.com/D3ATHLY/blackbox"
+    },
+    {
       "name": "SymphonyStation5",
       "filename": "PPSA17641.zip",
       "url": "https://github.com/TsvetomirGT/SymphonyStation5/releases/download/v0.1.0/SymphonyStation5-v0.1.0.zip",
@@ -130,15 +158,15 @@
     {
       "name": "ProsperoSunshine",
       "filename": "PPSA47989.zip",
-      "url": "https://github.com/Darkatek7/ProsperoSunshine/releases/download/v0.7.0/PPSA47989.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA47989/0.7.0/PPSA47989.zip",
+      "url": "https://github.com/Darkatek7/ProsperoSunshine/releases/download/v0.8.0/PPSA47989.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA47989/0.8.0/PPSA47989.zip",
       "description": "Sunshine-compatible game-stream host: play your PS5 on any Moonlight client in your LAN, with picture, game audio, controller, keyboard and mouse input, and a friend can join as a second player.",
-      "version": "0.7.0",
+      "version": "0.8.0",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA47989",
       "author": "Darkatek7",
-      "checksum": "a794166fa8adaf69e0945b06210cf0acdd689501ac8501410bb307deb6ee8935",
+      "checksum": "1e6ec99093653a921a68267c7ff739cdc5ffc7e4199061db1a9e1e21d1fc2c41",
       "source": "https://github.com/Darkatek7/ProsperoSunshine"
     },
     {
@@ -352,6 +380,20 @@
       "source": "https://github.com/ZiZc3/VLC"
     },
     {
+      "name": "RecompStore",
+      "filename": "PPSA92000.zip",
+      "url": "https://github.com/elripalda/RecompStore/releases/download/v3.0.0/PPSA92000.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA92000/3.0.0/PPSA92000.zip",
+      "description": "RecompStore: the free homebrew app store for jailbroken PS5. Installs and updates recompiled game ports, emulators, apps and tools from the console. Bring your own disc.",
+      "version": "3.0.0",
+      "category": "Apps",
+      "kind": "app",
+      "titleid": "PPSA92000",
+      "author": "Ripalda",
+      "checksum": "a9be9680c91a324eb6f417be7c9ffc4c334138936270af1f98a295b629f8b29e",
+      "source": "https://github.com/elripalda/RecompStore"
+    },
+    {
       "name": "Capy Mobile",
       "filename": "PPSA92280.zip",
       "url": "https://github.com/khalifa007/CapyMobile/releases/download/v0.5.0/CapyMobile-00.005.000.zip",
@@ -464,6 +506,20 @@
       "source": "https://github.com/heydemoura/EglantinePS5"
     },
     {
+      "name": "FuckDLPSTeam",
+      "filename": "PPSA98520.zip",
+      "url": "https://github.com/ProsperoApps/FuckDLPSTeam/releases/download/v1.0.3/PPSA98520.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA98520/1.0.3/PPSA98520.zip",
+      "description": "FuckDLPSTeam is a scraper for DLPSGame.",
+      "version": "1.0.3",
+      "category": "Apps",
+      "kind": "app",
+      "titleid": "PPSA98520",
+      "author": "AngelXex",
+      "checksum": "5e9db81369a98e346e7f683a6de0dde8b5e95ea6356412fe6b21cf293eae0a9b",
+      "source": "https://github.com/ProsperoApps/FuckDLPSTeam"
+    },
+    {
       "name": "YmirPS5",
       "filename": "PPSA98567.zip",
       "url": "https://github.com/Wamphyre/YmirPS5/releases/download/v0.7.5/YmirPS5-0.7.5-PPSA98567.zip",
@@ -532,6 +588,20 @@
       "author": "Papyszoo",
       "checksum": "702bcda4f8d16fe74ad099b8cc2cb91fff7191c3a00e0be0b65c7502b10f3463",
       "source": "https://github.com/Papyszoo/botw-bettervr-ps5"
+    },
+    {
+      "name": "ProsperoStore",
+      "filename": "PPSA99000.zip",
+      "url": "https://github.com/darkxex/ProsperoStore/releases/download/v1.000.121/PPSA99000.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA99000/1.000.121/PPSA99000.zip",
+      "description": "Native app store for PS5 homebrew: browse this catalog, install apps and keep them up to date.",
+      "version": "1.000.121",
+      "category": "Apps",
+      "kind": "app",
+      "titleid": "PPSA99000",
+      "author": "AngelXex",
+      "checksum": "9de6b7a6780e0e97afc4a462a1cd3014e1f799a7d7e17bd07081eb574ead9f3a",
+      "source": "https://github.com/darkxex/ProsperoStore"
     },
     {
       "name": "ProsperoRadio",
@@ -942,29 +1012,29 @@
     {
       "name": "RadioPS5",
       "filename": "PPSA99480.zip",
-      "url": "https://github.com/Richie133/RadioPS5/releases/download/01.101.000/PPSA99480.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA99480/01.101.000/PPSA99480.zip",
+      "url": "https://github.com/Richie133/RadioPS5/releases/download/01.102.000/PPSA99480.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA99480/01.102.000/PPSA99480.zip",
       "description": "Play music on the radio via the internet on ps5",
-      "version": "01.101.000",
+      "version": "01.102.000",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA99480",
       "author": "Richie133",
-      "checksum": "2d7c4ad7f60d2d4c27d47a003a09857ac7d44dc722fcc0a87be2ef53018f4d3b",
+      "checksum": "0bf58484a2f465d025004d4dade073d9660de9ae39b44bdee936e595cd45168f",
       "source": "https://github.com/Richie133/RadioPS5"
     },
     {
       "name": "Jelly5",
       "filename": "PPSA99505.zip",
-      "url": "https://github.com/02dnot/Jelly5/releases/download/v0.9.0/Jelly5-00.009.000.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA99505/0.9.0/PPSA99505.zip",
+      "url": "https://github.com/02dnot/Jelly5/releases/download/v0.9.1/Jelly5-00.009.001.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA99505/0.9.1/PPSA99505.zip",
       "description": "A native Jellyfin client for jailbroken PS5: its own liquid-glass interface, hardware-decoded 4K HDR",
-      "version": "0.9.0",
+      "version": "0.9.1",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA99505",
       "author": "02dnot",
-      "checksum": "5240f8557f28ea7b877a4051bc21277872a57c5e3388c506714e47d9c5aec338",
+      "checksum": "965b0e0dd169a71eb508e3dde5cb3ddcbe44dfa327c0b30d336b11e0878a4c38",
       "source": "https://github.com/02dnot/Jelly5"
     },
     {
@@ -1082,15 +1152,15 @@
     {
       "name": "Snes9x PS5",
       "filename": "PPSA99922.zip",
-      "url": "https://github.com/MisterTemaki/snes9xPS5/releases/download/v2.11/Snes9xPS5-v2.11-PPSA99922.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA99922/v2.11/PPSA99922.zip",
+      "url": "https://github.com/MisterTemaki/snes9xPS5/releases/download/v2.12/Snes9xPS5-v2.12-PPSA99922.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA99922/v2.12/PPSA99922.zip",
       "description": "Snes9x (Super Nintendo) as a native PS5 app.",
-      "version": "v2.11",
+      "version": "v2.12",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA99922",
       "author": "MisterTemaki",
-      "checksum": "821495ae35a19d9b522cd546e54dfa2d5d67c29bb249d36fb5b1a1250040a03f",
+      "checksum": "45c99600a3988c54ef8b8ef42d0b81b347916655aad2793efc91245e10e6845c",
       "source": "https://github.com/MisterTemaki/snes9xPS5"
     },
     {

@@ -2,14 +2,14 @@
   "name": "PS5 Emulator",
   "payloads": [
     {
-      "name": "Snes9Xps5 V2.11",
-      "filename": "snes9xPS5_v2.11.elf",
-      "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_emulator/snes9xPS5/v2.11/snes9xPS5_v2.11.elf",
-      "local_path": "payloads/ps5_emulator/snes9xPS5/v2.11/snes9xPS5_v2.11.elf",
+      "name": "Snes9Xps5 V2.12",
+      "filename": "snes9xPS5_v2.12.elf",
+      "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_emulator/snes9xPS5/v2.12/snes9xPS5_v2.12.elf",
+      "local_path": "payloads/ps5_emulator/snes9xPS5/v2.12/snes9xPS5_v2.12.elf",
       "description": "snes9x emulator",
-      "version": "v2.11",
+      "version": "v2.12",
       "category": "PS5 Emulator",
-      "checksum": "bb3d2fcb53500551bf9b0314444939fee08970c29ef11f07bbe12737bd8c9c83",
+      "checksum": "2a7143dfe4c8c4071a1e7e50c59e841c8ff68dc15e1342c92bcd2788be10cfd3",
       "source": "https://github.com/MisterTemaki/snes9xPS5/releases"
     },
     {

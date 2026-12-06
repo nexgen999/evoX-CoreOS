@@ -718,15 +718,15 @@
     {
       "name": "Engstrom",
       "filename": "PPSA98371.zip",
-      "url": "https://github.com/fthdgn-gh/Engstrom/releases/download/v0.1.0/PPSA98371.zip",
-      "local_path": "downloads/apps/homebrew_page/game/PPSA98371/0.1.0/PPSA98371.zip",
+      "url": "https://github.com/fthdgn-gh/Engstrom/releases/download/v0.1.1/PPSA98371.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA98371/0.1.1/PPSA98371.zip",
       "description": "An open-source engine for Juiced (2005): street racing, crews, bets and pink slips. Needs your own copy of the PC game's files.",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "category": "Games",
       "kind": "game",
       "titleid": "PPSA98371",
       "author": "Fatih Doğan",
-      "checksum": "9f4f49b4a23d709bb8cd764fce1b21fc14c227ebe5c160f45c58df399853e188",
+      "checksum": "040dfe27aa033cf0b97eec41018fe05efd7d358dc85955d89be96e16e1d77aaf",
       "source": "https://github.com/fthdgn-gh/Engstrom"
     },
     {
@@ -956,15 +956,15 @@
     {
       "name": "Fable II",
       "filename": "PPSA99214.zip",
-      "url": "https://github.com/dragonscales123/Fable-2-RecompPS5/releases/download/ps5-public-build-beta3/Fable2-PS5-PPSA99214-ps5-public-build-beta3.zip",
-      "local_path": "downloads/apps/homebrew_page/game/PPSA99214/ps5-public-build-beta3/PPSA99214.zip",
+      "url": "https://github.com/dragonscales123/Fable-2-RecompPS5/releases/download/v1.005.004/Fable2-PS5-PPSA99214-v1.005.004.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA99214/v1.005.004/PPSA99214.zip",
       "description": "Experimental PS5 port for Fable 2",
-      "version": "ps5-public-build-beta3",
+      "version": "v1.005.004",
       "category": "Games",
       "kind": "game",
       "titleid": "PPSA99214",
       "author": "Dragonscales",
-      "checksum": "fe1c55eeaf55bd2a97dc664ca5f750c80e062cb50330ce572f2e9b132961378e",
+      "checksum": "cabb0205212cbc638516b2fc77ae17cb9b39b02b7275f3324874f3e70e8b81d0",
       "source": "https://github.com/dragonscales123/Fable-2-RecompPS5"
     },
     {
@@ -1179,14 +1179,14 @@
     },
     {
       "name": "Hell's Gate (PS5 Development)",
-      "filename": "PPSA99342.zip",
+      "filename": "PPSA99343.zip",
       "url": "https://github.com/KongaTime/Dantes-Inferno-PS5-Port/releases/download/v1.3.0/Dantes.Inferno.PS5.Port.V1.3.0.zip",
-      "local_path": "downloads/apps/homebrew_page/game/PPSA99342/1.3.0/PPSA99342.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA99343/1.3.0/PPSA99343.zip",
       "description": "Play Dante’s Inferno on a homebrew-enabled PS5. The port includes a native renderer, PlayStation button prompts, and a launcher that prepares game data from your own Xbox 360 disc image.",
       "version": "1.3.0",
       "category": "Games",
       "kind": "game",
-      "titleid": "PPSA99342",
+      "titleid": "PPSA99343",
       "author": "KongaTime",
       "checksum": "51dc21ce56acbc6c081f0f39dca79ca1cba604a827d3cca69156161a2cb3c33b",
       "source": "https://github.com/KongaTime/Dantes-Inferno-PS5-Port"
@@ -1542,6 +1542,20 @@
       "source": "https://github.com/BaZZtian/PhazonPrime-PS5"
     },
     {
+      "name": "ChaosControl 2: Battle",
+      "filename": "PPSA99732.zip",
+      "url": "https://github.com/BaZZtian/ChaosControl-2-Battle/releases/download/00.002.014/PPSA99732.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA99732/00.002.014/PPSA99732.zip",
+      "description": "PS5 port of Sonic Adventure 2 based on the Xbox 360 edition. Requires your own supported Xbox 360 game data. The Battle add-on is optional. MIT repository license. The build includes separately...",
+      "version": "00.002.014",
+      "category": "Games",
+      "kind": "game",
+      "titleid": "PPSA99732",
+      "author": "BaZZtian",
+      "checksum": "075bf76cb130d48b1a91310dafa5ff0c80790589276353926e00a4c799054d19",
+      "source": "https://github.com/BaZZtian/ChaosControl-2-Battle"
+    },
+    {
       "name": "Prospero Chain",
       "filename": "PPSA99813.zip",
       "url": "https://github.com/FSKiller/Prospero-Chain/releases/download/01.000.001/Prospero-Chain-PS5-01.000.001.zip",
@@ -1600,15 +1614,15 @@
     {
       "name": "New Blitz 2027",
       "filename": "PPSA99961.zip",
-      "url": "https://github.com/blitzrecomp/newblitz/releases/download/v1.0.9/PPSA99961.zip",
-      "local_path": "downloads/apps/homebrew_page/game/PPSA99961/v1.0.9/PPSA99961.zip",
+      "url": "https://github.com/blitzrecomp/newblitz/releases/download/v1.0.10/PPSA99961.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA99961/v1.0.10/PPSA99961.zip",
       "description": "Native PS5 port of New Blitz 2027, a recompilation of NFL Blitz 2000 (N64). Needs your own USA v1.1 ROM; no game data included. 1.0.2 was tested on a PS5; newer builds aren't yet. Testers wanted!",
-      "version": "v1.0.9",
+      "version": "v1.0.10",
       "category": "Games",
       "kind": "game",
       "titleid": "PPSA99961",
       "author": "Blitz Recomp",
-      "checksum": "e32b61612c0bd896c0fe13bc7ef1edba3fff48fcbf547504f756921526106baa",
+      "checksum": "5891342564b9123d80085189bd057fa4dfe208c90638db353bc94648b2004ef1",
       "source": "https://github.com/blitzrecomp/newblitz"
     },
     {

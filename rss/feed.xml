@@ -1172,7 +1172,7 @@
       <title>[ProsperoStore] Playden</title>
       <link>https://github.com/leolobato/playden-ps5</link>
       <description>Plays your Steam games on the PS5: sign in to Steam, download your Windows games and run each one through Wine as its own title.</description>
-      <pubDate>0.13.0-beta.3</pubDate>
+      <pubDate>0.13.0-beta.4</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] PS5Term</title>
@@ -1184,7 +1184,7 @@
       <title>[ProsperoStore] PS5Upload Play</title>
       <link>https://github.com/phantomptr/ps5upload</link>
       <description>Play a friend's PS5 game on your own PS5 with your controller. Open or join Play Rooms, chat and talk with the room, and set up Remote Play from the couch.</description>
-      <pubDate>13.1.6</pubDate>
+      <pubDate>13.1.7</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] Forgotten Warrior Remastered</title>
@@ -1244,7 +1244,13 @@
       <title>[ProsperoStore] Trofy</title>
       <link>https://github.com/eudanh/Trofy</link>
       <description>Browse your PS5 game library, play time, trophies, platinums, and capture gallery, and download your screenshots and clips to your phone or PC.</description>
-      <pubDate>0.3.46</pubDate>
+      <pubDate>0.3.47</pubDate>
+    </item>
+    <item>
+      <title>[ProsperoStore] PC5</title>
+      <link>https://github.com/bornaradusin/PC5</link>
+      <description>Launcher for your own PC games via Wine, DXVK and VKD3D-Proton: console or USB installs, Steam emulator, covers, DualSense, up to four players, web page, crash reports and updates.</description>
+      <pubDate>2.6.1</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] Home5</title>
@@ -1334,7 +1340,7 @@
       <title>[ProsperoStore] ProsperoSunshine</title>
       <link>https://github.com/Darkatek7/ProsperoSunshine</link>
       <description>Sunshine-compatible game-stream host: play your PS5 on any Moonlight client in your LAN, with picture, game audio, controller, keyboard and mouse input, and a friend can join as a second player.</description>
-      <pubDate>0.7.0</pubDate>
+      <pubDate>0.8.0</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] SudokuZen</title>
@@ -1700,7 +1706,7 @@
       <title>[ProsperoStore] Prospero Disk</title>
       <link>https://github.com/leolobato/prospero-disk</link>
       <description>Shows what is using your PS5's storage as an interactive sunburst and a sorted list, with game names and icons, and never changes anything.</description>
-      <pubDate>1.1.0</pubDate>
+      <pubDate>1.2.0</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] Raptor: Call of the Shadows (PS5)</title>
@@ -1784,7 +1790,7 @@
       <title>[ProsperoStore] Engstrom</title>
       <link>https://github.com/fthdgn-gh/Engstrom</link>
       <description>An open-source engine for Juiced (2005): street racing, crews, bets and pink slips. Needs your own copy of the PC game's files.</description>
-      <pubDate>0.1.0</pubDate>
+      <pubDate>0.1.1</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] CD Player</title>
@@ -2012,7 +2018,7 @@
       <title>[ProsperoStore] ORION Media Center</title>
       <link>https://github.com/XeN-Made/Orion-Media-Center</link>
       <description>A launcher that shows your PS5 and PS4 games, homebrew, media apps and emulated games in one library, with box art, tabs, themes and autoboot.</description>
-      <pubDate>01.107.000</pubDate>
+      <pubDate>01.200.000</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] Mupen64Plus PS5</title>
@@ -2138,7 +2144,7 @@
       <title>[ProsperoStore] Fable II</title>
       <link>https://github.com/dragonscales123/Fable-2-RecompPS5</link>
       <description>Experimental PS5 port for Fable 2</description>
-      <pubDate>ps5-public-build-beta3</pubDate>
+      <pubDate>v1.005.004</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] PSFlyCast</title>
@@ -2354,7 +2360,7 @@
       <title>[ProsperoStore] RadioPS5</title>
       <link>https://github.com/Richie133/RadioPS5</link>
       <description>Play music on the radio via the internet on ps5</description>
-      <pubDate>01.101.000</pubDate>
+      <pubDate>01.102.000</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] Halo: Combat Evolved</title>
@@ -2366,7 +2372,7 @@
       <title>[ProsperoStore] Jelly5</title>
       <link>https://github.com/02dnot/Jelly5</link>
       <description>A native Jellyfin client for jailbroken PS5: its own liquid-glass interface, hardware-decoded 4K HDR</description>
-      <pubDate>0.9.0</pubDate>
+      <pubDate>0.9.1</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] GyroAim</title>
@@ -2420,7 +2426,7 @@
       <title>[ProsperoStore] PS5SD</title>
       <link>https://github.com/Darkatek7/PS5SD</link>
       <description>Stable Diffusion, SDXL and FLUX image generation on the PS5 GPU, with a web UI, A1111 and OpenAI compatible APIs and a built-in model downloader.</description>
-      <pubDate>1.11.0</pubDate>
+      <pubDate>1.12.0</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] PS5MG</title>
@@ -2438,7 +2444,7 @@
       <title>[ProsperoStore] Alembic</title>
       <link>https://github.com/fthdgn-gh/Alembic</link>
       <description>Converts PS5 and PS4 packages and game dumps between FPKG, exFAT, FFPKG, FFPFS and FFPFSC images, on the console or with a PC, also on SMB, NFS, WebDAV and FTP servers.</description>
-      <pubDate>0.8.1</pubDate>
+      <pubDate>0.8.2</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] Cloud Play</title>
@@ -2567,6 +2573,12 @@
       <pubDate>00.001.040</pubDate>
     </item>
     <item>
+      <title>[ProsperoStore] ChaosControl 2: Battle</title>
+      <link>https://github.com/BaZZtian/ChaosControl-2-Battle</link>
+      <description>PS5 port of Sonic Adventure 2 based on the Xbox 360 edition. Requires your own supported Xbox 360 game data. The Battle add-on is optional. MIT repository license. The build includes separately...</description>
+      <pubDate>00.002.014</pubDate>
+    </item>
+    <item>
       <title>[ProsperoStore] Porpoise</title>
       <link>https://github.com/elripalda/Porpoise-Dolphin-Emulator-for-PS5</link>
       <description>A native GameCube and Wii emulator for jailbroken PS5, powered by Dolphin. Cover-flow library, box art, memory cards, original music.</description>
@@ -2648,7 +2660,7 @@
       <title>[ProsperoStore] Snes9x PS5</title>
       <link>https://github.com/MisterTemaki/snes9xPS5</link>
       <description>Snes9x (Super Nintendo) as a native PS5 app.</description>
-      <pubDate>v2.11</pubDate>
+      <pubDate>v2.12</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] FileDen</title>
@@ -2696,7 +2708,7 @@
       <title>[ProsperoStore] New Blitz 2027</title>
       <link>https://github.com/blitzrecomp/newblitz</link>
       <description>Native PS5 port of New Blitz 2027, a recompilation of NFL Blitz 2000 (N64). Needs your own USA v1.1 ROM; no game data included. 1.0.2 was tested on a PS5; newer builds aren't yet. Testers wanted!</description>
-      <pubDate>v1.0.9</pubDate>
+      <pubDate>v1.0.10</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] Arcade Gallery</title>

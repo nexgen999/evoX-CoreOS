@@ -3,6 +3,152 @@
   "version": 1,
   "packages": [
     {
+      "titleId": "PPSA34056",
+      "title": "Rayman Legends Retold Deluxe Edition",
+      "createdAt": "2026-12-05T16:30:18.635Z",
+      "version": "v01.000",
+      "category": "game",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/c1189b850051228a7c7da26fe8ed9881832d6650b69aa167fe5b2681bc7a4149",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/8f32dcae197f8197981a8eadd3c4a1937dd2e005b240bfae94542bea39b696c3",
+      "description": "Builds: DLC, Dump, Fpkg\nTags: PPSA34056, v01.000, EUR, 4.xx BackPort\nSize: 47GB\nCredits: Files: DUPLEX; Backport: DecKerr97 GUI; DLC: DUPLEX\nHow to play: FPKG atm is only working up to 13.60, use Dump if you are above. About Dump: SDK is 12.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated Pro Fix &amp; Original Files PKG included.",
+      "downloadSource": "https://pippo26442999.github.io/.exFAT/exFAT.json?v=1780302680008",
+      "downloadLinks": [
+        {
+          "name": "DLC - DataNodes",
+          "url": "https://link-vault.org/c/NHWgK3_m#DataNodes"
+        },
+        {
+          "name": "DLC - DataVaults",
+          "url": "https://link-vault.org/c/NHWgK3_m#DataVaults"
+        },
+        {
+          "name": "Dump - AkiraBox",
+          "url": "https://link-vault.org/c/s9rtNrPS#AkiraBox"
+        },
+        {
+          "name": "Dump - VikingFile",
+          "url": "https://link-vault.org/c/s9rtNrPS#VikingFile"
+        },
+        {
+          "name": "Dump - DataNodes",
+          "url": "https://link-vault.org/c/s9rtNrPS#DataNodes"
+        },
+        {
+          "name": "Dump - DataVaults",
+          "url": "https://link-vault.org/c/s9rtNrPS#DataVaults"
+        },
+        {
+          "name": "Fpkg - AkiraBox",
+          "url": "https://link-vault.org/c/0ES5vAj5#AkiraBox"
+        },
+        {
+          "name": "Fpkg - VikingFile",
+          "url": "https://link-vault.org/c/0ES5vAj5#VikingFile"
+        },
+        {
+          "name": "Fpkg - DataNodes",
+          "url": "https://link-vault.org/c/0ES5vAj5#DataNodes"
+        },
+        {
+          "name": "Fpkg - DataVaults",
+          "url": "https://link-vault.org/c/0ES5vAj5#DataVaults"
+        }
+      ],
+      "sizeBytes": 50465865728
+    },
+    {
+      "titleId": "PPSA03618",
+      "title": "The Chant",
+      "createdAt": "2026-10-16T21:48:35.923Z",
+      "version": "v01.005",
+      "category": "game",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/8418c568e1ed713c31b4f9e3de9730e29c1b2a6723a5845107e98bc6e9e345f0",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/91884e4aaba49e00415e54aa26d505f9d154b2deeaeb8f1d66cf3de03907104c",
+      "description": "Builds: Dump, Fpkg\nTags: PPSA03618, v01.005, EUR, DLCs Merged, 4.xx BackPort\nSize: 60GB\nCredits: Files: b0mba1992; Backport: DecKerr97; DLC: DecKerr97\nHow to play: FPKG atm is only working up to 13.60, use Dump if you are above. About Dump: SDK is 4.xx, BackPort already included. About FPKG: BackPort already included on Base.",
+      "downloadSource": "https://pippo26442999.github.io/.exFAT/exFAT.json?v=1780302680008",
+      "downloadLinks": [
+        {
+          "name": "Dump - AkiraBox",
+          "url": "https://link-vault.org/c/dPtZi6Bj#AkiraBox"
+        },
+        {
+          "name": "Dump - VikingFile",
+          "url": "https://link-vault.org/c/dPtZi6Bj#VikingFile"
+        },
+        {
+          "name": "Dump - DataNodes",
+          "url": "https://link-vault.org/c/dPtZi6Bj#DataNodes"
+        },
+        {
+          "name": "Dump - DataVaults",
+          "url": "https://link-vault.org/c/dPtZi6Bj#DataVaults"
+        },
+        {
+          "name": "Fpkg - AkiraBox",
+          "url": "https://link-vault.org/c/LQXnaUBh#AkiraBox"
+        },
+        {
+          "name": "Fpkg - VikingFile",
+          "url": "https://link-vault.org/c/LQXnaUBh#VikingFile"
+        },
+        {
+          "name": "Fpkg - DataNodes",
+          "url": "https://link-vault.org/c/LQXnaUBh#DataNodes"
+        },
+        {
+          "name": "Fpkg - DataVaults",
+          "url": "https://link-vault.org/c/LQXnaUBh#DataVaults"
+        }
+      ],
+      "sizeBytes": 64424509440
+    },
+    {
+      "titleId": "PPSA24003",
+      "title": "Dying Light The Beast Definitive Edition",
+      "createdAt": "2026-12-05T16:30:18.635Z",
+      "version": "v01.007.001",
+      "category": "game",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/dadff1f28be52511d8a77f9ea4fcdca40ef0311415df6901127f82fb173f0dcf",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/d4dc4541d774120cc92be552f0cb60b7b0a15370cf4c60573a277abd1d396618",
+      "description": "Builds: Dump, Fpkg\nTags: PPSA24003, v01.007.001, EUR, DLCs Merged, 4.xx BackPort\nSize: 61GB\nCredits: Files: b0mba1992; Backport: DecKerr97; DLC: DecKerr97\nHow to play: Note: All Langs are now included. FPKG atm is only working up to 13.60, use Dump if you are above. About Dump: SDK is 4.xx, BackPort already included. About FPKG: BackPort already included on Base.",
+      "downloadSource": "https://pippo26442999.github.io/.exFAT/exFAT.json?v=1780302680008",
+      "downloadLinks": [
+        {
+          "name": "Dump - DataNodes",
+          "url": "https://link-vault.org/c/zTP0Zksr#DataNodes"
+        },
+        {
+          "name": "Dump - FileKeeper",
+          "url": "https://link-vault.org/c/zTP0Zksr#FileKeeper"
+        },
+        {
+          "name": "Dump - AkiraBox",
+          "url": "https://link-vault.org/c/zTP0Zksr#AkiraBox"
+        },
+        {
+          "name": "Dump - VikingFile",
+          "url": "https://link-vault.org/c/zTP0Zksr#VikingFile"
+        },
+        {
+          "name": "Fpkg - AkiraBox",
+          "url": "https://link-vault.org/c/4NtOcIBZ#AkiraBox"
+        },
+        {
+          "name": "Fpkg - VikingFile",
+          "url": "https://link-vault.org/c/4NtOcIBZ#VikingFile"
+        },
+        {
+          "name": "Fpkg - DataNodes",
+          "url": "https://link-vault.org/c/4NtOcIBZ#DataNodes"
+        },
+        {
+          "name": "Fpkg - FileKeeper",
+          "url": "https://link-vault.org/c/4NtOcIBZ#FileKeeper"
+        }
+      ],
+      "sizeBytes": 65498251264
+    },
+    {
       "titleId": "PPSA28158",
       "title": "Spiritfall",
       "createdAt": "2026-12-04T18:07:06.853Z",
@@ -12316,60 +12462,6 @@
       "sizeBytes": 136365211648
     },
     {
-      "titleId": "PPSA24003",
-      "title": "Dying Light The Beast",
-      "createdAt": "2026-10-16T21:48:35.923Z",
-      "version": "v01.007.001",
-      "category": "game",
-      "posterUrl": "https://pegasus-dl.dev/api/posters/dadff1f28be52511d8a77f9ea4fcdca40ef0311415df6901127f82fb173f0dcf",
-      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/d4dc4541d774120cc92be552f0cb60b7b0a15370cf4c60573a277abd1d396618",
-      "description": "Builds: Dump, Fpkg\nTags: PPSA24003, v01.007.001, EUR, 4.xx BackPort\nSize: 53GB\nCredits: Files: DecKerr97; Backport: DecKerr97\nHow to play: FPKG atm is only working up to 13.60, use Dump if you are above. Base FPKG &amp; Dump are 11.xx, separated BackPort for 4.xx+ included. If no Audio set English as your Console Language.",
-      "downloadSource": "https://pippo26442999.github.io/.exFAT/exFAT.json?v=1780302680008",
-      "downloadLinks": [
-        {
-          "name": "Dump - DataNodes",
-          "url": "https://datanodes.to/1pzbw7mppkig"
-        },
-        {
-          "name": "Dump - FileKeeper",
-          "url": "https://filekeeper.net/h3bv06psomq5"
-        },
-        {
-          "name": "Dump - AkiraBox",
-          "url": "https://akirabox.com/BnkmWv9Q0GR0/file"
-        },
-        {
-          "name": "Dump - FileDitch",
-          "url": "https://fileditchfiles.st/alpha34/f3dd9725b8b2e31ca379/PPSA24003.7z"
-        },
-        {
-          "name": "Dump - VikingFile",
-          "url": "https://vikingfile.com/f/7WuLdf3NYF"
-        },
-        {
-          "name": "Fpkg - AkiraBox",
-          "url": "https://akirabox.com/2bJG8b5xD3OB/file"
-        },
-        {
-          "name": "Fpkg - VikingFile",
-          "url": "https://vikingfile.com/f/Ir9RsgnopR"
-        },
-        {
-          "name": "Fpkg - DataNodes",
-          "url": "https://datanodes.to/yqgbmg5vp64h"
-        },
-        {
-          "name": "Fpkg - FileKeeper",
-          "url": "https://filekeeper.net/9ush5lx9gi2j"
-        },
-        {
-          "name": "Fpkg - FileDitch",
-          "url": "https://fileditchfiles.st/alpha34/80b1f3772dc431f5cc6d/PPSA24003-Compressed.7z"
-        }
-      ],
-      "sizeBytes": 56908316672
-    },
-    {
       "titleId": "PPSA06955",
       "title": "Granblue Fantasy Relink Special Edition",
       "createdAt": "2026-10-16T21:48:35.923Z",
@@ -19357,40 +19449,6 @@
         }
       ],
       "sizeBytes": 10737418240
-    },
-    {
-      "titleId": "PPSA03618",
-      "title": "The Chant",
-      "createdAt": "2026-10-16T21:48:35.923Z",
-      "version": "v01.000",
-      "category": "game",
-      "posterUrl": "https://pegasus-dl.dev/api/posters/8418c568e1ed713c31b4f9e3de9730e29c1b2a6723a5845107e98bc6e9e345f0",
-      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/91884e4aaba49e00415e54aa26d505f9d154b2deeaeb8f1d66cf3de03907104c",
-      "description": "Tags: PPSA03618, v01.000, EUR, 4.xx BackPort\nSize: 50GB\nCredits: Files: DUPLEX &amp; C4our20 &amp; TRIFECTA; Backport: DUPLEX &amp; C4our20 &amp; TRIFECTA",
-      "downloadSource": "https://pippo26442999.github.io/.exFAT/exFAT.json?v=1780302680008",
-      "downloadLinks": [
-        {
-          "name": "AkiraBox",
-          "url": "https://akirabox.com/qLQ36qaEPm19/file"
-        },
-        {
-          "name": "VikingFile",
-          "url": "https://vikingfile.com/f/c9aVfQtZjm"
-        },
-        {
-          "name": "DataNodes",
-          "url": "https://datanodes.to/m0ht91hmhtwr"
-        },
-        {
-          "name": "Filek",
-          "url": "https://filekeeper.net/cw2o0sqpmkzv"
-        },
-        {
-          "name": "Vault",
-          "url": "https://datavaults.co/0kaklzzsw9eg"
-        }
-      ],
-      "sizeBytes": 53687091200
     },
     {
       "titleId": "PPSA22914",

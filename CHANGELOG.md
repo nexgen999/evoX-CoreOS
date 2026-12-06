@@ -1,5 +1,24 @@
 # 📜 Journal des Mises à Jour (Changelog)
 
+## Build du 06/12/2026 à 00:16
+* **HOMEBREW_PAGE**
+  * `Playden` (0.13.0-beta.4) - *Mise à jour (Précédent: 0.13.0-beta.3)*
+  * `PS5Upload Play` (13.1.7) - *Mise à jour (Précédent: 13.1.6)*
+  * `Trofy` (0.3.47) - *Mise à jour (Précédent: 0.3.46)*
+  * `PC5` (2.6.1) - *Nouveau*
+  * `ProsperoSunshine` (0.8.0) - *Mise à jour (Précédent: 0.7.0)*
+  * `Prospero Disk` (1.2.0) - *Mise à jour (Précédent: 1.1.0)*
+  * `Engstrom` (0.1.1) - *Mise à jour (Précédent: 0.1.0)*
+  * `ORION Media Center` (01.200.000) - *Mise à jour (Précédent: 01.107.000)*
+  * `Fable II` (v1.005.004) - *Mise à jour (Précédent: ps5-public-build-beta3)*
+  * `RadioPS5` (01.102.000) - *Mise à jour (Précédent: 01.101.000)*
+  * `Jelly5` (0.9.1) - *Mise à jour (Précédent: 0.9.0)*
+  * `PS5SD` (1.12.0) - *Mise à jour (Précédent: 1.11.0)*
+  * `Alembic` (0.8.2) - *Mise à jour (Précédent: 0.8.1)*
+  * `ChaosControl 2: Battle` (00.002.014) - *Nouveau*
+  * `Snes9x PS5` (v2.12) - *Mise à jour (Précédent: v2.11)*
+  * `New Blitz 2027` (v1.0.10) - *Mise à jour (Précédent: v1.0.9)*
+
 ## Build du 05/12/2026 à 15:30
 * **HOMEBREW_PAGE**
   * `PS5Upload Play` (13.1.6) - *Mise à jour (Précédent: 13.1.3)*

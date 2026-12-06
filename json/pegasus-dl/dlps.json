@@ -3,6 +3,42 @@
   "version": 1,
   "packages": [
     {
+      "titleId": "PPSA34056",
+      "title": "Rayman Legends Retold Deluxe Edition (DLC)",
+      "createdAt": "2026-12-05T16:30:11.404Z",
+      "category": "dlc",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/c1189b850051228a7c7da26fe8ed9881832d6650b69aa167fe5b2681bc7a4149",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/8f32dcae197f8197981a8eadd3c4a1937dd2e005b240bfae94542bea39b696c3",
+      "description": "Region: EUR\nRelease note: Works on 12.xx and higher Deluxe Edition and Preorder DLC are unlocked after installing all 7 pkg in _DUPLEX_ folder: Here Internet connection, Ubisoft Account and PlayStationNetwork account required to access online features.\nContributor: @DUPLEX",
+      "downloadSource": "https://dlpsgame.com/rayman-legends-retold-deluxe-edition-ps5/",
+      "downloadLinks": [
+        {
+          "name": "EUR 12.xx Game (v01.000.000) (Deluxe Edition & Preorder DLC) - Akirabox part 1",
+          "url": "https://akirabox.to/Y2xm0RBAnzRO/file"
+        },
+        {
+          "name": "EUR 12.xx Game (v01.000.000) (Deluxe Edition & Preorder DLC) - Akirabox part 2",
+          "url": "https://akirabox.to/LK0G1aJLwG91/file"
+        },
+        {
+          "name": "EUR 12.xx Game (v01.000.000) (Deluxe Edition & Preorder DLC) - Rootz part 1",
+          "url": "https://www.rootz.so/d/1g5Q12"
+        },
+        {
+          "name": "EUR 12.xx Game (v01.000.000) (Deluxe Edition & Preorder DLC) - Rootz part 2",
+          "url": "https://www.rootz.so/d/bSsym"
+        },
+        {
+          "name": "EUR 12.xx Game (v01.000.000) (Deluxe Edition & Preorder DLC) - Vikingfile part 1",
+          "url": "https://vikingfile.com/f/7WcNtzjTei"
+        },
+        {
+          "name": "EUR 12.xx Game (v01.000.000) (Deluxe Edition & Preorder DLC) - Vikingfile part 2",
+          "url": "https://vikingfile.com/f/IihkfUW1Z0"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA20472",
       "title": "Paint The Town Red VR",
       "createdAt": "2026-12-04T17:14:57.474Z",
@@ -16067,7 +16103,7 @@
       "category": "game",
       "posterUrl": "https://pegasus-dl.dev/api/posters/2603585090e136820ec7f35edcb335164d25707ba3bb70a95b5950d75d4cb0bc",
       "originalPosterUrl": "https://pegasus-dl.dev/api/posters/03131a2e41997fa5efcb91975434e652ea7a571a4c09533ca2c45b3988989574",
-      "description": "Variant: USA 10.xx\nRegion: USA\nRelease note: Works on 10.xx and higher\nPassword: DLPSGAME.COM\n\nVariant: USA exFAT 01.004.003\nRegion: USA\nRelease note: exFAT format — FW 01.004.003 — 4.xx BackPort\nContributor: pippo",
+      "description": "Variant: USA 10.xx\nRegion: USA\nRelease note: Works on 10.xx and higher\nContributor: @DUPLEX\nPassword: DLPSGAME.COM\n\nVariant: USA exFAT 01.004.003\nRegion: USA\nRelease note: exFAT format — FW 01.004.003 — 4.xx BackPort\nContributor: pippo",
       "downloadSource": "https://dlpsgame.com/metal-gear-solid-4-guns-of-the-patriots-master-collection-version-ps5/",
       "downloadLinks": [
         {
@@ -16095,6 +16131,54 @@
           "url": "https://vikingfile.com/f/v5NXlnpxVA"
         },
         {
+          "name": "USA 10.xx Base - Akirabox part 3",
+          "url": "https://akirabox.com/2WVGrdJKA3kx/file"
+        },
+        {
+          "name": "USA 10.xx Base - Rootz part 3",
+          "url": "https://www.rootz.so/d/2Hlh44"
+        },
+        {
+          "name": "USA 10.xx Base - Vikingfile part 3",
+          "url": "https://vikingfile.com/f/7yzMbVtypl"
+        },
+        {
+          "name": "USA 10.xx Base - Akirabox part 4",
+          "url": "https://akirabox.com/Z9dzBPlonmk1/file"
+        },
+        {
+          "name": "USA 10.xx Base - Akirabox part 5",
+          "url": "https://akirabox.com/k0embbqeamVb/file"
+        },
+        {
+          "name": "USA 10.xx Base - Akirabox part 6",
+          "url": "https://akirabox.com/Pbe3PaREQzlX/file"
+        },
+        {
+          "name": "USA 10.xx Base - Rootz part 4",
+          "url": "https://www.rootz.so/d/XDbqi"
+        },
+        {
+          "name": "USA 10.xx Base - Rootz part 5",
+          "url": "https://www.rootz.so/d/1frzkW"
+        },
+        {
+          "name": "USA 10.xx Base - Rootz part 6",
+          "url": "https://www.rootz.so/d/bFSiG"
+        },
+        {
+          "name": "USA 10.xx Base - Vikingfile part 4",
+          "url": "https://vikingfile.com/f/O86TpttTwz"
+        },
+        {
+          "name": "USA 10.xx Base - Vikingfile part 5",
+          "url": "https://vikingfile.com/f/TSYuWWxQG6"
+        },
+        {
+          "name": "USA 10.xx Base - Vikingfile part 6",
+          "url": "https://vikingfile.com/f/qJslyzDSUH"
+        },
+        {
           "name": "USA exFAT 01.004.003 Base - DataNodes",
           "url": "https://datanodes.to/yspgmec3ieco"
         },
@@ -16119,7 +16203,7 @@
       "category": "game",
       "posterUrl": "https://pegasus-dl.dev/api/posters/2603585090e136820ec7f35edcb335164d25707ba3bb70a95b5950d75d4cb0bc",
       "originalPosterUrl": "https://pegasus-dl.dev/api/posters/03131a2e41997fa5efcb91975434e652ea7a571a4c09533ca2c45b3988989574",
-      "description": "Variant: USA 11.xx\nRegion: USA\nRelease note: Works on 11.xx and higher\nPassword: DLPSGAME.COM\n\nVariant: USA exFAT 01.301\nRegion: USA\nRelease note: exFAT format — FW 01.301 — 4.xx BackPort\nContributor: pippo",
+      "description": "Variant: USA 11.xx\nRegion: USA\nRelease note: Works on 11.xx and higher\nContributor: @DUPLEX\nPassword: DLPSGAME.COM\n\nVariant: USA exFAT 01.301\nRegion: USA\nRelease note: exFAT format — FW 01.301 — 4.xx BackPort\nContributor: pippo",
       "downloadSource": "https://dlpsgame.com/metal-gear-solid-peace-walker-master-collection-version-ps5/",
       "downloadLinks": [
         {
@@ -16145,6 +16229,42 @@
         {
           "name": "USA 11.xx Base - Vikingfile part 2",
           "url": "https://vikingfile.com/f/cfLNfUXTl9"
+        },
+        {
+          "name": "USA 11.xx Base - Akirabox part 3",
+          "url": "https://akirabox.com/rk9zKWj1qz0l/file"
+        },
+        {
+          "name": "USA 11.xx Base - Rootz part 3",
+          "url": "https://www.rootz.so/d/155SIi"
+        },
+        {
+          "name": "USA 11.xx Base - Vikingfile part 3",
+          "url": "https://vikingfile.com/f/pglS0VkotX"
+        },
+        {
+          "name": "USA 11.xx Base - Akirabox part 4",
+          "url": "https://akirabox.com/EL73g7V1E39B/file"
+        },
+        {
+          "name": "USA 11.xx Base - Akirabox part 5",
+          "url": "https://akirabox.com/QN9mEqr1Lm6d/file"
+        },
+        {
+          "name": "USA 11.xx Base - Rootz part 4",
+          "url": "https://www.rootz.so/d/2rkWG"
+        },
+        {
+          "name": "USA 11.xx Base - Rootz part 5",
+          "url": "https://www.rootz.so/d/2KAWFk"
+        },
+        {
+          "name": "USA 11.xx Base - Vikingfile part 4",
+          "url": "https://vikingfile.com/f/11xm8RnKKS"
+        },
+        {
+          "name": "USA 11.xx Base - Vikingfile part 5",
+          "url": "https://vikingfile.com/f/FO1HCAFrEm"
         },
         {
           "name": "USA exFAT 01.301 Base - DataNodes",
@@ -16341,6 +16461,42 @@
         {
           "name": "EUR 10.xx Base - Vikingfile part 3",
           "url": "https://vikingfile.com/f/BasZVZC03J"
+        },
+        {
+          "name": "EUR 10.xx Base - Akirabox part 4",
+          "url": "https://akirabox.com/M2BGwPbk5mj4/file"
+        },
+        {
+          "name": "EUR 10.xx Base - Akirabox part 5",
+          "url": "https://akirabox.com/0rpmvpPqJzRg/file"
+        },
+        {
+          "name": "EUR 10.xx Base - Akirabox part 6",
+          "url": "https://akirabox.com/QN9mEqrj7m6d/file"
+        },
+        {
+          "name": "EUR 10.xx Base - Rootz part 4",
+          "url": "https://www.rootz.so/d/1lGwJk"
+        },
+        {
+          "name": "EUR 10.xx Base - Rootz part 5",
+          "url": "https://www.rootz.so/d/1dDEem"
+        },
+        {
+          "name": "EUR 10.xx Base - Rootz part 6",
+          "url": "https://www.rootz.so/d/ccYU4"
+        },
+        {
+          "name": "EUR 10.xx Base - Vikingfile part 4",
+          "url": "https://vikingfile.com/f/M7JWVvQgG5"
+        },
+        {
+          "name": "EUR 10.xx Base - Vikingfile part 5",
+          "url": "https://vikingfile.com/f/HH3Fxl7Im0"
+        },
+        {
+          "name": "EUR 10.xx Base - Vikingfile part 6",
+          "url": "https://vikingfile.com/f/2jFMilUOH8"
         }
       ]
     },
@@ -16551,7 +16707,7 @@
       "category": "game",
       "posterUrl": "https://pegasus-dl.dev/api/posters/e802bd09345a740a158e70d2bb11b4c5a42493e4cce2d7b3759620b851b7c655",
       "originalPosterUrl": "https://pegasus-dl.dev/api/posters/7450b3213f5afb175d42de366333e0c9f84015f2c111f0c6015979e907a36f47",
-      "description": "Region: EUR\nRelease note: Works on 4.xx and higher\nContributor: @DLPS Team and @MaikelSL\nPassword: DLPSGAME.COM",
+      "description": "Variant: EUR 4.xx\nRegion: EUR\nRelease note: Works on 4.xx and higher\nContributor: @DLPS Team and @MaikelSL\nPassword: DLPSGAME.COM\n\nVariant: v01.005.000\nRelease note: EA SPORTS UFC 6 (DLC Ultimate Edition) (v01.005.000) – BP 4.xx – PPSA23566 – Dump DLCs Merged.\nContributor: Thanks to Desesperado3 for the Files, dunaevnick for DLCs with BackPort and drakmor for ampr-emu.",
       "downloadSource": "https://dlpsgame.com/ea-sports-ufc-6-ps5/",
       "downloadLinks": [
         {
@@ -16625,6 +16781,78 @@
         {
           "name": "EUR 4.xx Base - Vikingfile part 6",
           "url": "https://vikingfile.com/f/wwWDlgGDXM"
+        },
+        {
+          "name": "v01.005.000 Base - Akirabox part 1",
+          "url": "https://akirabox.to/jar3XbWn8G2d/file"
+        },
+        {
+          "name": "v01.005.000 Base - Akirabox part 2",
+          "url": "https://akirabox.to/dZxG5Rj6bmVj/file"
+        },
+        {
+          "name": "v01.005.000 Base - Akirabox part 3",
+          "url": "https://akirabox.to/7d5GLWjn5zxR/file"
+        },
+        {
+          "name": "v01.005.000 Base - Akirabox part 4",
+          "url": "https://akirabox.to/Xkrzo6WeW3BO/file"
+        },
+        {
+          "name": "v01.005.000 Base - Akirabox part 5",
+          "url": "https://akirabox.to/Y2xm0R5dLzRO/file"
+        },
+        {
+          "name": "v01.005.000 Base - Akirabox part 6",
+          "url": "https://akirabox.to/E9Qz9A9KWzOL/file"
+        },
+        {
+          "name": "v01.005.000 Base - Rootz part 1",
+          "url": "https://www.rootz.so/d/PEYoy"
+        },
+        {
+          "name": "v01.005.000 Base - Rootz part 2",
+          "url": "https://www.rootz.so/d/1Xswim"
+        },
+        {
+          "name": "v01.005.000 Base - Rootz part 3",
+          "url": "https://www.rootz.so/d/1LnO88"
+        },
+        {
+          "name": "v01.005.000 Base - Rootz part 4",
+          "url": "https://www.rootz.so/d/1Tr5rE"
+        },
+        {
+          "name": "v01.005.000 Base - Rootz part 5",
+          "url": "https://www.rootz.so/d/LChxQ"
+        },
+        {
+          "name": "v01.005.000 Base - Rootz part 6",
+          "url": "https://www.rootz.so/d/HArA0"
+        },
+        {
+          "name": "v01.005.000 Base - Vikingfile part 1",
+          "url": "https://vikingfile.com/f/c9d9YDS4OJ"
+        },
+        {
+          "name": "v01.005.000 Base - Vikingfile part 2",
+          "url": "https://vikingfile.com/f/PgtdzhsurV"
+        },
+        {
+          "name": "v01.005.000 Base - Vikingfile part 3",
+          "url": "https://vikingfile.com/f/765uQpwfxU"
+        },
+        {
+          "name": "v01.005.000 Base - Vikingfile part 4",
+          "url": "https://vikingfile.com/f/cs8NFwh2Xo"
+        },
+        {
+          "name": "v01.005.000 Base - Vikingfile part 5",
+          "url": "https://vikingfile.com/f/8LUhi7DaB6"
+        },
+        {
+          "name": "v01.005.000 Base - Vikingfile part 6",
+          "url": "https://vikingfile.com/f/U4PWGunAHC"
         }
       ]
     },
@@ -29071,6 +29299,18 @@
           "url": "https://1fichier.com/?gd63izlu2dscpyehndlu"
         },
         {
+          "name": "JPN 10.xx Base - Akirabox part 3",
+          "url": "https://akirabox.to/Y2xm0RaM8zRO/file"
+        },
+        {
+          "name": "JPN 10.xx Base - Rootz part 3",
+          "url": "https://www.rootz.so/d/21RcEC"
+        },
+        {
+          "name": "JPN 10.xx Base - Vikingfile part 3",
+          "url": "https://vikingfile.com/f/lMBWIEgk6w"
+        },
+        {
           "name": "JPN exFAT 01.001.003 Base - AKIA (exFAT)",
           "url": "https://akirabox.com/0Kezk7ZKnzD1/file"
         },
@@ -29159,20 +29399,32 @@
       "downloadSource": "https://dlpsgame.com/fantasy-life-i-the-girl-who-steals-time-ps5/",
       "downloadLinks": [
         {
-          "name": "JPN 10.xx Base - Rootz",
+          "name": "JPN 10.xx Base - Rootz part 1",
           "url": "https://www.rootz.so/d/kw2j2"
         },
         {
-          "name": "JPN 10.xx Base - Akirabox",
+          "name": "JPN 10.xx Base - Akirabox part 1",
           "url": "https://akirabox.com/Pbe3PaJvLzlX/file"
         },
         {
-          "name": "JPN 10.xx Base - Vikingfile",
+          "name": "JPN 10.xx Base - Vikingfile part 1",
           "url": "https://vikingfile.com/f/zmJ3pdWNea"
         },
         {
           "name": "JPN 10.xx Base - 1fichier",
           "url": "https://1fichier.com/?ekmue4y3k7s9v9ug33td"
+        },
+        {
+          "name": "JPN 10.xx Base - Akirabox part 2",
+          "url": "https://akirabox.to/Z9dzBXVwPmk1/file"
+        },
+        {
+          "name": "JPN 10.xx Base - Rootz part 2",
+          "url": "https://www.rootz.so/d/15aCiO"
+        },
+        {
+          "name": "JPN 10.xx Base - Vikingfile part 2",
+          "url": "https://vikingfile.com/f/ubvF0webhH"
         }
       ]
     },
@@ -29327,18 +29579,6 @@
           "url": "https://akirabox.com/ex5z25Xoy3Kq/file"
         },
         {
-          "name": "HK 8.xx Base - Vikingfile part 1",
-          "url": "https://vikingfile.com/f/wSgnFYimo1"
-        },
-        {
-          "name": "HK 8.xx Base - Vikingfile part 2",
-          "url": "https://vikingfile.com/f/XhQ7pzVGRw"
-        },
-        {
-          "name": "HK 8.xx Base - Vikingfile part 3",
-          "url": "https://vikingfile.com/f/oyNDDsr9Gf"
-        },
-        {
           "name": "HK 8.xx Base - 1fichier part 4",
           "url": "https://1fichier.com/?dzpjpz76qvndb45lv07c"
         },
@@ -29349,6 +29589,18 @@
         {
           "name": "HK 8.xx Base - 1fichier part 6",
           "url": "https://1fichier.com/?yya4oh7xiy5v3lm4d2s7"
+        },
+        {
+          "name": "HK 8.xx Base - Vikingfile part 1",
+          "url": "https://vikingfile.com/f/wSgnFYimo1"
+        },
+        {
+          "name": "HK 8.xx Base - Vikingfile part 2",
+          "url": "https://vikingfile.com/f/XhQ7pzVGRw"
+        },
+        {
+          "name": "HK 8.xx Base - Vikingfile part 3",
+          "url": "https://vikingfile.com/f/oyNDDsr9Gf"
         },
         {
           "name": "ASIA exFAT 01.000 Base - AKIA (exFAT)",
