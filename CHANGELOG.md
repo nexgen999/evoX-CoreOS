@@ -1,5 +1,12 @@
 # 📜 Journal des Mises à Jour (Changelog)
 
+## Build du 06/12/2026 à 15:44
+* **PAYLOADS**
+  * `Memdbg Vnightly-20261112-G6E31144` (nightly-20261112-g6e31144) - *Mise à jour (Précédent: MemDBG)*
+* **HOMEBREW_PAGE**
+  * `PS5Upload Play` (13.1.9) - *Mise à jour (Précédent: 13.1.8)*
+  * `ProsperoTV` (01.000.120) - *Mise à jour (Précédent: 01.000.110)*
+
 ## Build du 06/12/2026 à 06:04
 * **PAYLOADS**
   * `Memdbg Vnightly-20261112-G6E31144` (MemDBG) - *Mise à jour (Précédent: nightly-20261112-g6e31144)*

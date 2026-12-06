@@ -88,15 +88,15 @@
     {
       "name": "PS5Upload Play",
       "filename": "FAKE99261.zip",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.8/PS5Upload-Play-FAKE99261-13.1.8.zip",
-      "local_path": "downloads/apps/homebrew_page/app/FAKE99261/13.1.8/FAKE99261.zip",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.9/PS5Upload-Play-FAKE99261-13.1.9.zip",
+      "local_path": "downloads/apps/homebrew_page/app/FAKE99261/13.1.9/FAKE99261.zip",
       "description": "Play a friend's PS5 game on your own PS5 with your controller. Open or join Play Rooms, chat and talk with the room, and set up Remote Play from the couch.",
-      "version": "13.1.8",
+      "version": "13.1.9",
       "category": "Apps",
       "kind": "app",
       "titleid": "FAKE99261",
       "author": "phantomptr",
-      "checksum": "71d20259c047928955c0bff24013b13cf4d6e6bbb7dda914af8f40fb4afccbe1",
+      "checksum": "94f45835738b29ab3d8acb5096214a8cd84c8602bf5fcb82976582457ad2af8f",
       "source": "https://github.com/phantomptr/ps5upload"
     },
     {
@@ -1796,15 +1796,15 @@
     {
       "name": "ProsperoTV",
       "filename": "PPSA99003.zip",
-      "url": "https://github.com/ThatGuyKalvin/ProsperoTV/releases/download/01.000.110/PPSA99003.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA99003/01.000.110/PPSA99003.zip",
+      "url": "https://github.com/ThatGuyKalvin/ProsperoTV/releases/download/01.000.120/PPSA99003.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA99003/01.000.120/PPSA99003.zip",
       "description": "Native IPTV client for PS5.",
-      "version": "01.000.110",
+      "version": "01.000.120",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA99003",
       "author": "ThatGuyKalvin",
-      "checksum": "82c180f5d09e3d4fb6abf769246f0829ffa6024661c9c5354cffce796a5b6c4d",
+      "checksum": "bd2b567b92a99f735ea2fea52ae93557c78495b3a1c209cd57c29d64b4863b3c",
       "source": "https://github.com/ThatGuyKalvin/ProsperoTV"
     },
     {

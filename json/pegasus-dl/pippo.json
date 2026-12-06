@@ -3,6 +3,190 @@
   "version": 1,
   "packages": [
     {
+      "titleId": "PPSA15210",
+      "title": "DRAGON BALL Sparking ZERO Super Limit Breaking NEO Edition",
+      "createdAt": "2026-12-06T11:31:27.156Z",
+      "version": "v03.000.005",
+      "category": "game",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/284cfef346aac826d65e0cea5b9b988fc6c0b4c125261253d5f9f41aafb18880",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/265e9fe8d1843b05eb2a684bb3f517500f8342c7096549d0ca3e4c2d18b0d20b",
+      "description": "Builds: Dump, Fpkg\nTags: PPSA15210, v03.000.005, EUR, 4.xx BackPort\nSize: 80GB\nCredits: Files: Desesperado3; Backport: DecKerr97 GUI; DLC: Desesperado3\nHow to play: FPKG atm is only working up to 13.60, use Dump if you are above. About Dump: SDK is 9.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated Original Files PKG included.",
+      "downloadSource": "https://pippo26442999.github.io/.exFAT/exFAT.json?v=1780302680008",
+      "downloadLinks": [
+        {
+          "name": "Dump - AkiraBox",
+          "url": "https://link-vault.org/c/ZLR-wqER#AkiraBox"
+        },
+        {
+          "name": "Dump - VikingFile",
+          "url": "https://link-vault.org/c/ZLR-wqER#VikingFile"
+        },
+        {
+          "name": "Dump - DataNodes",
+          "url": "https://link-vault.org/c/ZLR-wqER#DataNodes"
+        },
+        {
+          "name": "Dump - FileKeeper",
+          "url": "https://link-vault.org/c/ZLR-wqER#FileKeeper"
+        },
+        {
+          "name": "Fpkg - AkiraBox",
+          "url": "https://link-vault.org/c/DlfNBXKH#AkiraBox"
+        },
+        {
+          "name": "Fpkg - VikingFile",
+          "url": "https://link-vault.org/c/DlfNBXKH#VikingFile"
+        },
+        {
+          "name": "Fpkg - DataNodes",
+          "url": "https://link-vault.org/c/DlfNBXKH#DataNodes"
+        },
+        {
+          "name": "Fpkg - FileKeeper",
+          "url": "https://link-vault.org/c/DlfNBXKH#FileKeeper"
+        }
+      ],
+      "sizeBytes": 85899345920
+    },
+    {
+      "titleId": "PPSA16603",
+      "title": "Granblue Fantasy Versus Rising Legendary Edition",
+      "createdAt": "2026-12-06T11:31:27.156Z",
+      "version": "v02.610",
+      "category": "game",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/0bd5b5f8e5d80d7cfbcd25a72d4f58a29277b091e059fc6c4eb1fb1f664e993f",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/99a4eeeda62c9a80bcc78f20a2b017740ee960ed965e0a87a9f4f910135b1036",
+      "description": "Builds: Dump, Fpkg\nTags: PPSA16603, v02.610, EUR, 4.xx BackPort\nSize: 106GB\nCredits: Files: DecKerr97; Backport: DecKerr97; DLC: DecKerr97\nHow to play: FPKG atm is only working up to 13.60, use Dump if you are above. About Dump: SDK is 6.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated Original Files PKG included.",
+      "downloadSource": "https://pippo26442999.github.io/.exFAT/exFAT.json?v=1780302680008",
+      "downloadLinks": [
+        {
+          "name": "Dump - AkiraBox",
+          "url": "https://link-vault.org/c/D2_Yi5Io#AkiraBox"
+        },
+        {
+          "name": "Dump - VikingFile",
+          "url": "https://link-vault.org/c/D2_Yi5Io#VikingFile"
+        },
+        {
+          "name": "Dump - DataNodes",
+          "url": "https://link-vault.org/c/D2_Yi5Io#DataNodes"
+        },
+        {
+          "name": "Dump - FileKeeper",
+          "url": "https://link-vault.org/c/D2_Yi5Io#FileKeeper"
+        },
+        {
+          "name": "Fpkg - AkiraBox",
+          "url": "https://link-vault.org/c/c4yatluw#AkiraBox"
+        },
+        {
+          "name": "Fpkg - VikingFile",
+          "url": "https://link-vault.org/c/c4yatluw#VikingFile"
+        },
+        {
+          "name": "Fpkg - DataNodes",
+          "url": "https://link-vault.org/c/c4yatluw#DataNodes"
+        },
+        {
+          "name": "Fpkg - FileKeeper",
+          "url": "https://link-vault.org/c/c4yatluw#FileKeeper"
+        }
+      ],
+      "sizeBytes": 113816633344
+    },
+    {
+      "titleId": "PPSA07433",
+      "title": "Age of Wonders 4",
+      "createdAt": "2026-12-06T11:31:27.156Z",
+      "version": "v01.123.867",
+      "category": "game",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/a6ecf00b22da1f4186f8d3c6782c21952308e714a5f6052ef71e47066609f6aa",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/3dfccc375e9f1c561072f1b96c5cdeb0f735726706c8117e30c88ae225a931ba",
+      "description": "Builds: Dump, Fpkg\nTags: PPSA07433, v01.123.867, EUR, DLCs Merged, 4.xx BackPort\nSize: 51GB\nCredits: Files: Zhengpai Yanba; Backport: DecKerr97 GUI; DLC: Zhengpai Yanba\nHow to play: FPKG atm is only working up to 13.60, use Dump if you are above. About Dump: SDK is 6.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated Original Files PKG included.",
+      "downloadSource": "https://pippo26442999.github.io/.exFAT/exFAT.json?v=1780302680008",
+      "downloadLinks": [
+        {
+          "name": "Dump - AkiraBox",
+          "url": "https://link-vault.org/c/m5TszYxk#AkiraBox"
+        },
+        {
+          "name": "Dump - VikingFile",
+          "url": "https://link-vault.org/c/m5TszYxk#VikingFile"
+        },
+        {
+          "name": "Dump - DataNodes",
+          "url": "https://link-vault.org/c/m5TszYxk#DataNodes"
+        },
+        {
+          "name": "Dump - FileKeeper",
+          "url": "https://link-vault.org/c/m5TszYxk#FileKeeper"
+        },
+        {
+          "name": "Fpkg - AkiraBox",
+          "url": "https://link-vault.org/c/ifBWaCD3#AkiraBox"
+        },
+        {
+          "name": "Fpkg - VikingFile",
+          "url": "https://link-vault.org/c/ifBWaCD3#VikingFile"
+        },
+        {
+          "name": "Fpkg - DataNodes",
+          "url": "https://link-vault.org/c/ifBWaCD3#DataNodes"
+        },
+        {
+          "name": "Fpkg - FileKeeper",
+          "url": "https://link-vault.org/c/ifBWaCD3#FileKeeper"
+        }
+      ],
+      "sizeBytes": 54760833024
+    },
+    {
+      "titleId": "PPSA03751",
+      "title": "Serious Sam 4",
+      "createdAt": "2026-12-06T11:31:27.156Z",
+      "version": "v01.000.001",
+      "category": "game",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/7788174cf44806dc64b69bfc0edfb8548eda290efaa4b925fb34ffff5993b273",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/a9b5fea6da0f288cd5a57ce31403b8929337f08e98193ead51ed7bb8cbb0c8c7",
+      "description": "Builds: Dump, Fpkg\nTags: PPSA03751, v01.000.001, USA, 3.xx and beyond\nSize: 31GB\nCredits: Files: whyh9000\nHow to play: FPKG atm is only working up to 13.60, use Dump if you are above.",
+      "downloadSource": "https://pippo26442999.github.io/.exFAT/exFAT.json?v=1780302680008",
+      "downloadLinks": [
+        {
+          "name": "Dump - AkiraBox",
+          "url": "https://link-vault.org/c/bgXt82Cg#AkiraBox"
+        },
+        {
+          "name": "Dump - VikingFile",
+          "url": "https://link-vault.org/c/bgXt82Cg#VikingFile"
+        },
+        {
+          "name": "Dump - DataNodes",
+          "url": "https://link-vault.org/c/bgXt82Cg#DataNodes"
+        },
+        {
+          "name": "Dump - FileKeeper",
+          "url": "https://link-vault.org/c/bgXt82Cg#FileKeeper"
+        },
+        {
+          "name": "Fpkg - AkiraBox",
+          "url": "https://link-vault.org/c/M-MI-EkM#AkiraBox"
+        },
+        {
+          "name": "Fpkg - VikingFile",
+          "url": "https://link-vault.org/c/M-MI-EkM#VikingFile"
+        },
+        {
+          "name": "Fpkg - DataNodes",
+          "url": "https://link-vault.org/c/M-MI-EkM#DataNodes"
+        },
+        {
+          "name": "Fpkg - FileKeeper",
+          "url": "https://link-vault.org/c/M-MI-EkM#FileKeeper"
+        }
+      ],
+      "sizeBytes": 33285996544
+    },
+    {
       "titleId": "PPSA34056",
       "title": "Rayman Legends Retold Deluxe Edition",
       "createdAt": "2026-12-05T16:30:18.635Z",
@@ -12522,60 +12706,6 @@
         }
       ],
       "sizeBytes": 119185342464
-    },
-    {
-      "titleId": "PPSA16603",
-      "title": "Granblue Fantasy Versus Rising",
-      "createdAt": "2026-10-16T21:48:35.923Z",
-      "version": "v02.610",
-      "category": "game",
-      "posterUrl": "https://pegasus-dl.dev/api/posters/0bd5b5f8e5d80d7cfbcd25a72d4f58a29277b091e059fc6c4eb1fb1f664e993f",
-      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/99a4eeeda62c9a80bcc78f20a2b017740ee960ed965e0a87a9f4f910135b1036",
-      "description": "Builds: Dump, Fpkg\nTags: PPSA16603, v02.610, EUR, 4.xx BackPort\nSize: 99GB\nCredits: Files: DecKerr97; Backport: DecKerr97\nHow to play: FPKG atm is only working up to 13.60, use Dump if you are above. Base FPKG &amp; Dump are 6.xx, separated BackPort for 4.xx+ included.",
-      "downloadSource": "https://pippo26442999.github.io/.exFAT/exFAT.json?v=1780302680008",
-      "downloadLinks": [
-        {
-          "name": "Dump - DataNodes",
-          "url": "https://datanodes.to/9w1arsywa3sn"
-        },
-        {
-          "name": "Dump - Filek",
-          "url": "https://filekeeper.net/lcrytdin217n"
-        },
-        {
-          "name": "Dump - AkiraBox",
-          "url": "https://akirabox.com/ex5z250OD3Kq/file"
-        },
-        {
-          "name": "Dump - Filed",
-          "url": "https://fileditchfiles.st/alpha34/bba1e456505248021641/PPSA16603.7z"
-        },
-        {
-          "name": "Dump - VikingFile",
-          "url": "https://vikingfile.com/f/j3Y1DSqy9A"
-        },
-        {
-          "name": "Fpkg - AkiraBox",
-          "url": "https://akirabox.com/XkrzoKP7kzBO/file"
-        },
-        {
-          "name": "Fpkg - VikingFile",
-          "url": "https://vikingfile.com/f/i9WUNDUTxL"
-        },
-        {
-          "name": "Fpkg - DataNodes",
-          "url": "https://datanodes.to/79dfp8uf6m60"
-        },
-        {
-          "name": "Fpkg - Filek",
-          "url": "https://filekeeper.net/2bvs3c7iwiqt"
-        },
-        {
-          "name": "Fpkg - Filed",
-          "url": "https://fileditchfiles.st/alpha34/d2a0363f5fe7fa31e6e8/PPSA16603-Compressed.7z"
-        }
-      ],
-      "sizeBytes": 106300440576
     },
     {
       "titleId": "PPSA03073",
@@ -34653,32 +34783,6 @@
         }
       ],
       "sizeBytes": 15032385536
-    },
-    {
-      "titleId": "PPSA15211",
-      "title": "DRAGON BALL: Sparking! ZERO",
-      "createdAt": "2026-10-16T21:48:35.923Z",
-      "version": "v02.017",
-      "category": "game",
-      "posterUrl": "https://pegasus-dl.dev/api/posters/284cfef346aac826d65e0cea5b9b988fc6c0b4c125261253d5f9f41aafb18880",
-      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/265e9fe8d1843b05eb2a684bb3f517500f8342c7096549d0ca3e4c2d18b0d20b",
-      "description": "Tags: PPSA15211, v02.017, USA to EUR Languages, DLCs Merged, 9.xx and beyond\nSize: 63GB\nCredits: Files: High-Speed007; DLC: Pippo",
-      "downloadSource": "https://pippo26442999.github.io/.exFAT/exFAT.json?v=1780302680008",
-      "downloadLinks": [
-        {
-          "name": "AkiraBox",
-          "url": "https://akirabox.com/gXeGOrkjPzAa/file"
-        },
-        {
-          "name": "VikingFile",
-          "url": "https://vikingfile.com/f/y0U3kEUnkk"
-        },
-        {
-          "name": "DataNodes",
-          "url": "https://datanodes.to/iy4xs3cdp8ku"
-        }
-      ],
-      "sizeBytes": 67645734912
     },
     {
       "titleId": "PPSA04159",

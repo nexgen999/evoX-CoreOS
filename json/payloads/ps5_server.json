@@ -112,14 +112,14 @@
       "source": "https://github.com/cy33hc/ps5-ezremote-server/releases"
     },
     {
-      "name": "Ps5Upload V13.1.8",
-      "filename": "ps5upload_v13.1.8.elf",
-      "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_server/ps5upload/v13.1.8/ps5upload_v13.1.8.elf",
-      "local_path": "payloads/ps5_server/ps5upload/v13.1.8/ps5upload_v13.1.8.elf",
+      "name": "Ps5Upload V13.1.9",
+      "filename": "ps5upload_v13.1.9.elf",
+      "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_server/ps5upload/v13.1.9/ps5upload_v13.1.9.elf",
+      "local_path": "payloads/ps5_server/ps5upload/v13.1.9/ps5upload_v13.1.9.elf",
       "description": "PS5 Upload server / tool. Port: 9025",
-      "version": "v13.1.8",
+      "version": "v13.1.9",
       "category": "PS5 Server",
-      "checksum": "c763621f2e606c2a5e93da3611bfe71459d17342d24064e2db060e3d320756b4",
+      "checksum": "59c6c5c17e4e6fb69ab3df15b9f821c286627ffd89a851e0bb15c7b3ac5e51fc",
       "source": "https://github.com/phantomptr/ps5upload/releases"
     },
     {

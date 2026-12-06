@@ -123,6 +123,17 @@
       "source": "https://github.com/idlesauce/ps5-remoteplay-get-pin/releases"
     },
     {
+      "name": "Memdbg Vnightly-20261112-G6E31144",
+      "filename": "MemDBG_vnightly-20261112-g6e31144.elf",
+      "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_sdk_debug/MemDBG/nightly-20261112-g6e31144/MemDBG_vnightly-20261112-g6e31144.elf",
+      "local_path": "payloads/ps5_sdk_debug/MemDBG/nightly-20261112-g6e31144/MemDBG_vnightly-20261112-g6e31144.elf",
+      "description": "Memory debugging and inspection suite.",
+      "version": "nightly-20261112-g6e31144",
+      "category": "PS5 Sdk Debug",
+      "checksum": "d2d8565c7c83b1d1dfe5d66471b5941b164d21854eee6a1b2e1d945eed383cbb",
+      "source": "https://github.com/seregonwar/MemDBG/releases"
+    },
+    {
       "name": "Ps5-Hwinfo V0.1",
       "filename": "ps5-hwinfo_v0.1.elf",
       "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_sdk_debug/ps5-hwinfo/0.1/ps5-hwinfo_v0.1.elf",

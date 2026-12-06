@@ -1,4 +1,4 @@
-### 🚀 Synthèse de la mise à jour (v2026.12.06-0604)
+### 🚀 Synthèse de la mise à jour (v2026.12.06-1544)
 
 Le store PlayStation 5 a été mis à jour avec succès.
 
@@ -145,6 +145,7 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `ps5-self-decrypter-full-system.elf`
   * `ps5-self-decrypter-game.elf`
   * `ps5-remoteplay-get-pin_v0.1.1.elf`
+  * `MemDBG_vnightly-20261112-g6e31144.elf`
   * `ps5-hwinfo_v0.1.elf`
   * `nanoDNS_v0.4.elf`
   * `Chukei_DNS_v0.9.0.elf`
@@ -174,7 +175,6 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `zftpd-ps5-v1.6.0.elf`
   * `Nuvio-PS5_v1.8.0.elf`
   * `PoorDS4rc51_v0.1.0-rc51.elf`
-  * `MemDBG_vnightly-20261112-g6e31144.elf`
   * `pegasus-dl_v1.11.0.elf`
   * `PS5-PHStore_vPHStore.elf`
   * `Spectrum-Library_v1.4.8.elf`

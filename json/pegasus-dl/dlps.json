@@ -3,6 +3,55 @@
   "version": 1,
   "packages": [
     {
+      "titleId": "PPSA28864",
+      "title": "Edge of Memories Digital Deluxe Edition (DLC)",
+      "createdAt": "2026-12-06T12:32:21.833Z",
+      "version": "DLC",
+      "category": "dlc",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/a107fc9026cd8334086f73a7f12661743d14f53ff3af47727498055f7fbc859c",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/80528b4707ac54fe4116e0d38d50345cfbf6a14f986827054a30c9a87b6dbcac",
+      "description": "Region: EUR\nRelease note: Works on 12.xx and higher Deluxe Edition and Preorder DLC are unlocked after installing all 4 pkg in _DUPLEX_ folder: Info",
+      "downloadSource": "https://dlpsgame.com/edge-of-memories-digital-deluxe-edition-ps5/",
+      "downloadLinks": [
+        {
+          "name": "EUR 12.xx Game (v01.000.000) (Deluxe Edition and Preorder DLC) - Akirabox",
+          "url": "https://akirabox.to/dkD3Y28V7zLQ/file"
+        },
+        {
+          "name": "EUR 12.xx Game (v01.000.000) (Deluxe Edition and Preorder DLC) - Rootz",
+          "url": "https://www.rootz.so/d/1zYJCi"
+        },
+        {
+          "name": "EUR 12.xx Game (v01.000.000) (Deluxe Edition and Preorder DLC) - Vikingfile",
+          "url": "https://vikingfile.com/f/1RkeXdlJrZ"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA25907",
+      "title": "Hela of Mice and Magic",
+      "createdAt": "2026-12-06T12:32:21.833Z",
+      "category": "game",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/da31b6c6a2ea5e616173e318748a74eeed258791f248a5651125055f8750b2b5",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/b84c3a854a93a84d7159da5bc0a51b6d02a8e02b2769be960e3546842d23cef4",
+      "description": "Region: USA\nRelease note: Works on 11.xx and higher",
+      "downloadSource": "https://dlpsgame.com/hela-of-mice-and-magic-ps5/",
+      "downloadLinks": [
+        {
+          "name": "USA 11.xx Base - Akirabox",
+          "url": "https://akirabox.to/Z9dzBXwDVmk1/file"
+        },
+        {
+          "name": "USA 11.xx Base - Rootz",
+          "url": "https://www.rootz.so/d/ms4RM"
+        },
+        {
+          "name": "USA 11.xx Base - Vikingfile",
+          "url": "https://vikingfile.com/f/ejplaPdmJH"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA34056",
       "title": "Rayman Legends Retold Deluxe Edition",
       "createdAt": "2026-12-06T01:15:34.132Z",
@@ -2082,7 +2131,7 @@
       "category": "game",
       "posterUrl": "https://pegasus-dl.dev/api/posters/a6ecf00b22da1f4186f8d3c6782c21952308e714a5f6052ef71e47066609f6aa",
       "originalPosterUrl": "https://pegasus-dl.dev/api/posters/3dfccc375e9f1c561072f1b96c5cdeb0f735726706c8117e30c88ae225a931ba",
-      "description": "Region: EUR\nRelease note: Works on 6.xx and higher\nContributor: Thanks to Zhengpai Yanba for the self-dump.",
+      "description": "Variant: EUR 6.xx\nRegion: EUR\nRelease note: Works on 6.xx and higher\nContributor: Thanks to Zhengpai Yanba for the self-dump.\n\nVariant: EUR exFAT 01.123.867\nRegion: EUR\nRelease note: exFAT format — FW 01.123.867 — 4.xx BackPort\nContributor: pippo",
       "downloadSource": "https://dlpsgame.com/age-of-wonders-4-ps5/",
       "downloadLinks": [
         {
@@ -2108,6 +2157,22 @@
         {
           "name": "EUR 6.xx Base - Vikingfile part 2",
           "url": "https://vikingfile.com/f/euFLsb3S5E"
+        },
+        {
+          "name": "EUR exFAT 01.123.867 Base - AKIA (exFAT)",
+          "url": "https://link-vault.org/c/m5TszYxk#AkiraBox"
+        },
+        {
+          "name": "EUR exFAT 01.123.867 Base - VIKI (exFAT)",
+          "url": "https://link-vault.org/c/m5TszYxk#VikingFile"
+        },
+        {
+          "name": "EUR exFAT 01.123.867 Base - DATA (exFAT)",
+          "url": "https://link-vault.org/c/m5TszYxk#DataNodes"
+        },
+        {
+          "name": "EUR exFAT 01.123.867 Base - FileK (exFAT)",
+          "url": "https://link-vault.org/c/m5TszYxk#FileKeeper"
         }
       ]
     },
@@ -6748,7 +6813,7 @@
       "category": "game",
       "posterUrl": "https://pegasus-dl.dev/api/posters/7788174cf44806dc64b69bfc0edfb8548eda290efaa4b925fb34ffff5993b273",
       "originalPosterUrl": "https://pegasus-dl.dev/api/posters/a9b5fea6da0f288cd5a57ce31403b8929337f08e98193ead51ed7bb8cbb0c8c7",
-      "description": "Region: USA\nRelease note: Works on 4.xx and higher (with backport)",
+      "description": "Variant: USA 4.xx\nRegion: USA\nRelease note: Works on 4.xx and higher (with backport)\n\nVariant: USA exFAT 01.000.001\nRegion: USA\nRelease note: exFAT format — FW 01.000.001 — 3.xx and beyond\nContributor: pippo",
       "downloadSource": "https://dlpsgame.com/serious-sam-4-ps5/",
       "downloadLinks": [
         {
@@ -6822,6 +6887,22 @@
         {
           "name": "USA 4.xx Base - Vikingfile part 6",
           "url": "https://vikingfile.com/f/Uy4cHHRtG5"
+        },
+        {
+          "name": "USA exFAT 01.000.001 Base - AKIA (exFAT)",
+          "url": "https://link-vault.org/c/bgXt82Cg#AkiraBox"
+        },
+        {
+          "name": "USA exFAT 01.000.001 Base - VIKI (exFAT)",
+          "url": "https://link-vault.org/c/bgXt82Cg#VikingFile"
+        },
+        {
+          "name": "USA exFAT 01.000.001 Base - DATA (exFAT)",
+          "url": "https://link-vault.org/c/bgXt82Cg#DataNodes"
+        },
+        {
+          "name": "USA exFAT 01.000.001 Base - FileK (exFAT)",
+          "url": "https://link-vault.org/c/bgXt82Cg#FileKeeper"
         }
       ]
     },
@@ -77133,7 +77214,7 @@
       "category": "game",
       "posterUrl": "https://pegasus-dl.dev/api/posters/0bd5b5f8e5d80d7cfbcd25a72d4f58a29277b091e059fc6c4eb1fb1f664e993f",
       "originalPosterUrl": "https://pegasus-dl.dev/api/posters/99a4eeeda62c9a80bcc78f20a2b017740ee960ed965e0a87a9f4f910135b1036",
-      "description": "Variant: EUR 4.xx\nRegion: EUR\nRelease note: Dump &amp; backport by Deckerr97 Works on 4.xx and higher Special thanks to BestPig &amp; Nazky\nPassword: DLPSGAME.COM\n\nVariant: EUR exFAT 02.610\nRegion: EUR\nRelease note: exFAT format — FW 02.610 — 4.xx BackPort\nContributor: pippo",
+      "description": "Region: EUR\nRelease note: Dump &amp; backport by Deckerr97 Works on 4.xx and higher Special thanks to BestPig &amp; Nazky\nPassword: DLPSGAME.COM",
       "downloadSource": "https://dlpsgame.com/granblue-fantasy-versus-rising/",
       "downloadLinks": [
         {
@@ -77163,22 +77244,6 @@
         {
           "name": "EUR 4.xx Base - Vikingfile part 3",
           "url": "https://vikingfile.com/f/Zsn53XNGyN"
-        },
-        {
-          "name": "EUR exFAT 02.610 Base - DATA (exFAT)",
-          "url": "https://datanodes.to/9w1arsywa3sn"
-        },
-        {
-          "name": "EUR exFAT 02.610 Base - FileK (exFAT)",
-          "url": "https://filekeeper.net/lcrytdin217n"
-        },
-        {
-          "name": "EUR exFAT 02.610 Base - AKIA (exFAT)",
-          "url": "https://akirabox.com/ex5z250OD3Kq/file"
-        },
-        {
-          "name": "EUR exFAT 02.610 Base - VIKI (exFAT)",
-          "url": "https://vikingfile.com/f/j3Y1DSqy9A"
         }
       ]
     },
@@ -104799,7 +104864,7 @@
       "category": "game",
       "posterUrl": "https://pegasus-dl.dev/api/posters/284cfef346aac826d65e0cea5b9b988fc6c0b4c125261253d5f9f41aafb18880",
       "originalPosterUrl": "https://pegasus-dl.dev/api/posters/265e9fe8d1843b05eb2a684bb3f517500f8342c7096549d0ca3e4c2d18b0d20b",
-      "description": "Variant: USA 8.xx\nRegion: USA\nRelease note: Works on 8.xx and higher\nContributor: @High-Speed007\nPassword: DLPSGAME.COM\n\nVariant: USA to EUR Languages exFAT 02.017\nRegion: USA to EUR Languages\nRelease note: exFAT format — FW 02.017 — 9.xx and beyond\nContributor: pippo",
+      "description": "Region: USA\nRelease note: Works on 8.xx and higher\nContributor: @High-Speed007\nPassword: DLPSGAME.COM",
       "downloadSource": "https://dlpsgame.com/dragon-ball-sparking-zero-ps5/",
       "downloadLinks": [
         {
@@ -104945,18 +105010,6 @@
         {
           "name": "USA 8.xx DLC (@drakmor) - Rootz",
           "url": "https://rootz.so/d/bwrZo"
-        },
-        {
-          "name": "USA to EUR Languages exFAT 02.017 Base - AKIA (exFAT)",
-          "url": "https://akirabox.com/gXeGOrkjPzAa/file"
-        },
-        {
-          "name": "USA to EUR Languages exFAT 02.017 Base - VIKI (exFAT)",
-          "url": "https://vikingfile.com/f/y0U3kEUnkk"
-        },
-        {
-          "name": "USA to EUR Languages exFAT 02.017 Base - DATA (exFAT)",
-          "url": "https://datanodes.to/iy4xs3cdp8ku"
         }
       ]
     },
@@ -154913,6 +154966,64 @@
         {
           "name": "USA exFAT 01.004 Base - Vault (exFAT)",
           "url": "https://datavaults.co/6qmhde3tm198"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA15210",
+      "title": "[exFAT] DRAGON BALL Sparking ZERO Super Limit Breaking NEO Edition",
+      "createdAt": "2026-12-06T12:32:21.833Z",
+      "version": "03.000.005",
+      "category": "game",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/284cfef346aac826d65e0cea5b9b988fc6c0b4c125261253d5f9f41aafb18880",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/265e9fe8d1843b05eb2a684bb3f517500f8342c7096549d0ca3e4c2d18b0d20b",
+      "description": "Region: EUR\nRelease note: exFAT format — FW 03.000.005 — 4.xx BackPort\nContributor: pippo",
+      "downloadSource": "https://pub-d5f4def955404492b20262ad2a0dc12a.r2.dev/games_ps5_cache.json",
+      "downloadLinks": [
+        {
+          "name": "EUR exFAT 03.000.005 Base - AKIA (exFAT)",
+          "url": "https://link-vault.org/c/ZLR-wqER#AkiraBox"
+        },
+        {
+          "name": "EUR exFAT 03.000.005 Base - VIKI (exFAT)",
+          "url": "https://link-vault.org/c/ZLR-wqER#VikingFile"
+        },
+        {
+          "name": "EUR exFAT 03.000.005 Base - DATA (exFAT)",
+          "url": "https://link-vault.org/c/ZLR-wqER#DataNodes"
+        },
+        {
+          "name": "EUR exFAT 03.000.005 Base - FileK (exFAT)",
+          "url": "https://link-vault.org/c/ZLR-wqER#FileKeeper"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA16603",
+      "title": "[exFAT] Granblue Fantasy Versus Rising Legendary Edition",
+      "createdAt": "2026-12-06T12:32:21.833Z",
+      "version": "02.610",
+      "category": "game",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/0bd5b5f8e5d80d7cfbcd25a72d4f58a29277b091e059fc6c4eb1fb1f664e993f",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/99a4eeeda62c9a80bcc78f20a2b017740ee960ed965e0a87a9f4f910135b1036",
+      "description": "Region: EUR\nRelease note: exFAT format — FW 02.610 — 4.xx BackPort\nContributor: pippo",
+      "downloadSource": "https://pub-d5f4def955404492b20262ad2a0dc12a.r2.dev/games_ps5_cache.json",
+      "downloadLinks": [
+        {
+          "name": "EUR exFAT 02.610 Base - AKIA (exFAT)",
+          "url": "https://link-vault.org/c/D2_Yi5Io#AkiraBox"
+        },
+        {
+          "name": "EUR exFAT 02.610 Base - VIKI (exFAT)",
+          "url": "https://link-vault.org/c/D2_Yi5Io#VikingFile"
+        },
+        {
+          "name": "EUR exFAT 02.610 Base - DATA (exFAT)",
+          "url": "https://link-vault.org/c/D2_Yi5Io#DataNodes"
+        },
+        {
+          "name": "EUR exFAT 02.610 Base - FileK (exFAT)",
+          "url": "https://link-vault.org/c/D2_Yi5Io#FileKeeper"
         }
       ]
     },
