@@ -223,7 +223,7 @@
             "description": "PS5 Web File Manager http://your-ps5-ip:8888.",
             "version": "v1.15",
             "category": "PS5 File Explorer",
-            "checksum": "6acc2972d358dfc92b5ac66cf8cb9ca8613c096bde56ce790077a6831fb17825",
+            "checksum": "61d75c566a6dfa9e61f1bcbc3992a5ea19d00e52f2477772d46612e85b44573d",
             "source": "https://github.com/owendswang/ps5-web-file-manager/releases"
         },
         {
@@ -533,13 +533,15 @@
             "checksum": "14d5147546ec26d54973fbad975d380539832834d8940e3806f902e2183b2779"
         },
         {
-            "name": "Genplusgxps5 V2.2",
-            "filename": "genplusgxPS5_v2.2.elf",
-            "url": "",
-            "local_path": "payloads/ps5_emulator/genplusgxPS5/v2.2/genplusgxPS5_v2.2.elf",
-            "description": "Récupéré depuis le stockage local (Interne / Fallback)",
-            "version": "genplusgxPS5",
-            "checksum": "0acf4a5edd0443a1540ee509cb1fb16bd4ba6d7533a53bd0992e6eaa76508494"
+            "name": "Genplusgxps5 V2.4.0",
+            "filename": "genplusgxPS5_v2.4.0.elf",
+            "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_emulator/genplusgxPS5/v2.4.0/genplusgxPS5_v2.4.0.elf",
+            "local_path": "payloads/ps5_emulator/genplusgxPS5/v2.4.0/genplusgxPS5_v2.4.0.elf",
+            "description": "Port of Genesis-Plus-GX for PS55",
+            "version": "v2.4.0",
+            "category": "PS5 Emulator",
+            "checksum": "8185b699af0d5b09c73004f925f9372e8ab71d21b5c8e4b0dfe987018ff9c96d",
+            "source": "https://github.com/MisterTemaki/genplusgxPS5/releases"
         },
         {
             "name": "Ps5-Romm V1.4.5",
@@ -932,7 +934,7 @@
             "description": "Connect your Bluetooth controllers to your PS5 console.",
             "version": "Source-Fixe",
             "category": "PS5 Pad Utility",
-            "checksum": "5314fd3c49146036df73d8ce455fd536b15eaa40fd8c4c9e836f1f4769686478",
+            "checksum": "3f28a6a41a3faec84247ccb0f7ef85ea4e977ce947cff43a0747f65d3cea3ce3",
             "source": "https://github.com/nexgen999/evoX-CoreOS/blob/main/internal/payloads/ps5_pad_utility/AnyPad-PS5/v0.6.0/AnyPad-PS5_v0.6.0.elf"
         },
         {

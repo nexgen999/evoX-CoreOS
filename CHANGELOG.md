@@ -1,5 +1,15 @@
 # 📜 Journal des Mises à Jour (Changelog)
 
+## Build du 07/12/2026 à 00:17
+* **PAYLOADS**
+  * `Genplusgxps5 V2.4.0` (v2.4.0) - *Nouveau*
+* **HOMEBREW_PAGE**
+  * `PS5Upload Play` (13.1.10) - *Mise à jour (Précédent: 13.1.9)*
+  * `Pokémon Prosperous Platinum` (0.2.6) - *Mise à jour (Précédent: 0.2.5)*
+  * `ORION Media Center` (01.201.000) - *Mise à jour (Précédent: 01.200.000)*
+  * `Parallax Browser` (0.6.1) - *Mise à jour (Précédent: 0.6.0)*
+  * `ProsperoCraft` (01.000.313) - *Mise à jour (Précédent: 01.000.308)*
+
 ## Build du 06/12/2026 à 15:44
 * **PAYLOADS**
   * `Memdbg Vnightly-20261112-G6E31144` (nightly-20261112-g6e31144) - *Mise à jour (Précédent: MemDBG)*

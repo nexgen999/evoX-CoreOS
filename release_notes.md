@@ -1,4 +1,4 @@
-### 🚀 Synthèse de la mise à jour (v2026.12.06-1544)
+### 🚀 Synthèse de la mise à jour (v2026.12.07-0017)
 
 Le store PlayStation 5 a été mis à jour avec succès.
 
@@ -97,7 +97,7 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `ps5-date-time-sync_v1.0.0.elf`
   * `FGG-Unpack_v0.1.elf`
   * `snes9xPS5_v2.9.elf`
-  * `genplusgxPS5_v2.2.elf`
+  * `genplusgxPS5_v2.4.0.elf`
   * `ps5-romm_v1.4.5.elf`
   * `fbneo-ps5_v2.4.elf`
   * `PHU-Sandbox.Exit_v1.0.elf`

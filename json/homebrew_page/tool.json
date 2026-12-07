@@ -424,15 +424,15 @@
     {
       "name": "ORION Media Center",
       "filename": "PPSA99062.zip",
-      "url": "https://github.com/XeN-Made/Orion-Media-Center/releases/download/01.200.000/PPSA99062.zip",
-      "local_path": "downloads/apps/homebrew_page/tool/PPSA99062/01.200.000/PPSA99062.zip",
+      "url": "https://github.com/XeN-Made/Orion-Media-Center/releases/download/01.201.000/PPSA99062.zip",
+      "local_path": "downloads/apps/homebrew_page/tool/PPSA99062/01.201.000/PPSA99062.zip",
       "description": "A launcher that shows your PS5 and PS4 games, homebrew, media apps and emulated games in one library, with box art, tabs, themes and autoboot.",
-      "version": "01.200.000",
+      "version": "01.201.000",
       "category": "Tools",
       "kind": "tool",
       "titleid": "PPSA99062",
       "author": "XeN-Made",
-      "checksum": "7bfb2ef0ef072ff54e12de26a642381a6eb31df2b50d9c2a3135bf8b9b120290",
+      "checksum": "f8303cfe41a520daeffc7a190fdf68ad94a731665925253ed15b1b7acf79ced6",
       "source": "https://github.com/XeN-Made/Orion-Media-Center"
     },
     {
@@ -522,15 +522,15 @@
     {
       "name": "Parallax Browser",
       "filename": "PPSA99207.zip",
-      "url": "https://github.com/rikleigh/parallax-browser/releases/download/v0.6.0/parallax-browser-0.6.0.zip",
-      "local_path": "downloads/apps/homebrew_page/tool/PPSA99207/0.6.0/PPSA99207.zip",
+      "url": "https://github.com/rikleigh/parallax-browser/releases/download/v0.6.1/parallax-browser-0.6.1.zip",
+      "local_path": "downloads/apps/homebrew_page/tool/PPSA99207/0.6.1/PPSA99207.zip",
       "description": "A fast Web browser for the PS5 with WebGL, WebGPU, Gamepad API, hardware video decoding up to 8K, and PS VR2 video playback.",
-      "version": "0.6.0",
+      "version": "0.6.1",
       "category": "Tools",
       "kind": "tool",
       "titleid": "PPSA99207",
       "author": "Rik Leigh",
-      "checksum": "6e5962b1081b262308c9abd691993870af969796b9d4728cb573a0567388b318",
+      "checksum": "636c1ada080717173e5977d2ee09cb14b1f4ffe217f58e33a576f5dd55a39221",
       "source": "https://github.com/rikleigh/parallax-browser"
     },
     {

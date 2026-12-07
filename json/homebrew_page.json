@@ -88,15 +88,15 @@
     {
       "name": "PS5Upload Play",
       "filename": "FAKE99261.zip",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.9/PS5Upload-Play-FAKE99261-13.1.9.zip",
-      "local_path": "downloads/apps/homebrew_page/app/FAKE99261/13.1.9/FAKE99261.zip",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.10/PS5Upload-Play-FAKE99261-13.1.10.zip",
+      "local_path": "downloads/apps/homebrew_page/app/FAKE99261/13.1.10/FAKE99261.zip",
       "description": "Play a friend's PS5 game on your own PS5 with your controller. Open or join Play Rooms, chat and talk with the room, and set up Remote Play from the couch.",
-      "version": "13.1.9",
+      "version": "13.1.10",
       "category": "Apps",
       "kind": "app",
       "titleid": "FAKE99261",
       "author": "phantomptr",
-      "checksum": "94f45835738b29ab3d8acb5096214a8cd84c8602bf5fcb82976582457ad2af8f",
+      "checksum": "e20664e2e47611f4b6ab21f454d45672706c7564f62d76c1888fd2dba5db0e4d",
       "source": "https://github.com/phantomptr/ps5upload"
     },
     {
@@ -1166,15 +1166,15 @@
     {
       "name": "Pokémon Prosperous Platinum",
       "filename": "PPSA92008.zip",
-      "url": "https://github.com/cybervisi0n/pokeplatinum/releases/download/v0.2.5/release_ps5.zip",
-      "local_path": "downloads/apps/homebrew_page/game/PPSA92008/0.2.5/PPSA92008.zip",
+      "url": "https://github.com/cybervisi0n/pokeplatinum/releases/download/v0.2.6/release_ps5.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA92008/0.2.6/PPSA92008.zip",
       "description": "Pokémon Platinum decomp port for the PS5",
-      "version": "0.2.5",
+      "version": "0.2.6",
       "category": "Games",
       "kind": "game",
       "titleid": "PPSA92008",
       "author": "cybervisi0n",
-      "checksum": "0feabfac8cef37979ab458efdbbdf1444a72da76824b7c7b34c8b29436af4862",
+      "checksum": "b7b6b89950f33be30154584ddd2cbcbebfd47420463e6b1b2aca0d732c5ced8d",
       "source": "https://github.com/cybervisi0n/pokeplatinum"
     },
     {
@@ -2062,15 +2062,15 @@
     {
       "name": "ORION Media Center",
       "filename": "PPSA99062.zip",
-      "url": "https://github.com/XeN-Made/Orion-Media-Center/releases/download/01.200.000/PPSA99062.zip",
-      "local_path": "downloads/apps/homebrew_page/tool/PPSA99062/01.200.000/PPSA99062.zip",
+      "url": "https://github.com/XeN-Made/Orion-Media-Center/releases/download/01.201.000/PPSA99062.zip",
+      "local_path": "downloads/apps/homebrew_page/tool/PPSA99062/01.201.000/PPSA99062.zip",
       "description": "A launcher that shows your PS5 and PS4 games, homebrew, media apps and emulated games in one library, with box art, tabs, themes and autoboot.",
-      "version": "01.200.000",
+      "version": "01.201.000",
       "category": "Tools",
       "kind": "tool",
       "titleid": "PPSA99062",
       "author": "XeN-Made",
-      "checksum": "7bfb2ef0ef072ff54e12de26a642381a6eb31df2b50d9c2a3135bf8b9b120290",
+      "checksum": "f8303cfe41a520daeffc7a190fdf68ad94a731665925253ed15b1b7acf79ced6",
       "source": "https://github.com/XeN-Made/Orion-Media-Center"
     },
     {
@@ -2328,15 +2328,15 @@
     {
       "name": "Parallax Browser",
       "filename": "PPSA99207.zip",
-      "url": "https://github.com/rikleigh/parallax-browser/releases/download/v0.6.0/parallax-browser-0.6.0.zip",
-      "local_path": "downloads/apps/homebrew_page/tool/PPSA99207/0.6.0/PPSA99207.zip",
+      "url": "https://github.com/rikleigh/parallax-browser/releases/download/v0.6.1/parallax-browser-0.6.1.zip",
+      "local_path": "downloads/apps/homebrew_page/tool/PPSA99207/0.6.1/PPSA99207.zip",
       "description": "A fast Web browser for the PS5 with WebGL, WebGPU, Gamepad API, hardware video decoding up to 8K, and PS VR2 video playback.",
-      "version": "0.6.0",
+      "version": "0.6.1",
       "category": "Tools",
       "kind": "tool",
       "titleid": "PPSA99207",
       "author": "Rik Leigh",
-      "checksum": "6e5962b1081b262308c9abd691993870af969796b9d4728cb573a0567388b318",
+      "checksum": "636c1ada080717173e5977d2ee09cb14b1f4ffe217f58e33a576f5dd55a39221",
       "source": "https://github.com/rikleigh/parallax-browser"
     },
     {
@@ -3532,15 +3532,15 @@
     {
       "name": "ProsperoCraft",
       "filename": "PPSA99874.zip",
-      "url": "https://github.com/mateo-cogeanu/ProsperoCraft/releases/download/01.000.308/PPSA99874.zip",
-      "local_path": "downloads/apps/homebrew_page/game/PPSA99874/01.000.308/PPSA99874.zip",
+      "url": "https://github.com/mateo-cogeanu/ProsperoCraft/releases/download/01.000.313/PPSA99874.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA99874/01.000.313/PPSA99874.zip",
       "description": "Minecraft Java runs natively on PS5 with a Native Java 25 Runtime. Java ownership required. GUI: mihawk-99/PS5_VKHomebrewUI; icons: MultiMC/Prism.",
-      "version": "01.000.308",
+      "version": "01.000.313",
       "category": "Games",
       "kind": "game",
       "titleid": "PPSA99874",
       "author": "mateo-cogeanu",
-      "checksum": "e1b48dcb60428229df05b8ad740ffbdf2820e8c439e7d865f2f5540938366c69",
+      "checksum": "1668a93840396185790f339970733cc15eed889023c3f60f820ef596879e178f",
       "source": "https://github.com/mateo-cogeanu/ProsperoCraft"
     },
     {
