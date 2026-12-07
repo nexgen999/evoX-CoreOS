@@ -1,5 +1,22 @@
 # 📜 Journal des Mises à Jour (Changelog)
 
+## Build du 07/12/2026 à 06:20
+* **PAYLOADS**
+  * `Web-File-Mgr-V1.15B` (v1.15b) - *Nouveau*
+  * `Wfm-7Zip-Helper` (v1.15b) - *Mise à jour (Précédent: v1.15)*
+  * `Onionhen V1.0.0-Beta3` (v1.0.0-beta3) - *Nouveau*
+  * `Web-File-Mgr-V1.15` (ps5-web-file-manager) - *Mise à jour (Précédent: v1.15)*
+  * `Kylin-Core V2.0.0-Community-Lite` (kylin-core) - *Mise à jour (Précédent: v2.0.0-community-lite)*
+* **HOMEBREW_PAGE**
+  * `Playden` (0.13.0) - *Mise à jour (Précédent: 0.13.0-beta.5)*
+  * `PS5Upload Play` (13.1.11) - *Mise à jour (Précédent: 13.1.10)*
+  * `Trofy` (0.3.48) - *Mise à jour (Précédent: 0.3.47)*
+  * `TubeBlock` (01.000.219) - *Mise à jour (Précédent: 01.000.218)*
+  * `ProsperoLight` (1.000.250) - *Mise à jour (Précédent: 1.000.200)*
+  * `OpenNOW PS5 - Prototype` (0.4.0) - *Mise à jour (Précédent: 0.3.5)*
+  * `Genesis Plus GX PS5` (v2.4.0) - *Mise à jour (Précédent: v2.2.2)*
+  * `New Blitz 2027` (v1.0.11) - *Mise à jour (Précédent: v1.0.10)*
+
 ## Build du 07/12/2026 à 00:17
 * **PAYLOADS**
   * `Genplusgxps5 V2.4.0` (v2.4.0) - *Nouveau*

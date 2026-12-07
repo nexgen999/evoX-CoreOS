@@ -47,12 +47,6 @@
       <pubDate>CheatRunner</pubDate>
     </item>
     <item>
-      <title>Kylin-Core V2.0.0-Community-Lite</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/PS5_Cheat/kylin-core/v2.0.0-community-lite/kylin-core_v2.0.0-community-lite.elf</link>
-      <description>kylin-core</description>
-      <pubDate>v2.0.0-community-lite</pubDate>
-    </item>
-    <item>
       <title>A53-Kstuff-Shadowmountplus-3In1</title>
       <link>https://nexgen999.github.io/evoX-CoreOS/payloads/PS5_Beta/A53-Kstuff-ShadowMountPlus-3in1_SoNic-AIO_Experimental/Source-Fixe/A53-Kstuff-ShadowMountPlus-3in1.elf</link>
       <description>Experimental AIO by SoNic credit to EchoStrech DrakMor</description>
@@ -119,16 +113,16 @@
       <pubDate>Source-Fixe</pubDate>
     </item>
     <item>
-      <title>Web-File-Mgr-V1.15</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_file_explorer/ps5-web-file-manager/v1.15/web-file-mgr-v1.15.elf</link>
+      <title>Web-File-Mgr-V1.15B</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_file_explorer/ps5-web-file-manager/v1.15b/web-file-mgr-v1.15b.elf</link>
       <description>PS5 Web File Manager http://your-ps5-ip:8888.</description>
-      <pubDate>v1.15</pubDate>
+      <pubDate>v1.15b</pubDate>
     </item>
     <item>
       <title>Wfm-7Zip-Helper</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_file_explorer/ps5-web-file-manager/v1.15/wfm-7zip-helper.elf</link>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_file_explorer/ps5-web-file-manager/v1.15b/wfm-7zip-helper.elf</link>
       <description>PS5 Web File Manager http://your-ps5-ip:8888.</description>
-      <pubDate>v1.15</pubDate>
+      <pubDate>v1.15b</pubDate>
     </item>
     <item>
       <title>Ps5-File-Explorer Vfile-Explorer-V0.2.1</title>
@@ -641,10 +635,10 @@
       <pubDate>v2.00</pubDate>
     </item>
     <item>
-      <title>Onionhen V1.0.0-Beta2</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_hen_loader/onionHEN/v1.0.0-beta2/onionHEN_v1.0.0-beta2.elf</link>
+      <title>Onionhen V1.0.0-Beta3</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_hen_loader/onionHEN/v1.0.0-beta3/onionHEN_v1.0.0-beta3.elf</link>
       <description>An all-in-one HEN and Toolbox for PlayStation 5.</description>
-      <pubDate>v1.0.0-beta2</pubDate>
+      <pubDate>v1.0.0-beta3</pubDate>
     </item>
     <item>
       <title>Etahen-2.6B</title>
@@ -707,6 +701,12 @@
       <pubDate>ps5-web-file-manager</pubDate>
     </item>
     <item>
+      <title>Web-File-Mgr-V1.15</title>
+      <link/>
+      <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
+      <pubDate>ps5-web-file-manager</pubDate>
+    </item>
+    <item>
       <title>Web-File-Mgr-V1.13-Rc2</title>
       <link/>
       <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
@@ -729,6 +729,12 @@
       <link/>
       <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
       <pubDate>garlic-savemgr</pubDate>
+    </item>
+    <item>
+      <title>Kylin-Core V2.0.0-Community-Lite</title>
+      <link/>
+      <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
+      <pubDate>kylin-core</pubDate>
     </item>
     <item>
       <title>Zftpd-Ps5-V1.7.0</title>
