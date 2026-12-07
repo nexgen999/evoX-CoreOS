@@ -784,14 +784,14 @@
             "source": "https://github.com/ps5-linux/ps5-linux-loader/releases"
         },
         {
-            "name": "Webkit-Autoloader-Installer V0.8.4",
-            "filename": "webkit-autoloader-installer_v0.8.4.elf",
-            "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5-webkit-autoloader/ps5-webkit-autoloader/v0.8.4/webkit-autoloader-installer_v0.8.4.elf",
-            "local_path": "payloads/ps5-webkit-autoloader/ps5-webkit-autoloader/v0.8.4/webkit-autoloader-installer_v0.8.4.elf",
+            "name": "Webkit-Autoloader-Installer V0.9.0",
+            "filename": "webkit-autoloader-installer_v0.9.0.elf",
+            "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5-webkit-autoloader/ps5-webkit-autoloader/v0.9.0/webkit-autoloader-installer_v0.9.0.elf",
+            "local_path": "payloads/ps5-webkit-autoloader/ps5-webkit-autoloader/v0.9.0/webkit-autoloader-installer_v0.9.0.elf",
             "description": "Installs WebKit Autoloader on homescreen for firmwares 9.00-12.00.",
-            "version": "v0.8.4",
+            "version": "v0.9.0",
             "category": "Ps5-Webkit-Autoloader",
-            "checksum": "6224b1d4e221b3dcae1f198883ee998f16c824e518112e64189c5d1d376ed8d6",
+            "checksum": "64a06c787918d2eb8822545e98a8a187dee3e3a21d5e2485c30512719300fdbe",
             "source": "https://github.com/itsPLK/ps5-webkit-autoloader/releases"
         },
         {
@@ -923,7 +923,7 @@
             "description": "Connect your Bluetooth controllers to your PS5 console.",
             "version": "Source-Fixe",
             "category": "PS5 Pad Utility",
-            "checksum": "c03793a0d6127ae17604ed620e9283cbcc78c806fdccebb98c2c4394ce08ff2c",
+            "checksum": "0f939bea65ec8261b183e27756744d411dd48aad499e9fa04bc1a4d033e7b76e",
             "source": "https://github.com/nexgen999/evoX-CoreOS/blob/main/internal/payloads/ps5_pad_utility/AnyPad-PS5/v0.6.0/AnyPad-PS5_v0.6.0.elf"
         },
         {
@@ -1103,14 +1103,14 @@
             "source": "https://github.com/etaHEN/etaHEN/releases"
         },
         {
-            "name": "Ps5 Unified Autoloader V0.1.7-Abc3B82",
-            "filename": "PS5_Unified_Autoloader_v0.1.7-abc3b82.elf",
-            "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_hen_loader/PS5_Unified_Autoloader/v0.1.7-abc3b82/PS5_Unified_Autoloader_v0.1.7-abc3b82.elf",
-            "local_path": "payloads/ps5_hen_loader/PS5_Unified_Autoloader/v0.1.7-abc3b82/PS5_Unified_Autoloader_v0.1.7-abc3b82.elf",
+            "name": "Ps5 Unified Autoloader V0.1.8-Eb06156",
+            "filename": "PS5_Unified_Autoloader_v0.1.8-eb06156.elf",
+            "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_hen_loader/PS5_Unified_Autoloader/v0.1.8-eb06156/PS5_Unified_Autoloader_v0.1.8-eb06156.elf",
+            "local_path": "payloads/ps5_hen_loader/PS5_Unified_Autoloader/v0.1.8-eb06156/PS5_Unified_Autoloader_v0.1.8-eb06156.elf",
             "description": "Chargeur universel de payloads permettant de lancer automatiquement vos outils favoris au démarrage de l",
-            "version": "v0.1.7-abc3b82",
+            "version": "v0.1.8-eb06156",
             "category": "PS5 HEN Loader",
-            "checksum": "cc6a464ceaa23472cc35d557efe60a5fc3f8ebd46cf1a84790c04a2be9c5bee1",
+            "checksum": "6396e3d4fd18c25dc2172b3550e6ff3dcd625f800b95295bf0b827a09c7069a1",
             "source": "https://github.com/itsPLK/ps5-unified-autoloader/releases"
         },
         {

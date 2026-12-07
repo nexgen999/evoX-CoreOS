@@ -44,7 +44,7 @@
       <title>PS5Upload Play</title>
       <link>https://github.com/phantomptr/ps5upload</link>
       <description>Play a friend's PS5 game on your own PS5 with your controller. Open or join Play Rooms, chat and talk with the room, and set up Remote Play from the couch.</description>
-      <pubDate>13.1.11</pubDate>
+      <pubDate>13.1.13</pubDate>
     </item>
     <item>
       <title>Zork I-II-III</title>
@@ -608,7 +608,7 @@
       <title>Chiral-FTP</title>
       <link>https://github.com/Herbrax/Chiral-FTP</link>
       <description>File manager, FTP server, FTP/SFTP client and browser web app for the PS5, with Quick connect to chiral-ftp on your Switch, Mac, Windows or Linux.</description>
-      <pubDate>1.2</pubDate>
+      <pubDate>1.3</pubDate>
     </item>
     <item>
       <title>XPSemu</title>
@@ -722,7 +722,7 @@
       <title>YmirPS5</title>
       <link>https://github.com/Wamphyre/YmirPS5</link>
       <description>Play Sega Saturn games on PS5 with original CD support via an external USB optical drive, Vulkan rendering, FSR 1 upscaling, FSR 3 frame generation, built-in cheats, RAM expansion, and save states.</description>
-      <pubDate>0.7.5</pubDate>
+      <pubDate>0.7.6</pubDate>
     </item>
     <item>
       <title>YmirStation</title>
@@ -879,6 +879,12 @@
       <link>https://github.com/B4ckd0orl/Padrino-Store</link>
       <description>Padrino Store es una aplicación homebrew para PS5.</description>
       <pubDate>1.57</pubDate>
+    </item>
+    <item>
+      <title>EarthRitu</title>
+      <link>https://github.com/MasterShivnath007/earthritu-ps5</link>
+      <description>A native PS5 live Earth weather app with temperature, rain, pressure and wind filters, isobars, city readings and a frosted screensaver.</description>
+      <pubDate>01.200.009</pubDate>
     </item>
     <item>
       <title>Spot5</title>
@@ -1046,7 +1052,7 @@
       <title>OGBox</title>
       <link>https://github.com/Press5elect/OGBox</link>
       <description>XBOX emulator for PS5</description>
-      <pubDate>1.0.7</pubDate>
+      <pubDate>1.0.8</pubDate>
     </item>
     <item>
       <title>PS5 Browser</title>
@@ -1289,6 +1295,12 @@
       <pubDate>01.004.001</pubDate>
     </item>
     <item>
+      <title>Patch Radar</title>
+      <link>https://github.com/Anostraca/patch-radar-ps5</link>
+      <description>Shows whether newer versions of your installed games exist, with official dates, sizes and firmware needs; it reads version data only and never downloads anything.</description>
+      <pubDate>01.000.000</pubDate>
+    </item>
+    <item>
       <title>FoxHollow</title>
       <link>https://github.com/BaZZtian/PS5-FoxHollow</link>
       <description>Native PS5 port of Star Fox Adventures; PAL release for firmware 12.40 with save/load and in-menu language selection. Requires your own disc image; no game data included.</description>
@@ -1484,7 +1496,7 @@
       <title>PSBox Cloud Gaming</title>
       <link>https://github.com/RafaelNGP/psbox-cloud-gaming</link>
       <description>Unofficial Xbox Cloud Gaming client: stream the cloud catalog, your own games and your own Xbox (Remote Play) at 1080p60 with sound, using the DualSense as an Xbox controller.</description>
-      <pubDate>1.9.2</pubDate>
+      <pubDate>1.9.3</pubDate>
     </item>
     <item>
       <title>Prospero Chain</title>

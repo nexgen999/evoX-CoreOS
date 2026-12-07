@@ -18,15 +18,15 @@
     {
       "name": "PS5Upload Play",
       "filename": "FAKE99261.zip",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.11/PS5Upload-Play-FAKE99261-13.1.11.zip",
-      "local_path": "downloads/apps/homebrew_page/app/FAKE99261/13.1.11/FAKE99261.zip",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.13/PS5Upload-Play-FAKE99261-13.1.13.zip",
+      "local_path": "downloads/apps/homebrew_page/app/FAKE99261/13.1.13/FAKE99261.zip",
       "description": "Play a friend's PS5 game on your own PS5 with your controller. Open or join Play Rooms, chat and talk with the room, and set up Remote Play from the couch.",
-      "version": "13.1.11",
+      "version": "13.1.13",
       "category": "Apps",
       "kind": "app",
       "titleid": "FAKE99261",
       "author": "phantomptr",
-      "checksum": "24202cd5f96c6dacc3997679a80bc0ca91565bcbe6048b3ef1ee07e5c58c2000",
+      "checksum": "15b33cc583590ceeccfd617632743d69ec8136b09740751550d58959ee3bd442",
       "source": "https://github.com/phantomptr/ps5upload"
     },
     {
@@ -522,15 +522,15 @@
     {
       "name": "YmirPS5",
       "filename": "PPSA98567.zip",
-      "url": "https://github.com/Wamphyre/YmirPS5/releases/download/v0.7.5/YmirPS5-0.7.5-PPSA98567.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA98567/0.7.5/PPSA98567.zip",
+      "url": "https://github.com/Wamphyre/YmirPS5/releases/download/v0.7.6/YmirPS5-0.7.6-PPSA98567.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA98567/0.7.6/PPSA98567.zip",
       "description": "Play Sega Saturn games on PS5 with original CD support via an external USB optical drive, Vulkan rendering, FSR 1 upscaling, FSR 3 frame generation, built-in cheats, RAM expansion, and save states.",
-      "version": "0.7.5",
+      "version": "0.7.6",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA98567",
       "author": "Wamphyre",
-      "checksum": "341679651b5504ea757d782c9a639287742fd2cb6548991d81f7460352d26bf9",
+      "checksum": "e06e625de583843220a27044e3cc7a9bceb834d4756e0e561fdb860b5de55179",
       "source": "https://github.com/Wamphyre/YmirPS5"
     },
     {
@@ -914,15 +914,15 @@
     {
       "name": "OGBox",
       "filename": "PPSA99251.zip",
-      "url": "https://github.com/Press5elect/OGBox/releases/download/v1.0.7/OGBox-v1.0.7.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA99251/1.0.7/PPSA99251.zip",
+      "url": "https://github.com/Press5elect/OGBox/releases/download/v1.0.8/OGBox-v1.0.8.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA99251/1.0.8/PPSA99251.zip",
       "description": "XBOX emulator for PS5",
-      "version": "1.0.7",
+      "version": "1.0.8",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA99251",
       "author": "Press5elect",
-      "checksum": "1081b8e55012102a31e7c97662f29582a03ecc05918bd1ce260ab36a6c189c22",
+      "checksum": "7584546ba08ed52d57d8c076a0b81c2e102833772e1da4a31636b1e66df173ab",
       "source": "https://github.com/Press5elect/OGBox"
     },
     {
@@ -1152,15 +1152,15 @@
     {
       "name": "PSBox Cloud Gaming",
       "filename": "PPSA99810.zip",
-      "url": "https://github.com/RafaelNGP/psbox-cloud-gaming/releases/download/v1.9.2/PPSA99810.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA99810/1.9.2/PPSA99810.zip",
+      "url": "https://github.com/RafaelNGP/psbox-cloud-gaming/releases/download/v1.9.3/PPSA99810.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA99810/1.9.3/PPSA99810.zip",
       "description": "Unofficial Xbox Cloud Gaming client: stream the cloud catalog, your own games and your own Xbox (Remote Play) at 1080p60 with sound, using the DualSense as an Xbox controller.",
-      "version": "1.9.2",
+      "version": "1.9.3",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA99810",
       "author": "RafaelNGP",
-      "checksum": "a3b49df577335b0722a5e82727167c58d9b51c2717a9c8295437de7f6d1bc6a5",
+      "checksum": "d27795198f041cb38e593f7ea151cc9d773996ee4f40e1aeb6a14d6351348384",
       "source": "https://github.com/RafaelNGP/psbox-cloud-gaming"
     },
     {

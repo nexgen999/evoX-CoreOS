@@ -155006,6 +155006,64 @@
       ]
     },
     {
+      "titleId": "PPSA28864",
+      "title": "[exFAT] Edge Of Memories Deluxe Edition",
+      "createdAt": "2026-12-07T13:15:13.747Z",
+      "version": "01.000",
+      "category": "game",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/a107fc9026cd8334086f73a7f12661743d14f53ff3af47727498055f7fbc859c",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/80528b4707ac54fe4116e0d38d50345cfbf6a14f986827054a30c9a87b6dbcac",
+      "description": "Region: EUR\nRelease note: exFAT format — FW 01.000 — 4.xx BackPort\nContributor: pippo",
+      "downloadSource": "https://pub-d5f4def955404492b20262ad2a0dc12a.r2.dev/games_ps5_cache.json",
+      "downloadLinks": [
+        {
+          "name": "EUR exFAT 01.000 Base - AKIA (exFAT)",
+          "url": "https://link-vault.org/c/qF8zxqLe#AkiraBox"
+        },
+        {
+          "name": "EUR exFAT 01.000 Base - VIKI (exFAT)",
+          "url": "https://link-vault.org/c/qF8zxqLe#VikingFile"
+        },
+        {
+          "name": "EUR exFAT 01.000 Base - DATA (exFAT)",
+          "url": "https://link-vault.org/c/qF8zxqLe#DataNodes"
+        },
+        {
+          "name": "EUR exFAT 01.000 Base - FileK (exFAT)",
+          "url": "https://link-vault.org/c/qF8zxqLe#FileKeeper"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA25907",
+      "title": "[exFAT] Hela",
+      "createdAt": "2026-12-07T13:15:13.747Z",
+      "version": "02.001.002",
+      "category": "game",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/da31b6c6a2ea5e616173e318748a74eeed258791f248a5651125055f8750b2b5",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/b84c3a854a93a84d7159da5bc0a51b6d02a8e02b2769be960e3546842d23cef4",
+      "description": "Region: EUR\nRelease note: exFAT format — FW 02.001.002 — 4.xx BackPort + 5.xx BackPort\nContributor: pippo",
+      "downloadSource": "https://pub-d5f4def955404492b20262ad2a0dc12a.r2.dev/games_ps5_cache.json",
+      "downloadLinks": [
+        {
+          "name": "EUR exFAT 02.001.002 Base - AKIA (exFAT)",
+          "url": "https://link-vault.org/c/SKB8CHPf#AkiraBox"
+        },
+        {
+          "name": "EUR exFAT 02.001.002 Base - VIKI (exFAT)",
+          "url": "https://link-vault.org/c/SKB8CHPf#VikingFile"
+        },
+        {
+          "name": "EUR exFAT 02.001.002 Base - DATA (exFAT)",
+          "url": "https://link-vault.org/c/SKB8CHPf#DataNodes"
+        },
+        {
+          "name": "EUR exFAT 02.001.002 Base - FileK (exFAT)",
+          "url": "https://link-vault.org/c/SKB8CHPf#FileKeeper"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA15210",
       "title": "[exFAT] DRAGON BALL Sparking ZERO Super Limit Breaking NEO Edition",
       "createdAt": "2026-12-06T12:32:21.833Z",
@@ -161132,6 +161190,7 @@
       "titleId": "PPSA19936",
       "title": "[exFAT] Turok 3 Shadow of Oblivion",
       "createdAt": "2026-10-16T21:48:35.923Z",
+      "version": "01.000",
       "category": "game",
       "posterUrl": "https://pegasus-dl.dev/api/posters/caa05f7327fb10449175713409ec66a2a2bfa039a04e382c13c01377bc9f4c2b",
       "originalPosterUrl": "https://pegasus-dl.dev/api/posters/f0256d969d2b8ab0a48214d7f4ac13536366a7eac85de23322e74384d043c695",

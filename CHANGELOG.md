@@ -1,5 +1,18 @@
 # 📜 Journal des Mises à Jour (Changelog)
 
+## Build du 07/12/2026 à 19:28
+* **PAYLOADS**
+  * `Webkit-Autoloader-Installer V0.9.0` (v0.9.0) - *Nouveau*
+  * `Ps5 Unified Autoloader V0.1.8-Eb06156` (v0.1.8-eb06156) - *Nouveau*
+* **HOMEBREW_PAGE**
+  * `PS5Upload Play` (13.1.13) - *Mise à jour (Précédent: 13.1.11)*
+  * `Chiral-FTP` (1.3) - *Mise à jour (Précédent: 1.2)*
+  * `YmirPS5` (0.7.6) - *Mise à jour (Précédent: 0.7.5)*
+  * `EarthRitu` (01.200.009) - *Nouveau*
+  * `OGBox` (1.0.8) - *Mise à jour (Précédent: 1.0.7)*
+  * `Patch Radar` (01.000.000) - *Nouveau*
+  * `PSBox Cloud Gaming` (1.9.3) - *Mise à jour (Précédent: 1.9.2)*
+
 ## Build du 07/12/2026 à 06:20
 * **PAYLOADS**
   * `Web-File-Mgr-V1.15B` (v1.15b) - *Nouveau*

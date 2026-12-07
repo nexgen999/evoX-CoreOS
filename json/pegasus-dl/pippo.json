@@ -3,6 +3,106 @@
   "version": 1,
   "packages": [
     {
+      "titleId": "PPSA28864",
+      "title": "Edge Of Memories Deluxe Edition",
+      "createdAt": "2026-12-07T10:10:22.848Z",
+      "version": "v01.000",
+      "category": "game",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/a107fc9026cd8334086f73a7f12661743d14f53ff3af47727498055f7fbc859c",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/80528b4707ac54fe4116e0d38d50345cfbf6a14f986827054a30c9a87b6dbcac",
+      "description": "Builds: DLC, Dump, Fpkg\nTags: PPSA28864, v01.000, EUR, 4.xx BackPort\nSize: 35GB\nCredits: Files: DUPLEX; Backport: DecKerr97 GUI; DLC: DUPLEX\nHow to play: FPKG atm is only working up to 13.60, use Dump if you are above. About Dump: SDK is 12.xx, separated BackPorts Folder included. About FPKG: BackPort already included on Base, separated Original Files PKG included, optional.",
+      "downloadSource": "https://pippo26442999.github.io/.exFAT/exFAT.json?v=1780302680008",
+      "downloadLinks": [
+        {
+          "name": "DLC - DataNodes",
+          "url": "https://link-vault.org/c/hY-K49kn#DataNodes"
+        },
+        {
+          "name": "DLC - DataVaults",
+          "url": "https://link-vault.org/c/hY-K49kn#DataVaults"
+        },
+        {
+          "name": "Dump - AkiraBox",
+          "url": "https://link-vault.org/c/qF8zxqLe#AkiraBox"
+        },
+        {
+          "name": "Dump - VikingFile",
+          "url": "https://link-vault.org/c/qF8zxqLe#VikingFile"
+        },
+        {
+          "name": "Dump - DataNodes",
+          "url": "https://link-vault.org/c/qF8zxqLe#DataNodes"
+        },
+        {
+          "name": "Dump - FileKeeper",
+          "url": "https://link-vault.org/c/qF8zxqLe#FileKeeper"
+        },
+        {
+          "name": "Fpkg - AkiraBox",
+          "url": "https://link-vault.org/c/U0xwlFNE#AkiraBox"
+        },
+        {
+          "name": "Fpkg - VikingFile",
+          "url": "https://link-vault.org/c/U0xwlFNE#VikingFile"
+        },
+        {
+          "name": "Fpkg - DataNodes",
+          "url": "https://link-vault.org/c/U0xwlFNE#DataNodes"
+        },
+        {
+          "name": "Fpkg - FileKeeper",
+          "url": "https://link-vault.org/c/U0xwlFNE#FileKeeper"
+        }
+      ],
+      "sizeBytes": 37580963840
+    },
+    {
+      "titleId": "PPSA25907",
+      "title": "Hela",
+      "createdAt": "2026-12-07T10:10:22.848Z",
+      "version": "v02.001.002",
+      "category": "game",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/da31b6c6a2ea5e616173e318748a74eeed258791f248a5651125055f8750b2b5",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/b84c3a854a93a84d7159da5bc0a51b6d02a8e02b2769be960e3546842d23cef4",
+      "description": "Builds: Dump, Fpkg\nTags: PPSA25907, v02.001.002, EUR, 4.xx BackPort + 5.xx BackPort\nSize: 11GB\nCredits: Files: DUPLEX; Backport: DecKerr97 GUI\nHow to play: FPKG atm is only working up to 13.60, use Dump if you are above. About Dump: SDK is 11.xx, separated BackPorts Folder included. About FPKG: 5.xx BackPort already included on Base, separated 4.xx BackPort, Pro Fix &amp; Original Files PKG included.",
+      "downloadSource": "https://pippo26442999.github.io/.exFAT/exFAT.json?v=1780302680008",
+      "downloadLinks": [
+        {
+          "name": "Dump - AkiraBox",
+          "url": "https://link-vault.org/c/SKB8CHPf#AkiraBox"
+        },
+        {
+          "name": "Dump - VikingFile",
+          "url": "https://link-vault.org/c/SKB8CHPf#VikingFile"
+        },
+        {
+          "name": "Dump - DataNodes",
+          "url": "https://link-vault.org/c/SKB8CHPf#DataNodes"
+        },
+        {
+          "name": "Dump - FileKeeper",
+          "url": "https://link-vault.org/c/SKB8CHPf#FileKeeper"
+        },
+        {
+          "name": "Fpkg - AkiraBox",
+          "url": "https://link-vault.org/c/p-um4lOl#AkiraBox"
+        },
+        {
+          "name": "Fpkg - VikingFile",
+          "url": "https://link-vault.org/c/p-um4lOl#VikingFile"
+        },
+        {
+          "name": "Fpkg - DataNodes",
+          "url": "https://link-vault.org/c/p-um4lOl#DataNodes"
+        },
+        {
+          "name": "Fpkg - FileKeeper",
+          "url": "https://link-vault.org/c/p-um4lOl#FileKeeper"
+        }
+      ],
+      "sizeBytes": 11811160064
+    },
+    {
       "titleId": "PPSA15210",
       "title": "DRAGON BALL Sparking ZERO Super Limit Breaking NEO Edition",
       "createdAt": "2026-12-06T11:31:27.156Z",

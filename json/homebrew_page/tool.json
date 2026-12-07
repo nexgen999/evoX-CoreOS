@@ -270,15 +270,15 @@
     {
       "name": "Chiral-FTP",
       "filename": "PPSA96024.zip",
-      "url": "https://github.com/Herbrax/Chiral-FTP/releases/download/v1.2/chiral-ftp-ps5-1.2.zip",
-      "local_path": "downloads/apps/homebrew_page/tool/PPSA96024/1.2/PPSA96024.zip",
+      "url": "https://github.com/Herbrax/Chiral-FTP/releases/download/v1.3/chiral-ftp-ps5-1.3.zip",
+      "local_path": "downloads/apps/homebrew_page/tool/PPSA96024/1.3/PPSA96024.zip",
       "description": "File manager, FTP server, FTP/SFTP client and browser web app for the PS5, with Quick connect to chiral-ftp on your Switch, Mac, Windows or Linux.",
-      "version": "1.2",
+      "version": "1.3",
       "category": "Tools",
       "kind": "tool",
       "titleid": "PPSA96024",
       "author": "Herbrax",
-      "checksum": "725603652736190688cbd37fa99759d023507d4442a93b1744821f210c6f69f2",
+      "checksum": "6771c08b0c7698235860b17377ef8aa0ba3bdc65801ab4207989fcaa05e37f51",
       "source": "https://github.com/Herbrax/Chiral-FTP"
     },
     {
@@ -420,6 +420,20 @@
       "author": "sain.saji",
       "checksum": "fcb4e3cb794d36b30b9dee9ed86f0eea317e7c0071d193c18d9a07734e7beb69",
       "source": "https://github.com/sainsaji/PS5-Audio-Passthrough-Research"
+    },
+    {
+      "name": "EarthRitu",
+      "filename": "PPSA99060.zip",
+      "url": "https://github.com/MasterShivnath007/earthritu-ps5/releases/download/01.200.009/PPSA99060-01.200.009.zip",
+      "local_path": "downloads/apps/homebrew_page/tool/PPSA99060/01.200.009/PPSA99060.zip",
+      "description": "A native PS5 live Earth weather app with temperature, rain, pressure and wind filters, isobars, city readings and a frosted screensaver.",
+      "version": "01.200.009",
+      "category": "Tools",
+      "kind": "tool",
+      "titleid": "PPSA99060",
+      "author": "MasterShivnath007",
+      "checksum": "0d395d2f9f149bd975944031b92d489ce8b550d25cd95e41638c44cb8a6e7f49",
+      "source": "https://github.com/MasterShivnath007/earthritu-ps5"
     },
     {
       "name": "ORION Media Center",
@@ -602,6 +616,20 @@
       "author": "ThatRetiredDude",
       "checksum": "07071e4ea9b799f9909cc4e2df31e7d53391b2025ef4f3d5b18604383a10daf5",
       "source": "https://github.com/ThatRetiredDude/TokenStation5"
+    },
+    {
+      "name": "Patch Radar",
+      "filename": "PPSA99562.zip",
+      "url": "https://github.com/Anostraca/patch-radar-ps5/releases/download/01.000.000/PPSA99562.zip",
+      "local_path": "downloads/apps/homebrew_page/tool/PPSA99562/01.000.000/PPSA99562.zip",
+      "description": "Shows whether newer versions of your installed games exist, with official dates, sizes and firmware needs; it reads version data only and never downloads anything.",
+      "version": "01.000.000",
+      "category": "Tools",
+      "kind": "tool",
+      "titleid": "PPSA99562",
+      "author": "Anostraca",
+      "checksum": "fc6398b9bb5052a687d1896ab66e48fa5015a2ad45ea839cb0f47ce4812fe032",
+      "source": "https://github.com/Anostraca/patch-radar-ps5"
     },
     {
       "name": "PS5LM",
