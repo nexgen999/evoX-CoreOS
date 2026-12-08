@@ -1,5 +1,18 @@
 # 📜 Journal des Mises à Jour (Changelog)
 
+## Build du 08/12/2026 à 10:07
+* **PAYLOADS**
+  * `Elf Arsenal V1.6.23` (ELF_Arsenal) - *Mise à jour (Précédent: v1.6.23)*
+* **HOMEBREW_PAGE**
+  * `Playden` (0.14.0-beta.1) - *Mise à jour (Précédent: 0.13.0)*
+  * `PS5Upload Play` (13.1.16) - *Mise à jour (Précédent: 13.1.13)*
+  * `ProsperoSunshine` (0.8.2) - *Mise à jour (Précédent: 0.8.1)*
+  * `XPS360` (v1.5) - *Mise à jour (Précédent: v1.4)*
+  * `ProsperoLight` (1.000.280) - *Mise à jour (Précédent: 1.000.250)*
+  * `OpenNOW PS5 - Prototype` (0.4.1) - *Mise à jour (Précédent: 0.4.0)*
+  * `BattleShip Remix` (v2.0.1-port.16) - *Mise à jour (Précédent: v2.0.1-port.15)*
+  * `PS5 Cleanup` (1.6) - *Mise à jour (Précédent: 1.5)*
+
 ## Build du 07/12/2026 à 19:28
 * **PAYLOADS**
   * `Webkit-Autoloader-Installer V0.9.0` (v0.9.0) - *Nouveau*

@@ -32,7 +32,7 @@
       <title>Playden</title>
       <link>https://github.com/leolobato/playden-ps5</link>
       <description>Plays your Steam games on the PS5: sign in to Steam, download your Windows games and run each one through Wine as its own title.</description>
-      <pubDate>0.13.0</pubDate>
+      <pubDate>0.14.0-beta.1</pubDate>
     </item>
     <item>
       <title>PS5Term</title>
@@ -44,7 +44,7 @@
       <title>PS5Upload Play</title>
       <link>https://github.com/phantomptr/ps5upload</link>
       <description>Play a friend's PS5 game on your own PS5 with your controller. Open or join Play Rooms, chat and talk with the room, and set up Remote Play from the couch.</description>
-      <pubDate>13.1.13</pubDate>
+      <pubDate>13.1.16</pubDate>
     </item>
     <item>
       <title>Zork I-II-III</title>
@@ -206,7 +206,7 @@
       <title>ProsperoSunshine</title>
       <link>https://github.com/Darkatek7/ProsperoSunshine</link>
       <description>Sunshine-compatible game-stream host: play your PS5 on any Moonlight client in your LAN, with picture, game audio, controller, keyboard and mouse input, and a friend can join as a second player.</description>
-      <pubDate>0.8.1</pubDate>
+      <pubDate>0.8.2</pubDate>
     </item>
     <item>
       <title>SudokuZen</title>
@@ -566,7 +566,7 @@
       <title>XPS360</title>
       <link>https://github.com/ZiZc3/XPS360</link>
       <description>Xbox 360 emulator for PS5, based on Xenia Edge.</description>
-      <pubDate>v1.4</pubDate>
+      <pubDate>v1.5</pubDate>
     </item>
     <item>
       <title>Prospero Disk</title>
@@ -770,7 +770,7 @@
       <title>ProsperoLight</title>
       <link>https://github.com/BlackBearRevived/ProsperoLight</link>
       <description>Unofficial Moonlight game streaming port for PS5.</description>
-      <pubDate>1.000.250</pubDate>
+      <pubDate>1.000.280</pubDate>
     </item>
     <item>
       <title>ProsperoTV</title>
@@ -908,7 +908,7 @@
       <title>OpenNOW PS5 - Prototype</title>
       <link>https://github.com/OpenCloudGaming/OpenNOW-PS5</link>
       <description>Experimental native PS5 GeForce NOW client: a working, console-tested prototype with hardware decoding and GPU presentation.</description>
-      <pubDate>0.4.0</pubDate>
+      <pubDate>0.4.1</pubDate>
     </item>
     <item>
       <title>wiliwili</title>
@@ -1064,7 +1064,7 @@
       <title>BattleShip Remix</title>
       <link>https://github.com/lucasliet/BattleShip-remix</link>
       <description>Native PS5 port of Smash Remix, the Super Smash Bros. 64 mod, built on the SSB64 decompilation and libultraship. Bring your own Smash Remix ROM.</description>
-      <pubDate>v2.0.1-port.15</pubDate>
+      <pubDate>v2.0.1-port.16</pubDate>
     </item>
     <item>
       <title>PSGopher</title>
@@ -1646,7 +1646,7 @@
       <title>PS5 Cleanup</title>
       <link>https://github.com/xXBneutzerNameXx/PS5-Cleanup</link>
       <description>Cleans up a jailbroken PS5 like new without a reinstall: finds leftovers of games, homebrew and payloads and deletes only what you confirm.</description>
-      <pubDate>1.5</pubDate>
+      <pubDate>1.6</pubDate>
     </item>
     <item>
       <title>PS Play 3.0</title>

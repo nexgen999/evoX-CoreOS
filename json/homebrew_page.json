@@ -60,15 +60,15 @@
     {
       "name": "Playden",
       "filename": "FAKE77031.zip",
-      "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.13.0/playden-ps5-0.13.0.zip",
-      "local_path": "downloads/apps/homebrew_page/app/FAKE77031/0.13.0/FAKE77031.zip",
+      "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.14.0-beta.1/playden-ps5-0.14.0-beta.1.zip",
+      "local_path": "downloads/apps/homebrew_page/app/FAKE77031/0.14.0-beta.1/FAKE77031.zip",
       "description": "Plays your Steam games on the PS5: sign in to Steam, download your Windows games and run each one through Wine as its own title.",
-      "version": "0.13.0",
+      "version": "0.14.0-beta.1",
       "category": "Apps",
       "kind": "app",
       "titleid": "FAKE77031",
       "author": "leolobato",
-      "checksum": "c540010826d020f73d2a7815a2cf1428b565a6cee570e0480790f0b2c5889f75",
+      "checksum": "3f0a1001917838271c31e6458b933004bae6334fac72b9354578c910c02111f5",
       "source": "https://github.com/leolobato/playden-ps5"
     },
     {
@@ -88,15 +88,15 @@
     {
       "name": "PS5Upload Play",
       "filename": "FAKE99261.zip",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.13/PS5Upload-Play-FAKE99261-13.1.13.zip",
-      "local_path": "downloads/apps/homebrew_page/app/FAKE99261/13.1.13/FAKE99261.zip",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.16/PS5Upload-Play-FAKE99261-13.1.16.zip",
+      "local_path": "downloads/apps/homebrew_page/app/FAKE99261/13.1.16/FAKE99261.zip",
       "description": "Play a friend's PS5 game on your own PS5 with your controller. Open or join Play Rooms, chat and talk with the room, and set up Remote Play from the couch.",
-      "version": "13.1.13",
+      "version": "13.1.16",
       "category": "Apps",
       "kind": "app",
       "titleid": "FAKE99261",
       "author": "phantomptr",
-      "checksum": "15b33cc583590ceeccfd617632743d69ec8136b09740751550d58959ee3bd442",
+      "checksum": "3f623bc2a1f652f1c6653816acbdf76d9334187ab34fee0dc94d5e15dbb200e7",
       "source": "https://github.com/phantomptr/ps5upload"
     },
     {
@@ -466,15 +466,15 @@
     {
       "name": "ProsperoSunshine",
       "filename": "PPSA47989.zip",
-      "url": "https://github.com/Darkatek7/ProsperoSunshine/releases/download/v0.8.1/PPSA47989.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA47989/0.8.1/PPSA47989.zip",
+      "url": "https://github.com/Darkatek7/ProsperoSunshine/releases/download/v0.8.2/PPSA47989.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA47989/0.8.2/PPSA47989.zip",
       "description": "Sunshine-compatible game-stream host: play your PS5 on any Moonlight client in your LAN, with picture, game audio, controller, keyboard and mouse input, and a friend can join as a second player.",
-      "version": "0.8.1",
+      "version": "0.8.2",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA47989",
       "author": "Darkatek7",
-      "checksum": "1ac178725eb395a81eeac28e836a411446dad5a70f90b077ee7adacd0c1ec5c2",
+      "checksum": "f3bfe788cbe50135a1feb762b6a199e1ba4bbbf909624a84a27892c3ef5052c2",
       "source": "https://github.com/Darkatek7/ProsperoSunshine"
     },
     {
@@ -1306,15 +1306,15 @@
     {
       "name": "XPS360",
       "filename": "PPSA93442.zip",
-      "url": "https://github.com/ZiZc3/XPS360/releases/download/v1.4/PPSA93442.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA93442/v1.4/PPSA93442.zip",
+      "url": "https://github.com/ZiZc3/XPS360/releases/download/v1.5/PPSA93442.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA93442/v1.5/PPSA93442.zip",
       "description": "Xbox 360 emulator for PS5, based on Xenia Edge.",
-      "version": "v1.4",
+      "version": "v1.5",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA93442",
       "author": "AZiZ",
-      "checksum": "13d528adfdbfd790495aba0b2b47ec8b4b9e9bd0b0655fa471c6c0818b259c6c",
+      "checksum": "eb43876cedffd8efe8b4482e76bd6e62a902d2f16c43e519a2d56a10b9d99196",
       "source": "https://github.com/ZiZc3/XPS360"
     },
     {
@@ -1782,15 +1782,15 @@
     {
       "name": "ProsperoLight",
       "filename": "PPSA99002.zip",
-      "url": "https://github.com/BlackBearRevived/ProsperoLight/releases/download/1.000.250/PPSA99002.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA99002/1.000.250/PPSA99002.zip",
+      "url": "https://github.com/BlackBearRevived/ProsperoLight/releases/download/1.000.280/PPSA99002.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA99002/1.000.280/PPSA99002.zip",
       "description": "Unofficial Moonlight game streaming port for PS5.",
-      "version": "1.000.250",
+      "version": "1.000.280",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA99002",
       "author": "LedyBacer",
-      "checksum": "e9e083d6f1b92d96de53cc06af4b76238b1d16438f0e0f8ba5a110db90f46883",
+      "checksum": "df3a664730215d12059eadbc197ca6efa9d2e040cbb53ad9992b5a926141926c",
       "source": "https://github.com/BlackBearRevived/ProsperoLight"
     },
     {
@@ -2104,15 +2104,15 @@
     {
       "name": "OpenNOW PS5 - Prototype",
       "filename": "PPSA99082.zip",
-      "url": "https://github.com/OpenCloudGaming/OpenNOW-PS5/releases/download/0.4.0/OpenNOW-PS5-0.4.0.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA99082/0.4.0/PPSA99082.zip",
+      "url": "https://github.com/OpenCloudGaming/OpenNOW-PS5/releases/download/0.4.1/OpenNOW-PS5-0.4.1.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA99082/0.4.1/PPSA99082.zip",
       "description": "Experimental native PS5 GeForce NOW client: a working, console-tested prototype with hardware decoding and GPU presentation.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA99082",
       "author": "OpenCloudGaming",
-      "checksum": "49e2a36f1b168cb93e2aa9f60e87b55ea59855ba6bc22b44b32e03923cdabebe",
+      "checksum": "c41f9bba0cbe93626cc053e56c161e57b27de8fb746c9449fa3600a8a46e2267",
       "source": "https://github.com/OpenCloudGaming/OpenNOW-PS5"
     },
     {
@@ -2468,15 +2468,15 @@
     {
       "name": "BattleShip Remix",
       "filename": "PPSA99264.zip",
-      "url": "https://github.com/lucasliet/BattleShip-remix/releases/download/v2.0.1-port.15/BattleShip-Remix-ps5-PPSA99264.zip",
-      "local_path": "downloads/apps/homebrew_page/game/PPSA99264/v2.0.1-port.15/PPSA99264.zip",
+      "url": "https://github.com/lucasliet/BattleShip-remix/releases/download/v2.0.1-port.16/BattleShip-Remix-ps5-PPSA99264.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA99264/v2.0.1-port.16/PPSA99264.zip",
       "description": "Native PS5 port of Smash Remix, the Super Smash Bros. 64 mod, built on the SSB64 decompilation and libultraship. Bring your own Smash Remix ROM.",
-      "version": "v2.0.1-port.15",
+      "version": "v2.0.1-port.16",
       "category": "Games",
       "kind": "game",
       "titleid": "PPSA99264",
       "author": "Lucas Oliveira",
-      "checksum": "3531c4aea59bdd83d267131fdef781d44f2b59c2bca80dc61ee907ba5bb746cd",
+      "checksum": "7feea5dd7b1875030e4da69ecb93ae4a2b071fc039a191da3f4834baac6cdb7f",
       "source": "https://github.com/lucasliet/BattleShip-remix"
     },
     {
@@ -3826,15 +3826,15 @@
     {
       "name": "PS5 Cleanup",
       "filename": "PSCL00001.zip",
-      "url": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.5/PS5Cleanup_App_1.5.zip",
-      "local_path": "downloads/apps/homebrew_page/tool/PSCL00001/1.5/PSCL00001.zip",
+      "url": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.6/PS5Cleanup_App_1.6.zip",
+      "local_path": "downloads/apps/homebrew_page/tool/PSCL00001/1.6/PSCL00001.zip",
       "description": "Cleans up a jailbroken PS5 like new without a reinstall: finds leftovers of games, homebrew and payloads and deletes only what you confirm.",
-      "version": "1.5",
+      "version": "1.6",
       "category": "Tools",
       "kind": "tool",
       "titleid": "PSCL00001",
       "author": "da_Chris86",
-      "checksum": "6abbaddec245b15a79c04b8322d9f826ab46134daa54db0b6ae703788f0e3dc2",
+      "checksum": "6d3ccaa7f7a13ab3f53e8ea84c9bff9ae50d00645fd51fae46cac11f7d0ef4dc",
       "source": "https://github.com/xXBneutzerNameXx/PS5-Cleanup"
     },
     {

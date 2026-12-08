@@ -3,6 +3,78 @@
   "version": 1,
   "packages": [
     {
+      "titleId": "PPSA27038",
+      "title": "Monument Valley",
+      "createdAt": "2026-12-07T20:19:35.413Z",
+      "category": "game",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/14e6e13bcc21f7fe68e1acfe2c9485dbde67bae11accc46cbe4ce1fb0dcdc29e",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/e890ca0260503e3b79ab29bc6e8926bacf4cf6d33606733332470e11a249c0ad",
+      "description": "Region: EUR\nRelease note: Works on 11.xx and higher",
+      "downloadSource": "https://dlpsgame.com/monument-valley-ps5/",
+      "downloadLinks": [
+        {
+          "name": "EUR 11.xx Base - Akirabox",
+          "url": "https://akirabox.to/b5OzdA989GB8/file"
+        },
+        {
+          "name": "EUR 11.xx Base - Rootz",
+          "url": "https://www.rootz.so/d/MY3yS"
+        },
+        {
+          "name": "EUR 11.xx Base - Vikingfile",
+          "url": "https://vikingfile.com/f/P78lRyMUns"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA27039",
+      "title": "Monument Valley 2",
+      "createdAt": "2026-12-07T20:19:35.413Z",
+      "category": "game",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/4321af73157edf3865184dcb7a5538687b929cd833586eb1db641de4e6fcca5b",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/8111c4f3c57ca645735a5312749eb92cc349475f575c107bdfef85cf2f712fa1",
+      "description": "Region: EUR\nRelease note: Works on 11.xx and higher",
+      "downloadSource": "https://dlpsgame.com/monument-valley-2-ps5/",
+      "downloadLinks": [
+        {
+          "name": "EUR 11.xx Base - Akirabox",
+          "url": "https://akirabox.to/Z9dzBX1v5mk1/file"
+        },
+        {
+          "name": "EUR 11.xx Base - Rootz",
+          "url": "https://www.rootz.so/d/1VCRsG"
+        },
+        {
+          "name": "EUR 11.xx Base - Vikingfile",
+          "url": "https://vikingfile.com/f/XRtzKXrMPy"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA28915",
+      "title": "Monument Valley 3",
+      "createdAt": "2026-12-07T20:19:35.413Z",
+      "category": "game",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/9250a3319a3b7116f98e04a8ab5914affc8c8f87847e6fc7d858180e9abbba2c",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/d9174d1e750d66b18927b4c0dfbfa942a5d9dd55835e818a860bb1806d6054b4",
+      "description": "Region: EUR\nRelease note: Works on 12.xx and higher",
+      "downloadSource": "https://dlpsgame.com/monument-valley-3-ps5/",
+      "downloadLinks": [
+        {
+          "name": "EUR 12.xx Base - Akirabox",
+          "url": "https://akirabox.to/RMKGJ06ZL31o/file"
+        },
+        {
+          "name": "EUR 12.xx Base - Rootz",
+          "url": "https://www.rootz.so/d/1jQtkW"
+        },
+        {
+          "name": "EUR 12.xx Base - Vikingfile",
+          "url": "https://vikingfile.com/f/9K3bCAzF5L"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA28864",
       "title": "Edge of Memories Digital Deluxe Edition (DLC)",
       "createdAt": "2026-12-06T12:32:21.833Z",
@@ -14231,6 +14303,42 @@
         {
           "name": "EUR 4.xx Base - Vikingfile part 4",
           "url": "https://vikingfile.com/f/hIy6hqFjvg"
+        },
+        {
+          "name": "EUR 4.xx Base - Akirabox part 5",
+          "url": "https://akirabox.com/LK0G1b1O9m91/file"
+        },
+        {
+          "name": "EUR 4.xx Base - Akirabox part 6",
+          "url": "https://akirabox.com/E9Qz9XqBV3OL/file"
+        },
+        {
+          "name": "EUR 4.xx Base - Akirabox part 7",
+          "url": "https://akirabox.com/dkD3Yw9X7GLQ/file"
+        },
+        {
+          "name": "EUR 4.xx Base - Rootz part 5",
+          "url": "https://www.rootz.so/d/Uomf2"
+        },
+        {
+          "name": "EUR 4.xx Base - Rootz part 6",
+          "url": "https://www.rootz.so/d/1pYj5M"
+        },
+        {
+          "name": "EUR 4.xx Base - Rootz part 7",
+          "url": "https://www.rootz.so/d/1lWsDo"
+        },
+        {
+          "name": "EUR 4.xx Base - Vikingfile part 5",
+          "url": "https://vikingfile.com/f/r1zqWlNezr"
+        },
+        {
+          "name": "EUR 4.xx Base - Vikingfile part 6",
+          "url": "https://vikingfile.com/f/HwLGAChkNf"
+        },
+        {
+          "name": "EUR 4.xx Base - Vikingfile part 7",
+          "url": "https://vikingfile.com/f/2eLg1HDEfx"
         }
       ]
     },
@@ -161190,7 +161298,6 @@
       "titleId": "PPSA19936",
       "title": "[exFAT] Turok 3 Shadow of Oblivion",
       "createdAt": "2026-10-16T21:48:35.923Z",
-      "version": "01.000",
       "category": "game",
       "posterUrl": "https://pegasus-dl.dev/api/posters/caa05f7327fb10449175713409ec66a2a2bfa039a04e382c13c01377bc9f4c2b",
       "originalPosterUrl": "https://pegasus-dl.dev/api/posters/f0256d969d2b8ab0a48214d7f4ac13536366a7eac85de23322e74384d043c695",

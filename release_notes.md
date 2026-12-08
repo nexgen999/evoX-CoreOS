@@ -1,4 +1,4 @@
-### 🚀 Synthèse de la mise à jour (v2026.12.07-1928)
+### 🚀 Synthèse de la mise à jour (v2026.12.08-1007)
 
 Le store PlayStation 5 a été mis à jour avec succès.
 
@@ -151,7 +151,6 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `etaHEN_v2.5B.bin`
   * `PS5_Unified_Autoloader_v0.1.8-eb06156.elf`
   * `pldmgr_v0.6.6.elf`
-  * `ELF_Arsenal_v1.6.23.elf`
   * `PIZZA-HEN_v2.00.elf`
   * `onionHEN_v1.0.0-beta3.elf`
   * `etaHEN-2.6B.bin`
@@ -185,6 +184,7 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `ps5_overlay_shellui.elf`
   * `PS5X360_v0.5.7.elf`
   * `Kura_v1.6.60.elf`
+  * `ELF_Arsenal_v1.6.23.elf`
 
 </details>
 
