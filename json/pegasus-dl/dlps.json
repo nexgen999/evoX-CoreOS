@@ -3,6 +3,46 @@
   "version": 1,
   "packages": [
     {
+      "titleId": "PPSA28456",
+      "title": "Pinchcliffe Grand Prix Anniversary Edition",
+      "createdAt": "2026-12-08T20:42:41.149Z",
+      "category": "game",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/1a3d7a3cd3c5aba74582c7c50f3e09c7cb260c8a52ba3bc20292a9a8a48f40b3",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/333ccafd554bb5a29b51d6764dd2d5bd8f16a5f79ae7bb580e7181fcd4d5adb4",
+      "description": "Variant: USA 10.xx\nRegion: USA\nRelease note: by god_d_usopp8126 Works on 10.xx and higher\nContributor: Thanks to god_d_usopp8126 for the Files and DecKerr97 GUI for the BackPort.\n\nVariant: USA exFAT 01.004\nRegion: USA\nRelease note: exFAT format — FW 01.004 — 4.xx BackPort\nContributor: pippo",
+      "downloadSource": "https://dlpsgame.com/pinchcliffe-grand-prix-anniversary-edition-ps5/",
+      "downloadLinks": [
+        {
+          "name": "USA 10.xx Base - Akirabox",
+          "url": "https://akirabox.to/Pbe3PkKwQmlX/file"
+        },
+        {
+          "name": "USA 10.xx Base - Rootz",
+          "url": "https://www.rootz.so/d/1DHVQG"
+        },
+        {
+          "name": "USA 10.xx Base - Vikingfile",
+          "url": "https://vikingfile.com/f/e3FixKbnvm"
+        },
+        {
+          "name": "USA exFAT 01.004 Base - AKIA (exFAT)",
+          "url": "https://link-vault.org/c/T6xFB0oo#AkiraBox"
+        },
+        {
+          "name": "USA exFAT 01.004 Base - VIKI (exFAT)",
+          "url": "https://link-vault.org/c/T6xFB0oo#VikingFile"
+        },
+        {
+          "name": "USA exFAT 01.004 Base - DATA (exFAT)",
+          "url": "https://link-vault.org/c/T6xFB0oo#DataNodes"
+        },
+        {
+          "name": "USA exFAT 01.004 Base - FileK (exFAT)",
+          "url": "https://link-vault.org/c/T6xFB0oo#FileKeeper"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA27038",
       "title": "Monument Valley",
       "createdAt": "2026-12-07T20:19:35.413Z",
@@ -15820,7 +15860,7 @@
       "category": "game",
       "posterUrl": "https://pegasus-dl.dev/api/posters/c0e1458991f7e307e07afd5087658810922575d9c5a2b9875c03a811ff726392",
       "originalPosterUrl": "https://pegasus-dl.dev/api/posters/29626f0d3e23041acaed30f1862ebc2d7501a2d6ffba01b660e4708477a361fd",
-      "description": "Region: EUR\nRelease note: Works on 12.xx and higher",
+      "description": "Variant: EUR 12.xx\nRegion: EUR\nRelease note: Works on 12.xx and higher\nContributor: Thanks to b0mba1992 for the Files and DecKerr97 GUI for the BackPort.\n\nVariant: EUR exFAT 01.002\nRegion: EUR\nRelease note: exFAT format — FW 01.002 — 4.xx BackPort + 5.xx BackPort\nContributor: pippo",
       "downloadSource": "https://dlpsgame.com/marsupilami-2-salsa-palombia-ps5/",
       "downloadLinks": [
         {
@@ -15834,6 +15874,22 @@
         {
           "name": "EUR 12.xx Base - Vikingfile",
           "url": "https://vikingfile.com/f/EMJdrXGMIO"
+        },
+        {
+          "name": "EUR exFAT 01.002 Base - AKIA (exFAT)",
+          "url": "https://link-vault.org/c/kx2-P7Yj#AkiraBox"
+        },
+        {
+          "name": "EUR exFAT 01.002 Base - VIKI (exFAT)",
+          "url": "https://link-vault.org/c/kx2-P7Yj#VikingFile"
+        },
+        {
+          "name": "EUR exFAT 01.002 Base - DATA (exFAT)",
+          "url": "https://link-vault.org/c/kx2-P7Yj#DataNodes"
+        },
+        {
+          "name": "EUR exFAT 01.002 Base - FileK (exFAT)",
+          "url": "https://link-vault.org/c/kx2-P7Yj#FileKeeper"
         }
       ]
     },

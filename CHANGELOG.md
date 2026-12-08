@@ -1,5 +1,15 @@
 # 📜 Journal des Mises à Jour (Changelog)
 
+## Build du 08/12/2026 à 23:36
+* **PAYLOADS**
+  * `Elf Arsenal V1.6.23` (v1.6.23) - *Mise à jour (Précédent: ELF_Arsenal)*
+* **HOMEBREW_PAGE**
+  * `Cyberworld Endless` (0.26.0) - *Mise à jour (Précédent: 0.25.0)*
+  * `PS5Upload Play` (13.1.19) - *Mise à jour (Précédent: 13.1.16)*
+  * `OpenNOW PS5` (0.4.1) - *Nouveau*
+  * `OGBox` (1.0.9) - *Mise à jour (Précédent: 1.0.8)*
+  * `Nuvio Pro` (0.2.0-alpha.8) - *Mise à jour (Précédent: 0.2.0-alpha.7)*
+
 ## Build du 08/12/2026 à 10:07
 * **PAYLOADS**
   * `Elf Arsenal V1.6.23` (ELF_Arsenal) - *Mise à jour (Précédent: v1.6.23)*

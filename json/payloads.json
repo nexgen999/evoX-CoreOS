@@ -923,7 +923,7 @@
       "description": "Connect your Bluetooth controllers to your PS5 console.",
       "version": "Source-Fixe",
       "category": "PS5 Pad Utility",
-      "checksum": "44709ecb5614643e19d43ed5f2c4a469adeecfac5c538fbe7e431080d0fcb02a",
+      "checksum": "e0e66585819a91c37b2f238d8ec3d8147bfdcfa4f74361eb5581f26a0cb2870e",
       "source": "https://github.com/nexgen999/evoX-CoreOS/blob/main/internal/payloads/ps5_pad_utility/AnyPad-PS5/v0.6.0/AnyPad-PS5_v0.6.0.elf"
     },
     {
@@ -1123,6 +1123,17 @@
       "category": "PS5 HEN Loader",
       "checksum": "43817f3d8bc7ab7fde0d38b042b16bd5593999ffca00cbcceef0d9efde087e43",
       "source": "https://github.com/itsPLK/ps5-payload-manager/releases"
+    },
+    {
+      "name": "Elf Arsenal V1.6.23",
+      "filename": "ELF_Arsenal_v1.6.23.elf",
+      "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_hen_loader/ELF_Arsenal/v1.6.23/ELF_Arsenal_v1.6.23.elf",
+      "local_path": "payloads/ps5_hen_loader/ELF_Arsenal/v1.6.23/ELF_Arsenal_v1.6.23.elf",
+      "description": "Boîte à outils regroupant une collection complète de payloads utilitaires pour les consoles jailbreakées.",
+      "version": "v1.6.23",
+      "category": "PS5 HEN Loader",
+      "checksum": "20cdb0979ce627aff8e684a4506e18390a72492d5e3aa15ecef0bfe1bca08bb5",
+      "source": "https://git.etawen.dev/soniciso/elf-arsenal/releases"
     },
     {
       "name": "Pizza-Hen V2.00",
@@ -1430,15 +1441,6 @@
       "description": "Récupéré depuis le stockage local (Interne / Fallback)",
       "version": "Kura",
       "checksum": "c3bfb1db0f1fda7fe640e95711d78ae2cf9e94efa12742b5fc19c660ec43d627"
-    },
-    {
-      "name": "Elf Arsenal V1.6.23",
-      "filename": "ELF_Arsenal_v1.6.23.elf",
-      "url": "",
-      "local_path": "payloads/ps5_hen_loader/ELF_Arsenal/v1.6.23/ELF_Arsenal_v1.6.23.elf",
-      "description": "Récupéré depuis le stockage local (Interne / Fallback)",
-      "version": "ELF_Arsenal",
-      "checksum": "20cdb0979ce627aff8e684a4506e18390a72492d5e3aa15ecef0bfe1bca08bb5"
     }
   ]
 }

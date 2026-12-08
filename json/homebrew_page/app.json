@@ -18,15 +18,15 @@
     {
       "name": "PS5Upload Play",
       "filename": "FAKE99261.zip",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.16/PS5Upload-Play-FAKE99261-13.1.16.zip",
-      "local_path": "downloads/apps/homebrew_page/app/FAKE99261/13.1.16/FAKE99261.zip",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.19/PS5Upload-Play-FAKE99261-13.1.19.zip",
+      "local_path": "downloads/apps/homebrew_page/app/FAKE99261/13.1.19/FAKE99261.zip",
       "description": "Play a friend's PS5 game on your own PS5 with your controller. Open or join Play Rooms, chat and talk with the room, and set up Remote Play from the couch.",
-      "version": "13.1.16",
+      "version": "13.1.19",
       "category": "Apps",
       "kind": "app",
       "titleid": "FAKE99261",
       "author": "phantomptr",
-      "checksum": "3f623bc2a1f652f1c6653816acbdf76d9334187ab34fee0dc94d5e15dbb200e7",
+      "checksum": "e76a225b434d0079a0f8b228d76e49633493e5f070f1dc8f229c2dff7085cd04",
       "source": "https://github.com/phantomptr/ps5upload"
     },
     {
@@ -730,11 +730,11 @@
       "source": "https://github.com/TheRealRetro/mupen64plus-ps5"
     },
     {
-      "name": "OpenNOW PS5 - Prototype",
+      "name": "OpenNOW PS5",
       "filename": "PPSA99082.zip",
       "url": "https://github.com/OpenCloudGaming/OpenNOW-PS5/releases/download/0.4.1/OpenNOW-PS5-0.4.1.zip",
       "local_path": "downloads/apps/homebrew_page/app/PPSA99082/0.4.1/PPSA99082.zip",
-      "description": "Experimental native PS5 GeForce NOW client: a working, console-tested prototype with hardware decoding and GPU presentation.",
+      "description": "Native PS5 GeForce NOW client with hardware video decoding, GPU presentation and keyboard/mouse forwarding.",
       "version": "0.4.1",
       "category": "Apps",
       "kind": "app",
@@ -914,15 +914,15 @@
     {
       "name": "OGBox",
       "filename": "PPSA99251.zip",
-      "url": "https://github.com/Press5elect/OGBox/releases/download/v1.0.8/OGBox-v1.0.8.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA99251/1.0.8/PPSA99251.zip",
+      "url": "https://github.com/Press5elect/OGBox/releases/download/v1.0.9/OGBox-v1.0.9.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA99251/1.0.9/PPSA99251.zip",
       "description": "XBOX emulator for PS5",
-      "version": "1.0.8",
+      "version": "1.0.9",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA99251",
       "author": "Press5elect",
-      "checksum": "7584546ba08ed52d57d8c076a0b81c2e102833772e1da4a31636b1e66df173ab",
+      "checksum": "71a9bbc89d3d257bae74ef4653d94348ea0b183c7271716babc2e665b8956f6a",
       "source": "https://github.com/Press5elect/OGBox"
     },
     {
@@ -1264,15 +1264,15 @@
     {
       "name": "Nuvio Pro",
       "filename": "PPSA99996.zip",
-      "url": "https://github.com/speed-y/nuvio-pro-ps5/releases/download/v0.2.0-alpha.7/PPSA99996.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA99996/0.2.0-alpha.7/PPSA99996.zip",
+      "url": "https://github.com/speed-y/nuvio-pro-ps5/releases/download/v0.2.0-alpha.8/PPSA99996.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA99996/0.2.0-alpha.8/PPSA99996.zip",
       "description": "Nuvio Pro is a controller-first streaming app for jailbroken PS5s, with EVO Player playback, PS5 keyboard search, profiles and resume support. The console hosts its own UI. Tested on firmware 12.70.",
-      "version": "0.2.0-alpha.7",
+      "version": "0.2.0-alpha.8",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA99996",
       "author": "Shashank",
-      "checksum": "5870e044fe93392767f283cf085627c9f5104d247d4bd302a54f7ed3f7ec52e7",
+      "checksum": "2c5b8b24b2ce9404ddc7d37b7afcab3e1948ea44aa16ba91781ab887bc8f8f50",
       "source": "https://github.com/speed-y/nuvio-pro-ps5"
     },
     {

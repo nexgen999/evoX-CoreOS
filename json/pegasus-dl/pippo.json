@@ -3,6 +3,98 @@
   "version": 1,
   "packages": [
     {
+      "titleId": "PPSA34356",
+      "title": "Marsupilami 2 Salsa Palombia",
+      "createdAt": "2026-12-08T10:42:39.620Z",
+      "version": "v01.002",
+      "category": "game",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/c0e1458991f7e307e07afd5087658810922575d9c5a2b9875c03a811ff726392",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/29626f0d3e23041acaed30f1862ebc2d7501a2d6ffba01b660e4708477a361fd",
+      "description": "Builds: Dump, Fpkg\nTags: PPSA34356, v01.002, EUR, 4.xx BackPort + 5.xx BackPort\nSize: 17GB\nCredits: Files: b0mba1992; Backport: DecKerr97 GUI\nHow to play: FPKG atm is only working up to 13.60, use Dump if you are above. About Dump: SDK is 12.xx, separated BackPorts Folder included. About FPKG: 5.xx BackPort already included on Base, separated 4.xx BackPort &amp; Original Files PKG included, optional.",
+      "downloadSource": "https://pippo26442999.github.io/.exFAT/exFAT.json?v=1780302680008",
+      "downloadLinks": [
+        {
+          "name": "Dump - AkiraBox",
+          "url": "https://link-vault.org/c/kx2-P7Yj#AkiraBox"
+        },
+        {
+          "name": "Dump - VikingFile",
+          "url": "https://link-vault.org/c/kx2-P7Yj#VikingFile"
+        },
+        {
+          "name": "Dump - DataNodes",
+          "url": "https://link-vault.org/c/kx2-P7Yj#DataNodes"
+        },
+        {
+          "name": "Dump - FileKeeper",
+          "url": "https://link-vault.org/c/kx2-P7Yj#FileKeeper"
+        },
+        {
+          "name": "Fpkg - AkiraBox",
+          "url": "https://link-vault.org/c/xE64XhxG#AkiraBox"
+        },
+        {
+          "name": "Fpkg - VikingFile",
+          "url": "https://link-vault.org/c/xE64XhxG#VikingFile"
+        },
+        {
+          "name": "Fpkg - DataNodes",
+          "url": "https://link-vault.org/c/xE64XhxG#DataNodes"
+        },
+        {
+          "name": "Fpkg - FileKeeper",
+          "url": "https://link-vault.org/c/xE64XhxG#FileKeeper"
+        }
+      ],
+      "sizeBytes": 18253611008
+    },
+    {
+      "titleId": "PPSA28456",
+      "title": "Pinchcliffe Grand Prix Anniversary Edition",
+      "createdAt": "2026-12-08T10:42:39.620Z",
+      "version": "v01.004",
+      "category": "game",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/1a3d7a3cd3c5aba74582c7c50f3e09c7cb260c8a52ba3bc20292a9a8a48f40b3",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/333ccafd554bb5a29b51d6764dd2d5bd8f16a5f79ae7bb580e7181fcd4d5adb4",
+      "description": "Builds: Dump, Fpkg\nTags: PPSA28456, v01.004, USA, 4.xx BackPort\nSize: 12GB\nCredits: Files: god_d_usopp8126; Backport: DecKerr97 GUI\nHow to play: FPKG atm is only working up to 13.60, use Dump if you are above. About Dump: SDK is 10.xx, separated BackPorts Folder included. About FPKG: BackPort already included on Base, separated Original Files PKG included, optional.",
+      "downloadSource": "https://pippo26442999.github.io/.exFAT/exFAT.json?v=1780302680008",
+      "downloadLinks": [
+        {
+          "name": "Dump - AkiraBox",
+          "url": "https://link-vault.org/c/T6xFB0oo#AkiraBox"
+        },
+        {
+          "name": "Dump - VikingFile",
+          "url": "https://link-vault.org/c/T6xFB0oo#VikingFile"
+        },
+        {
+          "name": "Dump - DataNodes",
+          "url": "https://link-vault.org/c/T6xFB0oo#DataNodes"
+        },
+        {
+          "name": "Dump - FileKeeper",
+          "url": "https://link-vault.org/c/T6xFB0oo#FileKeeper"
+        },
+        {
+          "name": "Fpkg - AkiraBox",
+          "url": "https://link-vault.org/c/0sn5-6QX#AkiraBox"
+        },
+        {
+          "name": "Fpkg - VikingFile",
+          "url": "https://link-vault.org/c/0sn5-6QX#VikingFile"
+        },
+        {
+          "name": "Fpkg - DataNodes",
+          "url": "https://link-vault.org/c/0sn5-6QX#DataNodes"
+        },
+        {
+          "name": "Fpkg - FileKeeper",
+          "url": "https://link-vault.org/c/0sn5-6QX#FileKeeper"
+        }
+      ],
+      "sizeBytes": 12884901888
+    },
+    {
       "titleId": "PPSA28864",
       "title": "Edge Of Memories Deluxe Edition",
       "createdAt": "2026-12-07T10:10:22.848Z",
