@@ -3,6 +3,150 @@
   "version": 1,
   "packages": [
     {
+      "titleId": "PPSA09141",
+      "title": "The Rumble Fish 2",
+      "createdAt": "2026-12-09T06:52:43.479Z",
+      "category": "game",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/0bebfc7ed5e26d4927b8bcab7170c0a01eef5b5879a352ac42ebc97e96cca560",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/68f8769f3287f9844f5f4255de681ffc950d02595fbe5557248379ec533bfcd6",
+      "description": "Region: EUR\nRelease note: Works on 8.xx and higher",
+      "downloadSource": "https://dlpsgame.com/the-rumble-fish-2-ps5/",
+      "downloadLinks": [
+        {
+          "name": "EUR 8.xx Base - Akirabox",
+          "url": "https://akirabox.to/jJD3V1AAEma5/file"
+        },
+        {
+          "name": "EUR 8.xx Base - Rootz",
+          "url": "https://www.rootz.so/d/Wq5VA"
+        },
+        {
+          "name": "EUR 8.xx Base - Vikingfile",
+          "url": "https://vikingfile.com/f/jcY7FOpRdS"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA04190",
+      "title": "Monark",
+      "createdAt": "2026-12-09T06:52:43.479Z",
+      "category": "game",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/af07debafda77b69f6c1535674249f99bf74b532e3560d46489c94ee324e6dd6",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/a834a3c8d71cb7e676a9691923196bf8b875a7ff292d14c0e94b71c9b4b62db6",
+      "description": "Variant: HK 10.xx\nRegion: HK\nRelease note: Works on 10.xx and higher\n\nVariant: HK\nRegion: HK",
+      "downloadSource": "https://dlpsgame.com/monark-ps5/",
+      "downloadLinks": [
+        {
+          "name": "HK 10.xx Base - Akirabox",
+          "url": "https://akirabox.to/2WVGrvjBgGkx/file"
+        },
+        {
+          "name": "HK 10.xx Base - Rootz",
+          "url": "https://www.rootz.so/d/wDRUO"
+        },
+        {
+          "name": "HK 10.xx Base - Vikingfile",
+          "url": "https://vikingfile.com/f/mzragVUve0"
+        },
+        {
+          "name": "HK 10.xx Only DLC - Akirabox",
+          "url": "https://akirabox.to/qw1zeKaYpmXy/file"
+        },
+        {
+          "name": "HK 10.xx Only DLC - Rootz",
+          "url": "https://www.rootz.so/d/2CvX3A"
+        },
+        {
+          "name": "HK 10.xx Only DLC - Vikingfile",
+          "url": "https://vikingfile.com/f/pnVDeH4I3b"
+        },
+        {
+          "name": "HK Base - Akirabox",
+          "url": "https://akirabox.to/Xkrzo6BxY3BO/file"
+        },
+        {
+          "name": "HK Base - Rootz",
+          "url": "https://www.rootz.so/d/10FIHo"
+        },
+        {
+          "name": "HK Base - Vikingfile",
+          "url": "https://vikingfile.com/f/uuamNblVya"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA04591",
+      "title": "Crisis Wing",
+      "createdAt": "2026-12-09T06:52:43.479Z",
+      "category": "game",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/adc48ed666ab37d6e0ef77f0e1a35575a7539dea7c05df53beb18c036d31a9d5",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/a877fdd2e41dc2891bfbdbf01641bdac2a2ae68086c43f04c2b2e18557f943a6",
+      "description": "Variant: USA 2.xx\nRegion: USA\nRelease note: Whoever submitted this, thank you! Works on 2.xx and higher\n\nVariant: USA\nRegion: USA\nRelease note: Whoever submitted this, thank you!",
+      "downloadSource": "https://dlpsgame.com/crisis-wing-ps5/",
+      "downloadLinks": [
+        {
+          "name": "USA 2.xx Base - Akirabox",
+          "url": "https://akirabox.to/2WVGrvlEAGkx/file"
+        },
+        {
+          "name": "USA 2.xx Base - Rootz",
+          "url": "https://www.rootz.so/d/etReS"
+        },
+        {
+          "name": "USA 2.xx Base - Vikingfile",
+          "url": "https://vikingfile.com/f/RQebZgbdKk"
+        },
+        {
+          "name": "USA Base - Akirabox",
+          "url": "https://akirabox.to/M2BGwxMBbmj4/file"
+        },
+        {
+          "name": "USA Base - Rootz",
+          "url": "https://www.rootz.so/d/1zdO4m"
+        },
+        {
+          "name": "USA Base - Vikingfile",
+          "url": "https://vikingfile.com/f/1gRAnvCJWC"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA07358",
+      "title": "Thumper",
+      "createdAt": "2026-12-09T06:52:43.479Z",
+      "category": "game",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/8e105a0134ecede6abfc360f195f7e401ea72a52e2b7ee2f8fae3c738011b69a",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/fd6a7c03ddc2559aae9f9421bd2f37c05402a87dacbc30605a7af3e74d0489a1",
+      "description": "Variant: USA 7.xx\nRegion: USA\nRelease note: Whoever submitted this, thank you! Works on 7.xx and higher PSVR2 NOT Required, although recommended!\n\nVariant: USA\nRegion: USA\nRelease note: Whoever submitted this, thank you! PSVR2 NOT Required, although recommended!",
+      "downloadSource": "https://dlpsgame.com/thumper-ps5/",
+      "downloadLinks": [
+        {
+          "name": "USA 7.xx Base - Akirabox",
+          "url": "https://akirabox.to/QN9mEnO1o36d/file"
+        },
+        {
+          "name": "USA 7.xx Base - Rootz",
+          "url": "https://www.rootz.so/d/ivIW0"
+        },
+        {
+          "name": "USA 7.xx Base - Vikingfile",
+          "url": "https://vikingfile.com/f/fYyQLydbY2"
+        },
+        {
+          "name": "USA Base - Akirabox",
+          "url": "https://akirabox.to/EL73gKD1n39B/file"
+        },
+        {
+          "name": "USA Base - Rootz",
+          "url": "https://www.rootz.so/d/1vbXDE"
+        },
+        {
+          "name": "USA Base - Vikingfile",
+          "url": "https://vikingfile.com/f/UjxENJkpn7"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA28456",
       "title": "Pinchcliffe Grand Prix Anniversary Edition",
       "createdAt": "2026-12-08T20:42:41.149Z",
@@ -366,7 +510,7 @@
       "category": "game",
       "posterUrl": "https://pegasus-dl.dev/api/posters/299e422a20c7316c1754fc99181b100b813279275f69880b6b23805d7000dea1",
       "originalPosterUrl": "https://pegasus-dl.dev/api/posters/70acdf0dec4ca37e8c060c3d00c8835f664cf847952da96eafd444ce2a146ee3",
-      "description": "Variant: USA 8.xx\nRegion: USA\nRelease note: Works on 8.xx and higher\nContributor: @DespairOfHarmony\n\nVariant: USA\nRegion: USA\nContributor: @DespairOfHarmony",
+      "description": "Region: USA\nRelease note: Works on 8.xx and higher\nContributor: @DespairOfHarmony",
       "downloadSource": "https://dlpsgame.com/neptunia-game-maker-revolution-ps5/",
       "downloadLinks": [
         {
@@ -382,15 +526,15 @@
           "url": "https://vikingfile.com/f/WX6Y6B12ck"
         },
         {
-          "name": "USA Game (v01.000.000) (DLC) (FPKG) - Akirabox",
+          "name": "USA 8.xx DLC - Akirabox",
           "url": "https://akirabox.to/0KezkKVlpzD1/file"
         },
         {
-          "name": "USA Game (v01.000.000) (DLC) (FPKG) - Rootz",
+          "name": "USA 8.xx DLC - Rootz",
           "url": "https://www.rootz.so/d/1iksCG"
         },
         {
-          "name": "USA Game (v01.000.000) (DLC) (FPKG) - Vikingfile",
+          "name": "USA 8.xx DLC - Vikingfile",
           "url": "https://vikingfile.com/f/kdJpJwDRfU"
         }
       ]
@@ -402,7 +546,7 @@
       "category": "game",
       "posterUrl": "https://pegasus-dl.dev/api/posters/7c75b7e44cb4bd7c2d70616d4a231d91565b609b0be0261b6b2570c61ba1f4f5",
       "originalPosterUrl": "https://pegasus-dl.dev/api/posters/606202b4c029c67c6f67bb1030414357f25c301bfbdfb3d271521492a05bb722",
-      "description": "Variant: USA 10.xx\nRegion: USA\nRelease note: Works on 10.xx and higher\nContributor: @DespairOfHarmony\n\nVariant: USA\nRegion: USA\nContributor: @DespairOfHarmony",
+      "description": "Region: USA\nRelease note: Works on 10.xx and higher\nContributor: @DespairOfHarmony",
       "downloadSource": "https://dlpsgame.com/neptunia-riders-vs-dogoos-ps5/",
       "downloadLinks": [
         {
@@ -418,15 +562,15 @@
           "url": "https://vikingfile.com/f/2JK1JiOhn8"
         },
         {
-          "name": "USA Game (v01.000.000) (DLC) (FPKG) - Akirabox",
+          "name": "USA 10.xx DLC - Akirabox",
           "url": "https://akirabox.to/Z9dzBX9Ygmk1/file"
         },
         {
-          "name": "USA Game (v01.000.000) (DLC) (FPKG) - Rootz",
+          "name": "USA 10.xx DLC - Rootz",
           "url": "https://www.rootz.so/d/1EP0ro"
         },
         {
-          "name": "USA Game (v01.000.000) (DLC) (FPKG) - Vikingfile",
+          "name": "USA 10.xx DLC - Vikingfile",
           "url": "https://vikingfile.com/f/t8lRi4Qo1Q"
         }
       ]
@@ -14083,6 +14227,126 @@
         {
           "name": "USA 12.xx Base - Vikingfile part 10",
           "url": "https://vikingfile.com/f/nbpVHPEQTf"
+        },
+        {
+          "name": "USA 12.xx Base - Akirabox part 11",
+          "url": "https://akirabox.com/E9Qz96gPWGOL/file"
+        },
+        {
+          "name": "USA 12.xx Base - Akirabox part 12",
+          "url": "https://akirabox.com/Y2xm0XP1LmRO/file"
+        },
+        {
+          "name": "USA 12.xx Base - Akirabox part 13",
+          "url": "https://akirabox.com/Xkrzo1QkWmBO/file"
+        },
+        {
+          "name": "USA 12.xx Base - Akirabox part 14",
+          "url": "https://akirabox.com/LK0G1X5yez91/file"
+        },
+        {
+          "name": "USA 12.xx Base - Akirabox part 15",
+          "url": "https://akirabox.com/APVmaMd0dmXo/file"
+        },
+        {
+          "name": "USA 12.xx Base - Akirabox part 16",
+          "url": "https://akirabox.com/0PdzyMnQLzeA/file"
+        },
+        {
+          "name": "USA 12.xx Base - Akirabox part 17",
+          "url": "https://akirabox.com/0JgG7awPe3oY/file"
+        },
+        {
+          "name": "USA 12.xx Base - Akirabox part 18",
+          "url": "https://akirabox.com/9AqGQeq4vGMn/file"
+        },
+        {
+          "name": "USA 12.xx Base - Akirabox part 19",
+          "url": "https://akirabox.com/gXeGOeqoK3Aa/file"
+        },
+        {
+          "name": "USA 12.xx Base - Akirabox part 20",
+          "url": "https://akirabox.com/N2p3DdWep3Ma/file"
+        },
+        {
+          "name": "USA 12.xx Base - Vikingfile part 11",
+          "url": "https://vikingfile.com/f/18f8SoLHbO"
+        },
+        {
+          "name": "USA 12.xx Base - Vikingfile part 12",
+          "url": "https://vikingfile.com/f/Z5wJyOytHe"
+        },
+        {
+          "name": "USA 12.xx Base - Vikingfile part 13",
+          "url": "https://vikingfile.com/f/9WDLpHOVmu"
+        },
+        {
+          "name": "USA 12.xx Base - Vikingfile part 14",
+          "url": "https://vikingfile.com/f/7rSPQTi1WA"
+        },
+        {
+          "name": "USA 12.xx Base - Vikingfile part 15",
+          "url": "https://vikingfile.com/f/YKf80oOVQc"
+        },
+        {
+          "name": "USA 12.xx Base - Vikingfile part 16",
+          "url": "https://vikingfile.com/f/o1noK1rMG2"
+        },
+        {
+          "name": "USA 12.xx Base - Vikingfile part 17",
+          "url": "https://vikingfile.com/f/wh94Mx5Fvc"
+        },
+        {
+          "name": "USA 12.xx Base - Vikingfile part 18",
+          "url": "https://vikingfile.com/f/9de34B5v61"
+        },
+        {
+          "name": "USA 12.xx Base - Vikingfile part 19",
+          "url": "https://vikingfile.com/f/78lbsDdT8d"
+        },
+        {
+          "name": "USA 12.xx Base - Vikingfile part 20",
+          "url": "https://vikingfile.com/f/yS9tkBsTi4"
+        },
+        {
+          "name": "USA 12.xx Base - Rootz part 11",
+          "url": "https://www.rootz.so/d/7JLWK"
+        },
+        {
+          "name": "USA 12.xx Base - Rootz part 12",
+          "url": "https://www.rootz.so/d/BLCNs"
+        },
+        {
+          "name": "USA 12.xx Base - Rootz part 13",
+          "url": "https://www.rootz.so/d/FN3BI"
+        },
+        {
+          "name": "USA 12.xx Base - Rootz part 14",
+          "url": "https://www.rootz.so/d/1JzaDY"
+        },
+        {
+          "name": "USA 12.xx Base - Rootz part 15",
+          "url": "https://www.rootz.so/d/1O1R56"
+        },
+        {
+          "name": "USA 12.xx Base - Rootz part 16",
+          "url": "https://www.rootz.so/d/1wP9H6"
+        },
+        {
+          "name": "USA 12.xx Base - Rootz part 17",
+          "url": "https://www.rootz.so/d/ZWJV2"
+        },
+        {
+          "name": "USA 12.xx Base - Rootz part 18",
+          "url": "https://www.rootz.so/d/1iAhKi"
+        },
+        {
+          "name": "USA 12.xx Base - Rootz part 19",
+          "url": "https://www.rootz.so/d/jiuVk"
+        },
+        {
+          "name": "USA 12.xx Base - Rootz part 20",
+          "url": "https://www.rootz.so/d/20R08e"
         },
         {
           "name": "USA exFAT 01.018 Base - DataNodes",

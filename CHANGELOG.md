@@ -1,5 +1,11 @@
 # 📜 Journal des Mises à Jour (Changelog)
 
+## Build du 09/12/2026 à 09:51
+* **HOMEBREW_PAGE**
+  * `PS5Upload Play` (13.1.20) - *Mise à jour (Précédent: 13.1.19)*
+  * `Navi5` (1.0.4) - *Mise à jour (Précédent: 1.0.3)*
+  * `PS5 Cleanup` (1.7) - *Mise à jour (Précédent: 1.6)*
+
 ## Build du 08/12/2026 à 23:36
 * **PAYLOADS**
   * `Elf Arsenal V1.6.23` (v1.6.23) - *Mise à jour (Précédent: ELF_Arsenal)*
