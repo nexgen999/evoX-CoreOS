@@ -60,15 +60,15 @@
         {
             "name": "Playden",
             "filename": "FAKE77031.zip",
-            "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.14.0-beta.1/playden-ps5-0.14.0-beta.1.zip",
-            "local_path": "downloads/apps/homebrew_page/app/FAKE77031/0.14.0-beta.1/FAKE77031.zip",
+            "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.14.0-beta.2/playden-ps5-0.14.0-beta.2.zip",
+            "local_path": "downloads/apps/homebrew_page/app/FAKE77031/0.14.0-beta.2/FAKE77031.zip",
             "description": "Plays your Steam games on the PS5: sign in to Steam, download your Windows games and run each one through Wine as its own title.",
-            "version": "0.14.0-beta.1",
+            "version": "0.14.0-beta.2",
             "category": "Apps",
             "kind": "app",
             "titleid": "FAKE77031",
             "author": "leolobato",
-            "checksum": "3f0a1001917838271c31e6458b933004bae6334fac72b9354578c910c02111f5",
+            "checksum": "7f668ae2ad4d0c0c6fef363d15787d495041497e6fd2ed7cce7b5546aa8530ba",
             "source": "https://github.com/leolobato/playden-ps5"
         },
         {
@@ -88,15 +88,15 @@
         {
             "name": "PS5Upload Play",
             "filename": "FAKE99261.zip",
-            "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.22/PS5Upload-Play-FAKE99261-13.1.22.zip",
-            "local_path": "downloads/apps/homebrew_page/app/FAKE99261/13.1.22/FAKE99261.zip",
+            "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.25/PS5Upload-Play-FAKE99261-13.1.25.zip",
+            "local_path": "downloads/apps/homebrew_page/app/FAKE99261/13.1.25/FAKE99261.zip",
             "description": "Play a friend's PS5 game on your own PS5 with your controller. Open or join Play Rooms, chat and talk with the room, and set up Remote Play from the couch.",
-            "version": "13.1.22",
+            "version": "13.1.25",
             "category": "Apps",
             "kind": "app",
             "titleid": "FAKE99261",
             "author": "phantomptr",
-            "checksum": "cdb02f9158c825eddc51bc69f109a30347a0734983dac1401eb2473d76254d93",
+            "checksum": "d2e55d7b6955b4c1f742c03d2b7e87ae438b304c8363b186b1f497000ec66122",
             "source": "https://github.com/phantomptr/ps5upload"
         },
         {
@@ -242,15 +242,15 @@
         {
             "name": "Trofy",
             "filename": "PPSA09111.zip",
-            "url": "https://github.com/eudanh/Trofy/releases/download/v0.3.48/PPSA09111.zip",
-            "local_path": "downloads/apps/homebrew_page/tool/PPSA09111/0.3.48/PPSA09111.zip",
+            "url": "https://github.com/eudanh/Trofy/releases/download/v0.3.49/PPSA09111.zip",
+            "local_path": "downloads/apps/homebrew_page/tool/PPSA09111/0.3.49/PPSA09111.zip",
             "description": "Browse your PS5 game library, play time, trophies, platinums, and capture gallery, and download your screenshots and clips to your phone or PC.",
-            "version": "0.3.48",
+            "version": "0.3.49",
             "category": "Tools",
             "kind": "tool",
             "titleid": "PPSA09111",
             "author": "eudanh",
-            "checksum": "2c25516d17ca7c8418c8a5cea82f2945f7dad0eb6857fd209deff7dd06b1d2f6",
+            "checksum": "37c90188050decc30db1ee354df04b868f992f05f4f0ec508c97504319c66a41",
             "source": "https://github.com/eudanh/Trofy"
         },
         {
@@ -406,6 +406,20 @@
             "author": "AZiZ",
             "checksum": "af30b05221f8e3028bd0b873c333022a92dd1d3b081349b3e13e79ea75ce3abb",
             "source": "https://github.com/ZiZc3/Infinity-Blade-PS5"
+        },
+        {
+            "name": "Roblox",
+            "filename": "PPSA26384.zip",
+            "url": "https://github.com/OdobGames/roblox-ps5/releases/download/01.001.000/PPSA26384.zip",
+            "local_path": "downloads/apps/homebrew_page/app/PPSA26384/01.001.000/PPSA26384.zip",
+            "description": "Runs the Android Roblox client on the PS5 from your own arm64 APK or XAPK (not included): put it in /data/hydroid/games/ and start the app. Built on the Hydroid Android loader.",
+            "version": "01.001.000",
+            "category": "Apps",
+            "kind": "app",
+            "titleid": "PPSA26384",
+            "author": "OdobGames",
+            "checksum": "d9fa0ffc830c5ec4c10d73fc0ff26405d91a2061434e40a279e524b76c20253c",
+            "source": "https://github.com/OdobGames/roblox-ps5"
         },
         {
             "name": "PS5NAS",
@@ -1796,15 +1810,15 @@
         {
             "name": "ProsperoLight",
             "filename": "PPSA99002.zip",
-            "url": "https://github.com/BlackBearRevived/ProsperoLight/releases/download/1.000.280/PPSA99002.zip",
-            "local_path": "downloads/apps/homebrew_page/app/PPSA99002/1.000.280/PPSA99002.zip",
+            "url": "https://github.com/BlackBearRevived/ProsperoLight/releases/download/1.000.300/PPSA99002.zip",
+            "local_path": "downloads/apps/homebrew_page/app/PPSA99002/1.000.300/PPSA99002.zip",
             "description": "Unofficial Moonlight game streaming port for PS5.",
-            "version": "1.000.280",
+            "version": "1.000.300",
             "category": "Apps",
             "kind": "app",
             "titleid": "PPSA99002",
-            "author": "LedyBacer",
-            "checksum": "df3a664730215d12059eadbc197ca6efa9d2e040cbb53ad9992b5a926141926c",
+            "author": "BlackBearRevived",
+            "checksum": "0cb83bf0da3df8a10df1f4c7ed95c17db13e6c534eda65c4dfb64eb76ddb85cc",
             "source": "https://github.com/BlackBearRevived/ProsperoLight"
         },
         {
@@ -1862,6 +1876,20 @@
             "author": "BlackBearRevived",
             "checksum": "b947fdd077e034f298332d685bd1c225842391f4cd4f1a9c77e92356ac82275d",
             "source": "https://github.com/BlackBearRevived/ProsperoPuzzles"
+        },
+        {
+            "name": "ProsperoLichess",
+            "filename": "PPSA99009.zip",
+            "url": "https://github.com/BlackBearRevived/ProsperoLichess/releases/download/1.000.000/PPSA99009.zip",
+            "local_path": "downloads/apps/homebrew_page/game/PPSA99009/1.000.000/PPSA99009.zip",
+            "description": "Native Lichess client: play online, puzzles and Lichess TV",
+            "version": "1.000.000",
+            "category": "Games",
+            "kind": "game",
+            "titleid": "PPSA99009",
+            "author": "BlackBearRevived",
+            "checksum": "60b38c644e6425d487949071cfafb7f9059f736d5b6c8e6fbb5108f7175644b1",
+            "source": "https://github.com/BlackBearRevived/ProsperoLichess"
         },
         {
             "name": "vkQuake",
@@ -2006,15 +2034,15 @@
         {
             "name": "EVO Player",
             "filename": "PPSA99039.zip",
-            "url": "https://github.com/sainsaji/EVO-PLAYER-PS5/releases/download/v0.13.7/EVOPlayer-v0.13.7-PPSA99039.zip",
-            "local_path": "downloads/apps/homebrew_page/app/PPSA99039/0.13.7/PPSA99039.zip",
+            "url": "https://github.com/sainsaji/EVO-PLAYER-PS5/releases/download/v0.14.0/EVOPlayer-v0.14.0-PPSA99039.zip",
+            "local_path": "downloads/apps/homebrew_page/app/PPSA99039/0.14.0/PPSA99039.zip",
             "description": "Media player for PS5 that plays video from USB or internal storage, with hardware decoding up to 4K, 10-bit HDR and surround audio.",
-            "version": "0.13.7",
+            "version": "0.14.0",
             "category": "Apps",
             "kind": "app",
             "titleid": "PPSA99039",
             "author": "Sain Saji",
-            "checksum": "27b9011f80c9a3020ce77244b9d6c5116fcf67b174f624256c7bc59f6b334f0c",
+            "checksum": "f826dddb0af6403d48f934758ffd250d871efae1a7efa3a84101a75eda41d478",
             "source": "https://github.com/sainsaji/EVO-PLAYER-PS5"
         },
         {
@@ -2132,15 +2160,15 @@
         {
             "name": "wiliwili",
             "filename": "PPSA99099.zip",
-            "url": "https://github.com/carlchina/wiliwili/releases/download/v1.6.0.7/wiliwili-PS5-v1.6.0.7.zip",
-            "local_path": "downloads/apps/homebrew_page/app/PPSA99099/1.6.0.7/PPSA99099.zip",
+            "url": "https://github.com/carlchina/wiliwili/releases/download/v1.6.0.8/wiliwili-PS5-v1.6.0.8.zip",
+            "local_path": "downloads/apps/homebrew_page/app/PPSA99099/1.6.0.8/PPSA99099.zip",
             "description": "Bilibili client for PS5 with 1080P/4K playback, danmaku and DLNA casting.",
-            "version": "1.6.0.7",
+            "version": "1.6.0.8",
             "category": "Apps",
             "kind": "app",
             "titleid": "PPSA99099",
             "author": "xfangfang, carlchina",
-            "checksum": "e9a9c2e69863b3f5c5fba207421aabcd32fa2f90f46bb7a3ae5efe68a6f278a4",
+            "checksum": "d00eee1db2d1a5a855deb6ae6db9a701413e3cb7b927fc0719a2aee6c5ee306b",
             "source": "https://github.com/carlchina/wiliwili"
         },
         {
@@ -2454,15 +2482,15 @@
         {
             "name": "OGBox",
             "filename": "PPSA99251.zip",
-            "url": "https://github.com/Press5elect/OGBox/releases/download/v1.0.9/OGBox-v1.0.9.zip",
-            "local_path": "downloads/apps/homebrew_page/app/PPSA99251/1.0.9/PPSA99251.zip",
+            "url": "https://github.com/Press5elect/OGBox/releases/download/v1.1.1/OGBox-v1.1.1.zip",
+            "local_path": "downloads/apps/homebrew_page/app/PPSA99251/1.1.1/PPSA99251.zip",
             "description": "XBOX emulator for PS5",
-            "version": "1.0.9",
+            "version": "1.1.1",
             "category": "Apps",
             "kind": "app",
             "titleid": "PPSA99251",
             "author": "Press5elect",
-            "checksum": "71a9bbc89d3d257bae74ef4653d94348ea0b183c7271716babc2e665b8956f6a",
+            "checksum": "da3e22925cd8a07be62a10587c1bcd981647cb862468ebbebfce29007c90fca4",
             "source": "https://github.com/Press5elect/OGBox"
         },
         {
@@ -3112,15 +3140,15 @@
         {
             "name": "Alembic",
             "filename": "PPSA99594.zip",
-            "url": "https://github.com/fthdgn-gh/Alembic/releases/download/v0.8.2/alembic-app-v0.8.2.zip",
-            "local_path": "downloads/apps/homebrew_page/tool/PPSA99594/0.8.2/PPSA99594.zip",
+            "url": "https://github.com/fthdgn-gh/Alembic/releases/download/v0.8.4/alembic-app-v0.8.4.zip",
+            "local_path": "downloads/apps/homebrew_page/tool/PPSA99594/0.8.4/PPSA99594.zip",
             "description": "Converts PS5 and PS4 packages and game dumps between FPKG, exFAT, FFPKG, FFPFS and FFPFSC images, on the console or with a PC, also on SMB, NFS, WebDAV and FTP servers.",
-            "version": "0.8.2",
+            "version": "0.8.4",
             "category": "Tools",
             "kind": "tool",
             "titleid": "PPSA99594",
             "author": "Fatih Doğan",
-            "checksum": "109f0eb38f8da6b101a28c4c3078c2d93a5b4f9b9334d2e9383e64119dd9580c",
+            "checksum": "db04fe01aaacba5fafe93d62af01a668039c973fbde25d81e34822da14bf5765",
             "source": "https://github.com/fthdgn-gh/Alembic"
         },
         {
@@ -3378,15 +3406,15 @@
         {
             "name": "Punktfunk",
             "filename": "PPSA99724.zip",
-            "url": "https://github.com/punktfunk/client-ps5/releases/download/v0.1.2/PPSA99724.zip",
-            "local_path": "downloads/apps/homebrew_page/app/PPSA99724/0.1.2/PPSA99724.zip",
+            "url": "https://github.com/punktfunk/client-ps5/releases/download/v0.2.0/PPSA99724.zip",
+            "local_path": "downloads/apps/homebrew_page/app/PPSA99724/0.2.0/PPSA99724.zip",
             "description": "Low-latency game and desktop streaming from a Punktfunk host, up to 4K at 120 Hz with HDR10 and DualSense rumble and adaptive triggers.",
-            "version": "0.1.2",
+            "version": "0.2.0",
             "category": "Apps",
             "kind": "app",
             "titleid": "PPSA99724",
             "author": "Punktfunk",
-            "checksum": "f205dd334379741c16b583661dabe79b671acb39cbe42c35631320d47de2405c",
+            "checksum": "1c102182c5e6889b57db797678cda37c24acebcbd76c742ffcf513db21a926e2",
             "source": "https://github.com/punktfunk/client-ps5"
         },
         {
@@ -3728,15 +3756,15 @@
         {
             "name": "New Blitz 2027",
             "filename": "PPSA99961.zip",
-            "url": "https://github.com/blitzrecomp/newblitz/releases/download/v1.0.11/PPSA99961.zip",
-            "local_path": "downloads/apps/homebrew_page/game/PPSA99961/v1.0.11/PPSA99961.zip",
+            "url": "https://github.com/blitzrecomp/newblitz/releases/download/v1.0.12/PPSA99961.zip",
+            "local_path": "downloads/apps/homebrew_page/game/PPSA99961/v1.0.12/PPSA99961.zip",
             "description": "Native PS5 port of New Blitz 2027, a recompilation of NFL Blitz 2000 (N64). Needs your own USA v1.1 ROM; no game data included. 1.0.2 was tested on a PS5; newer builds aren't yet. Testers wanted!",
-            "version": "v1.0.11",
+            "version": "v1.0.12",
             "category": "Games",
             "kind": "game",
             "titleid": "PPSA99961",
             "author": "Blitz Recomp",
-            "checksum": "464c3de27400d32b157679559896a0bdd06a808cff2153365fec7e65c6d7dd7d",
+            "checksum": "bbdf1277d9c0d2b966c4cb76f9fce9782ed65fc8d344f8ebf5f414f0f4a5bbbd",
             "source": "https://github.com/blitzrecomp/newblitz"
         },
         {

@@ -3,6 +3,190 @@
   "version": 1,
   "packages": [
     {
+      "titleId": "PPSA28603",
+      "title": "Crisol Theater of Idols",
+      "createdAt": "2026-12-10T10:29:41.726Z",
+      "version": "v01.006.001",
+      "category": "game",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/70dec448173291f646155f85807598fb88a63a8db7187ae9f5cddf5e8e8220a3",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/9ad76edbaccd1a9d5234a6cedf347a3e8c515719f681a41f0a50382ed99b37a9",
+      "description": "Builds: Dump, Fpkg\nTags: PPSA28603, v01.006.001, USA, 4.xx BackPort\nSize: 34GB\nCredits: Files: Scene; Backport: DecKerr97 GUI\nHow to play: FPKG atm is only working up to 13.60, use Dump if you are above. About Dump: SDK is 11.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated Original Files PKG included, optional.",
+      "downloadSource": "https://pippo26442999.github.io/.exFAT/exFAT.json?v=1780302680008",
+      "downloadLinks": [
+        {
+          "name": "Dump - AkiraBox",
+          "url": "https://link-vault.org/c/49DPHhvl#AkiraBox"
+        },
+        {
+          "name": "Dump - VikingFile",
+          "url": "https://link-vault.org/c/49DPHhvl#VikingFile"
+        },
+        {
+          "name": "Dump - DataNodes",
+          "url": "https://link-vault.org/c/49DPHhvl#DataNodes"
+        },
+        {
+          "name": "Dump - FileKeeper",
+          "url": "https://link-vault.org/c/49DPHhvl#FileKeeper"
+        },
+        {
+          "name": "Fpkg - AkiraBox",
+          "url": "https://link-vault.org/c/fR2VLOUX#AkiraBox"
+        },
+        {
+          "name": "Fpkg - VikingFile",
+          "url": "https://link-vault.org/c/fR2VLOUX#VikingFile"
+        },
+        {
+          "name": "Fpkg - DataNodes",
+          "url": "https://link-vault.org/c/fR2VLOUX#DataNodes"
+        },
+        {
+          "name": "Fpkg - FileKeeper",
+          "url": "https://link-vault.org/c/fR2VLOUX#FileKeeper"
+        }
+      ],
+      "sizeBytes": 36507222016
+    },
+    {
+      "titleId": "PPSA28915",
+      "title": "Monument Valley 3",
+      "createdAt": "2026-12-10T10:29:41.726Z",
+      "version": "v01.001",
+      "category": "game",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/9250a3319a3b7116f98e04a8ab5914affc8c8f87847e6fc7d858180e9abbba2c",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/d9174d1e750d66b18927b4c0dfbfa942a5d9dd55835e818a860bb1806d6054b4",
+      "description": "Builds: Dump, Fpkg\nTags: PPSA28915, v01.001, EUR, 4.xx BackPort\nSize: 592MB\nCredits: Files: Biogames; Backport: DecKerr97 GUI\nHow to play: FPKG atm is only working up to 13.60, use Dump if you are above. About Dump: SDK is 10.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated Original Files PKG included, optional.",
+      "downloadSource": "https://pippo26442999.github.io/.exFAT/exFAT.json?v=1780302680008",
+      "downloadLinks": [
+        {
+          "name": "Dump - AkiraBox",
+          "url": "https://link-vault.org/c/M_RBQ9ul#AkiraBox"
+        },
+        {
+          "name": "Dump - VikingFile",
+          "url": "https://link-vault.org/c/M_RBQ9ul#VikingFile"
+        },
+        {
+          "name": "Dump - DataNodes",
+          "url": "https://link-vault.org/c/M_RBQ9ul#DataNodes"
+        },
+        {
+          "name": "Dump - FileKeeper",
+          "url": "https://link-vault.org/c/M_RBQ9ul#FileKeeper"
+        },
+        {
+          "name": "Fpkg - AkiraBox",
+          "url": "https://link-vault.org/c/IbJDEME9#AkiraBox"
+        },
+        {
+          "name": "Fpkg - VikingFile",
+          "url": "https://link-vault.org/c/IbJDEME9#VikingFile"
+        },
+        {
+          "name": "Fpkg - DataNodes",
+          "url": "https://link-vault.org/c/IbJDEME9#DataNodes"
+        },
+        {
+          "name": "Fpkg - FileKeeper",
+          "url": "https://link-vault.org/c/IbJDEME9#FileKeeper"
+        }
+      ],
+      "sizeBytes": 620756992
+    },
+    {
+      "titleId": "PPSA27039",
+      "title": "Monument Valley 2",
+      "createdAt": "2026-12-10T10:29:41.726Z",
+      "version": "v01.001",
+      "category": "game",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/4321af73157edf3865184dcb7a5538687b929cd833586eb1db641de4e6fcca5b",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/8111c4f3c57ca645735a5312749eb92cc349475f575c107bdfef85cf2f712fa1",
+      "description": "Builds: Dump, Fpkg\nTags: PPSA27039, v01.001, EUR, 4.xx BackPort\nSize: 475MB\nCredits: Files: Biogames; Backport: DecKerr97 GUI\nHow to play: FPKG atm is only working up to 13.60, use Dump if you are above. About Dump: SDK is 10.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated Original Files PKG included, optional.",
+      "downloadSource": "https://pippo26442999.github.io/.exFAT/exFAT.json?v=1780302680008",
+      "downloadLinks": [
+        {
+          "name": "Dump - AkiraBox",
+          "url": "https://link-vault.org/c/VcdUjpos#AkiraBox"
+        },
+        {
+          "name": "Dump - VikingFile",
+          "url": "https://link-vault.org/c/VcdUjpos#VikingFile"
+        },
+        {
+          "name": "Dump - DataNodes",
+          "url": "https://link-vault.org/c/VcdUjpos#DataNodes"
+        },
+        {
+          "name": "Dump - FileKeeper",
+          "url": "https://link-vault.org/c/VcdUjpos#FileKeeper"
+        },
+        {
+          "name": "Fpkg - AkiraBox",
+          "url": "https://link-vault.org/c/f509I_26#AkiraBox"
+        },
+        {
+          "name": "Fpkg - VikingFile",
+          "url": "https://link-vault.org/c/f509I_26#VikingFile"
+        },
+        {
+          "name": "Fpkg - DataNodes",
+          "url": "https://link-vault.org/c/f509I_26#DataNodes"
+        },
+        {
+          "name": "Fpkg - FileKeeper",
+          "url": "https://link-vault.org/c/f509I_26#FileKeeper"
+        }
+      ],
+      "sizeBytes": 498073600
+    },
+    {
+      "titleId": "PPSA27038",
+      "title": "Monument Valley",
+      "createdAt": "2026-12-10T10:29:41.726Z",
+      "version": "v01.001",
+      "category": "game",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/14e6e13bcc21f7fe68e1acfe2c9485dbde67bae11accc46cbe4ce1fb0dcdc29e",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/e890ca0260503e3b79ab29bc6e8926bacf4cf6d33606733332470e11a249c0ad",
+      "description": "Builds: Dump, Fpkg\nTags: PPSA27038, v01.001, EUR, 4.xx BackPort\nSize: 482MB\nCredits: Files: Biogames; Backport: DecKerr97 GUI\nHow to play: FPKG atm is only working up to 13.60, use Dump if you are above. About Dump: SDK is 10.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated Original Files PKG included, optional.",
+      "downloadSource": "https://pippo26442999.github.io/.exFAT/exFAT.json?v=1780302680008",
+      "downloadLinks": [
+        {
+          "name": "Dump - AkiraBox",
+          "url": "https://link-vault.org/c/eTXQrWlb#AkiraBox"
+        },
+        {
+          "name": "Dump - VikingFile",
+          "url": "https://link-vault.org/c/eTXQrWlb#VikingFile"
+        },
+        {
+          "name": "Dump - DataNodes",
+          "url": "https://link-vault.org/c/eTXQrWlb#DataNodes"
+        },
+        {
+          "name": "Dump - FileKeeper",
+          "url": "https://link-vault.org/c/eTXQrWlb#FileKeeper"
+        },
+        {
+          "name": "Fpkg - AkiraBox",
+          "url": "https://link-vault.org/c/3jqXprhw#AkiraBox"
+        },
+        {
+          "name": "Fpkg - VikingFile",
+          "url": "https://link-vault.org/c/3jqXprhw#VikingFile"
+        },
+        {
+          "name": "Fpkg - DataNodes",
+          "url": "https://link-vault.org/c/3jqXprhw#DataNodes"
+        },
+        {
+          "name": "Fpkg - FileKeeper",
+          "url": "https://link-vault.org/c/3jqXprhw#FileKeeper"
+        }
+      ],
+      "sizeBytes": 505413632
+    },
+    {
       "titleId": "PPSA21484",
       "title": "Farmagia Deluxe Edition",
       "createdAt": "2026-12-09T10:05:40.739Z",

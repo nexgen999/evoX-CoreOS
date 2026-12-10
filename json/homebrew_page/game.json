@@ -842,6 +842,20 @@
       "source": "https://github.com/BlackBearRevived/ProsperoPuzzles"
     },
     {
+      "name": "ProsperoLichess",
+      "filename": "PPSA99009.zip",
+      "url": "https://github.com/BlackBearRevived/ProsperoLichess/releases/download/1.000.000/PPSA99009.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA99009/1.000.000/PPSA99009.zip",
+      "description": "Native Lichess client: play online, puzzles and Lichess TV",
+      "version": "1.000.000",
+      "category": "Games",
+      "kind": "game",
+      "titleid": "PPSA99009",
+      "author": "BlackBearRevived",
+      "checksum": "60b38c644e6425d487949071cfafb7f9059f736d5b6c8e6fbb5108f7175644b1",
+      "source": "https://github.com/BlackBearRevived/ProsperoLichess"
+    },
+    {
       "name": "vkQuake",
       "filename": "PPSA99010.zip",
       "url": "https://github.com/mihawk-99/PS5_vkQuake/releases/download/1.0/PPSA99010.zip",
@@ -1628,15 +1642,15 @@
     {
       "name": "New Blitz 2027",
       "filename": "PPSA99961.zip",
-      "url": "https://github.com/blitzrecomp/newblitz/releases/download/v1.0.11/PPSA99961.zip",
-      "local_path": "downloads/apps/homebrew_page/game/PPSA99961/v1.0.11/PPSA99961.zip",
+      "url": "https://github.com/blitzrecomp/newblitz/releases/download/v1.0.12/PPSA99961.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA99961/v1.0.12/PPSA99961.zip",
       "description": "Native PS5 port of New Blitz 2027, a recompilation of NFL Blitz 2000 (N64). Needs your own USA v1.1 ROM; no game data included. 1.0.2 was tested on a PS5; newer builds aren't yet. Testers wanted!",
-      "version": "v1.0.11",
+      "version": "v1.0.12",
       "category": "Games",
       "kind": "game",
       "titleid": "PPSA99961",
       "author": "Blitz Recomp",
-      "checksum": "464c3de27400d32b157679559896a0bdd06a808cff2153365fec7e65c6d7dd7d",
+      "checksum": "bbdf1277d9c0d2b966c4cb76f9fce9782ed65fc8d344f8ebf5f414f0f4a5bbbd",
       "source": "https://github.com/blitzrecomp/newblitz"
     },
     {

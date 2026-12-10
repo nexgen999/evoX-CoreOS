@@ -1,4 +1,4 @@
-### 🚀 Synthèse de la mise à jour (v2026.12.10-0249)
+### 🚀 Synthèse de la mise à jour (v2026.12.10-2225)
 
 Le store PlayStation 5 a été mis à jour avec succès.
 
@@ -153,7 +153,7 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `pldmgr_v0.6.6.elf`
   * `ELF_Arsenal_v1.6.23.elf`
   * `PIZZA-HEN_v2.00.elf`
-  * `onionHEN_v1.0.0-beta4.elf`
+  * `onionHEN_v1.0.0-beta5.elf`
   * `etaHEN-2.6B.bin`
   * `ProsperoMgr.elf`
   * `savemnt-offset-dumper_v1.0.0.elf`
@@ -216,8 +216,8 @@ Le store PlayStation 5 a été mis à jour avec succès.
 <summary><b>📄 Pack FFPFSC</b></summary>
 
 * **files**
-  * `EVOPlayer-v0.13.7-PPSA99039-pro.ffpfsc`
-  * `EVOPlayer-v0.13.7-PPSA99039.ffpfsc`
+  * `EVOPlayer-v0.14.0-PPSA99039-pro.ffpfsc`
+  * `EVOPlayer-v0.14.0-PPSA99039.ffpfsc`
   * `PROSPERO_RADIO.ffpfsc`
 
 </details>
@@ -297,6 +297,7 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `PPSA26381.zip`
   * `PPSA26382.zip`
   * `PPSA26383.zip`
+  * `PPSA26384.zip`
   * `PPSA27360.zip`
   * `PPSA28319.zip`
   * `PPSA39410.zip`
@@ -400,6 +401,7 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `PPSA99004.zip`
   * `PPSA99005.zip`
   * `PPSA99006.zip`
+  * `PPSA99009.zip`
   * `PPSA99010.zip`
   * `PPSA99011.zip`
   * `PPSA99015.zip`

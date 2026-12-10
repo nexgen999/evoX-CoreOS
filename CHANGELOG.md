@@ -1,5 +1,25 @@
 # 📜 Journal des Mises à Jour (Changelog)
 
+## Build du 10/12/2026 à 22:25
+* **PAYLOADS**
+  * `Onionhen V1.0.0-Beta5` (v1.0.0-beta5) - *Nouveau*
+* **FFPFSC**
+  * `Evoplayer-V0.14.0-Ppsa99039-Pro` (v0.14.0) - *Nouveau*
+  * `Evoplayer-V0.14.0-Ppsa99039` (v0.14.0) - *Nouveau*
+* **HOMEBREW_PAGE**
+  * `Playden` (0.14.0-beta.2) - *Mise à jour (Précédent: 0.14.0-beta.1)*
+  * `PS5Upload Play` (13.1.25) - *Mise à jour (Précédent: 13.1.22)*
+  * `Trofy` (0.3.49) - *Mise à jour (Précédent: 0.3.48)*
+  * `Roblox` (01.001.000) - *Nouveau*
+  * `ProsperoLight` (1.000.300) - *Mise à jour (Précédent: 1.000.280)*
+  * `ProsperoLichess` (1.000.000) - *Nouveau*
+  * `EVO Player` (0.14.0) - *Mise à jour (Précédent: 0.13.7)*
+  * `wiliwili` (1.6.0.8) - *Mise à jour (Précédent: 1.6.0.7)*
+  * `OGBox` (1.1.1) - *Mise à jour (Précédent: 1.0.9)*
+  * `Alembic` (0.8.4) - *Mise à jour (Précédent: 0.8.2)*
+  * `Punktfunk` (0.2.0) - *Mise à jour (Précédent: 0.1.2)*
+  * `New Blitz 2027` (v1.0.12) - *Mise à jour (Précédent: v1.0.11)*
+
 ## Build du 10/12/2026 à 02:49
 * **PAYLOADS**
   * `Web-File-Mgr-V1.16` (v1.16) - *Nouveau*

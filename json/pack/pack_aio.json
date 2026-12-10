@@ -1,5 +1,5 @@
 {
-    "updated_at": "2026-12-10T02:49:53.828893",
+    "updated_at": "2026-12-10T22:25:19.846490",
     "packs": [
         {
             "filename": "PS5_apps_aio_part1_latest.zip",
@@ -21,16 +21,16 @@
             "filename": "PS5_ffpfsc_aio_latest.zip",
             "display_name": "PS5 FFPFSC AIO",
             "pack_type": "ffpfsc",
-            "size_bytes": 108166336,
-            "size_mb": 103.16,
+            "size_bytes": 108359866,
+            "size_mb": 103.34,
             "url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/latest/PS5_ffpfsc_aio_latest.zip"
         },
         {
             "filename": "PS5_payloads_aio_latest.zip",
             "display_name": "PS5 PAYLOADS AIO",
             "pack_type": "payloads",
-            "size_bytes": 429032024,
-            "size_mb": 409.16,
+            "size_bytes": 429058874,
+            "size_mb": 409.18,
             "url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/latest/PS5_payloads_aio_latest.zip"
         },
         {
@@ -53,8 +53,8 @@
             "filename": "PS5_ultimate_pack_part10_latest.zip",
             "display_name": "PS5 ULTIMATE PACK PART10",
             "pack_type": "ultimate",
-            "size_bytes": 1100664616,
-            "size_mb": 1049.68,
+            "size_bytes": 1101492768,
+            "size_mb": 1050.47,
             "url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/latest/PS5_ultimate_pack_part10_latest.zip"
         },
         {
@@ -69,8 +69,8 @@
             "filename": "PS5_ultimate_pack_part12_latest.zip",
             "display_name": "PS5 ULTIMATE PACK PART12",
             "pack_type": "ultimate",
-            "size_bytes": 1471140078,
-            "size_mb": 1402.99,
+            "size_bytes": 1472053920,
+            "size_mb": 1403.86,
             "url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/latest/PS5_ultimate_pack_part12_latest.zip"
         },
         {
@@ -85,7 +85,7 @@
             "filename": "PS5_ultimate_pack_part14_latest.zip",
             "display_name": "PS5 ULTIMATE PACK PART14",
             "pack_type": "ultimate",
-            "size_bytes": 1438065929,
+            "size_bytes": 1438066492,
             "size_mb": 1371.45,
             "url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/latest/PS5_ultimate_pack_part14_latest.zip"
         },
@@ -93,32 +93,32 @@
             "filename": "PS5_ultimate_pack_part15_latest.zip",
             "display_name": "PS5 ULTIMATE PACK PART15",
             "pack_type": "ultimate",
-            "size_bytes": 1432670099,
-            "size_mb": 1366.3,
+            "size_bytes": 1430475211,
+            "size_mb": 1364.21,
             "url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/latest/PS5_ultimate_pack_part15_latest.zip"
         },
         {
             "filename": "PS5_ultimate_pack_part16_latest.zip",
             "display_name": "PS5 ULTIMATE PACK PART16",
             "pack_type": "ultimate",
-            "size_bytes": 1251180949,
-            "size_mb": 1193.22,
+            "size_bytes": 1250512686,
+            "size_mb": 1192.58,
             "url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/latest/PS5_ultimate_pack_part16_latest.zip"
         },
         {
             "filename": "PS5_ultimate_pack_part1_latest.zip",
             "display_name": "PS5 ULTIMATE PACK PART1",
             "pack_type": "ultimate",
-            "size_bytes": 967952751,
-            "size_mb": 923.11,
+            "size_bytes": 967979601,
+            "size_mb": 923.14,
             "url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/latest/PS5_ultimate_pack_part1_latest.zip"
         },
         {
             "filename": "PS5_ultimate_pack_part2_latest.zip",
             "display_name": "PS5 ULTIMATE PACK PART2",
             "pack_type": "ultimate",
-            "size_bytes": 1388078788,
-            "size_mb": 1323.78,
+            "size_bytes": 1388272318,
+            "size_mb": 1323.96,
             "url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/latest/PS5_ultimate_pack_part2_latest.zip"
         },
         {
@@ -133,24 +133,24 @@
             "filename": "PS5_ultimate_pack_part4_latest.zip",
             "display_name": "PS5 ULTIMATE PACK PART4",
             "pack_type": "ultimate",
-            "size_bytes": 1478126168,
-            "size_mb": 1409.65,
+            "size_bytes": 1478196312,
+            "size_mb": 1409.72,
             "url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/latest/PS5_ultimate_pack_part4_latest.zip"
         },
         {
             "filename": "PS5_ultimate_pack_part5_latest.zip",
             "display_name": "PS5 ULTIMATE PACK PART5",
             "pack_type": "ultimate",
-            "size_bytes": 1476801978,
-            "size_mb": 1408.39,
+            "size_bytes": 1471364507,
+            "size_mb": 1403.2,
             "url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/latest/PS5_ultimate_pack_part5_latest.zip"
         },
         {
             "filename": "PS5_ultimate_pack_part6_latest.zip",
             "display_name": "PS5 ULTIMATE PACK PART6",
             "pack_type": "ultimate",
-            "size_bytes": 974683015,
-            "size_mb": 929.53,
+            "size_bytes": 1032131210,
+            "size_mb": 984.32,
             "url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/latest/PS5_ultimate_pack_part6_latest.zip"
         },
         {
@@ -173,24 +173,24 @@
             "filename": "PS5_ultimate_pack_part9_latest.zip",
             "display_name": "PS5 ULTIMATE PACK PART9",
             "pack_type": "ultimate",
-            "size_bytes": 1298569641,
-            "size_mb": 1238.41,
+            "size_bytes": 1346663109,
+            "size_mb": 1284.28,
             "url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/latest/PS5_ultimate_pack_part9_latest.zip"
         },
         {
             "filename": "prosperostore-app_aio_part1_latest.zip",
             "display_name": "PROSPEROSTORE-APP AIO PART1",
             "pack_type": "homebrew_page",
-            "size_bytes": 1444658190,
-            "size_mb": 1377.73,
+            "size_bytes": 1456241680,
+            "size_mb": 1388.78,
             "url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/latest/prosperostore-app_aio_part1_latest.zip"
         },
         {
             "filename": "prosperostore-app_aio_part2_latest.zip",
             "display_name": "PROSPEROSTORE-APP AIO PART2",
             "pack_type": "homebrew_page",
-            "size_bytes": 997217561,
-            "size_mb": 951.02,
+            "size_bytes": 1039227801,
+            "size_mb": 991.08,
             "url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/latest/prosperostore-app_aio_part2_latest.zip"
         },
         {
@@ -205,8 +205,8 @@
             "filename": "prosperostore-app_aio_part4_latest.zip",
             "display_name": "PROSPEROSTORE-APP AIO PART4",
             "pack_type": "homebrew_page",
-            "size_bytes": 1422842108,
-            "size_mb": 1356.93,
+            "size_bytes": 1421561062,
+            "size_mb": 1355.71,
             "url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/latest/prosperostore-app_aio_part4_latest.zip"
         },
         {
@@ -237,40 +237,40 @@
             "filename": "prosperostore-game_aio_part3_latest.zip",
             "display_name": "PROSPEROSTORE-GAME AIO PART3",
             "pack_type": "homebrew_page",
-            "size_bytes": 1473740475,
-            "size_mb": 1405.47,
+            "size_bytes": 1437917306,
+            "size_mb": 1371.3,
             "url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/latest/prosperostore-game_aio_part3_latest.zip"
         },
         {
             "filename": "prosperostore-game_aio_part4_latest.zip",
             "display_name": "PROSPEROSTORE-GAME AIO PART4",
             "pack_type": "homebrew_page",
-            "size_bytes": 1435277698,
-            "size_mb": 1368.79,
+            "size_bytes": 1438159786,
+            "size_mb": 1371.54,
             "url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/latest/prosperostore-game_aio_part4_latest.zip"
         },
         {
             "filename": "prosperostore-game_aio_part5_latest.zip",
             "display_name": "PROSPEROSTORE-GAME AIO PART5",
             "pack_type": "homebrew_page",
-            "size_bytes": 1466678477,
-            "size_mb": 1398.73,
+            "size_bytes": 1418517759,
+            "size_mb": 1352.8,
             "url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/latest/prosperostore-game_aio_part5_latest.zip"
         },
         {
             "filename": "prosperostore-game_aio_part6_latest.zip",
             "display_name": "PROSPEROSTORE-GAME AIO PART6",
             "pack_type": "homebrew_page",
-            "size_bytes": 174850970,
-            "size_mb": 166.75,
+            "size_bytes": 302697787,
+            "size_mb": 288.68,
             "url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/latest/prosperostore-game_aio_part6_latest.zip"
         },
         {
             "filename": "prosperostore-tool_aio_part1_latest.zip",
             "display_name": "PROSPEROSTORE-TOOL AIO PART1",
             "pack_type": "homebrew_page",
-            "size_bytes": 1468035190,
-            "size_mb": 1400.03,
+            "size_bytes": 1468030667,
+            "size_mb": 1400.02,
             "url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/latest/prosperostore-tool_aio_part1_latest.zip"
         },
         {
@@ -285,7 +285,7 @@
             "filename": "prosperostore-tool_aio_part3_latest.zip",
             "display_name": "PROSPEROSTORE-TOOL AIO PART3",
             "pack_type": "homebrew_page",
-            "size_bytes": 924975262,
+            "size_bytes": 924975825,
             "size_mb": 882.13,
             "url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/latest/prosperostore-tool_aio_part3_latest.zip"
         }

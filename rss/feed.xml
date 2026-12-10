@@ -635,10 +635,10 @@
       <pubDate>v2.00</pubDate>
     </item>
     <item>
-      <title>[Payloads] Onionhen V1.0.0-Beta4</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_hen_loader/onionHEN/v1.0.0-beta4/onionHEN_v1.0.0-beta4.elf</link>
+      <title>[Payloads] Onionhen V1.0.0-Beta5</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_hen_loader/onionHEN/v1.0.0-beta5/onionHEN_v1.0.0-beta5.elf</link>
       <description>An all-in-one HEN and Toolbox for PlayStation 5.</description>
-      <pubDate>v1.0.0-beta4</pubDate>
+      <pubDate>v1.0.0-beta5</pubDate>
     </item>
     <item>
       <title>[Payloads] Etahen-2.6B</title>
@@ -929,16 +929,16 @@
       <pubDate>Source-Fixe</pubDate>
     </item>
     <item>
-      <title>[Fichiers FFPFSC] Evoplayer-V0.13.7-Ppsa99039-Pro</title>
-      <link>https://github.com/sainsaji/EVO-PLAYER-PS5/releases/download/v0.13.7/EVOPlayer-v0.13.7-PPSA99039-pro.ffpfsc</link>
+      <title>[Fichiers FFPFSC] Evoplayer-V0.14.0-Ppsa99039-Pro</title>
+      <link>https://github.com/sainsaji/EVO-PLAYER-PS5/releases/download/v0.14.0/EVOPlayer-v0.14.0-PPSA99039-pro.ffpfsc</link>
       <description>A media player for jailbroken PS5</description>
-      <pubDate>v0.13.7</pubDate>
+      <pubDate>v0.14.0</pubDate>
     </item>
     <item>
-      <title>[Fichiers FFPFSC] Evoplayer-V0.13.7-Ppsa99039</title>
-      <link>https://github.com/sainsaji/EVO-PLAYER-PS5/releases/download/v0.13.7/EVOPlayer-v0.13.7-PPSA99039.ffpfsc</link>
+      <title>[Fichiers FFPFSC] Evoplayer-V0.14.0-Ppsa99039</title>
+      <link>https://github.com/sainsaji/EVO-PLAYER-PS5/releases/download/v0.14.0/EVOPlayer-v0.14.0-PPSA99039.ffpfsc</link>
       <description>A media player for jailbroken PS5</description>
-      <pubDate>v0.13.7</pubDate>
+      <pubDate>v0.14.0</pubDate>
     </item>
     <item>
       <title>[Fichiers FFPFSC] Prospero Radio</title>
@@ -1184,7 +1184,7 @@
       <title>[ProsperoStore] Playden</title>
       <link>https://github.com/leolobato/playden-ps5</link>
       <description>Plays your Steam games on the PS5: sign in to Steam, download your Windows games and run each one through Wine as its own title.</description>
-      <pubDate>0.14.0-beta.1</pubDate>
+      <pubDate>0.14.0-beta.2</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] PS5Term</title>
@@ -1196,7 +1196,7 @@
       <title>[ProsperoStore] PS5Upload Play</title>
       <link>https://github.com/phantomptr/ps5upload</link>
       <description>Play a friend's PS5 game on your own PS5 with your controller. Open or join Play Rooms, chat and talk with the room, and set up Remote Play from the couch.</description>
-      <pubDate>13.1.22</pubDate>
+      <pubDate>13.1.25</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] Zork I-II-III</title>
@@ -1262,7 +1262,7 @@
       <title>[ProsperoStore] Trofy</title>
       <link>https://github.com/eudanh/Trofy</link>
       <description>Browse your PS5 game library, play time, trophies, platinums, and capture gallery, and download your screenshots and clips to your phone or PC.</description>
-      <pubDate>0.3.48</pubDate>
+      <pubDate>0.3.49</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] PC5</title>
@@ -1329,6 +1329,12 @@
       <link>https://github.com/ZiZc3/Infinity-Blade-PS5</link>
       <description>Infinity Blade for PS5 at 60 fps with controller support. Needs your own .ipa (1.4.3, 64-bit).</description>
       <pubDate>1.0.0</pubDate>
+    </item>
+    <item>
+      <title>[ProsperoStore] Roblox</title>
+      <link>https://github.com/OdobGames/roblox-ps5</link>
+      <description>Runs the Android Roblox client on the PS5 from your own arm64 APK or XAPK (not included): put it in /data/hydroid/games/ and start the app. Built on the Hydroid Android loader.</description>
+      <pubDate>01.001.000</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] PS5NAS</title>
@@ -1928,7 +1934,7 @@
       <title>[ProsperoStore] ProsperoLight</title>
       <link>https://github.com/BlackBearRevived/ProsperoLight</link>
       <description>Unofficial Moonlight game streaming port for PS5.</description>
-      <pubDate>1.000.280</pubDate>
+      <pubDate>1.000.300</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] ProsperoTV</title>
@@ -1953,6 +1959,12 @@
       <link>https://github.com/BlackBearRevived/ProsperoPuzzles</link>
       <description>50 native logic puzzles for PlayStation 5 homebrew</description>
       <pubDate>1.000.030</pubDate>
+    </item>
+    <item>
+      <title>[ProsperoStore] ProsperoLichess</title>
+      <link>https://github.com/BlackBearRevived/ProsperoLichess</link>
+      <description>Native Lichess client: play online, puzzles and Lichess TV</description>
+      <pubDate>1.000.000</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] vkQuake</title>
@@ -2018,7 +2030,7 @@
       <title>[ProsperoStore] EVO Player</title>
       <link>https://github.com/sainsaji/EVO-PLAYER-PS5</link>
       <description>Media player for PS5 that plays video from USB or internal storage, with hardware decoding up to 4K, 10-bit HDR and surround audio.</description>
-      <pubDate>0.13.7</pubDate>
+      <pubDate>0.14.0</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] Homebrew UI Lab</title>
@@ -2072,7 +2084,7 @@
       <title>[ProsperoStore] wiliwili</title>
       <link>https://github.com/carlchina/wiliwili</link>
       <description>Bilibili client for PS5 with 1080P/4K playback, danmaku and DLNA casting.</description>
-      <pubDate>1.6.0.7</pubDate>
+      <pubDate>1.6.0.8</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] Codex PS5 - Prototype</title>
@@ -2210,7 +2222,7 @@
       <title>[ProsperoStore] OGBox</title>
       <link>https://github.com/Press5elect/OGBox</link>
       <description>XBOX emulator for PS5</description>
-      <pubDate>1.0.9</pubDate>
+      <pubDate>1.1.1</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] PS5 Browser</title>
@@ -2492,7 +2504,7 @@
       <title>[ProsperoStore] Alembic</title>
       <link>https://github.com/fthdgn-gh/Alembic</link>
       <description>Converts PS5 and PS4 packages and game dumps between FPKG, exFAT, FFPKG, FFPFS and FFPFSC images, on the console or with a PC, also on SMB, NFS, WebDAV and FTP servers.</description>
-      <pubDate>0.8.2</pubDate>
+      <pubDate>0.8.4</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] Cloud Play</title>
@@ -2606,7 +2618,7 @@
       <title>[ProsperoStore] Punktfunk</title>
       <link>https://github.com/punktfunk/client-ps5</link>
       <description>Low-latency game and desktop streaming from a Punktfunk host, up to 4K at 120 Hz with HDR10 and DualSense rumble and adaptive triggers.</description>
-      <pubDate>0.1.2</pubDate>
+      <pubDate>0.2.0</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] OpenRCT2 Native Port</title>
@@ -2756,7 +2768,7 @@
       <title>[ProsperoStore] New Blitz 2027</title>
       <link>https://github.com/blitzrecomp/newblitz</link>
       <description>Native PS5 port of New Blitz 2027, a recompilation of NFL Blitz 2000 (N64). Needs your own USA v1.1 ROM; no game data included. 1.0.2 was tested on a PS5; newer builds aren't yet. Testers wanted!</description>
-      <pubDate>v1.0.11</pubDate>
+      <pubDate>v1.0.12</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] Arcade Gallery</title>

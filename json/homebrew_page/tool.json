@@ -60,15 +60,15 @@
     {
       "name": "Trofy",
       "filename": "PPSA09111.zip",
-      "url": "https://github.com/eudanh/Trofy/releases/download/v0.3.48/PPSA09111.zip",
-      "local_path": "downloads/apps/homebrew_page/tool/PPSA09111/0.3.48/PPSA09111.zip",
+      "url": "https://github.com/eudanh/Trofy/releases/download/v0.3.49/PPSA09111.zip",
+      "local_path": "downloads/apps/homebrew_page/tool/PPSA09111/0.3.49/PPSA09111.zip",
       "description": "Browse your PS5 game library, play time, trophies, platinums, and capture gallery, and download your screenshots and clips to your phone or PC.",
-      "version": "0.3.48",
+      "version": "0.3.49",
       "category": "Tools",
       "kind": "tool",
       "titleid": "PPSA09111",
       "author": "eudanh",
-      "checksum": "2c25516d17ca7c8418c8a5cea82f2945f7dad0eb6857fd209deff7dd06b1d2f6",
+      "checksum": "37c90188050decc30db1ee354df04b868f992f05f4f0ec508c97504319c66a41",
       "source": "https://github.com/eudanh/Trofy"
     },
     {
@@ -704,15 +704,15 @@
     {
       "name": "Alembic",
       "filename": "PPSA99594.zip",
-      "url": "https://github.com/fthdgn-gh/Alembic/releases/download/v0.8.2/alembic-app-v0.8.2.zip",
-      "local_path": "downloads/apps/homebrew_page/tool/PPSA99594/0.8.2/PPSA99594.zip",
+      "url": "https://github.com/fthdgn-gh/Alembic/releases/download/v0.8.4/alembic-app-v0.8.4.zip",
+      "local_path": "downloads/apps/homebrew_page/tool/PPSA99594/0.8.4/PPSA99594.zip",
       "description": "Converts PS5 and PS4 packages and game dumps between FPKG, exFAT, FFPKG, FFPFS and FFPFSC images, on the console or with a PC, also on SMB, NFS, WebDAV and FTP servers.",
-      "version": "0.8.2",
+      "version": "0.8.4",
       "category": "Tools",
       "kind": "tool",
       "titleid": "PPSA99594",
       "author": "Fatih Doğan",
-      "checksum": "109f0eb38f8da6b101a28c4c3078c2d93a5b4f9b9334d2e9383e64119dd9580c",
+      "checksum": "db04fe01aaacba5fafe93d62af01a668039c973fbde25d81e34822da14bf5765",
       "source": "https://github.com/fthdgn-gh/Alembic"
     },
     {

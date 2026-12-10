@@ -923,7 +923,7 @@
       "description": "Connect your Bluetooth controllers to your PS5 console.",
       "version": "Source-Fixe",
       "category": "PS5 Pad Utility",
-      "checksum": "6321dbf3e8bf9503f03b9e807a302f66e518d647f17f16f159fce0632ba7e584",
+      "checksum": "f787d4a787330e0f7af2316e4eee17e1a516b5bd5cb537255e83e298afe0d2f7",
       "source": "https://github.com/nexgen999/evoX-CoreOS/blob/main/internal/payloads/ps5_pad_utility/AnyPad-PS5/v0.6.0/AnyPad-PS5_v0.6.0.elf"
     },
     {
@@ -1147,14 +1147,14 @@
       "source": "https://github.com/Michele-M-Media/PIZZA-HEN/releases"
     },
     {
-      "name": "Onionhen V1.0.0-Beta4",
-      "filename": "onionHEN_v1.0.0-beta4.elf",
-      "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_hen_loader/onionHEN/v1.0.0-beta4/onionHEN_v1.0.0-beta4.elf",
-      "local_path": "payloads/ps5_hen_loader/onionHEN/v1.0.0-beta4/onionHEN_v1.0.0-beta4.elf",
+      "name": "Onionhen V1.0.0-Beta5",
+      "filename": "onionHEN_v1.0.0-beta5.elf",
+      "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_hen_loader/onionHEN/v1.0.0-beta5/onionHEN_v1.0.0-beta5.elf",
+      "local_path": "payloads/ps5_hen_loader/onionHEN/v1.0.0-beta5/onionHEN_v1.0.0-beta5.elf",
       "description": "An all-in-one HEN and Toolbox for PlayStation 5.",
-      "version": "v1.0.0-beta4",
+      "version": "v1.0.0-beta5",
       "category": "PS5 HEN Loader",
-      "checksum": "3bc848afabb262ad35220dbe482bd5de16fbbf04c13369c1c5bfe1f3dffa68f0",
+      "checksum": "ee7335fc41cffdcd7702f0db141aaaba7c51fab96a1e485f6ec4f063e8bfa051",
       "source": "https://github.com/aydencharles/onionHEN/releases"
     },
     {
