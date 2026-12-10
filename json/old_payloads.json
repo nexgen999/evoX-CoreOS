@@ -194,23 +194,23 @@
             "source": "https://raw.githubusercontent.com/ArkSama/PS5-Lapy-JB-Daemon/main/lapy_jb_daemon.elf"
         },
         {
-            "name": "Web-File-Mgr-V1.15B",
-            "filename": "web-file-mgr-v1.15b.elf",
-            "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_file_explorer/ps5-web-file-manager/v1.15b/web-file-mgr-v1.15b.elf",
-            "local_path": "payloads/ps5_file_explorer/ps5-web-file-manager/v1.15b/web-file-mgr-v1.15b.elf",
+            "name": "Web-File-Mgr-V1.16",
+            "filename": "web-file-mgr-v1.16.elf",
+            "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_file_explorer/ps5-web-file-manager/v1.16/web-file-mgr-v1.16.elf",
+            "local_path": "payloads/ps5_file_explorer/ps5-web-file-manager/v1.16/web-file-mgr-v1.16.elf",
             "description": "PS5 Web File Manager http://your-ps5-ip:8888.",
-            "version": "v1.15b",
+            "version": "v1.16",
             "category": "PS5 File Explorer",
-            "checksum": "3acdc0dd415ba6929fdca84d8c6698d92c72111847aae3f27c5a698d0235d8b5",
+            "checksum": "ffbcb33767ff746a6a756b2b2835b27b08e58678b054cab6f46fcb0769f15471",
             "source": "https://github.com/owendswang/ps5-web-file-manager/releases"
         },
         {
             "name": "Wfm-7Zip-Helper",
             "filename": "wfm-7zip-helper.elf",
-            "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_file_explorer/ps5-web-file-manager/v1.15b/wfm-7zip-helper.elf",
-            "local_path": "payloads/ps5_file_explorer/ps5-web-file-manager/v1.15b/wfm-7zip-helper.elf",
+            "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_file_explorer/ps5-web-file-manager/v1.16/wfm-7zip-helper.elf",
+            "local_path": "payloads/ps5_file_explorer/ps5-web-file-manager/v1.16/wfm-7zip-helper.elf",
             "description": "PS5 Web File Manager http://your-ps5-ip:8888.",
-            "version": "v1.15b",
+            "version": "v1.16",
             "category": "PS5 File Explorer",
             "checksum": "61d75c566a6dfa9e61f1bcbc3992a5ea19d00e52f2477772d46612e85b44573d",
             "source": "https://github.com/owendswang/ps5-web-file-manager/releases"
@@ -923,7 +923,7 @@
             "description": "Connect your Bluetooth controllers to your PS5 console.",
             "version": "Source-Fixe",
             "category": "PS5 Pad Utility",
-            "checksum": "58c87feb9f046850e766c373fce7b837684cb7a6a8ad12a90e9d26b81f904861",
+            "checksum": "6321dbf3e8bf9503f03b9e807a302f66e518d647f17f16f159fce0632ba7e584",
             "source": "https://github.com/nexgen999/evoX-CoreOS/blob/main/internal/payloads/ps5_pad_utility/AnyPad-PS5/v0.6.0/AnyPad-PS5_v0.6.0.elf"
         },
         {
@@ -1147,14 +1147,14 @@
             "source": "https://github.com/Michele-M-Media/PIZZA-HEN/releases"
         },
         {
-            "name": "Onionhen V1.0.0-Beta3",
-            "filename": "onionHEN_v1.0.0-beta3.elf",
-            "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_hen_loader/onionHEN/v1.0.0-beta3/onionHEN_v1.0.0-beta3.elf",
-            "local_path": "payloads/ps5_hen_loader/onionHEN/v1.0.0-beta3/onionHEN_v1.0.0-beta3.elf",
+            "name": "Onionhen V1.0.0-Beta4",
+            "filename": "onionHEN_v1.0.0-beta4.elf",
+            "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_hen_loader/onionHEN/v1.0.0-beta4/onionHEN_v1.0.0-beta4.elf",
+            "local_path": "payloads/ps5_hen_loader/onionHEN/v1.0.0-beta4/onionHEN_v1.0.0-beta4.elf",
             "description": "An all-in-one HEN and Toolbox for PlayStation 5.",
-            "version": "v1.0.0-beta3",
+            "version": "v1.0.0-beta4",
             "category": "PS5 HEN Loader",
-            "checksum": "a9c75ee700950cfc1ed29639b7a6200ae9b2c0c43e20c832f8f594c7e3b1f6d8",
+            "checksum": "3bc848afabb262ad35220dbe482bd5de16fbbf04c13369c1c5bfe1f3dffa68f0",
             "source": "https://github.com/aydencharles/onionHEN/releases"
         },
         {
@@ -1234,6 +1234,15 @@
             "description": "Récupéré depuis le stockage local (Interne / Fallback)",
             "version": "ps5-web-file-manager",
             "checksum": "409145ec9a1c338ecb5f6f917c3b057c4ba48bfae2e86d621e19dda7ac129bd3"
+        },
+        {
+            "name": "Web-File-Mgr-V1.15B",
+            "filename": "web-file-mgr-v1.15b.elf",
+            "url": "",
+            "local_path": "payloads/ps5_file_explorer/ps5-web-file-manager/v1.15b/web-file-mgr-v1.15b.elf",
+            "description": "Récupéré depuis le stockage local (Interne / Fallback)",
+            "version": "ps5-web-file-manager",
+            "checksum": "3acdc0dd415ba6929fdca84d8c6698d92c72111847aae3f27c5a698d0235d8b5"
         },
         {
             "name": "Web-File-Mgr-V1.13-Rc1",

@@ -113,16 +113,16 @@
       <pubDate>Source-Fixe</pubDate>
     </item>
     <item>
-      <title>[Payloads] Web-File-Mgr-V1.15B</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_file_explorer/ps5-web-file-manager/v1.15b/web-file-mgr-v1.15b.elf</link>
+      <title>[Payloads] Web-File-Mgr-V1.16</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_file_explorer/ps5-web-file-manager/v1.16/web-file-mgr-v1.16.elf</link>
       <description>PS5 Web File Manager http://your-ps5-ip:8888.</description>
-      <pubDate>v1.15b</pubDate>
+      <pubDate>v1.16</pubDate>
     </item>
     <item>
       <title>[Payloads] Wfm-7Zip-Helper</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_file_explorer/ps5-web-file-manager/v1.15b/wfm-7zip-helper.elf</link>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_file_explorer/ps5-web-file-manager/v1.16/wfm-7zip-helper.elf</link>
       <description>PS5 Web File Manager http://your-ps5-ip:8888.</description>
-      <pubDate>v1.15b</pubDate>
+      <pubDate>v1.16</pubDate>
     </item>
     <item>
       <title>[Payloads] Ps5-File-Explorer Vfile-Explorer-V0.2.1</title>
@@ -635,10 +635,10 @@
       <pubDate>v2.00</pubDate>
     </item>
     <item>
-      <title>[Payloads] Onionhen V1.0.0-Beta3</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_hen_loader/onionHEN/v1.0.0-beta3/onionHEN_v1.0.0-beta3.elf</link>
+      <title>[Payloads] Onionhen V1.0.0-Beta4</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_hen_loader/onionHEN/v1.0.0-beta4/onionHEN_v1.0.0-beta4.elf</link>
       <description>An all-in-one HEN and Toolbox for PlayStation 5.</description>
-      <pubDate>v1.0.0-beta3</pubDate>
+      <pubDate>v1.0.0-beta4</pubDate>
     </item>
     <item>
       <title>[Payloads] Etahen-2.6B</title>
@@ -684,6 +684,12 @@
     </item>
     <item>
       <title>[Payloads] Web-File-Mgr-V1.10</title>
+      <link/>
+      <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
+      <pubDate>ps5-web-file-manager</pubDate>
+    </item>
+    <item>
+      <title>[Payloads] Web-File-Mgr-V1.15B</title>
       <link/>
       <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
       <pubDate>ps5-web-file-manager</pubDate>
@@ -1190,7 +1196,7 @@
       <title>[ProsperoStore] PS5Upload Play</title>
       <link>https://github.com/phantomptr/ps5upload</link>
       <description>Play a friend's PS5 game on your own PS5 with your controller. Open or join Play Rooms, chat and talk with the room, and set up Remote Play from the couch.</description>
-      <pubDate>13.1.20</pubDate>
+      <pubDate>13.1.22</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] Zork I-II-III</title>
@@ -1323,6 +1329,12 @@
       <link>https://github.com/ZiZc3/Infinity-Blade-PS5</link>
       <description>Infinity Blade for PS5 at 60 fps with controller support. Needs your own .ipa (1.4.3, 64-bit).</description>
       <pubDate>1.0.0</pubDate>
+    </item>
+    <item>
+      <title>[ProsperoStore] PS5NAS</title>
+      <link>https://github.com/adriend1102/PS5NAS</link>
+      <description>Turn your jailbroken PS5 into a multi-user NAS: SFTP, web access, encrypted private folders and a Bitwarden-compatible password manager, with no PC needed.</description>
+      <pubDate>v0.12.1</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] Middle Ages Ping Pong</title>
@@ -1802,7 +1814,7 @@
       <title>[ProsperoStore] Engstrom</title>
       <link>https://github.com/fthdgn-gh/Engstrom</link>
       <description>An open-source engine for Juiced (2005): street racing, crews, bets and pink slips. Needs your own copy of the PC game's files.</description>
-      <pubDate>0.1.1</pubDate>
+      <pubDate>0.2.0</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] CD Player</title>
@@ -2144,7 +2156,7 @@
       <title>[ProsperoStore] Mario Kart World: Pit Stop</title>
       <link>https://github.com/exploitizm/mkw-pit-stop</link>
       <description>Native PS5 port of Mario Kart World (mkw-recomp). Build the full title from your own Switch 2 dump (1.8.0 or 1.0.0) on the PS5 itself (press Triangle) or on your PC.</description>
-      <pubDate>ps5-0.4.3</pubDate>
+      <pubDate>ps5-0.5.0</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] PS5SX2</title>

@@ -88,15 +88,15 @@
         {
             "name": "PS5Upload Play",
             "filename": "FAKE99261.zip",
-            "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.20/PS5Upload-Play-FAKE99261-13.1.20.zip",
-            "local_path": "downloads/apps/homebrew_page/app/FAKE99261/13.1.20/FAKE99261.zip",
+            "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.22/PS5Upload-Play-FAKE99261-13.1.22.zip",
+            "local_path": "downloads/apps/homebrew_page/app/FAKE99261/13.1.22/FAKE99261.zip",
             "description": "Play a friend's PS5 game on your own PS5 with your controller. Open or join Play Rooms, chat and talk with the room, and set up Remote Play from the couch.",
-            "version": "13.1.20",
+            "version": "13.1.22",
             "category": "Apps",
             "kind": "app",
             "titleid": "FAKE99261",
             "author": "phantomptr",
-            "checksum": "5fceeac95d531aff7ac904bf14a8255e35a3276b2253bb0999985619f447a207",
+            "checksum": "cdb02f9158c825eddc51bc69f109a30347a0734983dac1401eb2473d76254d93",
             "source": "https://github.com/phantomptr/ps5upload"
         },
         {
@@ -406,6 +406,20 @@
             "author": "AZiZ",
             "checksum": "af30b05221f8e3028bd0b873c333022a92dd1d3b081349b3e13e79ea75ce3abb",
             "source": "https://github.com/ZiZc3/Infinity-Blade-PS5"
+        },
+        {
+            "name": "PS5NAS",
+            "filename": "PPSA27360.zip",
+            "url": "https://github.com/adriend1102/PS5NAS/releases/download/v0.12.1/PPSA27360.zip",
+            "local_path": "downloads/apps/homebrew_page/tool/PPSA27360/v0.12.1/PPSA27360.zip",
+            "description": "Turn your jailbroken PS5 into a multi-user NAS: SFTP, web access, encrypted private folders and a Bitwarden-compatible password manager, with no PC needed.",
+            "version": "v0.12.1",
+            "category": "Tools",
+            "kind": "tool",
+            "titleid": "PPSA27360",
+            "author": "adriend1102",
+            "checksum": "b86e22673a1db887c5f0818e7c3660e60a32fd7a3477c013b6fee8ef3f1beada",
+            "source": "https://github.com/adriend1102/PS5NAS"
         },
         {
             "name": "Middle Ages Ping Pong",
@@ -1516,15 +1530,15 @@
         {
             "name": "Engstrom",
             "filename": "PPSA98371.zip",
-            "url": "https://github.com/fthdgn-gh/Engstrom/releases/download/v0.1.1/PPSA98371.zip",
-            "local_path": "downloads/apps/homebrew_page/game/PPSA98371/0.1.1/PPSA98371.zip",
+            "url": "https://github.com/fthdgn-gh/Engstrom/releases/download/v0.2.0/PPSA98371.zip",
+            "local_path": "downloads/apps/homebrew_page/game/PPSA98371/0.2.0/PPSA98371.zip",
             "description": "An open-source engine for Juiced (2005): street racing, crews, bets and pink slips. Needs your own copy of the PC game's files.",
-            "version": "0.1.1",
+            "version": "0.2.0",
             "category": "Games",
             "kind": "game",
             "titleid": "PPSA98371",
             "author": "Fatih Doğan",
-            "checksum": "040dfe27aa033cf0b97eec41018fe05efd7d358dc85955d89be96e16e1d77aaf",
+            "checksum": "1288bfe4efe1c14335489580d29e1e782c89f5b43cda66740ad2ed64f88fe428",
             "source": "https://github.com/fthdgn-gh/Engstrom"
         },
         {
@@ -2314,15 +2328,15 @@
         {
             "name": "Mario Kart World: Pit Stop",
             "filename": "PPSA99193.zip",
-            "url": "https://github.com/exploitizm/mkw-pit-stop/releases/download/ps5-0.4.3/mkw-pit-stop-0.4.3-ps5-placeholder-PPSA99193.zip",
-            "local_path": "downloads/apps/homebrew_page/game/PPSA99193/ps5-0.4.3/PPSA99193.zip",
+            "url": "https://github.com/exploitizm/mkw-pit-stop/releases/download/ps5-0.5.0/mkw-pit-stop-0.5.0-ps5-placeholder-PPSA99193.zip",
+            "local_path": "downloads/apps/homebrew_page/game/PPSA99193/ps5-0.5.0/PPSA99193.zip",
             "description": "Native PS5 port of Mario Kart World (mkw-recomp). Build the full title from your own Switch 2 dump (1.8.0 or 1.0.0) on the PS5 itself (press Triangle) or on your PC.",
-            "version": "ps5-0.4.3",
+            "version": "ps5-0.5.0",
             "category": "Games",
             "kind": "game",
             "titleid": "PPSA99193",
             "author": "exploitizm",
-            "checksum": "53f41c0014987966fb00efae9fdac2409dc105651f851507cb12a30f0e5a44ff",
+            "checksum": "f0de2a64aa1e2453949abd8b74fee50704b945c60dafd090fcbe4df47a170383",
             "source": "https://github.com/exploitizm/mkw-pit-stop"
         },
         {

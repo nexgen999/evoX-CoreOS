@@ -24,23 +24,23 @@
       "source": "https://raw.githubusercontent.com/ArkSama/PS5-Lapy-JB-Daemon/main/lapy_jb_daemon.elf"
     },
     {
-      "name": "Web-File-Mgr-V1.15B",
-      "filename": "web-file-mgr-v1.15b.elf",
-      "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_file_explorer/ps5-web-file-manager/v1.15b/web-file-mgr-v1.15b.elf",
-      "local_path": "payloads/ps5_file_explorer/ps5-web-file-manager/v1.15b/web-file-mgr-v1.15b.elf",
+      "name": "Web-File-Mgr-V1.16",
+      "filename": "web-file-mgr-v1.16.elf",
+      "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_file_explorer/ps5-web-file-manager/v1.16/web-file-mgr-v1.16.elf",
+      "local_path": "payloads/ps5_file_explorer/ps5-web-file-manager/v1.16/web-file-mgr-v1.16.elf",
       "description": "PS5 Web File Manager http://your-ps5-ip:8888.",
-      "version": "v1.15b",
+      "version": "v1.16",
       "category": "PS5 File Explorer",
-      "checksum": "3acdc0dd415ba6929fdca84d8c6698d92c72111847aae3f27c5a698d0235d8b5",
+      "checksum": "ffbcb33767ff746a6a756b2b2835b27b08e58678b054cab6f46fcb0769f15471",
       "source": "https://github.com/owendswang/ps5-web-file-manager/releases"
     },
     {
       "name": "Wfm-7Zip-Helper",
       "filename": "wfm-7zip-helper.elf",
-      "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_file_explorer/ps5-web-file-manager/v1.15b/wfm-7zip-helper.elf",
-      "local_path": "payloads/ps5_file_explorer/ps5-web-file-manager/v1.15b/wfm-7zip-helper.elf",
+      "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_file_explorer/ps5-web-file-manager/v1.16/wfm-7zip-helper.elf",
+      "local_path": "payloads/ps5_file_explorer/ps5-web-file-manager/v1.16/wfm-7zip-helper.elf",
       "description": "PS5 Web File Manager http://your-ps5-ip:8888.",
-      "version": "v1.15b",
+      "version": "v1.16",
       "category": "PS5 File Explorer",
       "checksum": "61d75c566a6dfa9e61f1bcbc3992a5ea19d00e52f2477772d46612e85b44573d",
       "source": "https://github.com/owendswang/ps5-web-file-manager/releases"

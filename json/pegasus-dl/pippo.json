@@ -3,6 +3,106 @@
   "version": 1,
   "packages": [
     {
+      "titleId": "PPSA21484",
+      "title": "Farmagia Deluxe Edition",
+      "createdAt": "2026-12-09T10:05:40.739Z",
+      "version": "v01.000.001",
+      "category": "game",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/5494579f2aa65107faf5cf17ef07712492e716b77dab2d26e49d10def3f7fcab",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/552cce967dcd89862c5d340cc594073044919b1a8d08d0c37a4afd1616797bd3",
+      "description": "Builds: DLC, Dump, Fpkg\nTags: PPSA21484, v01.000.001, USA, 4.xx BackPort\nSize: 10GB\nCredits: Files: Xan; Backport: DecKerr97 GUI; DLC: joe97tab\nHow to play: FPKG atm is only working up to 13.60, use Dump if you are above. About Dump: SDK is 8.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated Original Files PKG included, optional.",
+      "downloadSource": "https://pippo26442999.github.io/.exFAT/exFAT.json?v=1780302680008",
+      "downloadLinks": [
+        {
+          "name": "DLC - DataNodes",
+          "url": "https://link-vault.org/c/FQ9fwkIj#DataNodes"
+        },
+        {
+          "name": "DLC - DataVaults",
+          "url": "https://link-vault.org/c/FQ9fwkIj#DataVaults"
+        },
+        {
+          "name": "Dump - AkiraBox",
+          "url": "https://link-vault.org/c/j2G-RsKb#AkiraBox"
+        },
+        {
+          "name": "Dump - VikingFile",
+          "url": "https://link-vault.org/c/j2G-RsKb#VikingFile"
+        },
+        {
+          "name": "Dump - DataNodes",
+          "url": "https://link-vault.org/c/j2G-RsKb#DataNodes"
+        },
+        {
+          "name": "Dump - FileKeeper",
+          "url": "https://link-vault.org/c/j2G-RsKb#FileKeeper"
+        },
+        {
+          "name": "Fpkg - AkiraBox",
+          "url": "https://link-vault.org/c/eIck9piO#AkiraBox"
+        },
+        {
+          "name": "Fpkg - VikingFile",
+          "url": "https://link-vault.org/c/eIck9piO#VikingFile"
+        },
+        {
+          "name": "Fpkg - DataNodes",
+          "url": "https://link-vault.org/c/eIck9piO#DataNodes"
+        },
+        {
+          "name": "Fpkg - FileKeeper",
+          "url": "https://link-vault.org/c/eIck9piO#FileKeeper"
+        }
+      ],
+      "sizeBytes": 10737418240
+    },
+    {
+      "titleId": "PPSA11307",
+      "title": "The Legend of Heroes Trails into Reverie Ultimate Edition",
+      "createdAt": "2026-12-09T10:05:40.739Z",
+      "version": "v01.005",
+      "category": "game",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/713ba410bcdf83de2e08e59e6cbc69379646c46572064889213ccbb694c075d9",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/c56d05bb9e5e89f41bcababfeaa60c6fb5c4e800cdd2f9ba699e657a2ddff3b4",
+      "description": "Builds: Dump, Fpkg\nTags: PPSA11307, v01.005, USA, DLCs Merged, 4.xx BackPort\nSize: 18GB\nCredits: Files: Xal; Backport: DecKerr97 GUI; DLC: Pippo\nHow to play: FPKG atm is only working up to 13.60, use Dump if you are above. About Dump: SDK is 7.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated Original Files PKG included, optional.",
+      "downloadSource": "https://pippo26442999.github.io/.exFAT/exFAT.json?v=1780302680008",
+      "downloadLinks": [
+        {
+          "name": "Dump - AkiraBox",
+          "url": "https://link-vault.org/c/SiYzqIdY#AkiraBox"
+        },
+        {
+          "name": "Dump - VikingFile",
+          "url": "https://link-vault.org/c/SiYzqIdY#VikingFile"
+        },
+        {
+          "name": "Dump - DataNodes",
+          "url": "https://link-vault.org/c/SiYzqIdY#DataNodes"
+        },
+        {
+          "name": "Dump - FileKeeper",
+          "url": "https://link-vault.org/c/SiYzqIdY#FileKeeper"
+        },
+        {
+          "name": "Fpkg - AkiraBox",
+          "url": "https://link-vault.org/c/qZVJ7oM5#AkiraBox"
+        },
+        {
+          "name": "Fpkg - VikingFile",
+          "url": "https://link-vault.org/c/qZVJ7oM5#VikingFile"
+        },
+        {
+          "name": "Fpkg - DataNodes",
+          "url": "https://link-vault.org/c/qZVJ7oM5#DataNodes"
+        },
+        {
+          "name": "Fpkg - FileKeeper",
+          "url": "https://link-vault.org/c/qZVJ7oM5#FileKeeper"
+        }
+      ],
+      "sizeBytes": 19327352832
+    },
+    {
       "titleId": "PPSA34356",
       "title": "Marsupilami 2 Salsa Palombia",
       "createdAt": "2026-12-08T10:42:39.620Z",

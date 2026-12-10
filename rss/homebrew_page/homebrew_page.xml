@@ -44,7 +44,7 @@
       <title>PS5Upload Play</title>
       <link>https://github.com/phantomptr/ps5upload</link>
       <description>Play a friend's PS5 game on your own PS5 with your controller. Open or join Play Rooms, chat and talk with the room, and set up Remote Play from the couch.</description>
-      <pubDate>13.1.20</pubDate>
+      <pubDate>13.1.22</pubDate>
     </item>
     <item>
       <title>Zork I-II-III</title>
@@ -177,6 +177,12 @@
       <link>https://github.com/ZiZc3/Infinity-Blade-PS5</link>
       <description>Infinity Blade for PS5 at 60 fps with controller support. Needs your own .ipa (1.4.3, 64-bit).</description>
       <pubDate>1.0.0</pubDate>
+    </item>
+    <item>
+      <title>PS5NAS</title>
+      <link>https://github.com/adriend1102/PS5NAS</link>
+      <description>Turn your jailbroken PS5 into a multi-user NAS: SFTP, web access, encrypted private folders and a Bitwarden-compatible password manager, with no PC needed.</description>
+      <pubDate>v0.12.1</pubDate>
     </item>
     <item>
       <title>Middle Ages Ping Pong</title>
@@ -656,7 +662,7 @@
       <title>Engstrom</title>
       <link>https://github.com/fthdgn-gh/Engstrom</link>
       <description>An open-source engine for Juiced (2005): street racing, crews, bets and pink slips. Needs your own copy of the PC game's files.</description>
-      <pubDate>0.1.1</pubDate>
+      <pubDate>0.2.0</pubDate>
     </item>
     <item>
       <title>CD Player</title>
@@ -998,7 +1004,7 @@
       <title>Mario Kart World: Pit Stop</title>
       <link>https://github.com/exploitizm/mkw-pit-stop</link>
       <description>Native PS5 port of Mario Kart World (mkw-recomp). Build the full title from your own Switch 2 dump (1.8.0 or 1.0.0) on the PS5 itself (press Triangle) or on your PC.</description>
-      <pubDate>ps5-0.4.3</pubDate>
+      <pubDate>ps5-0.5.0</pubDate>
     </item>
     <item>
       <title>PS5SX2</title>

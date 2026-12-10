@@ -3,6 +3,293 @@
   "version": 1,
   "packages": [
     {
+      "titleId": "PPSA90717",
+      "title": "Splatterhouse",
+      "createdAt": "2026-12-09T12:58:42.743Z",
+      "category": "game",
+      "posterUrl": "https://dlpsgame.com/wp-content/uploads/2026/12/1-wee-1.jpg",
+      "description": "Region: USA\nRelease note: Starting the game again after those have already been cached does not take nearly as long.",
+      "downloadSource": "https://dlpsgame.com/splatterhouse-ps5/",
+      "downloadLinks": [
+        {
+          "name": "USA Base - Akirabox",
+          "url": "https://akirabox.to/ZvqzlK5Ry3aD/file"
+        },
+        {
+          "name": "USA Base - Rootz",
+          "url": "https://www.rootz.so/d/1Q8ARE"
+        },
+        {
+          "name": "USA Base - Vikingfile",
+          "url": "https://vikingfile.com/f/zFpJTVHWAP"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA28676",
+      "title": "PAW Patrol Dino World",
+      "createdAt": "2026-12-09T12:58:42.743Z",
+      "category": "game",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/0b3c1b9ba6678684ee27c894caa221245530176b10ec3dab75080d687a305cea",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/6336e3d7e70196a1379abbe944666acece2952df8742973881d58d2be7d1e208",
+      "description": "Region: USA\nRelease note: Works on 12.xx and higher",
+      "downloadSource": "https://dlpsgame.com/paw-patrol-dino-world-ps5/",
+      "downloadLinks": [
+        {
+          "name": "USA 12.xx Base - Akirabox",
+          "url": "https://akirabox.to/0rpmvgDEw3Rg/file"
+        },
+        {
+          "name": "USA 12.xx Base - Rootz",
+          "url": "https://www.rootz.so/d/M2CES"
+        },
+        {
+          "name": "USA 12.xx Base - Vikingfile",
+          "url": "https://vikingfile.com/f/24WWiqvRXc"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA29326",
+      "title": "WiZmans World ReTry",
+      "createdAt": "2026-12-09T12:58:42.743Z",
+      "category": "game",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/5dac809f0b10b16ea8dac48819642a121580d853bb13fdf0de32335a508815fc",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/45ae14c82b43e93f42ab67aea9e7648c386f20b5ac6214f98c074033997062c6",
+      "description": "Region: USA\nRelease note: Works on 10.xx and higher",
+      "downloadSource": "https://dlpsgame.com/wizmans-world-retry-ps5/",
+      "downloadLinks": [
+        {
+          "name": "USA 10.xx Base - Akirabox",
+          "url": "https://akirabox.to/QN9mEn54L36d/file"
+        },
+        {
+          "name": "USA 10.xx Base - Rootz",
+          "url": "https://www.rootz.so/d/I0LMu"
+        },
+        {
+          "name": "USA 10.xx Base - Vikingfile",
+          "url": "https://vikingfile.com/f/A7kbETSGAw"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA03482",
+      "title": "The Last Worker",
+      "createdAt": "2026-12-09T12:58:42.743Z",
+      "category": "game",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/3b260def5d44bea6aad786c99bb050bae12d238354e489f2c502c67667847096",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/598d68e4210e620213c3b6c18b1348e385da8938c117ff9371e773c74c0d76f4",
+      "description": "Region: EUR\nRelease note: Works on 5.xx and higher PSVR2 NOT required, although recommended!",
+      "downloadSource": "https://dlpsgame.com/the-last-worker-ps5/",
+      "downloadLinks": [
+        {
+          "name": "EUR 5.xx Base - Akirabox",
+          "url": "https://akirabox.to/5pVzNKOr0G7w/file"
+        },
+        {
+          "name": "EUR 5.xx Base - Rootz",
+          "url": "https://www.rootz.so/d/1QejGi"
+        },
+        {
+          "name": "EUR 5.xx Base - Vikingfile",
+          "url": "https://vikingfile.com/f/nMkCWZ4IqI"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA23845",
+      "title": "Azuras Crystals",
+      "createdAt": "2026-12-09T12:58:42.743Z",
+      "category": "game",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/aa42629181eccba105d7bf3cf385b8d1c721cb69538c76055e98f8bc654a3fea",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/800f723331337350a87b639d0ba22d19829d205150a26dd86df100af9a9df795",
+      "description": "Region: HK\nRelease note: Works on 9.xx and higher",
+      "downloadSource": "https://dlpsgame.com/azuras-crystals/",
+      "downloadLinks": [
+        {
+          "name": "HK 9.xx Base - Akirabox",
+          "url": "https://akirabox.to/gXeGObD06zAa/file"
+        },
+        {
+          "name": "HK 9.xx Base - Rootz",
+          "url": "https://www.rootz.so/d/1iv20W"
+        },
+        {
+          "name": "HK 9.xx Base - Vikingfile",
+          "url": "https://vikingfile.com/f/SBKAFmo1Ba"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA20648",
+      "title": "BIT.TRIP RERUNNER",
+      "createdAt": "2026-12-09T12:58:42.743Z",
+      "category": "game",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/52d777317e69ce4dac86c459298911c6f969dfac2901e96ba21222228151fcdc",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/4f5ff49d1984a8ed921fd5743cc8f0f263c246e8b8ea4f295963ef34938ac801",
+      "description": "Region: USA\nRelease note: Works on 8.xx and higher\nContributor: you, ivamark!",
+      "downloadSource": "https://dlpsgame.com/bit-trip-rerunner-ps5/",
+      "downloadLinks": [
+        {
+          "name": "USA 8.xx Base - Akirabox",
+          "url": "https://akirabox.to/ZvqzlK5M63aD/file"
+        },
+        {
+          "name": "USA 8.xx Base - Rootz",
+          "url": "https://www.rootz.so/d/DyUZU"
+        },
+        {
+          "name": "USA 8.xx Base - Vikingfile",
+          "url": "https://vikingfile.com/f/4T24l8S900"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA22518",
+      "title": "Shovel Knight Dig",
+      "createdAt": "2026-12-09T12:58:42.743Z",
+      "category": "game",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/1c3a62616ce67445b1a0bbfa30b478200e4218a12b85b9625ce6e923033bf5db",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/a9f51c32c6a9b87343ac504545e550a4c992f68eb7709127edc9c73f604f7314",
+      "description": "Region: USA\nRelease note: Works on 9.xx and higher\nContributor: you, ivamark!",
+      "downloadSource": "https://dlpsgame.com/shovel-knight-dig-ps5/",
+      "downloadLinks": [
+        {
+          "name": "USA 9.xx Base - Akirabox",
+          "url": "https://akirabox.to/qLQ365kdwm19/file"
+        },
+        {
+          "name": "USA 9.xx Base - Rootz",
+          "url": "https://www.rootz.so/d/1EZAg4"
+        },
+        {
+          "name": "USA 9.xx Base - Vikingfile",
+          "url": "https://vikingfile.com/f/NwabwcrB27"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA09794",
+      "title": "ONI Road to be the Mightiest Oni",
+      "createdAt": "2026-12-09T12:58:42.743Z",
+      "category": "game",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/0a3385e809bd8260d878baec7e7cc54ef4ad4c7f840d439e4657fb97fabfab80",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/ee4dfb909e62486a1da9eb1bf944b08fb02871b952b5a0c418080eecd4e2f43d",
+      "description": "Region: USA\nRelease note: Works on 5.xx and higher",
+      "downloadSource": "https://dlpsgame.com/oni-road-to-be-the-mightiest-oni-ps5/",
+      "downloadLinks": [
+        {
+          "name": "USA 5.xx Base - Akirabox",
+          "url": "https://akirabox.to/jar3XbdWrG2d/file"
+        },
+        {
+          "name": "USA 5.xx Base - Rootz",
+          "url": "https://www.rootz.so/d/1Ib1Xc"
+        },
+        {
+          "name": "USA 5.xx Base - Vikingfile",
+          "url": "https://vikingfile.com/f/UrS707wiAP"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA11545",
+      "title": "Gord",
+      "createdAt": "2026-12-09T12:58:42.743Z",
+      "category": "game",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/5f46895cc07f8e32c80d185c7a436dd7aed882ede22bbc7e2fcc0bb33e4913fd",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/0fc35166ed5af3f03faa32cc7877d1626e2e22599d4aa55415386f3eba75ea34",
+      "description": "Region: USA\nRelease note: Works on 6.xx and higher",
+      "downloadSource": "https://dlpsgame.com/gord-ps5/",
+      "downloadLinks": [
+        {
+          "name": "USA 6.xx Base - Akirabox",
+          "url": "https://akirabox.to/BnkmWbJN0GR0/file"
+        },
+        {
+          "name": "USA 6.xx Base - Rootz",
+          "url": "https://www.rootz.so/d/1mwss4"
+        },
+        {
+          "name": "USA 6.xx Base - Vikingfile",
+          "url": "https://vikingfile.com/f/08DMeZVbUT"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA13211",
+      "title": "Little Kitty Big City",
+      "createdAt": "2026-12-09T12:58:42.743Z",
+      "category": "game",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/d57b6973f8dcfb9e7c37c4fcd736f48a92f59dd27d7b97d46952f0ad6affbc0e",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/ef2489c3fd7f025fb827161d91f3da68016e8a6077e5272c4ce420d12e349d9f",
+      "description": "Region: USA\nRelease note: Works on 9.xx and higher",
+      "downloadSource": "https://dlpsgame.com/little-kitty-big-city-ps5/",
+      "downloadLinks": [
+        {
+          "name": "USA 9.xx Base - Akirabox",
+          "url": "https://akirabox.to/LJlGnKNYlm15/file"
+        },
+        {
+          "name": "USA 9.xx Base - Rootz",
+          "url": "https://www.rootz.so/d/9wdhw"
+        },
+        {
+          "name": "USA 9.xx Base - Vikingfile",
+          "url": "https://vikingfile.com/f/dVrhpRcVaW"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA19417",
+      "title": "Core Keeper",
+      "createdAt": "2026-12-09T12:58:42.743Z",
+      "category": "game",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/81ba361effc968736cd083a02d4bafdd483ee2452c1e811e42ac36fd388dcbd9",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/b90d2e33b6665257e8807db0712be9b5f198662613704cbae6bdba267604b9a9",
+      "description": "Region: EUR\nRelease note: Works on 11.xx and higher",
+      "downloadSource": "https://dlpsgame.com/core-keeper-ps5/",
+      "downloadLinks": [
+        {
+          "name": "EUR 11.xx Base - Akirabox",
+          "url": "https://akirabox.to/ex5z2LjEamKq/file"
+        },
+        {
+          "name": "EUR 11.xx Base - Rootz",
+          "url": "https://www.rootz.so/d/1McsPA"
+        },
+        {
+          "name": "EUR 11.xx Base - Vikingfile",
+          "url": "https://vikingfile.com/f/qWgJGOCP4P"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA27013",
+      "title": "ChromaGun 2 Dye Hard",
+      "createdAt": "2026-12-09T12:58:42.743Z",
+      "category": "game",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/1872285a3246c57031f9bb0f9a40521bbe8b741a7a9783f289633c19f1076b19",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/5c4f030ec1fc7f9ada13d9511c76742623be8debf35cdb3258ba14c6ddf4e733",
+      "description": "Region: USA\nRelease note: Works on 10.xx and higher",
+      "downloadSource": "https://dlpsgame.com/chromagun-2-dye-hard-ps5/",
+      "downloadLinks": [
+        {
+          "name": "USA 10.xx Base - Akirabox",
+          "url": "https://akirabox.to/N2p3D0Xan3Ma/file"
+        },
+        {
+          "name": "USA 10.xx Base - Rootz",
+          "url": "https://www.rootz.so/d/WEnJI"
+        },
+        {
+          "name": "USA 10.xx Base - Vikingfile",
+          "url": "https://vikingfile.com/f/9QXfD2MbXz"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA09141",
       "title": "The Rumble Fish 2",
       "createdAt": "2026-12-09T06:52:43.479Z",
@@ -13499,6 +13786,90 @@
         {
           "name": "EUR 7.xx Base - 1fichier part 7",
           "url": "https://1fichier.com/?hcnufr0hliwria64mdbe"
+        },
+        {
+          "name": "EUR 7.xx Base - Akirabox part 8",
+          "url": "https://akirabox.com/0rpmvpPjDzRg/file"
+        },
+        {
+          "name": "EUR 7.xx Base - Akirabox part 9",
+          "url": "https://akirabox.com/2WVGrdJxA3kx/file"
+        },
+        {
+          "name": "EUR 7.xx Base - Akirabox part 10",
+          "url": "https://akirabox.com/QN9mEqrAom6d/file"
+        },
+        {
+          "name": "EUR 7.xx Base - Akirabox part 11",
+          "url": "https://akirabox.com/APVmabnQv3Xo/file"
+        },
+        {
+          "name": "EUR 7.xx Base - Akirabox part 12",
+          "url": "https://akirabox.com/LJlGn7rvAm15/file"
+        },
+        {
+          "name": "EUR 7.xx Base - Akirabox part 13",
+          "url": "https://akirabox.com/wgWGq7Bry34o/file"
+        },
+        {
+          "name": "EUR 7.xx Base - Akirabox part 14",
+          "url": "https://akirabox.com/0JgG75Nxg3oY/file"
+        },
+        {
+          "name": "EUR 7.xx Base - Rootz part 8",
+          "url": "https://www.rootz.so/d/1RNbyC"
+        },
+        {
+          "name": "EUR 7.xx Base - Rootz part 9",
+          "url": "https://www.rootz.so/d/1VPSlc"
+        },
+        {
+          "name": "EUR 7.xx Base - Rootz part 10",
+          "url": "https://www.rootz.so/d/EhNCq"
+        },
+        {
+          "name": "EUR 7.xx Base - Rootz part 11",
+          "url": "https://www.rootz.so/d/IjE4O"
+        },
+        {
+          "name": "EUR 7.xx Base - Rootz part 12",
+          "url": "https://www.rootz.so/d/AfWLI"
+        },
+        {
+          "name": "EUR 7.xx Base - Rootz part 13",
+          "url": "https://www.rootz.so/d/1Fnv7Y"
+        },
+        {
+          "name": "EUR 7.xx Base - Rootz part 14",
+          "url": "https://www.rootz.so/d/37gMC"
+        },
+        {
+          "name": "EUR 7.xx Base - Vikingfile part 8",
+          "url": "https://vikingfile.com/f/oIOfH4yw3R"
+        },
+        {
+          "name": "EUR 7.xx Base - Vikingfile part 9",
+          "url": "https://vikingfile.com/f/yRAvOmwjbd"
+        },
+        {
+          "name": "EUR 7.xx Base - Vikingfile part 10",
+          "url": "https://vikingfile.com/f/UO5PYwQTWm"
+        },
+        {
+          "name": "EUR 7.xx Base - Vikingfile part 11",
+          "url": "https://vikingfile.com/f/Keje91ODbK"
+        },
+        {
+          "name": "EUR 7.xx Base - Vikingfile part 12",
+          "url": "https://vikingfile.com/f/O7a6wClK7K"
+        },
+        {
+          "name": "EUR 7.xx Base - Vikingfile part 13",
+          "url": "https://vikingfile.com/f/SDQwQmdLSV"
+        },
+        {
+          "name": "EUR 7.xx Base - Vikingfile part 14",
+          "url": "https://vikingfile.com/f/HbC38f7yl6"
         },
         {
           "name": "EUR exFAT 01.000.053 Base - DataNodes",
@@ -29786,6 +30157,54 @@
         {
           "name": "USA 5.xx Base - Vikingfile part 4",
           "url": "https://vikingfile.com/f/t1fxd7mn5N"
+        },
+        {
+          "name": "USA 5.xx Base - Akirabox part 5",
+          "url": "https://akirabox.to/obj3jKkbAzDx/file"
+        },
+        {
+          "name": "USA 5.xx Base - Akirabox part 6",
+          "url": "https://akirabox.to/b5OzdAkB4GB8/file"
+        },
+        {
+          "name": "USA 5.xx Base - Akirabox part 7",
+          "url": "https://akirabox.to/Pbe3PkeJYmlX/file"
+        },
+        {
+          "name": "USA 5.xx Base - Akirabox part 8",
+          "url": "https://akirabox.to/9QWmpOWYxGEB/file"
+        },
+        {
+          "name": "USA 5.xx Base - Vikingfile part 1",
+          "url": "https://vikingfile.com/f/30CHg2IOFQ"
+        },
+        {
+          "name": "USA 5.xx Base - Vikingfile part 2",
+          "url": "https://vikingfile.com/f/qIUnXWHMqq"
+        },
+        {
+          "name": "USA 5.xx Base - Vikingfile part 3",
+          "url": "https://vikingfile.com/f/D2X2it9vRX"
+        },
+        {
+          "name": "USA 5.xx Base - Vikingfile part 4",
+          "url": "https://vikingfile.com/f/lBiZ5T2V4f"
+        },
+        {
+          "name": "USA 5.xx Base - Rootz part 5",
+          "url": "https://www.rootz.so/d/zEFxQ"
+        },
+        {
+          "name": "USA 5.xx Base - Rootz part 6",
+          "url": "https://www.rootz.so/d/13G6oy"
+        },
+        {
+          "name": "USA 5.xx Base - Rootz part 7",
+          "url": "https://www.rootz.so/d/2BuUim"
+        },
+        {
+          "name": "USA 5.xx Base - Rootz part 8",
+          "url": "https://www.rootz.so/d/2FwLaK"
         }
       ]
     },
@@ -155434,6 +155853,64 @@
       ]
     },
     {
+      "titleId": "PPSA21484",
+      "title": "[exFAT] Farmagia Deluxe Edition",
+      "createdAt": "2026-12-09T12:58:42.743Z",
+      "version": "01.000.001",
+      "category": "game",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/5494579f2aa65107faf5cf17ef07712492e716b77dab2d26e49d10def3f7fcab",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/552cce967dcd89862c5d340cc594073044919b1a8d08d0c37a4afd1616797bd3",
+      "description": "Region: USA\nRelease note: exFAT format — FW 01.000.001 — 4.xx BackPort\nContributor: pippo",
+      "downloadSource": "https://pub-d5f4def955404492b20262ad2a0dc12a.r2.dev/games_ps5_cache.json",
+      "downloadLinks": [
+        {
+          "name": "USA exFAT 01.000.001 Base - AKIA (exFAT)",
+          "url": "https://link-vault.org/c/j2G-RsKb#AkiraBox"
+        },
+        {
+          "name": "USA exFAT 01.000.001 Base - VIKI (exFAT)",
+          "url": "https://link-vault.org/c/j2G-RsKb#VikingFile"
+        },
+        {
+          "name": "USA exFAT 01.000.001 Base - DATA (exFAT)",
+          "url": "https://link-vault.org/c/j2G-RsKb#DataNodes"
+        },
+        {
+          "name": "USA exFAT 01.000.001 Base - FileK (exFAT)",
+          "url": "https://link-vault.org/c/j2G-RsKb#FileKeeper"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA11307",
+      "title": "[exFAT] The Legend of Heroes Trails into Reverie Ultimate Edition",
+      "createdAt": "2026-12-09T12:58:42.743Z",
+      "version": "01.005",
+      "category": "game",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/713ba410bcdf83de2e08e59e6cbc69379646c46572064889213ccbb694c075d9",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/c56d05bb9e5e89f41bcababfeaa60c6fb5c4e800cdd2f9ba699e657a2ddff3b4",
+      "description": "Region: USA\nRelease note: exFAT format — FW 01.005 — 4.xx BackPort\nContributor: pippo",
+      "downloadSource": "https://pub-d5f4def955404492b20262ad2a0dc12a.r2.dev/games_ps5_cache.json",
+      "downloadLinks": [
+        {
+          "name": "USA exFAT 01.005 Base - AKIA (exFAT)",
+          "url": "https://link-vault.org/c/SiYzqIdY#AkiraBox"
+        },
+        {
+          "name": "USA exFAT 01.005 Base - VIKI (exFAT)",
+          "url": "https://link-vault.org/c/SiYzqIdY#VikingFile"
+        },
+        {
+          "name": "USA exFAT 01.005 Base - DATA (exFAT)",
+          "url": "https://link-vault.org/c/SiYzqIdY#DataNodes"
+        },
+        {
+          "name": "USA exFAT 01.005 Base - FileK (exFAT)",
+          "url": "https://link-vault.org/c/SiYzqIdY#FileKeeper"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA28864",
       "title": "[exFAT] Edge Of Memories Deluxe Edition",
       "createdAt": "2026-12-07T13:15:13.747Z",
@@ -161618,6 +162095,7 @@
       "titleId": "PPSA19936",
       "title": "[exFAT] Turok 3 Shadow of Oblivion",
       "createdAt": "2026-10-16T21:48:35.923Z",
+      "version": "01.000",
       "category": "game",
       "posterUrl": "https://pegasus-dl.dev/api/posters/caa05f7327fb10449175713409ec66a2a2bfa039a04e382c13c01377bc9f4c2b",
       "originalPosterUrl": "https://pegasus-dl.dev/api/posters/f0256d969d2b8ab0a48214d7f4ac13536366a7eac85de23322e74384d043c695",

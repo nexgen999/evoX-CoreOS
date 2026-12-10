@@ -86,6 +86,20 @@
       "source": "https://github.com/bornaradusin/Home5"
     },
     {
+      "name": "PS5NAS",
+      "filename": "PPSA27360.zip",
+      "url": "https://github.com/adriend1102/PS5NAS/releases/download/v0.12.1/PPSA27360.zip",
+      "local_path": "downloads/apps/homebrew_page/tool/PPSA27360/v0.12.1/PPSA27360.zip",
+      "description": "Turn your jailbroken PS5 into a multi-user NAS: SFTP, web access, encrypted private folders and a Bitwarden-compatible password manager, with no PC needed.",
+      "version": "v0.12.1",
+      "category": "Tools",
+      "kind": "tool",
+      "titleid": "PPSA27360",
+      "author": "adriend1102",
+      "checksum": "b86e22673a1db887c5f0818e7c3660e60a32fd7a3477c013b6fee8ef3f1beada",
+      "source": "https://github.com/adriend1102/PS5NAS"
+    },
+    {
       "name": "PayLoader",
       "filename": "PPSA67670.zip",
       "url": "https://github.com/Marice/ps5-payloader/releases/download/v00.001.004/PPSA67670.zip",
