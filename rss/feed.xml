@@ -305,10 +305,10 @@
       <pubDate>v1.4.5</pubDate>
     </item>
     <item>
-      <title>[Payloads] Fbneo-Ps5 V2.4</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_emulator/fbneo-ps5/v2.4/fbneo-ps5_v2.4.elf</link>
+      <title>[Payloads] Fbneo-Ps5 V2.5</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_emulator/fbneo-ps5/v2.5/fbneo-ps5_v2.5.elf</link>
       <description>FBNeo for ps5</description>
-      <pubDate>v2.4</pubDate>
+      <pubDate>v2.5</pubDate>
     </item>
     <item>
       <title>[Payloads] Phu-Sandbox.Exit V1.0</title>
@@ -635,10 +635,10 @@
       <pubDate>v2.00</pubDate>
     </item>
     <item>
-      <title>[Payloads] Onionhen V1.0.0-Beta5</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_hen_loader/onionHEN/v1.0.0-beta5/onionHEN_v1.0.0-beta5.elf</link>
+      <title>[Payloads] Onionhen V1.0.0-Beta6</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_hen_loader/onionHEN/v1.0.0-beta6/onionHEN_v1.0.0-beta6.elf</link>
       <description>An all-in-one HEN and Toolbox for PlayStation 5.</description>
-      <pubDate>v1.0.0-beta5</pubDate>
+      <pubDate>v1.0.0-beta6</pubDate>
     </item>
     <item>
       <title>[Payloads] Etahen-2.6B</title>
@@ -1196,7 +1196,7 @@
       <title>[ProsperoStore] PS5Upload Play</title>
       <link>https://github.com/phantomptr/ps5upload</link>
       <description>Play a friend's PS5 game on your own PS5 with your controller. Open or join Play Rooms, chat and talk with the room, and set up Remote Play from the couch.</description>
-      <pubDate>13.1.25</pubDate>
+      <pubDate>13.1.28</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] Zork I-II-III</title>
@@ -1337,6 +1337,12 @@
       <pubDate>01.001.000</pubDate>
     </item>
     <item>
+      <title>[ProsperoStore] SP FL 27</title>
+      <link>https://github.com/youss17x/SP-FL-27-PS5</link>
+      <description>Runs the PC version of SP Football Life 2027 on PS5 via prospero-win with custom UI, built-in Settings (1080p-4K, 120 FPS, HDR), and DualSense. Needs kstuff-ng (SUD) &amp; your game files.</description>
+      <pubDate>1.0.0</pubDate>
+    </item>
+    <item>
       <title>[ProsperoStore] PS5NAS</title>
       <link>https://github.com/adriend1102/PS5NAS</link>
       <description>Turn your jailbroken PS5 into a multi-user NAS: SFTP, web access, encrypted private folders and a Bitwarden-compatible password manager, with no PC needed.</description>
@@ -1394,7 +1400,7 @@
       <title>[ProsperoStore] fceuxs5</title>
       <link>https://github.com/Richie133/fceuxs5</link>
       <description>Nes emulator for ps5. Based on fceux</description>
-      <pubDate>01.002.000</pubDate>
+      <pubDate>01.002.001</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] KamTape for PS5</title>
@@ -1670,7 +1676,7 @@
       <title>[ProsperoStore] Pokémon Prosperous Platinum</title>
       <link>https://github.com/cybervisi0n/pokeplatinum</link>
       <description>Pokémon Platinum decomp port for the PS5</description>
-      <pubDate>0.2.6</pubDate>
+      <pubDate>0.2.7</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] Dungeon Crawl Stone Soup</title>
@@ -1796,7 +1802,7 @@
       <title>[ProsperoStore] TorBox Downloader</title>
       <link>https://github.com/roieeedouek/torbox-ps5</link>
       <description>TorBox, Real-Debrid, AllDebrid browser and downloader for jailbroken PS5 (web UI, multi-connection downloads, resume, pkg installer)</description>
-      <pubDate>1.2.0</pubDate>
+      <pubDate>1.2.1</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] Home Screen Manager</title>
@@ -1892,19 +1898,31 @@
       <title>[ProsperoStore] YmirStation</title>
       <link>https://github.com/JJBurtenshaw/YmirStation-PS5</link>
       <description>A PlayStation 5 port of the Ymir Sega Saturn Emulator.</description>
-      <pubDate>1.0.0</pubDate>
+      <pubDate>1.1.0</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] TurboStation</title>
       <link>https://github.com/JJBurtenshaw/TurboStation-PS5</link>
       <description>A PC Engine / TurboGrafx-16, CD-ROM² and SuperGrafx emulator for jailbroken PS5</description>
-      <pubDate>1.0.0</pubDate>
+      <pubDate>1.1.0</pubDate>
+    </item>
+    <item>
+      <title>[ProsperoStore] MegaStation</title>
+      <link>https://github.com/JJBurtenshaw/MegaStation-PS5</link>
+      <description>A Mega Drive / Genesis, Sega CD / Mega-CD and 32X emulator for jailbroken PS5</description>
+      <pubDate>1.1.1</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] CycleStation</title>
       <link>https://github.com/JJBurtenshaw/CycleStation-PS5</link>
       <description>A cycle-accurate Super Nintendo / Super Famicom emulator for jailbroken PS5</description>
-      <pubDate>1.0.0</pubDate>
+      <pubDate>1.1.0</pubDate>
+    </item>
+    <item>
+      <title>[ProsperoStore] RedStation</title>
+      <link>https://github.com/JJBurtenshaw/RedStation-PS5</link>
+      <description>Accurate Virtual Boy emulation for jailbroken PS5, in 3D with PS VR2 support.</description>
+      <pubDate>1.0.1</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] Breath of the Wild VR</title>
@@ -1926,6 +1944,12 @@
     </item>
     <item>
       <title>[ProsperoStore] ProsperoRadio</title>
+      <link>https://github.com/BlackBearRevived/ProsperoRadio</link>
+      <description>Native internet radio for PS5: browse, search and play Radio Browser stations with a controller-first interface.</description>
+      <pubDate>01.000.011</pubDate>
+    </item>
+    <item>
+      <title>[ProsperoStore] ProsperoRadio (Fork)</title>
       <link>https://github.com/bornaradusin/ProsperoRadio</link>
       <description>Internet radio player for PlayStation 5 featuring thousands of stations worldwide, Radio Browser integration, favourites, DualSense controls, native audio playback, and a modern OpenGL interface.</description>
       <pubDate>01.000.010</pubDate>
@@ -2222,7 +2246,7 @@
       <title>[ProsperoStore] OGBox</title>
       <link>https://github.com/Press5elect/OGBox</link>
       <description>XBOX emulator for PS5</description>
-      <pubDate>1.1.1</pubDate>
+      <pubDate>1.1.2</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] PS5 Browser</title>
@@ -2666,7 +2690,7 @@
       <title>[ProsperoStore] PSBox Cloud Gaming</title>
       <link>https://github.com/RafaelNGP/psbox-cloud-gaming</link>
       <description>Unofficial Xbox Cloud Gaming client: stream the cloud catalog, your own games and your own Xbox (Remote Play) at 1080p60 with sound, using the DualSense as an Xbox controller.</description>
-      <pubDate>1.9.3</pubDate>
+      <pubDate>1.9.4</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] Prospero Chain</title>
@@ -2732,7 +2756,7 @@
       <title>[ProsperoStore] FBNeo PS5</title>
       <link>https://github.com/MisterTemaki/fbneo-ps5</link>
       <description>FinalBurn Neo (arcade) as a native PS5 app.</description>
-      <pubDate>v2.4</pubDate>
+      <pubDate>v2.5</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] Beetle PCE PS5</title>
@@ -2768,7 +2792,7 @@
       <title>[ProsperoStore] New Blitz 2027</title>
       <link>https://github.com/blitzrecomp/newblitz</link>
       <description>Native PS5 port of New Blitz 2027, a recompilation of NFL Blitz 2000 (N64). Needs your own USA v1.1 ROM; no game data included. 1.0.2 was tested on a PS5; newer builds aren't yet. Testers wanted!</description>
-      <pubDate>v1.0.12</pubDate>
+      <pubDate>v1.1.0-beta.1</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] Arcade Gallery</title>

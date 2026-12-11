@@ -3,6 +3,116 @@
   "version": 1,
   "packages": [
     {
+      "titleId": "PPSA97867",
+      "title": "The Last Guy",
+      "createdAt": "2026-12-11T06:39:45.093Z",
+      "category": "game",
+      "posterUrl": "https://dlpsgame.com/wp-content/uploads/2026/12/3-vdv.jpg",
+      "downloadSource": "https://dlpsgame.com/the-last-guy-ps5/",
+      "downloadLinks": [
+        {
+          "name": "Release 1 Base - Akirabox",
+          "url": "https://akirabox.to/E1x3AZDyezyk/file"
+        },
+        {
+          "name": "Release 1 Base - Rootz",
+          "url": "https://www.rootz.so/d/zIIEK"
+        },
+        {
+          "name": "Release 1 Base - Vikingfile",
+          "url": "https://vikingfile.com/f/3yXvFN2Aof"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA17911",
+      "title": "Way of The Hunter 2",
+      "createdAt": "2026-12-11T12:45:44.244Z",
+      "category": "game",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/471747f84ea6c34c6be890b0c4cdcf55711b26ff5c63bbd6c6ca92915d94af76",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/7f22c3da4fed6e7d397bc56bb03adb9f592c7924f37112d8854b21fba216e722",
+      "description": "Variant: EUR 12.xx\nRegion: EUR\nRelease note: by @ChestCakes and @DLPS Team Works on 12.xx and higher\nContributor: Thanks to ChestCakes for the Files, drakmor for ampr-emu and DecKerr97 GUI for the BackPort.\n\nVariant: EUR 12.xx\nRegion: EUR\nRelease note: by @ChestCakes and @DLPS Team Works on 12.xx and higher\n\nVariant: EUR exFAT 01.000\nRegion: EUR\nRelease note: exFAT format — FW 01.000 — 4.xx BackPort + 5.xx BackPort\nContributor: pippo",
+      "downloadSource": "https://dlpsgame.com/way-of-the-hunter-2-ps5/",
+      "downloadLinks": [
+        {
+          "name": "EUR 12.xx Game (v01.000.000) (DLC) - Akirabox part 1",
+          "url": "https://akirabox.to/RMKGJ0dxL31o/file"
+        },
+        {
+          "name": "EUR 12.xx Game (v01.000.000) (DLC) - Akirabox part 2",
+          "url": "https://akirabox.to/qLQ365LNYm19/file"
+        },
+        {
+          "name": "EUR 12.xx Game (v01.000.000) (DLC) - Rootz part 1",
+          "url": "https://www.rootz.so/d/1leWSe"
+        },
+        {
+          "name": "EUR 12.xx Game (v01.000.000) (DLC) - Rootz part 2",
+          "url": "https://www.rootz.so/d/YyHlQ"
+        },
+        {
+          "name": "EUR 12.xx Game (v01.000.000) (DLC) - Vikingfile part 1",
+          "url": "https://vikingfile.com/f/zvNZchvHN3"
+        },
+        {
+          "name": "EUR 12.xx Game (v01.000.000) (DLC) - Vikingfile part 2",
+          "url": "https://vikingfile.com/f/LwsiQlJ66C"
+        },
+        {
+          "name": "EUR 12.xx Game (v01.000.000) (DLC) (ZSTD) - Akirabox part 1",
+          "url": "https://akirabox.to/0rpmvgPaD3Rg/file"
+        },
+        {
+          "name": "EUR 12.xx Game (v01.000.000) (DLC) (ZSTD) - Akirabox part 2",
+          "url": "https://akirabox.to/N2p3D0wDx3Ma/file"
+        },
+        {
+          "name": "EUR 12.xx Game (v01.000.000) (DLC) (ZSTD) - Akirabox part 3",
+          "url": "https://akirabox.to/M2BGwxbabmj4/file"
+        },
+        {
+          "name": "EUR 12.xx Game (v01.000.000) (DLC) (ZSTD) - Rootz part 1",
+          "url": "https://www.rootz.so/d/rEaVE"
+        },
+        {
+          "name": "EUR 12.xx Game (v01.000.000) (DLC) (ZSTD) - Rootz part 2",
+          "url": "https://www.rootz.so/d/vGRMm"
+        },
+        {
+          "name": "EUR 12.xx Game (v01.000.000) (DLC) (ZSTD) - Rootz part 3",
+          "url": "https://www.rootz.so/d/1zsyP2"
+        },
+        {
+          "name": "EUR 12.xx Game (v01.000.000) (DLC) (ZSTD) - Vikingfile part 1",
+          "url": "https://vikingfile.com/f/yIWBhZ6OYb"
+        },
+        {
+          "name": "EUR 12.xx Game (v01.000.000) (DLC) (ZSTD) - Vikingfile part 2",
+          "url": "https://vikingfile.com/f/Ei9uazYEF3"
+        },
+        {
+          "name": "EUR 12.xx Game (v01.000.000) (DLC) (ZSTD) - Vikingfile part 3",
+          "url": "https://vikingfile.com/f/qW64g7QFX3"
+        },
+        {
+          "name": "EUR exFAT 01.000 Base - AKIA (exFAT)",
+          "url": "https://link-vault.org/c/vSdGRdVR#AkiraBox"
+        },
+        {
+          "name": "EUR exFAT 01.000 Base - VIKI (exFAT)",
+          "url": "https://link-vault.org/c/vSdGRdVR#VikingFile"
+        },
+        {
+          "name": "EUR exFAT 01.000 Base - DATA (exFAT)",
+          "url": "https://link-vault.org/c/vSdGRdVR#DataNodes"
+        },
+        {
+          "name": "EUR exFAT 01.000 Base - FileK (exFAT)",
+          "url": "https://link-vault.org/c/vSdGRdVR#FileKeeper"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA31124",
       "title": "The Axis Unseen",
       "createdAt": "2026-12-10T20:29:44.494Z",
@@ -344,7 +454,7 @@
       "category": "game",
       "posterUrl": "https://pegasus-dl.dev/api/posters/d57b6973f8dcfb9e7c37c4fcd736f48a92f59dd27d7b97d46952f0ad6affbc0e",
       "originalPosterUrl": "https://pegasus-dl.dev/api/posters/ef2489c3fd7f025fb827161d91f3da68016e8a6077e5272c4ce420d12e349d9f",
-      "description": "Region: USA\nRelease note: Works on 9.xx and higher",
+      "description": "Variant: USA 9.xx\nRegion: USA\nRelease note: Works on 9.xx and higher\n\nVariant: USA exFAT 01.100\nRegion: USA\nRelease note: exFAT format — FW 01.100 — 4.xx BackPort\nContributor: pippo",
       "downloadSource": "https://dlpsgame.com/little-kitty-big-city-ps5/",
       "downloadLinks": [
         {
@@ -358,6 +468,22 @@
         {
           "name": "USA 9.xx Base - Vikingfile",
           "url": "https://vikingfile.com/f/dVrhpRcVaW"
+        },
+        {
+          "name": "USA exFAT 01.100 Base - AKIA (exFAT)",
+          "url": "https://link-vault.org/c/bRZSXNgn#AkiraBox"
+        },
+        {
+          "name": "USA exFAT 01.100 Base - VIKI (exFAT)",
+          "url": "https://link-vault.org/c/bRZSXNgn#VikingFile"
+        },
+        {
+          "name": "USA exFAT 01.100 Base - DATA (exFAT)",
+          "url": "https://link-vault.org/c/bRZSXNgn#DataNodes"
+        },
+        {
+          "name": "USA exFAT 01.100 Base - FileK (exFAT)",
+          "url": "https://link-vault.org/c/bRZSXNgn#FileKeeper"
         }
       ]
     },
@@ -2718,7 +2844,7 @@
       "category": "game",
       "posterUrl": "https://pegasus-dl.dev/api/posters/f7e8e4dc8cc247480e34e60370e6b8805db4069d52a06ab2445590ebc4e3e75a",
       "originalPosterUrl": "https://pegasus-dl.dev/api/posters/24b5a837148abe351518d9537860a83283b1e694ba5783f0d1c5099c71f3208a",
-      "description": "Region: USA\nRelease note: Works on 11.xx and higher\nContributor: Rapunzel",
+      "description": "Variant: USA 11.xx\nRegion: USA\nRelease note: Works on 11.xx and higher\nContributor: Rapunzel\n\nVariant: USA exFAT 01.002\nRegion: USA\nRelease note: exFAT format — FW 01.002 — 4.xx BackPort\nContributor: pippo",
       "downloadSource": "https://dlpsgame.com/mio-memories-in-orbit-ps5/",
       "downloadLinks": [
         {
@@ -2732,6 +2858,22 @@
         {
           "name": "USA 11.xx Base - Vikingfile",
           "url": "https://vikingfile.com/f/vDBHXhrq4U"
+        },
+        {
+          "name": "USA exFAT 01.002 Base - AKIA (exFAT)",
+          "url": "https://link-vault.org/c/CVZSJBlf#AkiraBox"
+        },
+        {
+          "name": "USA exFAT 01.002 Base - VIKI (exFAT)",
+          "url": "https://link-vault.org/c/CVZSJBlf#VikingFile"
+        },
+        {
+          "name": "USA exFAT 01.002 Base - DATA (exFAT)",
+          "url": "https://link-vault.org/c/CVZSJBlf#DataNodes"
+        },
+        {
+          "name": "USA exFAT 01.002 Base - FileK (exFAT)",
+          "url": "https://link-vault.org/c/CVZSJBlf#FileKeeper"
         }
       ]
     },
@@ -12547,6 +12689,10 @@
         {
           "name": "EUR 7.xx Base - Rootz",
           "url": "https://www.rootz.so/d/1EiuW"
+        },
+        {
+          "name": "EUR 7.xx Base - Vikingfile",
+          "url": "https://vikingfile.com/f/96wOw0PvT3"
         }
       ]
     },
@@ -12567,6 +12713,66 @@
         {
           "name": "EUR 3.xx Base - Rootz",
           "url": "https://www.rootz.so/d/13SQgy"
+        },
+        {
+          "name": "EUR 3.xx Game (v01.000.005) (DLC Deluxe Edition) - Vikingfile",
+          "url": "https://vikingfile.com/f/eBkiwCbto7"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA04334",
+      "title": "FATAL FRAME / PROJECT ZERO Maiden of Black Water",
+      "createdAt": "2026-12-11T06:39:45.093Z",
+      "category": "game",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/a05188e34060b8b61ac6ff3b45ad9d9e10db69f04b467ab078fe404f95144b7c",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/b85c9f8b1e68e7619562f23196c7762dcc41f491262ea5e8a0b82ad46a410d66",
+      "description": "Region: USA\nRelease note: All DLCs has been proper added and Merged, Bonus Soundtracks included separately.\nContributor: @Pippo26442999",
+      "downloadSource": "https://dlpsgame.com/project-zero-maiden-of-black-water-ps5/",
+      "downloadLinks": [
+        {
+          "name": "USA Base - Filecrypt part 1",
+          "url": "https://filecrypt.cc/Container/E7E8861FF4.html"
+        },
+        {
+          "name": "USA Base - Filecrypt part 2",
+          "url": "https://filecrypt.cc/Container/B432CA8B9D.html"
+        },
+        {
+          "name": "USA Base - Akirabox",
+          "url": "https://akirabox.com/jJD3VjO73a5Q/file"
+        },
+        {
+          "name": "USA Base - Vikingfile",
+          "url": "https://vikingfile.com/f/3Ng94gg23d"
+        },
+        {
+          "name": "USA Base - 1fichier",
+          "url": "https://1fichier.com/?wjqulcuoknqssce808zy&af=4186346"
+        },
+        {
+          "name": "USA Game (v01.000.004) (DLC Deluxe Edition) - Akirabox part 1",
+          "url": "https://akirabox.com/0Kezk7xjbzD1/file"
+        },
+        {
+          "name": "USA Game (v01.000.004) (DLC Deluxe Edition) - Akirabox part 2",
+          "url": "https://akirabox.com/Pbe3Pan0QzlX/file"
+        },
+        {
+          "name": "USA Game (v01.000.004) (DLC Deluxe Edition) - Rootz part 1",
+          "url": "https://www.rootz.so/d/1htrHs"
+        },
+        {
+          "name": "USA Game (v01.000.004) (DLC Deluxe Edition) - Rootz part 2",
+          "url": "https://www.rootz.so/d/ZFTO4"
+        },
+        {
+          "name": "USA Game (v01.000.004) (DLC Deluxe Edition) - Vikingfile part 1",
+          "url": "https://vikingfile.com/f/YXuIa2hr24"
+        },
+        {
+          "name": "USA Game (v01.000.004) (DLC Deluxe Edition) - Vikingfile part 2",
+          "url": "https://vikingfile.com/f/WUJDETlgmr"
         }
       ]
     },
@@ -12587,6 +12793,10 @@
         {
           "name": "EUR 5.xx Base - Rootz",
           "url": "https://www.rootz.so/d/19t6kC"
+        },
+        {
+          "name": "EUR 5.xx Game (v01.000.004) (DLC Deluxe Edition) - Vikingfile",
+          "url": "https://vikingfile.com/f/dJ1P6wF8rf"
         }
       ]
     },
@@ -12601,12 +12811,28 @@
       "downloadSource": "https://dlpsgame.com/kyoto-xanadu-the-blooming-phantom-ps5/",
       "downloadLinks": [
         {
-          "name": "ASIA 12.xx Base - Akirabox",
+          "name": "ASIA 12.xx Base - Akirabox part 1",
           "url": "https://akirabox.com/ex5z258xa3Kq/file"
         },
         {
-          "name": "ASIA 12.xx Base - Rootz",
+          "name": "ASIA 12.xx Base - Rootz part 1",
           "url": "https://www.rootz.so/d/vOixs"
+        },
+        {
+          "name": "ASIA 12.xx Base - Akirabox part 2",
+          "url": "https://akirabox.to/0Kezk0n4bGD1/file"
+        },
+        {
+          "name": "ASIA 12.xx Base - Rootz part 2",
+          "url": "https://www.rootz.so/d/2DIhou"
+        },
+        {
+          "name": "ASIA 12.xx Base - Vikingfile part 1",
+          "url": "https://vikingfile.com/f/yjmIpVa60y"
+        },
+        {
+          "name": "ASIA 12.xx Base - Vikingfile part 2",
+          "url": "https://vikingfile.com/f/5aIce6oEuQ"
         }
       ]
     },
@@ -12627,6 +12853,10 @@
         {
           "name": "USA 11.xx Base - Rootz",
           "url": "https://www.rootz.so/d/xnYDg"
+        },
+        {
+          "name": "USA 11.xx Base - Vikingfile",
+          "url": "https://vikingfile.com/f/uYpZ4xPSGc"
         }
       ]
     },
@@ -12647,6 +12877,10 @@
         {
           "name": "USA 12.xx Base - Rootz",
           "url": "https://www.rootz.so/d/2ATmuu"
+        },
+        {
+          "name": "USA 12.xx Base - Vikingfile",
+          "url": "https://vikingfile.com/f/ddSG9EfCIB"
         }
       ]
     },
@@ -12747,6 +12981,10 @@
         {
           "name": "EUR 10.xx Base - Rootz",
           "url": "https://www.rootz.so/d/1g7vaS"
+        },
+        {
+          "name": "EUR 10.xx Base - Vikingfile",
+          "url": "https://vikingfile.com/f/cAgbtuWLyt"
         }
       ]
     },
@@ -12767,6 +13005,10 @@
         {
           "name": "USA 12.xx Base - Rootz",
           "url": "https://www.rootz.so/d/lhzd2"
+        },
+        {
+          "name": "USA 12.xx Base - Vikingfile",
+          "url": "https://vikingfile.com/f/Ybrv1MXFaG"
         }
       ]
     },
@@ -12827,6 +13069,10 @@
         {
           "name": "USA 12.xx Base - Rootz",
           "url": "https://www.rootz.so/d/bVOYC"
+        },
+        {
+          "name": "USA 12.xx Base - Vikingfile",
+          "url": "https://vikingfile.com/f/RcWgPJFLid"
         }
       ]
     },
@@ -12847,6 +13093,10 @@
         {
           "name": "ASIA 8.xx Base - Rootz",
           "url": "https://www.rootz.so/d/XTXge"
+        },
+        {
+          "name": "ASIA 8.xx Base - Vikingfile",
+          "url": "https://vikingfile.com/f/g4tV221vET"
         }
       ]
     },
@@ -12867,6 +13117,10 @@
         {
           "name": "EUR 3.xx Base - Rootz",
           "url": "https://www.rootz.so/d/1c64iu"
+        },
+        {
+          "name": "EUR 3.xx Base - Vikingfile",
+          "url": "https://vikingfile.com/f/t8DFyDR2gV"
         }
       ]
     },
@@ -12887,6 +13141,10 @@
         {
           "name": "EUR 10.xx Base - Rootz",
           "url": "https://www.rootz.so/d/TRgp6"
+        },
+        {
+          "name": "EUR 10.xx Base - Vikingfile",
+          "url": "https://vikingfile.com/f/1W7a4YZgdX"
         }
       ]
     },
@@ -12901,12 +13159,24 @@
       "downloadSource": "https://dlpsgame.com/moss-the-forgotten-relic-ps5/",
       "downloadLinks": [
         {
-          "name": "USA 12.xx Base - Akirabox",
+          "name": "USA 12.xx Base - Akirabox part 1",
           "url": "https://akirabox.com/l76mZr1ynman/file"
         },
         {
-          "name": "USA 12.xx Base - Rootz",
+          "name": "USA 12.xx Base - Rootz part 1",
           "url": "https://www.rootz.so/d/9IQZU"
+        },
+        {
+          "name": "USA 12.xx Base - Akirabox part 2",
+          "url": "https://akirabox.to/LK0G1XYX4z91/file"
+        },
+        {
+          "name": "USA 12.xx Base - Rootz part 2",
+          "url": "https://www.rootz.so/d/A8xVo"
+        },
+        {
+          "name": "USA 12.xx Base - Vikingfile",
+          "url": "https://vikingfile.com/f/ycbnYhOsZL"
         }
       ]
     },
@@ -12927,6 +13197,10 @@
         {
           "name": "USA 11.xx Base - Rootz",
           "url": "https://www.rootz.so/d/17kDOS"
+        },
+        {
+          "name": "USA 11.xx Base - Vikingfile",
+          "url": "https://vikingfile.com/f/WGKw0EVGwn"
         }
       ]
     },
@@ -12947,6 +13221,10 @@
         {
           "name": "USA 12.xx Base - Rootz",
           "url": "https://www.rootz.so/d/2CMkQi"
+        },
+        {
+          "name": "USA 12.xx Base - Vikingfile",
+          "url": "https://vikingfile.com/f/wMl96RxW4K"
         }
       ]
     },
@@ -13003,6 +13281,10 @@
         {
           "name": "USA 12.xx Base - Rootz",
           "url": "https://www.rootz.so/d/zgVfM"
+        },
+        {
+          "name": "USA 12.xx Base - Vikingfile",
+          "url": "https://vikingfile.com/f/RloRldETqg"
         }
       ]
     },
@@ -13023,6 +13305,10 @@
         {
           "name": "EUR 9.xx Base - Rootz",
           "url": "https://www.rootz.so/d/13iMWu"
+        },
+        {
+          "name": "EUR 9.xx Base - Vikingfile",
+          "url": "https://vikingfile.com/f/RcQqT1gvmk"
         }
       ]
     },

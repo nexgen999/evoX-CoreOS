@@ -312,15 +312,15 @@
     {
       "name": "TorBox Downloader",
       "filename": "PPSA97630.zip",
-      "url": "https://github.com/roieeedouek/torbox-ps5/releases/download/v1.2.0/PPSA97630-title.zip",
-      "local_path": "downloads/apps/homebrew_page/tool/PPSA97630/1.2.0/PPSA97630.zip",
+      "url": "https://github.com/roieeedouek/torbox-ps5/releases/download/v1.2.1/PPSA97630-title.zip",
+      "local_path": "downloads/apps/homebrew_page/tool/PPSA97630/1.2.1/PPSA97630.zip",
       "description": "TorBox, Real-Debrid, AllDebrid browser and downloader for jailbroken PS5 (web UI, multi-connection downloads, resume, pkg installer)",
-      "version": "1.2.0",
+      "version": "1.2.1",
       "category": "Tools",
       "kind": "tool",
       "titleid": "PPSA97630",
       "author": "roieeedouek",
-      "checksum": "22c0322aace81c5f6ab68e1c97e2e13db541379d832a8b6bfe7d01e2039427bf",
+      "checksum": "dc55f0ef21e688b3a616ac0f7ad63620d9cdc50d1ffbe09d54bb0f246833edd2",
       "source": "https://github.com/roieeedouek/torbox-ps5"
     },
     {

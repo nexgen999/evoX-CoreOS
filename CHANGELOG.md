@@ -1,5 +1,27 @@
 # 📜 Journal des Mises à Jour (Changelog)
 
+## Build du 11/12/2026 à 13:52
+* **PAYLOADS**
+  * `Fbneo-Ps5 V2.5` (v2.5) - *Nouveau*
+  * `Onionhen V1.0.0-Beta6` (v1.0.0-beta6) - *Nouveau*
+* **HOMEBREW_PAGE**
+  * `PS5Upload Play` (13.1.28) - *Mise à jour (Précédent: 13.1.25)*
+  * `SP FL 27` (1.0.0) - *Nouveau*
+  * `fceuxs5` (01.002.001) - *Mise à jour (Précédent: 01.002.000)*
+  * `Pokémon Prosperous Platinum` (0.2.7) - *Mise à jour (Précédent: 0.2.6)*
+  * `TorBox Downloader` (1.2.1) - *Mise à jour (Précédent: 1.2.0)*
+  * `YmirStation` (1.1.0) - *Mise à jour (Précédent: 1.0.0)*
+  * `TurboStation` (1.1.0) - *Mise à jour (Précédent: 1.0.0)*
+  * `MegaStation` (1.1.1) - *Nouveau*
+  * `CycleStation` (1.1.0) - *Mise à jour (Précédent: 1.0.0)*
+  * `RedStation` (1.0.1) - *Nouveau*
+  * `ProsperoRadio` (01.000.011) - *Mise à jour (Précédent: 01.000.010)*
+  * `ProsperoRadio (Fork)` (01.000.010) - *Nouveau*
+  * `OGBox` (1.1.2) - *Mise à jour (Précédent: 1.1.1)*
+  * `PSBox Cloud Gaming` (1.9.4) - *Mise à jour (Précédent: 1.9.3)*
+  * `FBNeo PS5` (v2.5) - *Mise à jour (Précédent: v2.4)*
+  * `New Blitz 2027` (v1.1.0-beta.1) - *Mise à jour (Précédent: v1.0.12)*
+
 ## Build du 10/12/2026 à 22:25
 * **PAYLOADS**
   * `Onionhen V1.0.0-Beta5` (v1.0.0-beta5) - *Nouveau*

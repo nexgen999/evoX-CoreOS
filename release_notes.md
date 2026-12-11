@@ -1,4 +1,4 @@
-### 🚀 Synthèse de la mise à jour (v2026.12.10-2225)
+### 🚀 Synthèse de la mise à jour (v2026.12.11-1352)
 
 Le store PlayStation 5 a été mis à jour avec succès.
 
@@ -98,7 +98,7 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `snes9xPS5_v2.9.elf`
   * `genplusgxPS5_v2.4.0.elf`
   * `ps5-romm_v1.4.5.elf`
-  * `fbneo-ps5_v2.4.elf`
+  * `fbneo-ps5_v2.5.elf`
   * `PHU-Sandbox.Exit_v1.0.elf`
   * `ps5shopappkg-dpi.elf`
   * `ps5library-agent.elf`
@@ -153,7 +153,7 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `pldmgr_v0.6.6.elf`
   * `ELF_Arsenal_v1.6.23.elf`
   * `PIZZA-HEN_v2.00.elf`
-  * `onionHEN_v1.0.0-beta5.elf`
+  * `onionHEN_v1.0.0-beta6.elf`
   * `etaHEN-2.6B.bin`
   * `ProsperoMgr.elf`
   * `savemnt-offset-dumper_v1.0.0.elf`
@@ -298,6 +298,7 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `PPSA26382.zip`
   * `PPSA26383.zip`
   * `PPSA26384.zip`
+  * `PPSA27027.zip`
   * `PPSA27360.zip`
   * `PPSA28319.zip`
   * `PPSA39410.zip`
@@ -391,7 +392,9 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `PPSA98567.zip`
   * `PPSA98642.zip`
   * `PPSA98643.zip`
+  * `PPSA98645.zip`
   * `PPSA98646.zip`
+  * `PPSA98647.zip`
   * `PPSA98720.zip`
   * `PPSA98766.zip`
   * `PPSA99000.zip`

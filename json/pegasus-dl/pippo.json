@@ -3,6 +3,144 @@
   "version": 1,
   "packages": [
     {
+      "titleId": "PPSA17911",
+      "title": "Way of the Hunter 2",
+      "createdAt": "2026-12-11T10:53:43.039Z",
+      "version": "v01.000",
+      "category": "game",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/471747f84ea6c34c6be890b0c4cdcf55711b26ff5c63bbd6c6ca92915d94af76",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/7f22c3da4fed6e7d397bc56bb03adb9f592c7924f37112d8854b21fba216e722",
+      "description": "Builds: Dump, Fpkg\nTags: PPSA17911, v01.000, EUR, 4.xx BackPort + 5.xx BackPort\nSize: 63GB\nCredits: Files: ChestCakes; Backport: DecKerr97 GUI\nHow to play: FPKG atm is only working up to 13.60, use Dump if you are above. About Dump: SDK is 12.xx, separated BackPort Folder included. About FPKG: 5.xx BackPort already included on Base, separated 4.xx BackPort &amp; Original Files PKG included, optional.",
+      "downloadSource": "https://pippo26442999.github.io/.exFAT/exFAT.json?v=1780302680008",
+      "downloadLinks": [
+        {
+          "name": "Dump - AkiraBox",
+          "url": "https://link-vault.org/c/vSdGRdVR#AkiraBox"
+        },
+        {
+          "name": "Dump - VikingFile",
+          "url": "https://link-vault.org/c/vSdGRdVR#VikingFile"
+        },
+        {
+          "name": "Dump - DataNodes",
+          "url": "https://link-vault.org/c/vSdGRdVR#DataNodes"
+        },
+        {
+          "name": "Dump - FileKeeper",
+          "url": "https://link-vault.org/c/vSdGRdVR#FileKeeper"
+        },
+        {
+          "name": "Fpkg - AkiraBox",
+          "url": "https://link-vault.org/c/zDBX5s2n#AkiraBox"
+        },
+        {
+          "name": "Fpkg - VikingFile",
+          "url": "https://link-vault.org/c/zDBX5s2n#VikingFile"
+        },
+        {
+          "name": "Fpkg - DataNodes",
+          "url": "https://link-vault.org/c/zDBX5s2n#DataNodes"
+        },
+        {
+          "name": "Fpkg - FileKeeper",
+          "url": "https://link-vault.org/c/zDBX5s2n#FileKeeper"
+        }
+      ],
+      "sizeBytes": 67645734912
+    },
+    {
+      "titleId": "PPSA20662",
+      "title": "MIO Memories In Orbit",
+      "createdAt": "2026-12-11T10:53:43.039Z",
+      "version": "v01.002",
+      "category": "game",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/f7e8e4dc8cc247480e34e60370e6b8805db4069d52a06ab2445590ebc4e3e75a",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/24b5a837148abe351518d9537860a83283b1e694ba5783f0d1c5099c71f3208a",
+      "description": "Builds: Dump, Fpkg\nTags: PPSA20662, v01.002, USA, 4.xx BackPort\nSize: 4GB\nCredits: Files: Rapunzel; Backport: DecKerr97 GUI\nHow to play: FPKG atm is only working up to 13.60, use Dump if you are above. About Dump: SDK is 11.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated Original Files PKG included, optional.",
+      "downloadSource": "https://pippo26442999.github.io/.exFAT/exFAT.json?v=1780302680008",
+      "downloadLinks": [
+        {
+          "name": "Dump - AkiraBox",
+          "url": "https://link-vault.org/c/CVZSJBlf#AkiraBox"
+        },
+        {
+          "name": "Dump - VikingFile",
+          "url": "https://link-vault.org/c/CVZSJBlf#VikingFile"
+        },
+        {
+          "name": "Dump - DataNodes",
+          "url": "https://link-vault.org/c/CVZSJBlf#DataNodes"
+        },
+        {
+          "name": "Dump - FileKeeper",
+          "url": "https://link-vault.org/c/CVZSJBlf#FileKeeper"
+        },
+        {
+          "name": "Fpkg - AkiraBox",
+          "url": "https://link-vault.org/c/f-RyGy7Z#AkiraBox"
+        },
+        {
+          "name": "Fpkg - VikingFile",
+          "url": "https://link-vault.org/c/f-RyGy7Z#VikingFile"
+        },
+        {
+          "name": "Fpkg - DataNodes",
+          "url": "https://link-vault.org/c/f-RyGy7Z#DataNodes"
+        },
+        {
+          "name": "Fpkg - FileKeeper",
+          "url": "https://link-vault.org/c/f-RyGy7Z#FileKeeper"
+        }
+      ],
+      "sizeBytes": 4294967296
+    },
+    {
+      "titleId": "PPSA13211",
+      "title": "Little Kitty Big City",
+      "createdAt": "2026-12-11T10:53:43.039Z",
+      "version": "v01.100",
+      "category": "game",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/d57b6973f8dcfb9e7c37c4fcd736f48a92f59dd27d7b97d46952f0ad6affbc0e",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/ef2489c3fd7f025fb827161d91f3da68016e8a6077e5272c4ce420d12e349d9f",
+      "description": "Builds: Dump, Fpkg\nTags: PPSA13211, v01.100, USA, 4.xx BackPort\nSize: 1GB\nCredits: Files: Rapunzel; Backport: DecKerr97 GUI\nHow to play: FPKG atm is only working up to 13.60, use Dump if you are above. About Dump: SDK is 9.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated Original Files PKG included, optional.",
+      "downloadSource": "https://pippo26442999.github.io/.exFAT/exFAT.json?v=1780302680008",
+      "downloadLinks": [
+        {
+          "name": "Dump - AkiraBox",
+          "url": "https://link-vault.org/c/bRZSXNgn#AkiraBox"
+        },
+        {
+          "name": "Dump - VikingFile",
+          "url": "https://link-vault.org/c/bRZSXNgn#VikingFile"
+        },
+        {
+          "name": "Dump - DataNodes",
+          "url": "https://link-vault.org/c/bRZSXNgn#DataNodes"
+        },
+        {
+          "name": "Dump - FileKeeper",
+          "url": "https://link-vault.org/c/bRZSXNgn#FileKeeper"
+        },
+        {
+          "name": "Fpkg - AkiraBox",
+          "url": "https://link-vault.org/c/GrioQ61c#AkiraBox"
+        },
+        {
+          "name": "Fpkg - VikingFile",
+          "url": "https://link-vault.org/c/GrioQ61c#VikingFile"
+        },
+        {
+          "name": "Fpkg - DataNodes",
+          "url": "https://link-vault.org/c/GrioQ61c#DataNodes"
+        },
+        {
+          "name": "Fpkg - FileKeeper",
+          "url": "https://link-vault.org/c/GrioQ61c#FileKeeper"
+        }
+      ],
+      "sizeBytes": 1073741824
+    },
+    {
       "titleId": "PPSA28603",
       "title": "Crisol Theater of Idols",
       "createdAt": "2026-12-10T10:29:41.726Z",

@@ -35,14 +35,14 @@
       "source": "https://github.com/s0liton/ps5-romm/releases"
     },
     {
-      "name": "Fbneo-Ps5 V2.4",
-      "filename": "fbneo-ps5_v2.4.elf",
-      "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_emulator/fbneo-ps5/v2.4/fbneo-ps5_v2.4.elf",
-      "local_path": "payloads/ps5_emulator/fbneo-ps5/v2.4/fbneo-ps5_v2.4.elf",
+      "name": "Fbneo-Ps5 V2.5",
+      "filename": "fbneo-ps5_v2.5.elf",
+      "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_emulator/fbneo-ps5/v2.5/fbneo-ps5_v2.5.elf",
+      "local_path": "payloads/ps5_emulator/fbneo-ps5/v2.5/fbneo-ps5_v2.5.elf",
       "description": "FBNeo for ps5",
-      "version": "v2.4",
+      "version": "v2.5",
       "category": "PS5 Emulator",
-      "checksum": "cc666b4a6282ad3c49182e28e7356934b444d661372d450a42521a34ce39a41e",
+      "checksum": "9b46d59d982e4bf3aad240f1e0bd3070c72baf9c387a251a19fc30a9ebd77316",
       "source": "https://github.com/MisterTemaki/fbneo-ps5/releases"
     },
     {
