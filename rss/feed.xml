@@ -623,12 +623,6 @@
       <pubDate>v0.6.6</pubDate>
     </item>
     <item>
-      <title>[Payloads] Elf Arsenal V1.6.23</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_hen_loader/ELF_Arsenal/v1.6.23/ELF_Arsenal_v1.6.23.elf</link>
-      <description>Boîte à outils regroupant une collection complète de payloads utilitaires pour les consoles jailbreakées.</description>
-      <pubDate>v1.6.23</pubDate>
-    </item>
-    <item>
       <title>[Payloads] Pizza-Hen V2.00</title>
       <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_hen_loader/PIZZA-HEN/v2.00/PIZZA-HEN_v2.00.elf</link>
       <description>PIZZA HEN is an experimental all-in-one PS5 homebrew environment.</description>
@@ -831,6 +825,12 @@
       <link/>
       <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
       <pubDate>Kura</pubDate>
+    </item>
+    <item>
+      <title>[Payloads] Elf Arsenal V1.6.23</title>
+      <link/>
+      <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
+      <pubDate>ELF_Arsenal</pubDate>
     </item>
     <item>
       <title>[Packages PKG] Ps5Pkg Ps5Webit-Nexgen999 Installer V1.00</title>
@@ -1127,24 +1127,6 @@
       <pubDate>1.2</pubDate>
     </item>
     <item>
-      <title>[Applications] Emulatorpack</title>
-      <link>https://github.com/SvenGDK/Prospero-Multi-Tools/releases/download/v1/EmulatorPack.zip</link>
-      <description>Backup manager for PS5</description>
-      <pubDate>v1</pubDate>
-    </item>
-    <item>
-      <title>[Applications] Prosperomultitools</title>
-      <link>https://github.com/SvenGDK/Prospero-Multi-Tools/releases/download/v1/ProsperoMultiTools.zip</link>
-      <description>Backup manager for PS5</description>
-      <pubDate>v1</pubDate>
-    </item>
-    <item>
-      <title>[Applications] Prosperoexplorer-V1</title>
-      <link>https://github.com/SvenGDK/Prospero-Explorer/releases/download/v1.0/ProsperoExplorer-v1.zip</link>
-      <description>File explorer for PS5 that manages files and archives, plays media, edits text, installs packages and serves files over the network</description>
-      <pubDate>v1.0</pubDate>
-    </item>
-    <item>
       <title>[Applications] Ppsa99000</title>
       <link>https://github.com/darkxex/ProsperoStore/releases/download/v1.000.122/PPSA99000.zip</link>
       <description>homebrew store</description>
@@ -1178,7 +1160,7 @@
       <title>[ProsperoStore] Cyberworld Endless</title>
       <link>https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless</link>
       <description>A Battle Network roguelike: a new net every run, with viruses, Navis and chips from BN4, BN5 and BN6, and the Net Square online. It plays the original games from your own ROMs.</description>
-      <pubDate>0.26.0</pubDate>
+      <pubDate>0.27.0</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] Playden</title>
@@ -1196,7 +1178,7 @@
       <title>[ProsperoStore] PS5Upload Play</title>
       <link>https://github.com/phantomptr/ps5upload</link>
       <description>Play a friend's PS5 game on your own PS5 with your controller. Open or join Play Rooms, chat and talk with the room, and set up Remote Play from the couch.</description>
-      <pubDate>13.1.28</pubDate>
+      <pubDate>13.1.31</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] Zork I-II-III</title>
@@ -1268,7 +1250,7 @@
       <title>[ProsperoStore] PC5</title>
       <link>https://github.com/bornaradusin/PC5</link>
       <description>Launcher for your own PC games via Wine, DXVK and VKD3D-Proton: console or USB installs, Steam emulator, covers, DualSense, up to four players, web page, crash reports and updates.</description>
-      <pubDate>2.6.1</pubDate>
+      <pubDate>2.6.2</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] Home5</title>
@@ -1347,6 +1329,12 @@
       <link>https://github.com/adriend1102/PS5NAS</link>
       <description>Turn your jailbroken PS5 into a multi-user NAS: SFTP, web access, encrypted private folders and a Bitwarden-compatible password manager, with no PC needed.</description>
       <pubDate>v0.12.1</pubDate>
+    </item>
+    <item>
+      <title>[ProsperoStore] Holy Bible</title>
+      <link>https://github.com/eudanh/HolyBiblePS5</link>
+      <description>Read the Holy Bible offline on your TV with 60+ translations in 40+ languages, open-book pages, paper themes, reading guide, search, bookmarks, and a 1-year plan.</description>
+      <pubDate>0.1.0</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] Middle Ages Ping Pong</title>
@@ -1676,7 +1664,7 @@
       <title>[ProsperoStore] Pokémon Prosperous Platinum</title>
       <link>https://github.com/cybervisi0n/pokeplatinum</link>
       <description>Pokémon Platinum decomp port for the PS5</description>
-      <pubDate>0.2.7</pubDate>
+      <pubDate>0.2.8</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] Dungeon Crawl Stone Soup</title>
@@ -1898,25 +1886,25 @@
       <title>[ProsperoStore] YmirStation</title>
       <link>https://github.com/JJBurtenshaw/YmirStation-PS5</link>
       <description>A PlayStation 5 port of the Ymir Sega Saturn Emulator.</description>
-      <pubDate>1.1.0</pubDate>
+      <pubDate>1.1.1</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] TurboStation</title>
       <link>https://github.com/JJBurtenshaw/TurboStation-PS5</link>
       <description>A PC Engine / TurboGrafx-16, CD-ROM² and SuperGrafx emulator for jailbroken PS5</description>
-      <pubDate>1.1.0</pubDate>
+      <pubDate>1.1.1</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] MegaStation</title>
       <link>https://github.com/JJBurtenshaw/MegaStation-PS5</link>
       <description>A Mega Drive / Genesis, Sega CD / Mega-CD and 32X emulator for jailbroken PS5</description>
-      <pubDate>1.1.1</pubDate>
+      <pubDate>1.1.2</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] CycleStation</title>
       <link>https://github.com/JJBurtenshaw/CycleStation-PS5</link>
       <description>A cycle-accurate Super Nintendo / Super Famicom emulator for jailbroken PS5</description>
-      <pubDate>1.1.0</pubDate>
+      <pubDate>1.1.1</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] RedStation</title>
@@ -1928,7 +1916,7 @@
       <title>[ProsperoStore] Breath of the Wild VR</title>
       <link>https://github.com/Papyszoo/botw-bettervr-ps5</link>
       <description>Plays your Breath of the Wild dump in PS VR2 with Sense controllers via Crementif's BetterVR 1.0.0 in Cemu (experimental; firmware 5.50, 7.61, 8.40, 9.00, 10.00, 11.60, 12.40, 13.60; tested 13.60).</description>
-      <pubDate>0.8.0</pubDate>
+      <pubDate>0.9.0</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] DriftCheck</title>
@@ -1946,7 +1934,7 @@
       <title>[ProsperoStore] ProsperoRadio</title>
       <link>https://github.com/BlackBearRevived/ProsperoRadio</link>
       <description>Native internet radio for PS5: browse, search and play Radio Browser stations with a controller-first interface.</description>
-      <pubDate>01.000.011</pubDate>
+      <pubDate>1.000.100</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] ProsperoRadio (Fork)</title>
@@ -2115,18 +2103,6 @@
       <link>https://github.com/Portablelle/Codex-PS5</link>
       <description>Native PS5 assistant with controller input, local voice transcription and console tools; requires a separate service payload.</description>
       <pubDate>0.0.5</pubDate>
-    </item>
-    <item>
-      <title>[ProsperoStore] Prospero Explorer</title>
-      <link>https://github.com/SvenGDK/Prospero-Explorer</link>
-      <description>File explorer for PS5 that manages files and archives, plays media, edits text, installs packages and serves files over the network.</description>
-      <pubDate>1.0</pubDate>
-    </item>
-    <item>
-      <title>[ProsperoStore] Prospero Multi Tools</title>
-      <link>https://github.com/SvenGDK/Prospero-Multi-Tools</link>
-      <description>Backup manager for PS5: browse and edit PS1 to PS5, PSP and PS Vita backups, install packages and launch PS1/PS2/PSP titles. Needs the unjail payload.</description>
-      <pubDate>1</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] PSP5</title>
@@ -2417,12 +2393,6 @@
       <pubDate>1.2</pubDate>
     </item>
     <item>
-      <title>[ProsperoStore] ApricotGS</title>
-      <link>https://github.com/BaZZtian/PS5-ApricotGS</link>
-      <description>Play supported German HeartGold and SoulSilver dumps on PS5. Add your own .nds file; the app prepares it locally and keeps separate saves. No game data included.</description>
-      <pubDate>00.040.007</pubDate>
-    </item>
-    <item>
       <title>[ProsperoStore] Twispero</title>
       <link>https://github.com/unicxrn/twispero</link>
       <description>Twitch for jailbroken PS5: live streams with chat, past broadcasts and clips on the console's own video decoder.</description>
@@ -2493,12 +2463,6 @@
       <link>https://github.com/Anostraca/patch-radar-ps5</link>
       <description>Shows whether newer versions of your installed games exist, with official dates, sizes and firmware needs; it reads version data only and never downloads anything.</description>
       <pubDate>01.000.000</pubDate>
-    </item>
-    <item>
-      <title>[ProsperoStore] FoxHollow</title>
-      <link>https://github.com/BaZZtian/PS5-FoxHollow</link>
-      <description>Native PS5 port of Star Fox Adventures; PAL release for firmware 12.40 with save/load and in-menu language selection. Requires your own disc image; no game data included.</description>
-      <pubDate>00.001.005</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] PS5LM</title>
@@ -2649,18 +2613,6 @@
       <link>https://github.com/lowbit/ps5-openrct2</link>
       <description>OpenRCT2, the open-source RollerCoaster Tycoon 2, running natively on the PS5 and played with the DualSense alone. Send your own game files, even the GOG installer, from a PC or phone browser.</description>
       <pubDate>1.0.0</pubDate>
-    </item>
-    <item>
-      <title>[ProsperoStore] PhazonPrime</title>
-      <link>https://github.com/BaZZtian/PhazonPrime-PS5</link>
-      <description>Native PS5 Metaforce-classic port. Requires your own supported PAL GameCube ISO. Map geometry and door visuals have known issues.</description>
-      <pubDate>00.001.040</pubDate>
-    </item>
-    <item>
-      <title>[ProsperoStore] ChaosControl 2: Battle</title>
-      <link>https://github.com/BaZZtian/ChaosControl-2-Battle</link>
-      <description>PS5 port of Sonic Adventure 2 based on the Xbox 360 edition. Requires your own supported Xbox 360 game data. The Battle add-on is optional. MIT repository license. The build includes separately...</description>
-      <pubDate>00.002.014</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] Porpoise</title>

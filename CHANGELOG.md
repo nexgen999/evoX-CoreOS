@@ -1,5 +1,21 @@
 # 📜 Journal des Mises à Jour (Changelog)
 
+## Build du 12/12/2026 à 09:33
+* **PAYLOADS**
+  * `Elf Arsenal V1.6.23` (ELF_Arsenal) - *Mise à jour (Précédent: v1.6.23)*
+* **HOMEBREW_PAGE**
+  * `Cyberworld Endless` (0.27.0) - *Mise à jour (Précédent: 0.26.0)*
+  * `PS5Upload Play` (13.1.31) - *Mise à jour (Précédent: 13.1.28)*
+  * `PC5` (2.6.2) - *Mise à jour (Précédent: 2.6.1)*
+  * `Holy Bible` (0.1.0) - *Nouveau*
+  * `Pokémon Prosperous Platinum` (0.2.8) - *Mise à jour (Précédent: 0.2.7)*
+  * `YmirStation` (1.1.1) - *Mise à jour (Précédent: 1.1.0)*
+  * `TurboStation` (1.1.1) - *Mise à jour (Précédent: 1.1.0)*
+  * `MegaStation` (1.1.2) - *Mise à jour (Précédent: 1.1.1)*
+  * `CycleStation` (1.1.1) - *Mise à jour (Précédent: 1.1.0)*
+  * `Breath of the Wild VR` (0.9.0) - *Mise à jour (Précédent: 0.8.0)*
+  * `ProsperoRadio` (1.000.100) - *Mise à jour (Précédent: 01.000.011)*
+
 ## Build du 11/12/2026 à 13:52
 * **PAYLOADS**
   * `Fbneo-Ps5 V2.5` (v2.5) - *Nouveau*

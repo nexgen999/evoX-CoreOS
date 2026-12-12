@@ -100,6 +100,20 @@
       "source": "https://github.com/adriend1102/PS5NAS"
     },
     {
+      "name": "Holy Bible",
+      "filename": "PPSA28190.zip",
+      "url": "https://github.com/eudanh/HolyBiblePS5/releases/download/v0.1.0/HolyBible.zip",
+      "local_path": "downloads/apps/homebrew_page/tool/PPSA28190/0.1.0/PPSA28190.zip",
+      "description": "Read the Holy Bible offline on your TV with 60+ translations in 40+ languages, open-book pages, paper themes, reading guide, search, bookmarks, and a 1-year plan.",
+      "version": "0.1.0",
+      "category": "Tools",
+      "kind": "tool",
+      "titleid": "PPSA28190",
+      "author": "eudanh",
+      "checksum": "9b2a80a63b5966974e465932db1bdceb7f6bd714f4f50d3fd14d1e81f8d2dab6",
+      "source": "https://github.com/eudanh/HolyBiblePS5"
+    },
+    {
       "name": "PayLoader",
       "filename": "PPSA67670.zip",
       "url": "https://github.com/Marice/ps5-payloader/releases/download/v00.001.004/PPSA67670.zip",
@@ -476,34 +490,6 @@
       "author": "Portablelle",
       "checksum": "b753329c05f89d1ae295981ce9d8d3aa4e90badf5253e2ecd3b31e76563ae5c2",
       "source": "https://github.com/Portablelle/Codex-PS5"
-    },
-    {
-      "name": "Prospero Explorer",
-      "filename": "PPSA99109.zip",
-      "url": "https://github.com/SvenGDK/Prospero-Explorer/releases/download/v1.0/ProsperoExplorer-v1.zip",
-      "local_path": "downloads/apps/homebrew_page/tool/PPSA99109/1.0/PPSA99109.zip",
-      "description": "File explorer for PS5 that manages files and archives, plays media, edits text, installs packages and serves files over the network.",
-      "version": "1.0",
-      "category": "Tools",
-      "kind": "tool",
-      "titleid": "PPSA99109",
-      "author": "SvenGDK",
-      "checksum": "3eaee706e8aca772fce734b494e56729ddedec218597ab9baf940094a0cdfc7e",
-      "source": "https://github.com/SvenGDK/Prospero-Explorer"
-    },
-    {
-      "name": "Prospero Multi Tools",
-      "filename": "PPSA99110.zip",
-      "url": "https://github.com/SvenGDK/Prospero-Multi-Tools/releases/download/v1/ProsperoMultiTools.zip",
-      "local_path": "downloads/apps/homebrew_page/tool/PPSA99110/1/PPSA99110.zip",
-      "description": "Backup manager for PS5: browse and edit PS1 to PS5, PSP and PS Vita backups, install packages and launch PS1/PS2/PSP titles. Needs the unjail payload.",
-      "version": "1",
-      "category": "Tools",
-      "kind": "tool",
-      "titleid": "PPSA99110",
-      "author": "SvenGDK",
-      "checksum": "0e7c60d0e860cd0cafb939f668ccae57f53503f2c2371b4193a81ab306346d6b",
-      "source": "https://github.com/SvenGDK/Prospero-Multi-Tools"
     },
     {
       "name": "Garlic Save Companion",

@@ -1,4 +1,4 @@
-### 🚀 Synthèse de la mise à jour (v2026.12.11-1352)
+### 🚀 Synthèse de la mise à jour (v2026.12.12-0933)
 
 Le store PlayStation 5 a été mis à jour avec succès.
 
@@ -151,7 +151,6 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `etaHEN_v2.5B.bin`
   * `PS5_Unified_Autoloader_v0.1.8-eb06156.elf`
   * `pldmgr_v0.6.6.elf`
-  * `ELF_Arsenal_v1.6.23.elf`
   * `PIZZA-HEN_v2.00.elf`
   * `onionHEN_v1.0.0-beta6.elf`
   * `etaHEN-2.6B.bin`
@@ -186,6 +185,7 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `ps5_overlay_shellui.elf`
   * `PS5X360_v0.5.7.elf`
   * `Kura_v1.6.60.elf`
+  * `ELF_Arsenal_v1.6.23.elf`
 
 </details>
 
@@ -256,9 +256,6 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `dump_runner.zip`
   * `PS5MC-1.2-kodi21-PPSA99421.zip`
   * `PS5MC-1.2-kodi22-PPSA99420.zip`
-  * `EmulatorPack.zip`
-  * `ProsperoMultiTools.zip`
-  * `ProsperoExplorer-v1.zip`
   * `PPSA99000.zip`
   * `EmuStore-PS5-v0.4.0.zip`
 
@@ -300,6 +297,7 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `PPSA26384.zip`
   * `PPSA27027.zip`
   * `PPSA27360.zip`
+  * `PPSA28190.zip`
   * `PPSA28319.zip`
   * `PPSA39410.zip`
   * `PPSA47402.zip`
@@ -426,8 +424,6 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `PPSA99082.zip`
   * `PPSA99099.zip`
   * `PPSA99105.zip`
-  * `PPSA99109.zip`
-  * `PPSA99110.zip`
   * `PPSA99131.zip`
   * `PPSA99137.zip`
   * `PPSA99141.zip`
@@ -475,7 +471,6 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `PPSA99405.zip`
   * `PPSA99420.zip`
   * `PPSA99423.zip`
-  * `PPSA99429.zip`
   * `PPSA99474.zip`
   * `PPSA99477.zip`
   * `PPSA99480.zip`
@@ -488,7 +483,6 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `PPSA99541.zip`
   * `PPSA99555.zip`
   * `PPSA99562.zip`
-  * `PPSA99573.zip`
   * `PPSA99575.zip`
   * `PPSA99576.zip`
   * `PPSA99577.zip`
@@ -514,8 +508,6 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `PPSA99700.zip`
   * `PPSA99724.zip`
   * `PPSA99728.zip`
-  * `PPSA99731.zip`
-  * `PPSA99732.zip`
   * `PPSA99764.zip`
   * `PPSA99770.zip`
   * `PPSA99773.zip`

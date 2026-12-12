@@ -18,15 +18,15 @@
     {
       "name": "Cyberworld Endless",
       "filename": "CWEN00001.zip",
-      "url": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.26.0/cyberworld-endless-ps5.zip",
-      "local_path": "downloads/apps/homebrew_page/game/CWEN00001/0.26.0/CWEN00001.zip",
+      "url": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.27.0/cyberworld-endless-ps5.zip",
+      "local_path": "downloads/apps/homebrew_page/game/CWEN00001/0.27.0/CWEN00001.zip",
       "description": "A Battle Network roguelike: a new net every run, with viruses, Navis and chips from BN4, BN5 and BN6, and the Net Square online. It plays the original games from your own ROMs.",
-      "version": "0.26.0",
+      "version": "0.27.0",
       "category": "Games",
       "kind": "game",
       "titleid": "CWEN00001",
       "author": "Saschb2b",
-      "checksum": "b2e8c305af85af4a3ef7f2342b9291870f38b098f49407d30516b67511732ae6",
+      "checksum": "edcb1cf77610fd88bbb4a516fc834434d2b3b3417e2ddb7759ab7664e99ecdb8",
       "source": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless"
     },
     {
@@ -550,15 +550,15 @@
     {
       "name": "Pokémon Prosperous Platinum",
       "filename": "PPSA92008.zip",
-      "url": "https://github.com/cybervisi0n/pokeplatinum/releases/download/v0.2.7/release_ps5.zip",
-      "local_path": "downloads/apps/homebrew_page/game/PPSA92008/0.2.7/PPSA92008.zip",
+      "url": "https://github.com/cybervisi0n/pokeplatinum/releases/download/v0.2.8/release_ps5.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA92008/0.2.8/PPSA92008.zip",
       "description": "Pokémon Platinum decomp port for the PS5",
-      "version": "0.2.7",
+      "version": "0.2.8",
       "category": "Games",
       "kind": "game",
       "titleid": "PPSA92008",
       "author": "cybervisi0n",
-      "checksum": "d294bce2cdfef0f897930830651715a4f57feac271c7b45140e5abefe6917ff7",
+      "checksum": "f1a2d1d9cdf41de8c29329ad0b912abc15f5770a63f62ac1e04ab76659c4e056",
       "source": "https://github.com/cybervisi0n/pokeplatinum"
     },
     {
@@ -1290,20 +1290,6 @@
       "source": "https://github.com/KongaTime/Kid-Icarus-Uprising-PS5-Port"
     },
     {
-      "name": "ApricotGS",
-      "filename": "PPSA99429.zip",
-      "url": "https://github.com/BaZZtian/PS5-ApricotGS/releases/download/v00.040.007/ApricotGS-v00.040.007-PS5.zip",
-      "local_path": "downloads/apps/homebrew_page/game/PPSA99429/00.040.007/PPSA99429.zip",
-      "description": "Play supported German HeartGold and SoulSilver dumps on PS5. Add your own .nds file; the app prepares it locally and keeps separate saves. No game data included.",
-      "version": "00.040.007",
-      "category": "Games",
-      "kind": "game",
-      "titleid": "PPSA99429",
-      "author": "BaZZtian",
-      "checksum": "a993f2b35ba991aa6e3dfc8a435eae87cfe1df6c631c239ae00bd215d2dca122",
-      "source": "https://github.com/BaZZtian/PS5-ApricotGS"
-    },
-    {
       "name": "Halo: Combat Evolved",
       "filename": "PPSA99500.zip",
       "url": "https://github.com/thelinkin3000/SlipstreamCE/releases/download/build-144/halo-ps5-release.zip",
@@ -1330,20 +1316,6 @@
       "author": "PrimetimeFluff",
       "checksum": "95962deb9a6833747d0fb5dd7b5faeab89de21405e1a663cf11f3943ed4cffd8",
       "source": "https://github.com/PrimetimeFluff/tekken-tag-tournament2-ps5"
-    },
-    {
-      "name": "FoxHollow",
-      "filename": "PPSA99573.zip",
-      "url": "https://github.com/BaZZtian/PS5-FoxHollow/releases/download/v00.001.005/FoxHollow-v00.001.005-PPSA99573.zip",
-      "local_path": "downloads/apps/homebrew_page/game/PPSA99573/00.001.005/PPSA99573.zip",
-      "description": "Native PS5 port of Star Fox Adventures; PAL release for firmware 12.40 with save/load and in-menu language selection. Requires your own disc image; no game data included.",
-      "version": "00.001.005",
-      "category": "Games",
-      "kind": "game",
-      "titleid": "PPSA99573",
-      "author": "BaZZtian",
-      "checksum": "dd5c47cc694e7415eee451c40acd13dfd2a48caa5c930bd44d6c57d162731ce3",
-      "source": "https://github.com/BaZZtian/PS5-FoxHollow"
     },
     {
       "name": "GETSU-SAN",
@@ -1568,34 +1540,6 @@
       "author": "lowbit",
       "checksum": "f5c3d0a2168b5527a08ab2f335ab89057ab93082cde08813b6567b156fb1667e",
       "source": "https://github.com/lowbit/ps5-openrct2"
-    },
-    {
-      "name": "PhazonPrime",
-      "filename": "PPSA99731.zip",
-      "url": "https://github.com/BaZZtian/PhazonPrime-PS5/releases/download/v00.001.040/PhazonPrime-v00.001.040-PS5.zip",
-      "local_path": "downloads/apps/homebrew_page/game/PPSA99731/00.001.040/PPSA99731.zip",
-      "description": "Native PS5 Metaforce-classic port. Requires your own supported PAL GameCube ISO. Map geometry and door visuals have known issues.",
-      "version": "00.001.040",
-      "category": "Games",
-      "kind": "game",
-      "titleid": "PPSA99731",
-      "author": "BaZZtian",
-      "checksum": "c3d080b5a92d40beb91edf0e0449a91b4d0126ca9a46bb58ced414adedcc34a7",
-      "source": "https://github.com/BaZZtian/PhazonPrime-PS5"
-    },
-    {
-      "name": "ChaosControl 2: Battle",
-      "filename": "PPSA99732.zip",
-      "url": "https://github.com/BaZZtian/ChaosControl-2-Battle/releases/download/00.002.014/PPSA99732.zip",
-      "local_path": "downloads/apps/homebrew_page/game/PPSA99732/00.002.014/PPSA99732.zip",
-      "description": "PS5 port of Sonic Adventure 2 based on the Xbox 360 edition. Requires your own supported Xbox 360 game data. The Battle add-on is optional. MIT repository license. The build includes separately...",
-      "version": "00.002.014",
-      "category": "Games",
-      "kind": "game",
-      "titleid": "PPSA99732",
-      "author": "BaZZtian",
-      "checksum": "075bf76cb130d48b1a91310dafa5ff0c80790589276353926e00a4c799054d19",
-      "source": "https://github.com/BaZZtian/ChaosControl-2-Battle"
     },
     {
       "name": "Prospero Chain",
