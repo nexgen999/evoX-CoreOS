@@ -30,6 +30,20 @@
       "source": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless"
     },
     {
+      "name": "Playmuth",
+      "filename": "FAKE78002.zip",
+      "url": "https://github.com/GabrielSilla/Playmuth/releases/download/v1.63/Playmuth-1.63.zip",
+      "local_path": "downloads/apps/homebrew_page/game/FAKE78002/1.63/FAKE78002.zip",
+      "description": "Playmuth runs the Azimuth engine on PS5 as a native app. With it, you can run Forza Horizon 2 and Forza Horizon 3 in 4K, MSAA 4x and 60 FPS on PS5.",
+      "version": "1.63",
+      "category": "Games",
+      "kind": "game",
+      "titleid": "FAKE78002",
+      "author": "Gabriel Silla",
+      "checksum": "843cd85ef2b59560c183843093b05a333f5f198d769b073a84b0755f314a16d8",
+      "source": "https://github.com/GabrielSilla/Playmuth"
+    },
+    {
       "name": "Zork I-II-III",
       "filename": "FAKE99603.zip",
       "url": "https://github.com/M9k/Zork-I-II-III-PS5/releases/download/01.000.002/zork-I-II-III-ps5-01.000.002-FAKE99603.zip",
@@ -1586,15 +1600,15 @@
     {
       "name": "ProsperoCraft",
       "filename": "PPSA99874.zip",
-      "url": "https://github.com/mateo-cogeanu/ProsperoCraft/releases/download/01.000.313/PPSA99874.zip",
-      "local_path": "downloads/apps/homebrew_page/game/PPSA99874/01.000.313/PPSA99874.zip",
+      "url": "https://github.com/mateo-cogeanu/ProsperoCraft/releases/download/01.000.316/PPSA99874.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA99874/01.000.316/PPSA99874.zip",
       "description": "Minecraft Java runs natively on PS5 with a Native Java 25 Runtime. Java ownership required. GUI: mihawk-99/PS5_VKHomebrewUI; icons: MultiMC/Prism.",
-      "version": "01.000.313",
+      "version": "01.000.316",
       "category": "Games",
       "kind": "game",
       "titleid": "PPSA99874",
       "author": "mateo-cogeanu",
-      "checksum": "1668a93840396185790f339970733cc15eed889023c3f60f820ef596879e178f",
+      "checksum": "2d85a2fabd172f73efbf06e164cfe193f5778b13aa8eef3ac49d07c2e5f78af1",
       "source": "https://github.com/mateo-cogeanu/ProsperoCraft"
     },
     {

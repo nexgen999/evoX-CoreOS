@@ -422,6 +422,20 @@
       "source": "https://github.com/bizkut/ps5-forever"
     },
     {
+      "name": "AlQuran",
+      "filename": "PPSA99040.zip",
+      "url": "https://github.com/jet2230/ps5-al-quran/releases/download/01.000.001/PPSA99040.zip",
+      "local_path": "downloads/apps/homebrew_page/tool/PPSA99040/01.000.001/PPSA99040.zip",
+      "description": "Read and recite the complete Quran on your TV: 114 surahs in Arabic with Yasser Ad-Dussary verse-by-verse audio, search, bookmarks and day/night themes.",
+      "version": "01.000.001",
+      "category": "Tools",
+      "kind": "tool",
+      "titleid": "PPSA99040",
+      "author": "Zahir Ali",
+      "checksum": "2d36bbbca469385de06faffbf922d25c4345d935712c0c778023f5ff0d7f6394",
+      "source": "https://github.com/jet2230/ps5-al-quran"
+    },
+    {
       "name": "Homebrew UI Lab",
       "filename": "PPSA99050.zip",
       "url": "https://github.com/BlackBearRevived/ps5-homebrew-ui/releases/download/1.000.020/PPSA99050.zip",
@@ -688,6 +702,20 @@
       "source": "https://github.com/abhi245y/PS5LM-Plus"
     },
     {
+      "name": "PS5 PC Game Launcher",
+      "filename": "PPSA99587.zip",
+      "url": "https://github.com/sysophelper-droid/ps5pcgl/releases/download/v1.4.0/PPSA99587-1.4.0.zip",
+      "local_path": "downloads/apps/homebrew_page/tool/PPSA99587/1.4.0/PPSA99587.zip",
+      "description": "Launches your Steam, Epic, GOG and local Windows PC games natively on a jailbroken PS5, with QR sign-in, a private library and DualSense controls.",
+      "version": "1.4.0",
+      "category": "Tools",
+      "kind": "tool",
+      "titleid": "PPSA99587",
+      "author": "sysophelper",
+      "checksum": "a2e6105c7872b8ae1eb837b58641511b22cc01d8e6e7b271e711400802d97781",
+      "source": "https://github.com/sysophelper-droid/ps5pcgl"
+    },
+    {
       "name": "Alembic",
       "filename": "PPSA99594.zip",
       "url": "https://github.com/fthdgn-gh/Alembic/releases/download/v0.8.4/alembic-app-v0.8.4.zip",
@@ -886,15 +914,15 @@
     {
       "name": "PS5 Cleanup",
       "filename": "PSCL00001.zip",
-      "url": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.7/PS5Cleanup_App_1.7.zip",
-      "local_path": "downloads/apps/homebrew_page/tool/PSCL00001/1.7/PSCL00001.zip",
+      "url": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.8/PS5Cleanup_App_1.8.zip",
+      "local_path": "downloads/apps/homebrew_page/tool/PSCL00001/1.8/PSCL00001.zip",
       "description": "Cleans up a jailbroken PS5 like new without a reinstall: finds leftovers of games, homebrew and payloads and deletes only what you confirm.",
-      "version": "1.7",
+      "version": "1.8",
       "category": "Tools",
       "kind": "tool",
       "titleid": "PSCL00001",
       "author": "da_Chris86",
-      "checksum": "03fb296e9e10227457a319f5ded94b693297b5efc41c330052b1f831d84e36e5",
+      "checksum": "e90670918c22984f862e5da96fc77991fef1c51f060514fe24c71fcadf85f6d1",
       "source": "https://github.com/xXBneutzerNameXx/PS5-Cleanup"
     },
     {

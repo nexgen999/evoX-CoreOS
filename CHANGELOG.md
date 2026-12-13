@@ -1,5 +1,18 @@
 # 📜 Journal des Mises à Jour (Changelog)
 
+## Build du 13/12/2026 à 21:20
+* **PAYLOADS**
+  * `Onionhen V1.0.0-Beta7` (v1.0.0-beta7) - *Nouveau*
+* **HOMEBREW_PAGE**
+  * `Playmuth` (1.63) - *Nouveau*
+  * `PS5Upload Play` (13.1.35) - *Mise à jour (Précédent: 13.1.34)*
+  * `ProsperoBlox` (v1.0.1) - *Nouveau*
+  * `AlQuran` (01.000.001) - *Nouveau*
+  * `Crux2` (v1.0.27) - *Mise à jour (Précédent: v1.0.26)*
+  * `PS5 PC Game Launcher` (1.4.0) - *Nouveau*
+  * `ProsperoCraft` (01.000.316) - *Mise à jour (Précédent: 01.000.313)*
+  * `PS5 Cleanup` (1.8) - *Mise à jour (Précédent: 1.7)*
+
 ## Build du 13/12/2026 à 04:13
 * **PAYLOADS**
   * `Elf Arsenal V1.6.23` (v1.6.23) - *Mise à jour (Précédent: ELF_Arsenal)*

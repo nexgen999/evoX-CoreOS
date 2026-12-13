@@ -3,6 +3,98 @@
   "version": 1,
   "packages": [
     {
+      "titleId": "PPSA28676",
+      "title": "PAW Patrol Dino World",
+      "createdAt": "2026-12-13T08:38:44.708Z",
+      "version": "v01.001",
+      "category": "game",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/0b3c1b9ba6678684ee27c894caa221245530176b10ec3dab75080d687a305cea",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/6336e3d7e70196a1379abbe944666acece2952df8742973881d58d2be7d1e208",
+      "description": "Builds: Dump, Fpkg\nTags: PPSA28676, v01.001, ASIA, 4.xx BackPort\nSize: 6GB\nCredits: Files: Rapunzel; Backport: DecKerr97 GUI\nHow to play: FPKG atm is only working up to 13.60, use Dump if you are above. About Dump: SDK is 12.xx, separated BackPorts Folder included. About FPKG: 5.xx BackPort already included on Base, separated 4.xx BackPort &amp; Original Files PKG included, optional.",
+      "downloadSource": "https://pippo26442999.github.io/.exFAT/exFAT.json?v=1780302680008",
+      "downloadLinks": [
+        {
+          "name": "Dump - AkiraBox",
+          "url": "https://link-vault.org/c/AvuBwHYH#AkiraBox"
+        },
+        {
+          "name": "Dump - VikingFile",
+          "url": "https://link-vault.org/c/AvuBwHYH#VikingFile"
+        },
+        {
+          "name": "Dump - DataNodes",
+          "url": "https://link-vault.org/c/AvuBwHYH#DataNodes"
+        },
+        {
+          "name": "Dump - FileKeeper",
+          "url": "https://link-vault.org/c/AvuBwHYH#FileKeeper"
+        },
+        {
+          "name": "Fpkg - AkiraBox",
+          "url": "https://link-vault.org/c/HsUsaSPN#AkiraBox"
+        },
+        {
+          "name": "Fpkg - VikingFile",
+          "url": "https://link-vault.org/c/HsUsaSPN#VikingFile"
+        },
+        {
+          "name": "Fpkg - DataNodes",
+          "url": "https://link-vault.org/c/HsUsaSPN#DataNodes"
+        },
+        {
+          "name": "Fpkg - FileKeeper",
+          "url": "https://link-vault.org/c/HsUsaSPN#FileKeeper"
+        }
+      ],
+      "sizeBytes": 6442450944
+    },
+    {
+      "titleId": "PPSA11545",
+      "title": "Gord Deluxe Edition",
+      "createdAt": "2026-12-13T08:38:44.708Z",
+      "version": "v01.002",
+      "category": "game",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/5f46895cc07f8e32c80d185c7a436dd7aed882ede22bbc7e2fcc0bb33e4913fd",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/0fc35166ed5af3f03faa32cc7877d1626e2e22599d4aa55415386f3eba75ea34",
+      "description": "Builds: Dump, Fpkg\nTags: PPSA11545, v01.002, USA, DLCs Merged, 4.xx BackPort\nSize: 21GB\nCredits: Files: Rapunzel; Backport: DecKerr97 GUI; DLC: Rapunzel\nHow to play: FPKG atm is only working up to 13.60, use Dump if you are above. About Dump: SDK is 6.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated Original Files PKG included, optional.",
+      "downloadSource": "https://pippo26442999.github.io/.exFAT/exFAT.json?v=1780302680008",
+      "downloadLinks": [
+        {
+          "name": "Dump - AkiraBox",
+          "url": "https://link-vault.org/c/YowB8KQz#AkiraBox"
+        },
+        {
+          "name": "Dump - VikingFile",
+          "url": "https://link-vault.org/c/YowB8KQz#VikingFile"
+        },
+        {
+          "name": "Dump - DataNodes",
+          "url": "https://link-vault.org/c/YowB8KQz#DataNodes"
+        },
+        {
+          "name": "Dump - FileKeeper",
+          "url": "https://link-vault.org/c/YowB8KQz#FileKeeper"
+        },
+        {
+          "name": "Fpkg - AkiraBox",
+          "url": "https://link-vault.org/c/pmaoEVYH#AkiraBox"
+        },
+        {
+          "name": "Fpkg - VikingFile",
+          "url": "https://link-vault.org/c/pmaoEVYH#VikingFile"
+        },
+        {
+          "name": "Fpkg - DataNodes",
+          "url": "https://link-vault.org/c/pmaoEVYH#DataNodes"
+        },
+        {
+          "name": "Fpkg - FileKeeper",
+          "url": "https://link-vault.org/c/pmaoEVYH#FileKeeper"
+        }
+      ],
+      "sizeBytes": 22548578304
+    },
+    {
       "titleId": "PPSA29381",
       "title": "ANOMALITH Deluxe Edition",
       "createdAt": "2026-12-12T12:18:43.703Z",

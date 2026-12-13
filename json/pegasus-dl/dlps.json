@@ -478,7 +478,7 @@
       "category": "game",
       "posterUrl": "https://pegasus-dl.dev/api/posters/0b3c1b9ba6678684ee27c894caa221245530176b10ec3dab75080d687a305cea",
       "originalPosterUrl": "https://pegasus-dl.dev/api/posters/6336e3d7e70196a1379abbe944666acece2952df8742973881d58d2be7d1e208",
-      "description": "Region: USA\nRelease note: Works on 12.xx and higher",
+      "description": "Variant: USA 12.xx\nRegion: USA\nRelease note: Works on 12.xx and higher\n\nVariant: ASIA exFAT 01.001\nRegion: ASIA\nRelease note: exFAT format — FW 01.001 — 4.xx BackPort\nContributor: pippo",
       "downloadSource": "https://dlpsgame.com/paw-patrol-dino-world-ps5/",
       "downloadLinks": [
         {
@@ -492,6 +492,22 @@
         {
           "name": "USA 12.xx Base - Vikingfile",
           "url": "https://vikingfile.com/f/24WWiqvRXc"
+        },
+        {
+          "name": "ASIA exFAT 01.001 Base - AKIA (exFAT)",
+          "url": "https://link-vault.org/c/AvuBwHYH#AkiraBox"
+        },
+        {
+          "name": "ASIA exFAT 01.001 Base - VIKI (exFAT)",
+          "url": "https://link-vault.org/c/AvuBwHYH#VikingFile"
+        },
+        {
+          "name": "ASIA exFAT 01.001 Base - DATA (exFAT)",
+          "url": "https://link-vault.org/c/AvuBwHYH#DataNodes"
+        },
+        {
+          "name": "ASIA exFAT 01.001 Base - FileK (exFAT)",
+          "url": "https://link-vault.org/c/AvuBwHYH#FileKeeper"
         }
       ]
     },
@@ -12430,16 +12446,40 @@
       "downloadSource": "https://dlpsgame.com/romance-of-the-three-kingdoms-xiv-complete-edition-ps5/",
       "downloadLinks": [
         {
-          "name": "JPN 12.xx Base - Akirabox",
+          "name": "JPN 12.xx Base - Akirabox part 1",
           "url": "https://akirabox.com/Z9dzBBjaxzk1/file"
         },
         {
-          "name": "JPN 12.xx Base - Rootz",
+          "name": "JPN 12.xx Base - Rootz part 1",
           "url": "https://www.rootz.so/d/udGxk"
         },
         {
-          "name": "JPN 12.xx Base - Vikingfile",
+          "name": "JPN 12.xx Base - Vikingfile part 1",
           "url": "https://vikingfile.com/f/mWem4Uvjc9"
+        },
+        {
+          "name": "JPN 12.xx Base - Akirabox part 2",
+          "url": "https://akirabox.to/7d5GLoMMbzxR/file"
+        },
+        {
+          "name": "JPN 12.xx Base - Akirabox part 3",
+          "url": "https://akirabox.to/dZxG5XYYPzVj/file"
+        },
+        {
+          "name": "JPN 12.xx Base - Rootz part 2",
+          "url": "https://www.rootz.so/d/2L13C4"
+        },
+        {
+          "name": "JPN 12.xx Base - Rootz part 3",
+          "url": "https://www.rootz.so/d/14IxdI"
+        },
+        {
+          "name": "JPN 12.xx Base - Vikingfile part 2",
+          "url": "https://vikingfile.com/f/LdOPG07AUk"
+        },
+        {
+          "name": "JPN 12.xx Base - Vikingfile part 3",
+          "url": "https://vikingfile.com/f/wUx82QQQuH"
         }
       ]
     },
@@ -12805,6 +12845,42 @@
         {
           "name": "JPN 11.xx Base - Vikingfile part 3",
           "url": "https://vikingfile.com/f/NWjCZW3C9K"
+        },
+        {
+          "name": "JPN 11.xx Base - Akirabox part 4",
+          "url": "https://akirabox.com/E9Qz96P80GOL/file"
+        },
+        {
+          "name": "JPN 11.xx Base - Akirabox part 5",
+          "url": "https://akirabox.com/Y2xm0X1JqmRO/file"
+        },
+        {
+          "name": "JPN 11.xx Base - Akirabox part 6",
+          "url": "https://akirabox.com/LK0G1Xyj4z91/file"
+        },
+        {
+          "name": "JPN 11.xx Base - Rootz part 4",
+          "url": "https://www.rootz.so/d/G9Xuq"
+        },
+        {
+          "name": "JPN 11.xx Base - Rootz part 5",
+          "url": "https://www.rootz.so/d/1OnvkW"
+        },
+        {
+          "name": "JPN 11.xx Base - Rootz part 6",
+          "url": "https://www.rootz.so/d/1GkE5Y"
+        },
+        {
+          "name": "JPN 11.xx Base - Vikingfile part 4",
+          "url": "https://vikingfile.com/f/mMXWg7aM9j"
+        },
+        {
+          "name": "JPN 11.xx Base - Vikingfile part 5",
+          "url": "https://vikingfile.com/f/9xQhHvHgDr"
+        },
+        {
+          "name": "JPN 11.xx Base - Vikingfile part 6",
+          "url": "https://vikingfile.com/f/YLqYqLGh0H"
         },
         {
           "name": "JPN exFAT 01.000 Base - DataNodes",
@@ -156535,6 +156611,35 @@
       ]
     },
     {
+      "titleId": "PPSA11545",
+      "title": "[exFAT] Gord Deluxe Edition",
+      "createdAt": "2026-12-13T20:40:48.229Z",
+      "version": "01.002",
+      "category": "game",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/5f46895cc07f8e32c80d185c7a436dd7aed882ede22bbc7e2fcc0bb33e4913fd",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/0fc35166ed5af3f03faa32cc7877d1626e2e22599d4aa55415386f3eba75ea34",
+      "description": "Region: USA\nRelease note: exFAT format — FW 01.002 — 4.xx BackPort\nContributor: pippo",
+      "downloadSource": "https://pub-d5f4def955404492b20262ad2a0dc12a.r2.dev/games_ps5_cache.json",
+      "downloadLinks": [
+        {
+          "name": "USA exFAT 01.002 Base - AKIA (exFAT)",
+          "url": "https://link-vault.org/c/YowB8KQz#AkiraBox"
+        },
+        {
+          "name": "USA exFAT 01.002 Base - VIKI (exFAT)",
+          "url": "https://link-vault.org/c/YowB8KQz#VikingFile"
+        },
+        {
+          "name": "USA exFAT 01.002 Base - DATA (exFAT)",
+          "url": "https://link-vault.org/c/YowB8KQz#DataNodes"
+        },
+        {
+          "name": "USA exFAT 01.002 Base - FileK (exFAT)",
+          "url": "https://link-vault.org/c/YowB8KQz#FileKeeper"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA29381",
       "title": "[exFAT] ANOMALITH Deluxe Edition",
       "createdAt": "2026-12-12T13:09:45.979Z",
@@ -162835,6 +162940,7 @@
       "titleId": "PPSA19936",
       "title": "[exFAT] Turok 3 Shadow of Oblivion",
       "createdAt": "2026-10-16T21:48:35.923Z",
+      "version": "01.000",
       "category": "game",
       "posterUrl": "https://pegasus-dl.dev/api/posters/caa05f7327fb10449175713409ec66a2a2bfa039a04e382c13c01377bc9f4c2b",
       "originalPosterUrl": "https://pegasus-dl.dev/api/posters/f0256d969d2b8ab0a48214d7f4ac13536366a7eac85de23322e74384d043c695",

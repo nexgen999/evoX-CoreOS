@@ -35,6 +35,12 @@
       <pubDate>0.14.0-beta.2</pubDate>
     </item>
     <item>
+      <title>Playmuth</title>
+      <link>https://github.com/GabrielSilla/Playmuth</link>
+      <description>Playmuth runs the Azimuth engine on PS5 as a native app. With it, you can run Forza Horizon 2 and Forza Horizon 3 in 4K, MSAA 4x and 60 FPS on PS5.</description>
+      <pubDate>1.63</pubDate>
+    </item>
+    <item>
       <title>PS5Term</title>
       <link>https://github.com/phantomptr/ps5term</link>
       <description>Terminal for jailbroken PS5: a built-in shell, SSH and SFTP, optional Alpine or Ubuntu Linux, and PS5 programs. Controller, keyboard or mouse.</description>
@@ -44,7 +50,7 @@
       <title>PS5Upload Play</title>
       <link>https://github.com/phantomptr/ps5upload</link>
       <description>Play a friend's PS5 game on your own PS5 with your controller. Open or join Play Rooms, chat and talk with the room, and set up Remote Play from the couch.</description>
-      <pubDate>13.1.34</pubDate>
+      <pubDate>13.1.35</pubDate>
     </item>
     <item>
       <title>Zork I-II-III</title>
@@ -497,6 +503,12 @@
       <pubDate>01.000.000</pubDate>
     </item>
     <item>
+      <title>ProsperoBlox</title>
+      <link>https://github.com/donoigabriel6-a11y/ProsperoBlox</link>
+      <description>Runs the native Android Roblox client on a jailbroken PS5 from your own arm64 APK or XAPK (not included), with keyboard and mouse support and a frame-rate counter. Built on the Hydroid Android loader.</description>
+      <pubDate>v1.0.1</pubDate>
+    </item>
+    <item>
       <title>Call of Duty 3</title>
       <link>https://github.com/KongaTime/Call-Of-Duty-3-PS5-Port</link>
       <description>Call of Duty 3 on PS5: Xbox 360 recompilation with an ISO launcher, up to 4K/60, mission progression and CoD3-styled achievements</description>
@@ -917,6 +929,12 @@
       <pubDate>0.14.0</pubDate>
     </item>
     <item>
+      <title>AlQuran</title>
+      <link>https://github.com/jet2230/ps5-al-quran</link>
+      <description>Read and recite the complete Quran on your TV: 114 surahs in Arabic with Yasser Ad-Dussary verse-by-verse audio, search, bookmarks and day/night themes.</description>
+      <pubDate>01.000.001</pubDate>
+    </item>
+    <item>
       <title>Homebrew UI Lab</title>
       <link>https://github.com/BlackBearRevived/ps5-homebrew-ui</link>
       <description>Explore themes and animated widgets for PS5 homebrew apps with your controller, from browsing the Cinema Library shelves to picking a country on the World Atlas.</description>
@@ -1088,7 +1106,7 @@
       <title>Crux2</title>
       <link>https://github.com/Press5elect/Crux2</link>
       <description>PCSX2 (PlayStation 2) as a standalone PS5 title on RADV, with a controller-first Big Picture library, network shares, USB disc drives and RetroAchievements.</description>
-      <pubDate>v1.0.26</pubDate>
+      <pubDate>v1.0.27</pubDate>
     </item>
     <item>
       <title>OGBox</title>
@@ -1361,6 +1379,12 @@
       <pubDate>0.8.4</pubDate>
     </item>
     <item>
+      <title>PS5 PC Game Launcher</title>
+      <link>https://github.com/sysophelper-droid/ps5pcgl</link>
+      <description>Launches your Steam, Epic, GOG and local Windows PC games natively on a jailbroken PS5, with QR sign-in, a private library and DualSense controls.</description>
+      <pubDate>1.4.0</pubDate>
+    </item>
+    <item>
       <title>Alembic</title>
       <link>https://github.com/fthdgn-gh/Alembic</link>
       <description>Converts PS5 and PS4 packages and game dumps between FPKG, exFAT, FFPKG, FFPFS and FFPFSC images, on the console or with a PC, also on SMB, NFS, WebDAV and FTP servers.</description>
@@ -1550,7 +1574,7 @@
       <title>ProsperoCraft</title>
       <link>https://github.com/mateo-cogeanu/ProsperoCraft</link>
       <description>Minecraft Java runs natively on PS5 with a Native Java 25 Runtime. Java ownership required. GUI: mihawk-99/PS5_VKHomebrewUI; icons: MultiMC/Prism.</description>
-      <pubDate>01.000.313</pubDate>
+      <pubDate>01.000.316</pubDate>
     </item>
     <item>
       <title>RingOut</title>
@@ -1670,7 +1694,7 @@
       <title>PS5 Cleanup</title>
       <link>https://github.com/xXBneutzerNameXx/PS5-Cleanup</link>
       <description>Cleans up a jailbroken PS5 like new without a reinstall: finds leftovers of games, homebrew and payloads and deletes only what you confirm.</description>
-      <pubDate>1.7</pubDate>
+      <pubDate>1.8</pubDate>
     </item>
     <item>
       <title>PS Play 3.0</title>

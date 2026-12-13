@@ -149,7 +149,7 @@ Les flux RSS et fichiers OPML générés automatiquement permettent de suivre en
 | Fbneo-Ps5 V2.5 | [v2.5](https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_emulator/fbneo-ps5/v2.5/fbneo-ps5_v2.5.elf) | `9b46d59d982e...` | FBNeo for ps5 |
 | Genplusgxps5 V2.4.0 | [v2.4.0](https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_emulator/genplusgxPS5/v2.4.0/genplusgxPS5_v2.4.0.elf) | `8185b699af0d...` | Port of Genesis-Plus-GX for PS55 |
 | Phu-Sandbox.Exit V1.0 | [Source-Fixe](https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_emulator/PHU-Sandbox.Exit/Source-Fixe/PHU-Sandbox.Exit_v1.0.elf) | `228462a0f7fc...` | addon for Markus-PHU Emupack |
-| Ps5-Romm V1.4.5 | [v1.4.5](https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_emulator/ps5-romm/v1.4.5/ps5-romm_v1.4.5.elf) | `18b1683ec408...` | ps5-romm for ps5 |
+| Ps5-Romm V1.4.5 | [v1.4.5](https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_emulator/ps5-romm/v1.4.5/ps5-romm_v1.4.5.elf) | `f55d3cec2d9e...` | ps5-romm for ps5 |
 | Snes9Xps5 V2.12 | [v2.12](https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_emulator/snes9xPS5/v2.12/snes9xPS5_v2.12.elf) | `2a7143dfe4c8...` | snes9x emulator |
 
 ### 📂 PS5 Fan
@@ -164,7 +164,7 @@ Les flux RSS et fichiers OPML générés automatiquement permettent de suivre en
 | Fan Target 75C V0.1 | [0.1](https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_fan/fan_target/0.1/fan_target_75c_v0.1.elf) | `4b52e09c48eb...` | fan_target keeps the PS5 fan controller at a selected target temperature while leaving the console |
 | Fan Target 80C V0.1 | [0.1](https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_fan/fan_target/0.1/fan_target_80c_v0.1.elf) | `ccf2e709218f...` | fan_target keeps the PS5 fan controller at a selected target temperature while leaving the console |
 | Fan Target 85C V0.1 | [0.1](https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_fan/fan_target/0.1/fan_target_85c_v0.1.elf) | `c37019c351c1...` | fan_target keeps the PS5 fan controller at a selected target temperature while leaving the console |
-| Fan Target V0.1 | [0.1](https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_fan/fan_target/0.1/fan_target_v0.1.elf) | `0bedeb564947...` | fan_target keeps the PS5 fan controller at a selected target temperature while leaving the console |
+| Fan Target V0.1 | [0.1](https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_fan/fan_target/0.1/fan_target_v0.1.elf) | `ccf2e709218f...` | fan_target keeps the PS5 fan controller at a selected target temperature while leaving the console |
 | Ps5-Fan-Control V0.3 | [v0.3](https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_fan/ps5-fan-control/v0.3/ps5-fan-control_v0.3.elf) | `b10b6b9b9c00...` | Small PS5 daemon payload ELF that sets the system fan temperature. |
 
 ### 📂 PS5 File Explorer
@@ -215,7 +215,7 @@ Les flux RSS et fichiers OPML générés automatiquement permettent de suivre en
 | Elf Arsenal V1.6.23 | [v1.6.23](https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_hen_loader/ELF_Arsenal/v1.6.23/ELF_Arsenal_v1.6.23.elf) | `20cdb0979ce6...` | Boîte à outils regroupant une collection complète de payloads utilitaires pour les consoles jailbreakées. |
 | Etahen V2.5B | [2.5B](https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_hen_loader/etaHEN/2.5B/etaHEN_v2.5B.bin) | `4845cac45095...` | Le Homebrew Enabler (HEN) de référence pour la PS5 avec serveurs de triche, plugins et gestionnaire de mémoire intégrés. |
 | Etahen-2.6B | [Source-Fixe](https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_hen_loader/etaHEN-Beta/Source-Fixe/etaHEN-2.6B.bin) | `512c74a9d6f5...` | etahen beta version experimental. |
-| Onionhen V1.0.0-Beta6 | [v1.0.0-beta6](https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_hen_loader/onionHEN/v1.0.0-beta6/onionHEN_v1.0.0-beta6.elf) | `59df71ea09c8...` | An all-in-one HEN and Toolbox for PlayStation 5. |
+| Onionhen V1.0.0-Beta7 | [v1.0.0-beta7](https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_hen_loader/onionHEN/v1.0.0-beta7/onionHEN_v1.0.0-beta7.elf) | `7a3dcbaef129...` | An all-in-one HEN and Toolbox for PlayStation 5. |
 | Pizza-Hen V2.00 | [v2.00](https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_hen_loader/PIZZA-HEN/v2.00/PIZZA-HEN_v2.00.elf) | `8535d399612d...` | PIZZA HEN is an experimental all-in-one PS5 homebrew environment. |
 | Pldmgr V0.6.6 | [v0.6.6](https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_hen_loader/PS5_Payload_Manager/v0.6.6/pldmgr_v0.6.6.elf) | `43817f3d8bc7...` | Interface d |
 | Prosperomgr | [v1.2.1](https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_hen_loader/ProsperoMgr/v1.2.1/ProsperoMgr.elf) | `f9240e53ac5f...` | A Web-Based All-In-One homebrew manager for your PlayStation 5 |
@@ -260,7 +260,7 @@ Les flux RSS et fichiers OPML générés automatiquement permettent de suivre en
 
 | Application | Version | Empreinte SHA-256 | Description |
 | :--- | :--- | :--- | :--- |
-| Anypad-Ps5 V0.6.0 | [Source-Fixe](https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_pad_utility/Any-Pad-ps5/Source-Fixe/AnyPad-PS5_v0.6.0.elf) | `46f72333f96f...` | Connect your Bluetooth controllers to your PS5 console. |
+| Anypad-Ps5 V0.6.0 | [Source-Fixe](https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_pad_utility/Any-Pad-ps5/Source-Fixe/AnyPad-PS5_v0.6.0.elf) | `1427f75f240a...` | Connect your Bluetooth controllers to your PS5 console. |
 | Fgg-Xsense V1.1 | [1.1](https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_pad_utility/FGG-XSense/1.1/FGG-XSense_v1.1.elf) | `55195ccb02fb...` | Use an Xbox controller on a jailbroken PlayStation 5. |
 | Ghost-Toothapi | [Source-Fixe](https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_pad_utility/ghost-toothAPI/Source-Fixe/ghost-toothAPI.elf) | `744277a72a26...` | ghost-toothAPI. |
 | Omnipad-Ps5 V1.0.4-Hotfix1 | [v1.0.4-hotfix1](https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_pad_utility/OmniPad-PS5/v1.0.4-hotfix1/OmniPad-PS5_v1.0.4-hotfix1.elf) | `00677d6cfac7...` | Universal controller engine and Web Dashboard for PlayStation 5 (FW 7.00 - 13.60). |
@@ -329,12 +329,12 @@ Les flux RSS et fichiers OPML générés automatiquement permettent de suivre en
 | Airpsx V0.19 | [0.19](https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_server/airpsx/0.19/airpsx_v0.19.elf) | `ae025ca7727b...` | AirPSX server tool for PS5 ecosystem. |
 | Elfldr V0.28 | [v0.28](https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_server/elfldr/v0.28/elfldr_v0.28.elf) | `66968bae6159...` | ELF Loader utility. Port: 9020 / 9021 |
 | Ftpsrv Drakmor V1.16-Ng-Stable | [1.16-ng-stable](https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_server/ftpsrv_drakmor/1.16-ng-stable/ftpsrv_drakmor_v1.16-ng-stable.elf) | `6f13d230916f...` | Drakmor |
-| Ftpsrv Ps5-Payload V0.22 | [v0.22](https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_server/ftpsrv_ps5-payload/v0.22/ftpsrv_ps5-payload_v0.22.elf) | `5e845b93dac8...` | FTP server background daemon. Port: 21 |
+| Ftpsrv Ps5-Payload V0.22 | [v0.22](https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_server/ftpsrv_ps5-payload/v0.22/ftpsrv_ps5-payload_v0.22.elf) | `50a5d2bb188a...` | FTP server background daemon. Port: 21 |
 | Gdbsrv V0.9 | [v0.9](https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_server/gdbsrv/v0.9/gdbsrv_v0.9.elf) | `fc91ea233cdb...` | GDB Debugger server payload. Port: 1234 |
-| Klogsrv V0.9 | [v0.9](https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_server/klogsrv/v0.9/klogsrv_v0.9.elf) | `e828ec144231...` | Kernel log server daemon. Port: 3232 |
+| Klogsrv V0.9 | [v0.9](https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_server/klogsrv/v0.9/klogsrv_v0.9.elf) | `7e89c33eb90d...` | Kernel log server daemon. Port: 3232 |
 | Ps5-Ezremote-Client V2.22 | [2.22](https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_server/ps5-ezremote-client/2.22/ps5-ezremote-client_v2.22.elf) | `ae5b9593ef9f...` | Easy remote client application for PS5. |
 | Ps5-Ezremote-Server V1.13 | [1.13](https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_server/ps5-ezremote-server/1.13/ps5-ezremote-server_v1.13.elf) | `0563ed163a92...` | Easy remote server component. Port: 8080 |
-| Ps5Upload V13.1.34 | [v13.1.34](https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_server/ps5upload/v13.1.34/ps5upload_v13.1.34.elf) | `4a135341d8ef...` | PS5 Upload server / tool. Port: 9025 |
+| Ps5Upload V13.1.35 | [v13.1.35](https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_server/ps5upload/v13.1.35/ps5upload_v13.1.35.elf) | `768636f80de9...` | PS5 Upload server / tool. Port: 9025 |
 | Websrv V0.34 | [v0.34](https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_server/websrv/v0.34/websrv_v0.34.elf) | `54730c867c6e...` | HTTP Web server payload. Port: 8080 |
 | Zftpd-Ps5-V1.7.1 | [v1.7.1](https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_server/zftpd/v1.7.1/zftpd-ps5-v1.7.1.elf) | `5a7cf2ff5d73...` | FTP server payload for PS5. Port: 21 |
 | Zftpd-Ps5-Zhttp-V1.7.1 | [v1.7.1](https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_server/zftpd/v1.7.1/zftpd-ps5-zhttp-v1.7.1.elf) | `833adfc1f227...` | FTP server payload for PS5. Port: 21 |
@@ -361,7 +361,7 @@ Les flux RSS et fichiers OPML générés automatiquement permettent de suivre en
 | Ps Game State Lib V0.1 | [v0.1](https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_utility/PS_Game_State_Lib/v0.1/PS_Game_State_Lib_v0.1.elf) | `a550e1494b0f...` | Standalone PS5 game-state detection payload - webui ps5ip:9877 . |
 | Ps-Discordpresence V0.01 | [v0.01](https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_utility/PS-DiscordPresence/v0.01/PS-DiscordPresence_v0.01.elf) | `375cf619ea6f...` | PS5 game activity service with a local status endpoint and a Python Discord RPC bridge. |
 | Ps5-Date-Time-Sync V1.0.0 | [v1.0.0](https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_utility/ps5-date-time-sync/v1.0.0/ps5-date-time-sync_v1.0.0.elf) | `918062298038...` | A lightweight, standalone PS5 payload that restores the console |
-| Ps5-Power-Payloads-Project V1.0 | [1.0](https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_utility/PS5-Power-Payloads-Project/1.0/PS5-Power-Payloads-Project_v1.0.elf) | `1a36a01c92cd...` | PS5-Power-Payloads-Project utility. |
+| Ps5-Power-Payloads-Project V1.0 | [1.0](https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_utility/PS5-Power-Payloads-Project/1.0/PS5-Power-Payloads-Project_v1.0.elf) | `42ed7983619a...` | PS5-Power-Payloads-Project utility. |
 | Unrar-Ps5 V1.4.0 | [v1.4.0](https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_utility/unrar-ps5/v1.4.0/unrar-ps5_v1.4.0.elf) | `2ef04b0bc8fc...` | PS5 ELF payload for extracting RAR and 7z archives on a jailbroken PS5 and installing extracted apps into a configurable layout.. |
 
 ### 📂 PS5 Video Player
@@ -432,7 +432,6 @@ Les flux RSS et fichiers OPML générés automatiquement permettent de suivre en
 | :--- | :--- | :--- | :--- |
 | Castation-0.4.0 | [v0.4.0](https://github.com/BrinooTk/castation/releases/download/v0.4.0/castation-0.4.0.zip) | `6b17a8feaf3a...` | Dreamcast flycast emu for ps5 |
 | Flycast-Ps5-2026.10.06 | [v2026.10.06-run14](https://github.com/rpf16rj/flycast-ps5-libretro-core/releases/download/v2026.10.06-run14/flycast-ps5-2026.10.06.zip) | `c53a603af916...` | flycast-ps5-libretro-core |
-| Markus Phu-Emupack Dreamcast.Ps5 | [Source-Fixe](https://github.com/nexgen999/Evox_PS5PKG_Private/releases/download/v3.0/Markus_PHU-EmuPack_Dreamcast.PS5.rar) | `65e1ab652c46...` | Markus_PHU-EmuPack_Dreamcast.PS5 |
 | Markus Phu-Emupack Ps1-Tool.Ps5 | [Source-Fixe](https://github.com/nexgen999/Evox_PS5PKG_Private/releases/download/v3.0/Markus_PHU-EmuPack_PS1-Tool.PS5.rar) | `f2abb56e05c0...` | EmuPack_PS1-Tool.PS5 |
 | Markus Phu-Emupack-Neogeo.Ps5 | [Source-Fixe](https://github.com/nexgen999/Evox_PS5PKG_Private/releases/download/v3.0/Markus_PHU-EmuPack-NeoGeo.PS5.rar) | `dff3c2733ff0...` | EmuPack-NeoGeo.PS5 |
 | Markus Phu-Emupack-Nes.Ps5 | [Source-Fixe](https://github.com/nexgen999/Evox_PS5PKG_Private/releases/download/v3.0/Markus_PHU-EmuPack-Nes.PS5.rar) | `f953c80adf59...` | EmuPack-Nes.PS5 |
@@ -499,7 +498,7 @@ Les flux RSS et fichiers OPML générés automatiquement permettent de suivre en
 | Capy Mobile | Khalifa Al-Khatri | [0.5.0](https://github.com/khalifa007/CapyMobile/releases/download/v0.5.0/CapyMobile-00.005.000.zip) | `80b14507838c...` | Java phone games (J2ME) on the PS5: a native homebrew emulator app |
 | CD Player | LoZazaMastro | [1.1.2](https://github.com/LoZazaMastro/CD-Player/releases/download/v1.1.2/PPSA98427.zip) | `f394c3a84ce6...` | Rediscover your audio CDs and fall in love with your music again: a native PS5 player with USB drive support, album art and reactive visuals. |
 | Cloud Play | tertiumndatur | [1.0.1](https://github.com/tertiumndatur/ps5-cloud-play/releases/download/v1.0.1/CloudPlay-PS5.zip) | `2ae7c27112dd...` | A Chiaki-based cloud streaming client for PS5 that streams games from the PS Plus Premium catalog. |
-| Crux2 | Press5elect | [v1.0.26](https://github.com/Press5elect/Crux2/releases/download/v1.0.26/Crux2-v1.0.26.zip) | `c7257da4a074...` | PCSX2 (PlayStation 2) as a standalone PS5 title on RADV, with a controller-first Big Picture library, network shares, USB disc drives and RetroAchievements. |
+| Crux2 | Press5elect | [v1.0.27](https://github.com/Press5elect/Crux2/releases/download/v1.0.27/Crux2-v1.0.27.zip) | `33abb073435a...` | PCSX2 (PlayStation 2) as a standalone PS5 title on RADV, with a controller-first Big Picture library, network shares, USB disc drives and RetroAchievements. |
 | CycleStation | Jonathan Burtenshaw | [1.1.1](https://github.com/JJBurtenshaw/CycleStation-PS5/releases/download/v1.1.1/CycleStation-PS5-v1.1.1.zip) | `fd5fda22f6b0...` | A cycle-accurate Super Nintendo / Super Famicom emulator for jailbroken PS5 |
 | EglantinePS5 | Heyde Moura | [1.000.004](https://github.com/heydemoura/EglantinePS5/releases/download/v1.000.004/EglantinePS5-v1.000.004.zip) | `8b7c5121858b...` | VERY experimental Nintendo Switch 2 emulator port for PS5 |
 | Emby5 | bornaradusin | [1.3.6](https://github.com/bornaradusin/Emby5/releases/download/1.3.6/Emby5-1.3.6.zip) | `8533c1848836...` | A native Emby/Jellyfin client for PlayStation 5 with media playback, optional Seerr requests, IPTV and VOD |
@@ -535,6 +534,7 @@ Les flux RSS et fichiers OPML générés automatiquement permettent de suivre en
 | PlayKaraoke | PlayKaraoke | [0.3.0](https://github.com/PlayKaraoke/PS5-PlayKaraoke-Player/releases/download/v0.3.0/PLKR00001.zip) | `2cb11756c973...` | Offline karaoke player for jailbroken PS5: CDG (MP3+G) and 4K MP4 playback, real-time ±12 semitone pitch shifting, fair singer rotation, and song requests from phones via QR code. |
 | Porpoise | Ruben Ripalda | [5.0](https://github.com/elripalda/Porpoise-Dolphin-Emulator-for-PS5/releases/download/v5.0/Porpoise-5.0.zip) | `e373d6f7e83d...` | A native GameCube and Wii emulator for jailbroken PS5, powered by Dolphin. Cover-flow library, box art, memory cards, original music. |
 | Prospero Hi-Fi | Anime0t4ku | [2.2.0](https://github.com/Anime0t4ku/Prospero-Hi-Fi/releases/download/v2.2.0/prospero-hifi.zip) | `9925a19f57a0...` | A Music Player for hombrew enabled PS5 with lossless audio as the main focus. It's heavily based on my MiSTer Hi-FI project. |
+| ProsperoBlox | grfn | [v1.0.1](https://github.com/donoigabriel6-a11y/ProsperoBlox/releases/download/v1.0.1/PPSA90001.zip) | `281c2cdc3471...` | Runs the native Android Roblox client on a jailbroken PS5 from your own arm64 APK or XAPK (not included), with keyboard and mouse support and a frame-rate counter. Built on the Hydroid Android loader. |
 | ProsperoEden (Mirror) | BlackBearReloaded | [1.000.111](https://github.com/heydemoura/ProsperoEden/releases/download/v1.000.111/ProsperoEden-v1.000.111.zip) | `5177d7cfa47b...` | Unofficial Eden emulator port for PS5. |
 | ProsperoLight | BlackBearRevived | [1.000.300](https://github.com/BlackBearRevived/ProsperoLight/releases/download/1.000.300/PPSA99002.zip) | `0cb83bf0da3d...` | Unofficial Moonlight game streaming port for PS5. |
 | ProsperoRadio | BlackBearRevived | [1.000.100](https://github.com/BlackBearRevived/ProsperoRadio/releases/download/1.000.100/PPSA99001.zip) | `449e9e98377b...` | Native internet radio for PS5: browse, search and play Radio Browser stations with a controller-first interface. |
@@ -545,7 +545,7 @@ Les flux RSS et fichiers OPML générés automatiquement permettent de suivre en
 | PS5-ECAM | premohq | [5.1.0](https://github.com/premohq/PlayTendoh/releases/download/v5.1.0/PS5-ECAM-v5.1.0.zip) | `c6a0c0b50617...` | Wii U, 3DS, DS and Switch emulation for jailbroken PS5, built on Cemu, Azahar, melonDS and Eden, with one launcher for all four. |
 | PS5MC (Kodi) | Notedop | [22.000.004](https://github.com/Notedop/xbmc-ps5/releases/download/22.000.004/PPSA99420.zip) | `f16e841940f7...` | PS5MC, an unofficial port of the Kodi 22 media center for PS5, with a 4K GPU interface, hardware H.264, HEVC and VP9 decoding and HDR output. |
 | PS5SX2 | Sword | [vk-285-355](https://github.com/Swordpdf/PS5SX2/releases/download/vk-285-355/PS5SX2-vk-285-355.zip) | `ebd1eec529c7...` | PCSX2 port for PS5 that runs PS2 games natively with a Vulkan renderer, up to 6x resolution and settings from your phone. Bring your own BIOS and games. |
-| PS5Upload Play | phantomptr | [13.1.34](https://github.com/phantomptr/ps5upload/releases/download/v13.1.34/PS5Upload-Play-FAKE99261-13.1.34.zip) | `a97762f64298...` | Play a friend's PS5 game on your own PS5 with your controller. Open or join Play Rooms, chat and talk with the room, and set up Remote Play from the couch. |
+| PS5Upload Play | phantomptr | [13.1.35](https://github.com/phantomptr/ps5upload/releases/download/v13.1.35/PS5Upload-Play-FAKE99261-13.1.35.zip) | `d1d16f053237...` | Play a friend's PS5 game on your own PS5 with your controller. Open or join Play Rooms, chat and talk with the room, and set up Remote Play from the couch. |
 | PS5X360 | BrinooTk | [v1.0.2](https://github.com/BrinooTk/PS5X360/releases/download/v1.0.2/PPSA50011.zip) | `230359c2638f...` | Experimental Xbox 360 emulator for PlayStation 5, built on Xenia Canary with native audio, DualSense input and RADV Vulkan graphics. |
 | PS64 | dantaipan | [01.000.007](https://github.com/dantaipan/PS64/releases/download/01.000.007/PPSA06464.zip) | `2825a7f33453...` | Play the Commodore 64 on PS5: stream and control a C64 Ultimate, or use the built-in VICE emulator, with Assembly64 search. |
 | PSBox Cloud Gaming | RafaelNGP | [1.9.4](https://github.com/RafaelNGP/psbox-cloud-gaming/releases/download/v1.9.4/PPSA99810.zip) | `f1e66f3488f9...` | Unofficial Xbox Cloud Gaming client: stream the cloud catalog, your own games and your own Xbox (Remote Play) at 1080p60 with sound, using the DualSense as an Xbox controller. |
@@ -668,10 +668,11 @@ Les flux RSS et fichiers OPML générés automatiquement permettent de suivre en
 | OutRunners PS5 | Jonathan Burtenshaw | [1.0.0](https://github.com/JJBurtenshaw/OutRunners-PS5/releases/download/v1.0.0/OutRunners-PS5-v1.0.0.zip) | `ac82dc34a5e0...` | Native PlayStation 5 homebrew port of the OutRunners arcade game. |
 | Parasite Eve 2 PS5 | GUMMIBRI | [v0.3.9.8-ps5-beta](https://github.com/GUMMIBRI/parasite-eve-ii-pc/releases/download/v0.3.9.8-ps5-beta/Parasite-Eve-2-PS5-0.3.9.8-beta.zip) | `50cf9a958893...` | Discord: https://discord.gg/Yg88tHYXK. PS5 beta: Modern screen-relative stick/D-pad movement, Classic selectable, optional HD rooms and app-local saves. Requires own USA discs. |
 | Parasite Eve PS5 | GUMMIBRI | [1.3.0b](https://github.com/GUMMIBRI/parasite-eve-ps5/releases/download/v1.3.0b/Parasite-Eve-PS5-v1.3.0b.zip) | `c09047b750f2...` | Parasite Eve 1&2 Port community: https://discord.gg/Yg88tHYXK. Requires your own North American discs in app/parasite-eve-data/discs/{disc1,disc2}.bin. Unified controller menu: L3+R3 opens, L1/R1... |
+| Playmuth | Gabriel Silla | [1.63](https://github.com/GabrielSilla/Playmuth/releases/download/v1.63/Playmuth-1.63.zip) | `843cd85ef2b5...` | Playmuth runs the Azimuth engine on PS5 as a native app. With it, you can run Forza Horizon 2 and Forza Horizon 3 in 4K, MSAA 4x and 60 FPS on PS5. |
 | PokeMMO Prospero | Shabbypenguin | [v1.0.7](https://github.com/Shabbypenguin/PokeMMO-Prospero/releases/download/v1.0.7/PPSA98001.zip) | `86f7391e54cf...` | Runs the official, unmodified PokeMMO Linux client natively on a jailbroken PS5. |
 | Pokémon Prosperous Platinum | cybervisi0n | [0.2.8](https://github.com/cybervisi0n/pokeplatinum/releases/download/v0.2.8/release_ps5.zip) | `f1a2d1d9cdf4...` | Pokémon Platinum decomp port for the PS5 |
 | Prospero Chain | FSKiller | [01.000.001](https://github.com/FSKiller/Prospero-Chain/releases/download/01.000.001/Prospero-Chain-PS5-01.000.001.zip) | `0d8c91aacef9...` | Experimental native PS5 port of Astral Chain. Requires a private PC build from your own game files; the public ZIP is a setup shell. |
-| ProsperoCraft | mateo-cogeanu | [01.000.313](https://github.com/mateo-cogeanu/ProsperoCraft/releases/download/01.000.313/PPSA99874.zip) | `1668a9384039...` | Minecraft Java runs natively on PS5 with a Native Java 25 Runtime. Java ownership required. GUI: mihawk-99/PS5_VKHomebrewUI; icons: MultiMC/Prism. |
+| ProsperoCraft | mateo-cogeanu | [01.000.316](https://github.com/mateo-cogeanu/ProsperoCraft/releases/download/01.000.316/PPSA99874.zip) | `2d85a2fabd17...` | Minecraft Java runs natively on PS5 with a Native Java 25 Runtime. Java ownership required. GUI: mihawk-99/PS5_VKHomebrewUI; icons: MultiMC/Prism. |
 | ProsperoLichess | BlackBearRevived | [1.000.000](https://github.com/BlackBearRevived/ProsperoLichess/releases/download/1.000.000/PPSA99009.zip) | `60b38c644e64...` | Native Lichess client: play online, puzzles and Lichess TV |
 | ProsperoPuzzles | BlackBearRevived | [1.000.030](https://github.com/BlackBearRevived/ProsperoPuzzles/releases/download/1.000.030/PPSA99006.zip) | `b947fdd077e0...` | 50 native logic puzzles for PlayStation 5 homebrew |
 | ProsperoWake | mgoodings | [build-76](https://github.com/mgoodings/ProsperoWake/releases/download/build-76/ProsperoWake-build-76.zip) | `5b23131fbafc...` | Native PS5 port of The Legend of Zelda: The Wind Waker, with USA/PAL support, 4K output, HD textures, PlayStation controls and gameplay improvements. |
@@ -723,6 +724,7 @@ Les flux RSS et fichiers OPML générés automatiquement permettent de suivre en
 | Application | Auteur | Version | Empreinte SHA-256 | Description |
 | :--- | :--- | :--- | :--- | :--- |
 | Alembic | Fatih Doğan | [0.8.4](https://github.com/fthdgn-gh/Alembic/releases/download/v0.8.4/alembic-app-v0.8.4.zip) | `db04fe01aaac...` | Converts PS5 and PS4 packages and game dumps between FPKG, exFAT, FFPKG, FFPFS and FFPFSC images, on the console or with a PC, also on SMB, NFS, WebDAV and FTP servers. |
+| AlQuran | Zahir Ali | [01.000.001](https://github.com/jet2230/ps5-al-quran/releases/download/01.000.001/PPSA99040.zip) | `2d36bbbca469...` | Read and recite the complete Quran on your TV: 114 surahs in Arabic with Yasser Ad-Dussary verse-by-verse audio, search, bookmarks and day/night themes. |
 | Art Swap | Gary Riches | [1.4.0](https://github.com/griches/PS5_ArtSwap/releases/download/v1.4.0/PS5_ArtSwap-v1.4.0.zip) | `a0cc6ec20225...` | Change any title's home-screen icon, background, logo and music with SteamGridDB art or pictures from your phone, keep the originals, and move or hide home-screen tiles. |
 | Breeze | Milad | [1.9.1](https://github.com/MiladRTX/Breeze/releases/download/v1.9.1/PPSA92878.zip) | `1feb0321a4b7...` | Custom fan curve for the PS5: choose how fast the fan runs at each temperature, with live readings, 24-hour history and presets. |
 | Chiral-FTP | Herbrax | [1.3](https://github.com/Herbrax/Chiral-FTP/releases/download/v1.3/chiral-ftp-ps5-1.3.zip) | `6771c08b0c76...` | File manager, FTP server, FTP/SFTP client and browser web app for the PS5, with Quick connect to chiral-ftp on your Switch, Mac, Windows or Linux. |
@@ -765,9 +767,10 @@ Les flux RSS et fichiers OPML générés automatiquement permettent de suivre en
 | PS5 Backup Center | Console Center Studio | [3.3.0](https://github.com/consolecenterstudio/ps5-backup-center/releases/download/v3.3.0/PPSA99950.zip) | `075b33238c99...` | Back up and restore your whole PS5: games, apps, saves, captures and settings. Automatic backups and simple transfers to USB, NAS, cloud or another PS5, from your TV or browser. |
 | PS5 Browser | Vibe-Code-Jesus | [native-v01.000.012](https://github.com/Vibe-Code-Jesus/PS5Browser-Releases/releases/download/native-v01.000.012/PS5Browser-Native-01.000.012-Preview.zip) | `9b4f73803560...` | A PS5 web browser with tabbed browsing, a download manager, archive extraction, supported exFAT conversion, TorBox integration, media playback, CAPTCHA tools and in-app updates. |
 | PS5 Center | Console Center Studio | [1.0.0](https://github.com/consolecenterstudio/ps5-center/releases/download/v1.0.0/PPSA99951.zip) | `f3c349abece0...` | Remote play, parental controls and every PS5 in your home from your TV or browser. Install on several consoles, browse games, view activity, captures and console health. |
-| PS5 Cleanup | da_Chris86 | [1.7](https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.7/PS5Cleanup_App_1.7.zip) | `03fb296e9e10...` | Cleans up a jailbroken PS5 like new without a reinstall: finds leftovers of games, homebrew and payloads and deletes only what you confirm. |
+| PS5 Cleanup | da_Chris86 | [1.8](https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.8/PS5Cleanup_App_1.8.zip) | `e90670918c22...` | Cleans up a jailbroken PS5 like new without a reinstall: finds leftovers of games, homebrew and payloads and deletes only what you confirm. |
 | PS5 FSR4 Showcase | BlackBearReloaded | [01.000.012](https://github.com/BlackBearRevived/ps5-fsr4/releases/download/v01.000.012/ps5-fsr4-showcase-01.000.012-PPSA99011.zip) | `3441ac0e0214...` | Explore a city at dusk and compare FSR4 upscaling with native and bilinear rendering in split-screen views at 1080p, 1440p and 4K. |
 | PS5 OpenGL Showcase | BlackBearReloaded | [1.0.4](https://github.com/BlackBearRevived/ps5-opengl/releases/download/v1.0.4/ps5-opengl-showcase-1.0.4-PPSA99005.zip) | `2b00e567901e...` | Watch particles trace a glowing knot above a field of gems in this OpenGL 4.6 demo, with live frame-rate and resolution readouts. |
+| PS5 PC Game Launcher | sysophelper | [1.4.0](https://github.com/sysophelper-droid/ps5pcgl/releases/download/v1.4.0/PPSA99587-1.4.0.zip) | `a2e6105c7872...` | Launches your Steam, Epic, GOG and local Windows PC games natively on a jailbroken PS5, with QR sign-in, a private library and DualSense controls. |
 | PS5Buddy | grzegorz2047 | [v1.0.1](https://github.com/grzegorz2047/PS5Buddy/releases/download/v1.0.1/PPSA83602.zip) | `713f6dd4fb4d...` | Standalone full-duplex voice AI companion running Haru-4B and Qwen3-ASR locally on the PS5 GPU, with a TV HUD, QR setup, smartphone browser calls and built-in model downloads. |
 | PS5LM | Mert Cobanov | [0.11.0](https://github.com/cobanov/PS5LM/releases/download/v0.11.0/ps5lm-app-v0.11.0.zip) | `5421748f7008...` | Runs language and decision models on the PS5's GPU with llama.cpp and serves them to your network over OpenAI and Anthropic APIs. Decision models powered by Ollaya. |
 | PS5LM Plus | Abhiram | [0.8.4](https://github.com/abhi245y/PS5LM-Plus/releases/download/v0.8.4/ps5lm-plus-v0.8.4.zip) | `5f4b4aad87c3...` | Runs local language models (GGUF, llama.cpp) on the PS5's GPU, with a dashboard on the TV, model downloads, and a chat and OpenAI-compatible API for your network. |
@@ -877,6 +880,7 @@ Ce projet agrège et structure le travail des développeurs de la scène PS5 :
 - **GUMMIBRI** : [RingOut (ProsperoStore)](https://prosperostore.net/app/PPSA99875)
 - **GUMMIBRI** : [Soulcalibur I PS5 (ProsperoStore)](https://prosperostore.net/app/PPSA99841)
 - **GUMMIBRI** : [The 3rd Birthday (ProsperoStore)](https://prosperostore.net/app/PPSA77025)
+- **Gabriel Silla** : [Playmuth (ProsperoStore)](https://prosperostore.net/app/FAKE78002)
 - **Gary Riches** : [Art Swap (ProsperoStore)](https://prosperostore.net/app/PPSA99318)
 - **Gary Riches** : [Burnout 3 (ProsperoStore)](https://prosperostore.net/app/PPSA99316)
 - **Gary Riches** : [DevilutionX for PlayStation 5 (ProsperoStore)](https://prosperostore.net/app/PPSA99308)
@@ -951,7 +955,6 @@ Ce projet agrège et structure le travail des développeurs de la scène PS5 :
 - **Markus_PHU** : [EmuPack_PS1-Tool.PS5](https://github.com/nexgen999/Evox_PS5PKG_Private/releases/download/v3.0/Markus_PHU-EmuPack_PS1-Tool.PS5.rar)
 - **Markus_PHU** : [Markus_PHU-EmuPack-KI-Arcade.Collection.PS5](https://github.com/nexgen999/Evox_PS5PKG_Private/releases/download/v3.0/Markus_PHU-EmuPack-KI-Arcade.Collection.PS5.pkg)
 - **Markus_PHU** : [Markus_PHU-EmuPack-Paprium-Port.PS5](https://github.com/nexgen999/Evox_PS5PKG_Private/releases/download/v3.0/Markus_PHU-EmuPack-Paprium-Port.PS5.pkg)
-- **Markus_PHU** : [Markus_PHU-EmuPack_Dreamcast.PS5](https://github.com/nexgen999/Evox_PS5PKG_Private/releases/download/v3.0/Markus_PHU-EmuPack_Dreamcast.PS5.rar)
 - **Master0** : [PS5Webit-Nexgen999_Installer](https://github.com/nexgen999/Evox_PS5PKG_Private/releases/download/v1.0/PS5PKG_PS5Webit-Nexgen999_Installer_v1.00.pkg)
 - **Master0** : [evoX-CoreOS_Start-Page](https://github.com/nexgen999/evoX-CoreOS_Start-Page/releases/download/v1.00/EVXS40000.pkg)
 - **MasterPS0** : [PS5-Power-Payloads-Project](https://github.com/MasterPS0/PS5-Power-Payloads-Project)
@@ -1052,6 +1055,7 @@ Ce projet agrège et structure le travail des développeurs de la scène PS5 :
 - **Youss Riaal** : [Bounce Tales (ProsperoStore)](https://prosperostore.net/app/BNTL00001)
 - **Youss Riaal** : [Forgotten Warrior Remastered (ProsperoStore)](https://prosperostore.net/app/FWRG00001)
 - **Youss Riaal** : [SP FL 27 (ProsperoStore)](https://prosperostore.net/app/PPSA27027)
+- **Zahir Ali** : [AlQuran (ProsperoStore)](https://prosperostore.net/app/PPSA99040)
 - **ZazaMastro** : [The Simpsons Game (ProsperoStore)](https://prosperostore.net/app/PPSA74207)
 - **ZiZc3** : [XPSemu](https://github.com/ZiZc3/XPSemu)
 - **abhi245y** : [Spot5 (ProsperoStore)](https://prosperostore.net/app/PPSA99061)
@@ -1102,6 +1106,7 @@ Ce projet agrège et structure le travail des développeurs de la scène PS5 :
 - **exploitizm** : [Mario Kart World: Pit Stop (ProsperoStore)](https://prosperostore.net/app/PPSA99193)
 - **futurepr0n** : [PSteroid5 (ProsperoStore)](https://prosperostore.net/app/PPSA77305)
 - **gcoding97** : [PS5-Game-Compressor fork](https://github.com/gcoding97/PS5-Game-Compressor)
+- **grfn** : [ProsperoBlox (ProsperoStore)](https://prosperostore.net/app/PPSA90001)
 - **grzegorz2047** : [PS5Buddy (ProsperoStore)](https://prosperostore.net/app/PPSA83602)
 - **grzegorz2047** : [TrinityX360 (ProsperoStore)](https://prosperostore.net/app/PPSA83600)
 - **grzegorz2047** : [TrinityXSX (ProsperoStore)](https://prosperostore.net/app/PPSA83601)
@@ -1199,6 +1204,7 @@ Ce projet agrège et structure le travail des développeurs de la scène PS5 :
 - **shwan-ps5** : [Pulse (ProsperoStore)](https://prosperostore.net/app/PPSA99993)
 - **smoxa** : [ps5-new-overlay](https://github.com/smoxa/ps5-new-overlay)
 - **sub0x00001** : [pad2c](https://github.com/sub0x00001/pad2c)
+- **sysophelper** : [PS5 PC Game Launcher (ProsperoStore)](https://prosperostore.net/app/PPSA99587)
 - **tertiumndatur** : [Cloud Play (ProsperoStore)](https://prosperostore.net/app/PPSA99600)
 - **thelinkin3000** : [Halo: Combat Evolved (ProsperoStore)](https://prosperostore.net/app/PPSA99500)
 - **tsuramatsu1** : [PSP5 (ProsperoStore)](https://prosperostore.net/app/PPSA99131)

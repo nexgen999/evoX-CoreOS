@@ -72,6 +72,20 @@
       "source": "https://github.com/leolobato/playden-ps5"
     },
     {
+      "name": "Playmuth",
+      "filename": "FAKE78002.zip",
+      "url": "https://github.com/GabrielSilla/Playmuth/releases/download/v1.63/Playmuth-1.63.zip",
+      "local_path": "downloads/apps/homebrew_page/game/FAKE78002/1.63/FAKE78002.zip",
+      "description": "Playmuth runs the Azimuth engine on PS5 as a native app. With it, you can run Forza Horizon 2 and Forza Horizon 3 in 4K, MSAA 4x and 60 FPS on PS5.",
+      "version": "1.63",
+      "category": "Games",
+      "kind": "game",
+      "titleid": "FAKE78002",
+      "author": "Gabriel Silla",
+      "checksum": "843cd85ef2b59560c183843093b05a333f5f198d769b073a84b0755f314a16d8",
+      "source": "https://github.com/GabrielSilla/Playmuth"
+    },
+    {
       "name": "PS5Term",
       "filename": "FAKE99260.zip",
       "url": "https://github.com/phantomptr/ps5term/releases/download/00.001.005/PS5Term-00.001.005.zip",
@@ -88,15 +102,15 @@
     {
       "name": "PS5Upload Play",
       "filename": "FAKE99261.zip",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.34/PS5Upload-Play-FAKE99261-13.1.34.zip",
-      "local_path": "downloads/apps/homebrew_page/app/FAKE99261/13.1.34/FAKE99261.zip",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.35/PS5Upload-Play-FAKE99261-13.1.35.zip",
+      "local_path": "downloads/apps/homebrew_page/app/FAKE99261/13.1.35/FAKE99261.zip",
       "description": "Play a friend's PS5 game on your own PS5 with your controller. Open or join Play Rooms, chat and talk with the room, and set up Remote Play from the couch.",
-      "version": "13.1.34",
+      "version": "13.1.35",
       "category": "Apps",
       "kind": "app",
       "titleid": "FAKE99261",
       "author": "phantomptr",
-      "checksum": "a97762f64298774236726fedd9373a30eed9a6fc9cea4eff33c2368360609565",
+      "checksum": "d1d16f053237ca13ee93f2fd4eb3684be4ae2f2e4b1f4e1ca2c7ff943ae2dd29",
       "source": "https://github.com/phantomptr/ps5upload"
     },
     {
@@ -1150,6 +1164,20 @@
       "source": "https://github.com/MrRobotto512/GameLib"
     },
     {
+      "name": "ProsperoBlox",
+      "filename": "PPSA90001.zip",
+      "url": "https://github.com/donoigabriel6-a11y/ProsperoBlox/releases/download/v1.0.1/PPSA90001.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA90001/v1.0.1/PPSA90001.zip",
+      "description": "Runs the native Android Roblox client on a jailbroken PS5 from your own arm64 APK or XAPK (not included), with keyboard and mouse support and a frame-rate counter. Built on the Hydroid Android loader.",
+      "version": "v1.0.1",
+      "category": "Apps",
+      "kind": "app",
+      "titleid": "PPSA90001",
+      "author": "grfn",
+      "checksum": "281c2cdc347108458adc60700dd40631a0c82ef04744e98b44f0e9e24f6ca296",
+      "source": "https://github.com/donoigabriel6-a11y/ProsperoBlox"
+    },
+    {
       "name": "Call of Duty 3",
       "filename": "PPSA90121.zip",
       "url": "https://github.com/KongaTime/Call-Of-Duty-3-PS5-Port/releases/download/v1.0/Call.Of.Duty.3.PS5.Port.V1.0.zip",
@@ -2130,6 +2158,20 @@
       "source": "https://github.com/sainsaji/EVO-PLAYER-PS5"
     },
     {
+      "name": "AlQuran",
+      "filename": "PPSA99040.zip",
+      "url": "https://github.com/jet2230/ps5-al-quran/releases/download/01.000.001/PPSA99040.zip",
+      "local_path": "downloads/apps/homebrew_page/tool/PPSA99040/01.000.001/PPSA99040.zip",
+      "description": "Read and recite the complete Quran on your TV: 114 surahs in Arabic with Yasser Ad-Dussary verse-by-verse audio, search, bookmarks and day/night themes.",
+      "version": "01.000.001",
+      "category": "Tools",
+      "kind": "tool",
+      "titleid": "PPSA99040",
+      "author": "Zahir Ali",
+      "checksum": "2d36bbbca469385de06faffbf922d25c4345d935712c0c778023f5ff0d7f6394",
+      "source": "https://github.com/jet2230/ps5-al-quran"
+    },
+    {
       "name": "Homebrew UI Lab",
       "filename": "PPSA99050.zip",
       "url": "https://github.com/BlackBearRevived/ps5-homebrew-ui/releases/download/1.000.020/PPSA99050.zip",
@@ -2524,15 +2566,15 @@
     {
       "name": "Crux2",
       "filename": "PPSA99249.zip",
-      "url": "https://github.com/Press5elect/Crux2/releases/download/v1.0.26/Crux2-v1.0.26.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA99249/v1.0.26/PPSA99249.zip",
+      "url": "https://github.com/Press5elect/Crux2/releases/download/v1.0.27/Crux2-v1.0.27.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA99249/v1.0.27/PPSA99249.zip",
       "description": "PCSX2 (PlayStation 2) as a standalone PS5 title on RADV, with a controller-first Big Picture library, network shares, USB disc drives and RetroAchievements.",
-      "version": "v1.0.26",
+      "version": "v1.0.27",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA99249",
       "author": "Press5elect",
-      "checksum": "c7257da4a0743487ade019a51e1d25fcc2950db06e9425689d891f38ef048c5d",
+      "checksum": "33abb073435a345446156821fb75320b699ef2f083316935c6fb1c998a2d9150",
       "source": "https://github.com/Press5elect/Crux2"
     },
     {
@@ -3166,6 +3208,20 @@
       "source": "https://github.com/abhi245y/PS5LM-Plus"
     },
     {
+      "name": "PS5 PC Game Launcher",
+      "filename": "PPSA99587.zip",
+      "url": "https://github.com/sysophelper-droid/ps5pcgl/releases/download/v1.4.0/PPSA99587-1.4.0.zip",
+      "local_path": "downloads/apps/homebrew_page/tool/PPSA99587/1.4.0/PPSA99587.zip",
+      "description": "Launches your Steam, Epic, GOG and local Windows PC games natively on a jailbroken PS5, with QR sign-in, a private library and DualSense controls.",
+      "version": "1.4.0",
+      "category": "Tools",
+      "kind": "tool",
+      "titleid": "PPSA99587",
+      "author": "sysophelper",
+      "checksum": "a2e6105c7872b8ae1eb837b58641511b22cc01d8e6e7b271e711400802d97781",
+      "source": "https://github.com/sysophelper-droid/ps5pcgl"
+    },
+    {
       "name": "Alembic",
       "filename": "PPSA99594.zip",
       "url": "https://github.com/fthdgn-gh/Alembic/releases/download/v0.8.4/alembic-app-v0.8.4.zip",
@@ -3602,15 +3658,15 @@
     {
       "name": "ProsperoCraft",
       "filename": "PPSA99874.zip",
-      "url": "https://github.com/mateo-cogeanu/ProsperoCraft/releases/download/01.000.313/PPSA99874.zip",
-      "local_path": "downloads/apps/homebrew_page/game/PPSA99874/01.000.313/PPSA99874.zip",
+      "url": "https://github.com/mateo-cogeanu/ProsperoCraft/releases/download/01.000.316/PPSA99874.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA99874/01.000.316/PPSA99874.zip",
       "description": "Minecraft Java runs natively on PS5 with a Native Java 25 Runtime. Java ownership required. GUI: mihawk-99/PS5_VKHomebrewUI; icons: MultiMC/Prism.",
-      "version": "01.000.313",
+      "version": "01.000.316",
       "category": "Games",
       "kind": "game",
       "titleid": "PPSA99874",
       "author": "mateo-cogeanu",
-      "checksum": "1668a93840396185790f339970733cc15eed889023c3f60f820ef596879e178f",
+      "checksum": "2d85a2fabd172f73efbf06e164cfe193f5778b13aa8eef3ac49d07c2e5f78af1",
       "source": "https://github.com/mateo-cogeanu/ProsperoCraft"
     },
     {
@@ -3882,15 +3938,15 @@
     {
       "name": "PS5 Cleanup",
       "filename": "PSCL00001.zip",
-      "url": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.7/PS5Cleanup_App_1.7.zip",
-      "local_path": "downloads/apps/homebrew_page/tool/PSCL00001/1.7/PSCL00001.zip",
+      "url": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.8/PS5Cleanup_App_1.8.zip",
+      "local_path": "downloads/apps/homebrew_page/tool/PSCL00001/1.8/PSCL00001.zip",
       "description": "Cleans up a jailbroken PS5 like new without a reinstall: finds leftovers of games, homebrew and payloads and deletes only what you confirm.",
-      "version": "1.7",
+      "version": "1.8",
       "category": "Tools",
       "kind": "tool",
       "titleid": "PSCL00001",
       "author": "da_Chris86",
-      "checksum": "03fb296e9e10227457a319f5ded94b693297b5efc41c330052b1f831d84e36e5",
+      "checksum": "e90670918c22984f862e5da96fc77991fef1c51f060514fe24c71fcadf85f6d1",
       "source": "https://github.com/xXBneutzerNameXx/PS5-Cleanup"
     },
     {
