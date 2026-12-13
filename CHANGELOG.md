@@ -1,5 +1,17 @@
 # 📜 Journal des Mises à Jour (Changelog)
 
+## Build du 13/12/2026 à 04:13
+* **PAYLOADS**
+  * `Elf Arsenal V1.6.23` (v1.6.23) - *Mise à jour (Précédent: ELF_Arsenal)*
+* **HOMEBREW_PAGE**
+  * `PS5Upload Play` (13.1.34) - *Mise à jour (Précédent: 13.1.31)*
+  * `SP FL 27` (1.1.0) - *Mise à jour (Précédent: 1.0.0)*
+  * `ProsperoSunshine` (0.9.4) - *Mise à jour (Précédent: 0.8.2)*
+  * `Suds & Sorcery` (0.23.0) - *Nouveau*
+  * `OGBox` (1.1.3) - *Mise à jour (Précédent: 1.1.2)*
+  * `MHGURecomp PS5` (0.1.1) - *Nouveau*
+  * `New Blitz 2027` (v1.1.0) - *Mise à jour (Précédent: v1.1.0-beta.1)*
+
 ## Build du 12/12/2026 à 09:33
 * **PAYLOADS**
   * `Elf Arsenal V1.6.23` (ELF_Arsenal) - *Mise à jour (Précédent: v1.6.23)*

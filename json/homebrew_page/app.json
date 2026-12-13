@@ -18,15 +18,15 @@
     {
       "name": "PS5Upload Play",
       "filename": "FAKE99261.zip",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.31/PS5Upload-Play-FAKE99261-13.1.31.zip",
-      "local_path": "downloads/apps/homebrew_page/app/FAKE99261/13.1.31/FAKE99261.zip",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.34/PS5Upload-Play-FAKE99261-13.1.34.zip",
+      "local_path": "downloads/apps/homebrew_page/app/FAKE99261/13.1.34/FAKE99261.zip",
       "description": "Play a friend's PS5 game on your own PS5 with your controller. Open or join Play Rooms, chat and talk with the room, and set up Remote Play from the couch.",
-      "version": "13.1.31",
+      "version": "13.1.34",
       "category": "Apps",
       "kind": "app",
       "titleid": "FAKE99261",
       "author": "phantomptr",
-      "checksum": "0ec62a22f77990d8531e5fd84c52abd6cc5ae6fe4d168bf7eaed5d5542594cca",
+      "checksum": "a97762f64298774236726fedd9373a30eed9a6fc9cea4eff33c2368360609565",
       "source": "https://github.com/phantomptr/ps5upload"
     },
     {
@@ -172,15 +172,15 @@
     {
       "name": "ProsperoSunshine",
       "filename": "PPSA47989.zip",
-      "url": "https://github.com/Darkatek7/ProsperoSunshine/releases/download/v0.8.2/PPSA47989.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA47989/0.8.2/PPSA47989.zip",
+      "url": "https://github.com/Darkatek7/ProsperoSunshine/releases/download/v0.9.4/PPSA47989.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA47989/0.9.4/PPSA47989.zip",
       "description": "Sunshine-compatible game-stream host: play your PS5 on any Moonlight client in your LAN, with picture, game audio, controller, keyboard and mouse input, and a friend can join as a second player.",
-      "version": "0.8.2",
+      "version": "0.9.4",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA47989",
       "author": "Darkatek7",
-      "checksum": "f3bfe788cbe50135a1feb762b6a199e1ba4bbbf909624a84a27892c3ef5052c2",
+      "checksum": "6f0fc119b38640778453c37835e5c6aa3ea240c0fe6f62d2120d4486a015d080",
       "source": "https://github.com/Darkatek7/ProsperoSunshine"
     },
     {
@@ -970,15 +970,15 @@
     {
       "name": "OGBox",
       "filename": "PPSA99251.zip",
-      "url": "https://github.com/Press5elect/OGBox/releases/download/v1.1.2/OGBox-v1.1.2.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA99251/1.1.2/PPSA99251.zip",
+      "url": "https://github.com/Press5elect/OGBox/releases/download/v1.1.3/OGBox-v1.1.3.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA99251/1.1.3/PPSA99251.zip",
       "description": "XBOX emulator for PS5",
-      "version": "1.1.2",
+      "version": "1.1.3",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA99251",
       "author": "Press5elect",
-      "checksum": "ab9b6e62a96db54d853f4a6eeed716df8083e0cb465802718a6f0c9eada1dfd5",
+      "checksum": "eb4915e7698996ccadd7ab22686f6338a6d845ce310cbe50179c0bbe5bb18b16",
       "source": "https://github.com/Press5elect/OGBox"
     },
     {

@@ -200,15 +200,15 @@
     {
       "name": "SP FL 27",
       "filename": "PPSA27027.zip",
-      "url": "https://github.com/youss17x/SP-FL-27-PS5/releases/download/v1.0.0/PPSA27027-SP-FL-27-PS5.zip",
-      "local_path": "downloads/apps/homebrew_page/game/PPSA27027/1.0.0/PPSA27027.zip",
-      "description": "Runs the PC version of SP Football Life 2027 on PS5 via prospero-win with custom UI, built-in Settings (1080p-4K, 120 FPS, HDR), and DualSense. Needs kstuff-ng (SUD) & your game files.",
-      "version": "1.0.0",
+      "url": "https://github.com/youss17x/SP-FL-27-PS5/releases/download/v1.1.0/PPSA27027-SP-FL-27-PS5.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA27027/1.1.0/PPSA27027.zip",
+      "description": "Runs SP Football Life 2027 on PS5 with built-in Sider (L3+R3), NOBK & PESBUL Online, PS5 Keyboard, Quick Launch, FL Switcher, Patch Installer, SSD Copy, and 4K/120 FPS settings. Needs kstuff SUD.",
+      "version": "1.1.0",
       "category": "Games",
       "kind": "game",
       "titleid": "PPSA27027",
       "author": "Youss Riaal",
-      "checksum": "e59f54cfddefee8fb6ba5be83345e5eb61d24ce0e68f1c42d44767dc2c1ca828",
+      "checksum": "cec9bd995b75ac46ad9a13e79e60b9223a518a3921bba4b6a84ca09ef427fcb1",
       "source": "https://github.com/youss17x/SP-FL-27-PS5"
     },
     {
@@ -280,6 +280,20 @@
       "author": "Superfurry",
       "checksum": "a9af7b699c634e7b7d46f6d094559ef012d7d391ed80fed5958b6ad8dc8a080d",
       "source": "https://github.com/RedHotBallBag/lantern-miner-ps5"
+    },
+    {
+      "name": "Suds & Sorcery",
+      "filename": "PPSA58401.zip",
+      "url": "https://github.com/RedHotBallBag/suds-and-sorcery/releases/download/v0.23.0/SudsAndSorcery-v0.23.0.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA58401/0.23.0/PPSA58401.zip",
+      "description": "Suds & Sorcery: a bubble popping platformer for the PS5, with 68 levels across 5 worlds.",
+      "version": "0.23.0",
+      "category": "Games",
+      "kind": "game",
+      "titleid": "PPSA58401",
+      "author": "Superfurry",
+      "checksum": "c08b698f69af042eb2f4037abccd6f91f0a1b5ad18e8ec0110d9f6cef78af063",
+      "source": "https://github.com/RedHotBallBag/suds-and-sorcery"
     },
     {
       "name": "ccleste",
@@ -1598,17 +1612,31 @@
       "source": "https://github.com/GUMMIBRI/RingOut-PS5"
     },
     {
+      "name": "MHGURecomp PS5",
+      "filename": "PPSA99888.zip",
+      "url": "https://github.com/Fiqiri-Arifi/MHGURecomp-PS5/releases/download/v0.1.1/PPSA99888-v0.1.1.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA99888/0.1.1/PPSA99888.zip",
+      "description": "Native PS5 port of Monster Hunter Generations Ultimate (up to 4K/120 Hz, DualSense, online play, mods). Requires the PC Helper from our GitHub release to add your Switch dump.",
+      "version": "0.1.1",
+      "category": "Games",
+      "kind": "game",
+      "titleid": "PPSA99888",
+      "author": "Fiqiri-Arifi",
+      "checksum": "c0f98276c2860939f3b666c9f865dd8d79f7e6b0185fd1cde7f869035b488024",
+      "source": "https://github.com/Fiqiri-Arifi/MHGURecomp-PS5"
+    },
+    {
       "name": "New Blitz 2027",
       "filename": "PPSA99961.zip",
-      "url": "https://github.com/blitzrecomp/newblitz/releases/download/v1.1.0-beta.1/PPSA99961.zip",
-      "local_path": "downloads/apps/homebrew_page/game/PPSA99961/v1.1.0-beta.1/PPSA99961.zip",
+      "url": "https://github.com/blitzrecomp/newblitz/releases/download/v1.1.0/PPSA99961.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA99961/v1.1.0/PPSA99961.zip",
       "description": "Native PS5 port of New Blitz 2027, a recompilation of NFL Blitz 2000 (N64). Needs your own USA v1.1 ROM; no game data included. 1.0.2 was tested on a PS5; newer builds aren't yet. Testers wanted!",
-      "version": "v1.1.0-beta.1",
+      "version": "v1.1.0",
       "category": "Games",
       "kind": "game",
       "titleid": "PPSA99961",
       "author": "Blitz Recomp",
-      "checksum": "2e82231cebe572b9940f3b2914a383078b64ccae8e8ee93ad9e683a86c4f0652",
+      "checksum": "9172f6eb707a6a14e01a116000aa6bf1a0fd19f3f38d88896fdcfb1369ff8b5a",
       "source": "https://github.com/blitzrecomp/newblitz"
     },
     {

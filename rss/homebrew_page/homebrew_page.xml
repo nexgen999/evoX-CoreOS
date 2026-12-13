@@ -44,7 +44,7 @@
       <title>PS5Upload Play</title>
       <link>https://github.com/phantomptr/ps5upload</link>
       <description>Play a friend's PS5 game on your own PS5 with your controller. Open or join Play Rooms, chat and talk with the room, and set up Remote Play from the couch.</description>
-      <pubDate>13.1.31</pubDate>
+      <pubDate>13.1.34</pubDate>
     </item>
     <item>
       <title>Zork I-II-III</title>
@@ -187,8 +187,8 @@
     <item>
       <title>SP FL 27</title>
       <link>https://github.com/youss17x/SP-FL-27-PS5</link>
-      <description>Runs the PC version of SP Football Life 2027 on PS5 via prospero-win with custom UI, built-in Settings (1080p-4K, 120 FPS, HDR), and DualSense. Needs kstuff-ng (SUD) &amp; your game files.</description>
-      <pubDate>1.0.0</pubDate>
+      <description>Runs SP Football Life 2027 on PS5 with built-in Sider (L3+R3), NOBK &amp; PESBUL Online, PS5 Keyboard, Quick Launch, FL Switcher, Patch Installer, SSD Copy, and 4K/120 FPS settings. Needs kstuff SUD.</description>
+      <pubDate>1.1.0</pubDate>
     </item>
     <item>
       <title>PS5NAS</title>
@@ -230,7 +230,7 @@
       <title>ProsperoSunshine</title>
       <link>https://github.com/Darkatek7/ProsperoSunshine</link>
       <description>Sunshine-compatible game-stream host: play your PS5 on any Moonlight client in your LAN, with picture, game audio, controller, keyboard and mouse input, and a friend can join as a second player.</description>
-      <pubDate>0.8.2</pubDate>
+      <pubDate>0.9.4</pubDate>
     </item>
     <item>
       <title>SudokuZen</title>
@@ -279,6 +279,12 @@
       <link>https://github.com/RedHotBallBag/furry5zx-ps5</link>
       <description>A ZX Spectrum for jailbroken PS5, with USB keyboard support</description>
       <pubDate>0.9.0-beta</pubDate>
+    </item>
+    <item>
+      <title>Suds &amp; Sorcery</title>
+      <link>https://github.com/RedHotBallBag/suds-and-sorcery</link>
+      <description>Suds &amp; Sorcery: a bubble popping platformer for the PS5, with 68 levels across 5 worlds.</description>
+      <pubDate>0.23.0</pubDate>
     </item>
     <item>
       <title>ccleste</title>
@@ -1088,7 +1094,7 @@
       <title>OGBox</title>
       <link>https://github.com/Press5elect/OGBox</link>
       <description>XBOX emulator for PS5</description>
-      <pubDate>1.1.2</pubDate>
+      <pubDate>1.1.3</pubDate>
     </item>
     <item>
       <title>PS5 Browser</title>
@@ -1553,6 +1559,12 @@
       <pubDate>1.0.0-beta</pubDate>
     </item>
     <item>
+      <title>MHGURecomp PS5</title>
+      <link>https://github.com/Fiqiri-Arifi/MHGURecomp-PS5</link>
+      <description>Native PS5 port of Monster Hunter Generations Ultimate (up to 4K/120 Hz, DualSense, online play, mods). Requires the PC Helper from our GitHub release to add your Switch dump.</description>
+      <pubDate>0.1.1</pubDate>
+    </item>
+    <item>
       <title>Genesis Plus GX PS5</title>
       <link>https://github.com/MisterTemaki/genplusgxPS5</link>
       <description>Genesis Plus GX (Mega Drive, Sega CD, Master System, Game Gear) as a native PS5 app.</description>
@@ -1610,7 +1622,7 @@
       <title>New Blitz 2027</title>
       <link>https://github.com/blitzrecomp/newblitz</link>
       <description>Native PS5 port of New Blitz 2027, a recompilation of NFL Blitz 2000 (N64). Needs your own USA v1.1 ROM; no game data included. 1.0.2 was tested on a PS5; newer builds aren't yet. Testers wanted!</description>
-      <pubDate>v1.1.0-beta.1</pubDate>
+      <pubDate>v1.1.0</pubDate>
     </item>
     <item>
       <title>Arcade Gallery</title>

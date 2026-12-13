@@ -88,15 +88,15 @@
         {
             "name": "PS5Upload Play",
             "filename": "FAKE99261.zip",
-            "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.31/PS5Upload-Play-FAKE99261-13.1.31.zip",
-            "local_path": "downloads/apps/homebrew_page/app/FAKE99261/13.1.31/FAKE99261.zip",
+            "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.34/PS5Upload-Play-FAKE99261-13.1.34.zip",
+            "local_path": "downloads/apps/homebrew_page/app/FAKE99261/13.1.34/FAKE99261.zip",
             "description": "Play a friend's PS5 game on your own PS5 with your controller. Open or join Play Rooms, chat and talk with the room, and set up Remote Play from the couch.",
-            "version": "13.1.31",
+            "version": "13.1.34",
             "category": "Apps",
             "kind": "app",
             "titleid": "FAKE99261",
             "author": "phantomptr",
-            "checksum": "0ec62a22f77990d8531e5fd84c52abd6cc5ae6fe4d168bf7eaed5d5542594cca",
+            "checksum": "a97762f64298774236726fedd9373a30eed9a6fc9cea4eff33c2368360609565",
             "source": "https://github.com/phantomptr/ps5upload"
         },
         {
@@ -424,15 +424,15 @@
         {
             "name": "SP FL 27",
             "filename": "PPSA27027.zip",
-            "url": "https://github.com/youss17x/SP-FL-27-PS5/releases/download/v1.0.0/PPSA27027-SP-FL-27-PS5.zip",
-            "local_path": "downloads/apps/homebrew_page/game/PPSA27027/1.0.0/PPSA27027.zip",
-            "description": "Runs the PC version of SP Football Life 2027 on PS5 via prospero-win with custom UI, built-in Settings (1080p-4K, 120 FPS, HDR), and DualSense. Needs kstuff-ng (SUD) & your game files.",
-            "version": "1.0.0",
+            "url": "https://github.com/youss17x/SP-FL-27-PS5/releases/download/v1.1.0/PPSA27027-SP-FL-27-PS5.zip",
+            "local_path": "downloads/apps/homebrew_page/game/PPSA27027/1.1.0/PPSA27027.zip",
+            "description": "Runs SP Football Life 2027 on PS5 with built-in Sider (L3+R3), NOBK & PESBUL Online, PS5 Keyboard, Quick Launch, FL Switcher, Patch Installer, SSD Copy, and 4K/120 FPS settings. Needs kstuff SUD.",
+            "version": "1.1.0",
             "category": "Games",
             "kind": "game",
             "titleid": "PPSA27027",
             "author": "Youss Riaal",
-            "checksum": "e59f54cfddefee8fb6ba5be83345e5eb61d24ce0e68f1c42d44767dc2c1ca828",
+            "checksum": "cec9bd995b75ac46ad9a13e79e60b9223a518a3921bba4b6a84ca09ef427fcb1",
             "source": "https://github.com/youss17x/SP-FL-27-PS5"
         },
         {
@@ -522,15 +522,15 @@
         {
             "name": "ProsperoSunshine",
             "filename": "PPSA47989.zip",
-            "url": "https://github.com/Darkatek7/ProsperoSunshine/releases/download/v0.8.2/PPSA47989.zip",
-            "local_path": "downloads/apps/homebrew_page/app/PPSA47989/0.8.2/PPSA47989.zip",
+            "url": "https://github.com/Darkatek7/ProsperoSunshine/releases/download/v0.9.4/PPSA47989.zip",
+            "local_path": "downloads/apps/homebrew_page/app/PPSA47989/0.9.4/PPSA47989.zip",
             "description": "Sunshine-compatible game-stream host: play your PS5 on any Moonlight client in your LAN, with picture, game audio, controller, keyboard and mouse input, and a friend can join as a second player.",
-            "version": "0.8.2",
+            "version": "0.9.4",
             "category": "Apps",
             "kind": "app",
             "titleid": "PPSA47989",
             "author": "Darkatek7",
-            "checksum": "f3bfe788cbe50135a1feb762b6a199e1ba4bbbf909624a84a27892c3ef5052c2",
+            "checksum": "6f0fc119b38640778453c37835e5c6aa3ea240c0fe6f62d2120d4486a015d080",
             "source": "https://github.com/Darkatek7/ProsperoSunshine"
         },
         {
@@ -644,6 +644,20 @@
             "author": "Superfurry",
             "checksum": "b4b1e2b472d6941321c74e1e979c6abac01471c62a5abbb1dcd13df7be8e3c91",
             "source": "https://github.com/RedHotBallBag/furry5zx-ps5"
+        },
+        {
+            "name": "Suds & Sorcery",
+            "filename": "PPSA58401.zip",
+            "url": "https://github.com/RedHotBallBag/suds-and-sorcery/releases/download/v0.23.0/SudsAndSorcery-v0.23.0.zip",
+            "local_path": "downloads/apps/homebrew_page/game/PPSA58401/0.23.0/PPSA58401.zip",
+            "description": "Suds & Sorcery: a bubble popping platformer for the PS5, with 68 levels across 5 worlds.",
+            "version": "0.23.0",
+            "category": "Games",
+            "kind": "game",
+            "titleid": "PPSA58401",
+            "author": "Superfurry",
+            "checksum": "c08b698f69af042eb2f4037abccd6f91f0a1b5ad18e8ec0110d9f6cef78af063",
+            "source": "https://github.com/RedHotBallBag/suds-and-sorcery"
         },
         {
             "name": "ccleste",
@@ -2524,15 +2538,15 @@
         {
             "name": "OGBox",
             "filename": "PPSA99251.zip",
-            "url": "https://github.com/Press5elect/OGBox/releases/download/v1.1.2/OGBox-v1.1.2.zip",
-            "local_path": "downloads/apps/homebrew_page/app/PPSA99251/1.1.2/PPSA99251.zip",
+            "url": "https://github.com/Press5elect/OGBox/releases/download/v1.1.3/OGBox-v1.1.3.zip",
+            "local_path": "downloads/apps/homebrew_page/app/PPSA99251/1.1.3/PPSA99251.zip",
             "description": "XBOX emulator for PS5",
-            "version": "1.1.2",
+            "version": "1.1.3",
             "category": "Apps",
             "kind": "app",
             "titleid": "PPSA99251",
             "author": "Press5elect",
-            "checksum": "ab9b6e62a96db54d853f4a6eeed716df8083e0cb465802718a6f0c9eada1dfd5",
+            "checksum": "eb4915e7698996ccadd7ab22686f6338a6d845ce310cbe50179c0bbe5bb18b16",
             "source": "https://github.com/Press5elect/OGBox"
         },
         {
@@ -3614,6 +3628,20 @@
             "source": "https://github.com/GUMMIBRI/RingOut-PS5"
         },
         {
+            "name": "MHGURecomp PS5",
+            "filename": "PPSA99888.zip",
+            "url": "https://github.com/Fiqiri-Arifi/MHGURecomp-PS5/releases/download/v0.1.1/PPSA99888-v0.1.1.zip",
+            "local_path": "downloads/apps/homebrew_page/game/PPSA99888/0.1.1/PPSA99888.zip",
+            "description": "Native PS5 port of Monster Hunter Generations Ultimate (up to 4K/120 Hz, DualSense, online play, mods). Requires the PC Helper from our GitHub release to add your Switch dump.",
+            "version": "0.1.1",
+            "category": "Games",
+            "kind": "game",
+            "titleid": "PPSA99888",
+            "author": "Fiqiri-Arifi",
+            "checksum": "c0f98276c2860939f3b666c9f865dd8d79f7e6b0185fd1cde7f869035b488024",
+            "source": "https://github.com/Fiqiri-Arifi/MHGURecomp-PS5"
+        },
+        {
             "name": "Genesis Plus GX PS5",
             "filename": "PPSA99921.zip",
             "url": "https://github.com/MisterTemaki/genplusgxPS5/releases/download/v2.4.0/GenesisPlusGXPS5-v2.4.0-PPSA99921.zip",
@@ -3742,15 +3770,15 @@
         {
             "name": "New Blitz 2027",
             "filename": "PPSA99961.zip",
-            "url": "https://github.com/blitzrecomp/newblitz/releases/download/v1.1.0-beta.1/PPSA99961.zip",
-            "local_path": "downloads/apps/homebrew_page/game/PPSA99961/v1.1.0-beta.1/PPSA99961.zip",
+            "url": "https://github.com/blitzrecomp/newblitz/releases/download/v1.1.0/PPSA99961.zip",
+            "local_path": "downloads/apps/homebrew_page/game/PPSA99961/v1.1.0/PPSA99961.zip",
             "description": "Native PS5 port of New Blitz 2027, a recompilation of NFL Blitz 2000 (N64). Needs your own USA v1.1 ROM; no game data included. 1.0.2 was tested on a PS5; newer builds aren't yet. Testers wanted!",
-            "version": "v1.1.0-beta.1",
+            "version": "v1.1.0",
             "category": "Games",
             "kind": "game",
             "titleid": "PPSA99961",
             "author": "Blitz Recomp",
-            "checksum": "2e82231cebe572b9940f3b2914a383078b64ccae8e8ee93ad9e683a86c4f0652",
+            "checksum": "9172f6eb707a6a14e01a116000aa6bf1a0fd19f3f38d88896fdcfb1369ff8b5a",
             "source": "https://github.com/blitzrecomp/newblitz"
         },
         {

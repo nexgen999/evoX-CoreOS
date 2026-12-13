@@ -3,6 +3,222 @@
   "version": 1,
   "packages": [
     {
+      "titleId": "PPSA32745",
+      "title": "Incantation",
+      "createdAt": "2026-12-12T20:16:46.916Z",
+      "category": "game",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/d63185596a8ee8dffa77eada85675f4c4d356637c05615537fb71b0f93c6e987",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/aa583c77548ac6e5bc985c09b63d08c65baa5d0fcf417de17a0649db59c97f57",
+      "description": "Region: USA\nRelease note: Works on 9.xx and higher\nContributor: you, PuCDoN!",
+      "downloadSource": "https://dlpsgame.com/incantation-ps5/",
+      "downloadLinks": [
+        {
+          "name": "USA 9.xx Base - Akirabox",
+          "url": "https://akirabox.to/wgWGqDd5dz4o/file"
+        },
+        {
+          "name": "USA 9.xx Base - Rootz",
+          "url": "https://www.rootz.so/d/DHQHo"
+        },
+        {
+          "name": "USA 9.xx Base - Vikingfile",
+          "url": "https://vikingfile.com/f/fSPk2bHJWk"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA32175",
+      "title": "GODBREAKERS",
+      "createdAt": "2026-12-12T20:16:46.916Z",
+      "category": "game",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/8092e609dcc77b845c2ad537df3a9d7af9bd73599abb9f7ce3d5d7db8c3299dd",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/0c1e694b3a83fac94e4e5606ae71b1e1be36bd8cb9c439c6010d050b021ea864",
+      "description": "Region: EUR\nRelease note: Works on 11.xx and higher\nContributor: you, Rapunzel!",
+      "downloadSource": "https://dlpsgame.com/godbreakers-ps5/",
+      "downloadLinks": [
+        {
+          "name": "EUR 11.xx Base - Akirabox",
+          "url": "https://akirabox.to/LK0G1ajvaG91/file"
+        },
+        {
+          "name": "EUR 11.xx Base - Rootz",
+          "url": "https://www.rootz.so/d/1ZOSY4"
+        },
+        {
+          "name": "EUR 11.xx Base - Vikingfile",
+          "url": "https://vikingfile.com/f/QdeVxRxmOM"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA25595",
+      "title": "Noctuary",
+      "createdAt": "2026-12-12T20:16:46.916Z",
+      "category": "game",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/4b1f1cd45b18620f80471c3198e8fddff313ed3e1ddf1589238b43463c685a2b",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/dc4ed4472df27c24a16ffed341dc588ddb5ac86d824183237223a4fe02325df1",
+      "description": "Region: EUR\nRelease note: Works on 10.xx and higher\nContributor: you, Rapunzel!",
+      "downloadSource": "https://dlpsgame.com/noctuary-ps5/",
+      "downloadLinks": [
+        {
+          "name": "EUR 10.xx Base - Akirabox",
+          "url": "https://akirabox.to/0KezkKWkjzD1/file"
+        },
+        {
+          "name": "EUR 10.xx Base - Rootz",
+          "url": "https://www.rootz.so/d/Qk4eG"
+        },
+        {
+          "name": "EUR 10.xx Base - Vikingfile",
+          "url": "https://vikingfile.com/f/SFFpTCiI1X"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA24485",
+      "title": "Taboo Trial",
+      "createdAt": "2026-12-12T20:16:46.916Z",
+      "category": "game",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/dfcb4131f77c9cd42887b3e92771adad4b32b43dc02ab89cf70a20bf6f803414",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/47c1d1ca66b433a2b4f1c803f81dfc3e0f8a33a4ac2f92dd754213c949e3c33f",
+      "description": "Region: USA\nRelease note: Works on 11.xx and higher\nContributor: you, Rapunzel!",
+      "downloadSource": "https://dlpsgame.com/taboo-trial-ps5/",
+      "downloadLinks": [
+        {
+          "name": "USA 11.xx Base - Akirabox",
+          "url": "https://akirabox.to/Z9dzBXvVOmk1/file"
+        },
+        {
+          "name": "USA 11.xx Base - Rootz",
+          "url": "https://www.rootz.so/d/1NItxQ"
+        },
+        {
+          "name": "USA 11.xx Base - Vikingfile",
+          "url": "https://vikingfile.com/f/ufFusL3ABo"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA06712",
+      "title": "Justice Sucks",
+      "createdAt": "2026-12-12T20:16:46.916Z",
+      "category": "game",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/e1342807180ed81d22e42f96c76f64b48ced5aa99fffc727d6b6753bab6f49e3",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/4f6510b345aa185861c4b557568bbd6e588e67b1f7a5d2d6fe74936de2fafc70",
+      "description": "Region: USA\nRelease note: Works on 5.xx and higher\nContributor: you, PuCDoN!",
+      "downloadSource": "https://dlpsgame.com/justice-sucks-ps5/",
+      "downloadLinks": [
+        {
+          "name": "USA 5.xx Base - Akirabox",
+          "url": "https://akirabox.to/RMKGJ0ZRP31o/file"
+        },
+        {
+          "name": "USA 5.xx Base - Rootz",
+          "url": "https://www.rootz.so/d/1JH35s"
+        },
+        {
+          "name": "USA 5.xx Base - Vikingfile",
+          "url": "https://vikingfile.com/f/UXO0GMPENL"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA35411",
+      "title": "The Alighieri Circle Dantes Bloodline",
+      "createdAt": "2026-12-12T20:16:46.916Z",
+      "category": "game",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/0c84dd285198da694168736a9e2115ab106869b1c9cf78201dae7fc6299b30a3",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/77eea7e2ddc38a63c01645da08c3173e3fc756e0b84fef4953ab14ba3ebb3aba",
+      "description": "Region: USA\nRelease note: Works on 12.xx and higher\nContributor: you, PuCDoN!",
+      "downloadSource": "https://dlpsgame.com/the-alighieri-circle-dantes-bloodline-ps5/",
+      "downloadLinks": [
+        {
+          "name": "USA 12.xx Base - Akirabox",
+          "url": "https://akirabox.to/M2BGwx4kMmj4/file"
+        },
+        {
+          "name": "USA 12.xx Base - Rootz",
+          "url": "https://www.rootz.so/d/AcfGC"
+        },
+        {
+          "name": "USA 12.xx Base - Vikingfile",
+          "url": "https://vikingfile.com/f/DACbiGEaWU"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA32313",
+      "title": "Project Songbird",
+      "createdAt": "2026-12-12T20:16:46.916Z",
+      "category": "game",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/8119fdf14e818935bdae0adddc2b405d453bff2ccae1a7e6b9e53f85b6c60c87",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/855811319a7b9ab2f7d5b9ad18afd0e93bd4a44eeb27e3f8fc23209ed75ca876",
+      "description": "Region: JPN\nRelease note: Works on 11.xx and higher\nContributor: you, PuCDoN!",
+      "downloadSource": "https://dlpsgame.com/project-songbird-ps5/",
+      "downloadLinks": [
+        {
+          "name": "JPN 11.xx Base - Akirabox",
+          "url": "https://akirabox.to/ZvqzlKOoy3aD/file"
+        },
+        {
+          "name": "JPN 11.xx Base - Rootz",
+          "url": "https://www.rootz.so/d/29f8Bk"
+        },
+        {
+          "name": "JPN 11.xx Base - Vikingfile",
+          "url": "https://vikingfile.com/f/FPPIMTLq1w"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA34175",
+      "title": "Portrait of a Torn",
+      "createdAt": "2026-12-12T20:16:46.916Z",
+      "category": "game",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/df9df12837f6fc38d8c8d2113eb63af7ef3ba810a2ca2ad77d54c63e7966fbcd",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/0e601a8725c34f91e2152ddbbb041b6b49f1398751ce4dd00898744e8d6f6dda",
+      "description": "Region: USA\nRelease note: Works on 10.xx and higher\nContributor: you, PuCDoN!",
+      "downloadSource": "https://dlpsgame.com/portrait-of-a-torn-ps5/",
+      "downloadLinks": [
+        {
+          "name": "USA 10.xx Base - Akirabox",
+          "url": "https://akirabox.to/BnkmWbDw2GR0/file"
+        },
+        {
+          "name": "USA 10.xx Base - Rootz",
+          "url": "https://www.rootz.so/d/110kM4"
+        },
+        {
+          "name": "USA 10.xx Base - Vikingfile",
+          "url": "https://vikingfile.com/f/be27dX8vMX"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA32603",
+      "title": "The 9th Charnel",
+      "createdAt": "2026-12-12T20:16:46.916Z",
+      "category": "game",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/e3331b566380587acf901f6b31ae9b86bfaea999532f58e04cb8793257089d39",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/f68ff58ced57368f059d5af43011c8b85bcf3afd4343ed99183dcbe07c92b6c1",
+      "description": "Region: USA\nRelease note: Works on 11.xx and higher\nContributor: you, PuCDoN!",
+      "downloadSource": "https://dlpsgame.com/the-9th-charnel-ps5/",
+      "downloadLinks": [
+        {
+          "name": "USA 11.xx Base - Akirabox",
+          "url": "https://akirabox.to/LJlGnKw1em15/file"
+        },
+        {
+          "name": "USA 11.xx Base - Rootz",
+          "url": "https://www.rootz.so/d/25dHKC"
+        },
+        {
+          "name": "USA 11.xx Base - Vikingfile",
+          "url": "https://vikingfile.com/f/DcEFAvscbX"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA97867",
       "title": "The Last Guy",
       "createdAt": "2026-12-11T06:39:45.093Z",
@@ -97929,7 +98145,7 @@
       "category": "game",
       "posterUrl": "https://pegasus-dl.dev/api/posters/feb390eaf8170c1a2d8b5ea4a327a5948a45f4282ebf8ddd3565309db0742df5",
       "originalPosterUrl": "https://pegasus-dl.dev/api/posters/3d1416da3a8da54046cba9b1cce2bc4ce0212ef6a1ee4764e87ed56ae604ef39",
-      "description": "Variant: EUR 12.xx\nRegion: EUR\nRelease note: Working 12.xx – 11.xx – 10.xx – 9.xx\nContributor: @ High-Speed007\nPassword: DLPSGAME.COM\n\nVariant: exFAT v01.500.300\nRelease note: Clair Obscur Expedition 33 (v01.500.300) – BackPort Ver – PPSA17599 – exFAT\nContributor: Thanks to High-Speed007 for the Files, Psykzhack for DLCs and BestPig for the BackPort.\n\nVariant: EUR exFAT 01.500.300\nRegion: EUR\nRelease note: exFAT format — FW 01.500.300 — Standard (9.xx) + 4.xx BackPork\nContributor: pippo",
+      "description": "Variant: EUR 12.xx\nRegion: EUR\nRelease note: Working 12.xx – 11.xx – 10.xx – 9.xx\nContributor: @ High-Speed007\nPassword: DLPSGAME.COM\n\nVariant: exFAT v01.500.300\nRelease note: Clair Obscur Expedition 33 (v01.500.300) – BackPort Ver – PPSA17599 – exFAT\nContributor: Thanks to High-Speed007 for the Files, Psykzhack for DLCs and BestPig for the BackPort.",
       "downloadSource": "https://dlpsgame.com/clair-obscur-expedition-33-ps5/",
       "downloadLinks": [
         {
@@ -98267,30 +98483,6 @@
         {
           "name": "exFAT v01.500.300 Base - Vikingfile part 2",
           "url": "https://vikingfile.com/f/IVEzzfBmIg"
-        },
-        {
-          "name": "EUR exFAT 01.500.300 Base - AKIA Std (exFAT)",
-          "url": "https://akirabox.com/0KezkANxjmD1/file"
-        },
-        {
-          "name": "EUR exFAT 01.500.300 Base - VIKI Std (exFAT)",
-          "url": "https://vikingfile.com/f/IVEzzfBmIg"
-        },
-        {
-          "name": "EUR exFAT 01.500.300 Base - DATA Std (exFAT)",
-          "url": "https://datanodes.to/20aphltnti9d"
-        },
-        {
-          "name": "EUR exFAT 01.500.300 BackPort backport - AKIA Backport (exFAT)",
-          "url": "https://akirabox.com/obj3jlBdrGDx/file"
-        },
-        {
-          "name": "EUR exFAT 01.500.300 BackPort backport - VIKI Backport (exFAT)",
-          "url": "https://vikingfile.com/f/VoFv3Fo5uU"
-        },
-        {
-          "name": "EUR exFAT 01.500.300 BackPort backport - DATA Backport (exFAT)",
-          "url": "https://datanodes.to/5tx5obegspdu"
         }
       ]
     },
@@ -156339,6 +156531,64 @@
         {
           "name": "USA exFAT 01.004 Base - Vault (exFAT)",
           "url": "https://datavaults.co/6qmhde3tm198"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA29381",
+      "title": "[exFAT] ANOMALITH Deluxe Edition",
+      "createdAt": "2026-12-12T13:09:45.979Z",
+      "version": "01.001",
+      "category": "game",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/e98e53d71ecfe4f63a632560be98be5513dc04737a7c0da97f372c85a2fb2e5f",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/e36b45f448300077d70e3ca21d26e0d8c000889ee7b901f3774d36e2595e195d",
+      "description": "Region: USA\nRelease note: exFAT format — FW 01.001 — 4.xx BackPort\nContributor: pippo",
+      "downloadSource": "https://pub-d5f4def955404492b20262ad2a0dc12a.r2.dev/games_ps5_cache.json",
+      "downloadLinks": [
+        {
+          "name": "USA exFAT 01.001 Base - AKIA (exFAT)",
+          "url": "https://link-vault.org/c/re5F5J9I#AkiraBox"
+        },
+        {
+          "name": "USA exFAT 01.001 Base - VIKI (exFAT)",
+          "url": "https://link-vault.org/c/re5F5J9I#VikingFile"
+        },
+        {
+          "name": "USA exFAT 01.001 Base - DATA (exFAT)",
+          "url": "https://link-vault.org/c/re5F5J9I#DataNodes"
+        },
+        {
+          "name": "USA exFAT 01.001 Base - Vault (exFAT)",
+          "url": "https://link-vault.org/c/re5F5J9I#DataVaults"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA17599",
+      "title": "[exFAT] Clair Obscur Expedition 33 Deluxe Edition",
+      "createdAt": "2026-12-12T13:09:45.979Z",
+      "version": "01.500.600",
+      "category": "game",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/feb390eaf8170c1a2d8b5ea4a327a5948a45f4282ebf8ddd3565309db0742df5",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/3d1416da3a8da54046cba9b1cce2bc4ce0212ef6a1ee4764e87ed56ae604ef39",
+      "description": "Region: EUR\nRelease note: exFAT format — FW 01.500.600 — 4.xx BackPort\nContributor: pippo",
+      "downloadSource": "https://pub-d5f4def955404492b20262ad2a0dc12a.r2.dev/games_ps5_cache.json",
+      "downloadLinks": [
+        {
+          "name": "EUR exFAT 01.500.600 Base - AKIA (exFAT)",
+          "url": "https://link-vault.org/c/4UrZuRUO#AkiraBox"
+        },
+        {
+          "name": "EUR exFAT 01.500.600 Base - VIKI (exFAT)",
+          "url": "https://link-vault.org/c/4UrZuRUO#VikingFile"
+        },
+        {
+          "name": "EUR exFAT 01.500.600 Base - DATA (exFAT)",
+          "url": "https://link-vault.org/c/4UrZuRUO#DataNodes"
+        },
+        {
+          "name": "EUR exFAT 01.500.600 Base - Vault (exFAT)",
+          "url": "https://link-vault.org/c/4UrZuRUO#DataVaults"
         }
       ]
     },

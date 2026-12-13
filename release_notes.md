@@ -1,4 +1,4 @@
-### 🚀 Synthèse de la mise à jour (v2026.12.12-0933)
+### 🚀 Synthèse de la mise à jour (v2026.12.13-0413)
 
 Le store PlayStation 5 a été mis à jour avec succès.
 
@@ -151,6 +151,7 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `etaHEN_v2.5B.bin`
   * `PS5_Unified_Autoloader_v0.1.8-eb06156.elf`
   * `pldmgr_v0.6.6.elf`
+  * `ELF_Arsenal_v1.6.23.elf`
   * `PIZZA-HEN_v2.00.elf`
   * `onionHEN_v1.0.0-beta6.elf`
   * `etaHEN-2.6B.bin`
@@ -185,7 +186,6 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `ps5_overlay_shellui.elf`
   * `PS5X360_v0.5.7.elf`
   * `Kura_v1.6.60.elf`
-  * `ELF_Arsenal_v1.6.23.elf`
 
 </details>
 
@@ -311,6 +311,7 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `PPSA52210.zip`
   * `PPSA58001.zip`
   * `PPSA58201.zip`
+  * `PPSA58401.zip`
   * `PPSA59322.zip`
   * `PPSA64064.zip`
   * `PPSA64065.zip`
@@ -519,6 +520,7 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `PPSA99850.zip`
   * `PPSA99874.zip`
   * `PPSA99875.zip`
+  * `PPSA99888.zip`
   * `PPSA99921.zip`
   * `PPSA99922.zip`
   * `PPSA99923.zip`
