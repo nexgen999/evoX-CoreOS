@@ -214,15 +214,15 @@
     {
       "name": "SP FL 27",
       "filename": "PPSA27027.zip",
-      "url": "https://github.com/youss17x/SP-FL-27-PS5/releases/download/v1.1.0/PPSA27027-SP-FL-27-PS5.zip",
-      "local_path": "downloads/apps/homebrew_page/game/PPSA27027/1.1.0/PPSA27027.zip",
+      "url": "https://github.com/youss17x/SP-FL-27-PS5/releases/download/v1.1.1/PPSA27027-SP-FL-27-PS5.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA27027/1.1.1/PPSA27027.zip",
       "description": "Runs SP Football Life 2027 on PS5 with built-in Sider (L3+R3), NOBK & PESBUL Online, PS5 Keyboard, Quick Launch, FL Switcher, Patch Installer, SSD Copy, and 4K/120 FPS settings. Needs kstuff SUD.",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "category": "Games",
       "kind": "game",
       "titleid": "PPSA27027",
       "author": "Youss Riaal",
-      "checksum": "cec9bd995b75ac46ad9a13e79e60b9223a518a3921bba4b6a84ca09ef427fcb1",
+      "checksum": "57f68cf02b463d8be3d7d5480d3ae981882b4c0a7db38f7c7e6c0c5f7fb9965a",
       "source": "https://github.com/youss17x/SP-FL-27-PS5"
     },
     {
@@ -674,6 +674,20 @@
       "source": "https://github.com/DevOldSchool/conkers-bfd-recomp-ps"
     },
     {
+      "name": "Drakengard 3 Recompiled",
+      "filename": "PPSA93100.zip",
+      "url": "https://github.com/soyjxck/dod3-recomp/releases/download/v0.8.6-alpha/dod3-recomp-v0.8.6-alpha-ps5.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA93100/0.8.6-alpha/PPSA93100.zip",
+      "description": "Drakengard 3 (PS3) static recompilation using ps3recomp",
+      "version": "0.8.6-alpha",
+      "category": "Games",
+      "kind": "game",
+      "titleid": "PPSA93100",
+      "author": "SoyJack",
+      "checksum": "a7967022d78167c38997b38ffc644906d98745adbc3d2fe551c82a2ff83d914b",
+      "source": "https://github.com/soyjxck/dod3-recomp"
+    },
+    {
       "name": "Shining Force III",
       "filename": "PPSA93303.zip",
       "url": "https://github.com/damiantw/sfiii-ps5/releases/download/v1.0.0/PPSA93303.zip",
@@ -868,6 +882,20 @@
       "author": "Jonathan Burtenshaw",
       "checksum": "ac82dc34a5e0d52b64c6568794134797f183f48c027639b8919ca9aa24df886b",
       "source": "https://github.com/JJBurtenshaw/OutRunners-PS5"
+    },
+    {
+      "name": "Daytona USA",
+      "filename": "PPSA98638.zip",
+      "url": "https://github.com/JJBurtenshaw/DaytonaUSA-PS5/releases/download/v1.0.0/daytona-installer-1.0.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA98638/1.0.0/PPSA98638.zip",
+      "description": "Native PlayStation 5 recompilation of the classic Daytona USA arcade racing experience.",
+      "version": "1.0.0",
+      "category": "Games",
+      "kind": "game",
+      "titleid": "PPSA98638",
+      "author": "Jonathan Burtenshaw",
+      "checksum": "0dbb14409ed8af83ceb72e1bd98b4637df3bcc3da99b682e54fcc82ccae7ff18",
+      "source": "https://github.com/JJBurtenshaw/DaytonaUSA-PS5"
     },
     {
       "name": "ProsperoPuzzles",

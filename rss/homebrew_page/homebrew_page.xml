@@ -32,7 +32,7 @@
       <title>Playden</title>
       <link>https://github.com/leolobato/playden-ps5</link>
       <description>Plays your Steam games on the PS5: sign in to Steam, download your Windows games and run each one through Wine as its own title.</description>
-      <pubDate>0.14.0-beta.2</pubDate>
+      <pubDate>0.14.0-beta.3</pubDate>
     </item>
     <item>
       <title>Playmuth</title>
@@ -50,7 +50,7 @@
       <title>PS5Upload Play</title>
       <link>https://github.com/phantomptr/ps5upload</link>
       <description>Play a friend's PS5 game on your own PS5 with your controller. Open or join Play Rooms, chat and talk with the room, and set up Remote Play from the couch.</description>
-      <pubDate>13.1.35</pubDate>
+      <pubDate>13.1.37</pubDate>
     </item>
     <item>
       <title>Zork I-II-III</title>
@@ -134,7 +134,7 @@
       <title>BlackBox</title>
       <link>https://github.com/D3ATHLY/blackbox</link>
       <description>BlackBox is a homebrew storefront and download manager developed for PS5 consoles.</description>
-      <pubDate>2.1.3</pubDate>
+      <pubDate>2.1.5</pubDate>
     </item>
     <item>
       <title>SymphonyStation5</title>
@@ -194,7 +194,7 @@
       <title>SP FL 27</title>
       <link>https://github.com/youss17x/SP-FL-27-PS5</link>
       <description>Runs SP Football Life 2027 on PS5 with built-in Sider (L3+R3), NOBK &amp; PESBUL Online, PS5 Keyboard, Quick Launch, FL Switcher, Patch Installer, SSD Copy, and 4K/120 FPS settings. Needs kstuff SUD.</description>
-      <pubDate>1.1.0</pubDate>
+      <pubDate>1.1.1</pubDate>
     </item>
     <item>
       <title>PS5NAS</title>
@@ -599,6 +599,12 @@
       <pubDate>1.9.1</pubDate>
     </item>
     <item>
+      <title>Drakengard 3 Recompiled</title>
+      <link>https://github.com/soyjxck/dod3-recomp</link>
+      <description>Drakengard 3 (PS3) static recompilation using ps3recomp</description>
+      <pubDate>0.8.6-alpha</pubDate>
+    </item>
+    <item>
       <title>Shining Force III</title>
       <link>https://github.com/damiantw/sfiii-ps5</link>
       <description>Shining Force III PS5 port (sfiii-native recompilation) on Vulkan, with an on-console patcher for your own game data; no game data included.</description>
@@ -765,6 +771,12 @@
       <link>https://github.com/Wamphyre/YmirPS5</link>
       <description>Play Sega Saturn games on PS5 with original CD support via an external USB optical drive, Vulkan rendering, FSR 1 upscaling, FSR 3 frame generation, built-in cheats, RAM expansion, and save states.</description>
       <pubDate>0.7.6</pubDate>
+    </item>
+    <item>
+      <title>Daytona USA</title>
+      <link>https://github.com/JJBurtenshaw/DaytonaUSA-PS5</link>
+      <description>Native PlayStation 5 recompilation of the classic Daytona USA arcade racing experience.</description>
+      <pubDate>1.0.0</pubDate>
     </item>
     <item>
       <title>YmirStation</title>
@@ -980,7 +992,7 @@
       <title>OpenNOW PS5</title>
       <link>https://github.com/OpenCloudGaming/OpenNOW-PS5</link>
       <description>Native PS5 GeForce NOW client with hardware video decoding, GPU presentation and keyboard/mouse forwarding.</description>
-      <pubDate>0.4.1</pubDate>
+      <pubDate>0.4.4</pubDate>
     </item>
     <item>
       <title>wiliwili</title>
@@ -1100,7 +1112,7 @@
       <title>PSSwanStation</title>
       <link>https://github.com/Press5elect/PSSwanStation</link>
       <description>A PlayStation (PS1) emulator built on SwanStation, with a controller-first library, ES-DE themes and game videos, network shares, USB disc drives, CRT shaders and RetroAchievements.</description>
-      <pubDate>build29</pubDate>
+      <pubDate>build30</pubDate>
     </item>
     <item>
       <title>Crux2</title>
@@ -1382,7 +1394,7 @@
       <title>PS5 PC Game Launcher</title>
       <link>https://github.com/sysophelper-droid/ps5pcgl</link>
       <description>Launches your Steam, Epic, GOG and local Windows PC games natively on a jailbroken PS5, with QR sign-in, a private library and DualSense controls.</description>
-      <pubDate>1.4.0</pubDate>
+      <pubDate>1.4.2</pubDate>
     </item>
     <item>
       <title>Alembic</title>

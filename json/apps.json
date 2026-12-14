@@ -2,6 +2,16 @@
   "name": "AIO Store Apps",
   "apps": [
     {
+      "name": "Spectrumlibrary 1.0.4",
+      "filename": "SpectrumLibrary_1.0.4.zip",
+      "url": "https://github.com/Phoenixx1202/Spectrum-Library-PC/releases/download/1.0.4/SpectrumLibrary_1.0.4.zip",
+      "local_path": "apps/Spectrum-Library-PC/1.0.4/SpectrumLibrary_1.0.4.zip",
+      "description": "Spectrum-Library-PC",
+      "version": "1.0.4",
+      "checksum": "ac2bf12d56a3892ecaef4e00e8c002cfeffa7cae53aea985e3be6152dbde40c0",
+      "category": "Applications"
+    },
+    {
       "name": "Flycast-Ps5-2026.10.06",
       "filename": "flycast-ps5-2026.10.06.zip",
       "url": "https://github.com/rpf16rj/flycast-ps5-libretro-core/releases/download/v2026.10.06-run14/flycast-ps5-2026.10.06.zip",
@@ -192,6 +202,16 @@
       "category": "Applications"
     },
     {
+      "name": "Markus Phu-Emupack Dreamcast.Ps5",
+      "filename": "Markus_PHU-EmuPack_Dreamcast.PS5.rar",
+      "url": "https://github.com/nexgen999/Evox_PS5PKG_Private/releases/download/v3.0/Markus_PHU-EmuPack_Dreamcast.PS5.rar",
+      "local_path": "apps/Markus_PHU-EmuPack_Dreamcast.PS5/Source-Fixe/Markus_PHU-EmuPack_Dreamcast.PS5.rar",
+      "description": "Markus_PHU-EmuPack_Dreamcast.PS5",
+      "version": "Source-Fixe",
+      "checksum": "65e1ab652c462b22b6f38bf488ab95402d50b45765190f324003d815a113212d",
+      "category": "Applications"
+    },
+    {
       "name": "Markus Phu-Emupack-Pc.Engine.Ps5",
       "filename": "Markus_PHU-EmuPack-PC.Engine.PS5.rar",
       "url": "https://github.com/nexgen999/Evox_PS5PKG_Private/releases/download/v3.0/Markus_PHU-EmuPack-PC.Engine.PS5.rar",
@@ -299,16 +319,6 @@
       "description": "hEmuStore-PS5",
       "version": "v0.4.0",
       "checksum": "bae913c18212e5ab9a178f2e5f71b3c883b2cacbdd3fffba49882d40bc60117f",
-      "category": "Applications"
-    },
-    {
-      "name": "Spectrumlibrary 1.0.4",
-      "filename": "SpectrumLibrary_1.0.4.zip",
-      "url": "https://github.com/Phoenixx1202/Spectrum-Library-PC/releases/download/1.0.4/SpectrumLibrary_1.0.4.zip",
-      "local_path": "apps/Spectrum-Library-PC/1.0.4/SpectrumLibrary_1.0.4.zip",
-      "description": "Spectrum-Library-PC",
-      "version": "1.0.4",
-      "checksum": "ac2bf12d56a3892ecaef4e00e8c002cfeffa7cae53aea985e3be6152dbde40c0",
       "category": "Applications"
     }
   ]

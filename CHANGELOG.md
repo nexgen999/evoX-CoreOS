@@ -1,5 +1,21 @@
 # 📜 Journal des Mises à Jour (Changelog)
 
+## Build du 14/12/2026 à 12:37
+* **PAYLOADS**
+  * `Elf Arsenal V1.6.23` (ELF_Arsenal) - *Mise à jour (Précédent: v1.6.23)*
+* **APPS**
+  * `Markus Phu-Emupack Dreamcast.Ps5` (Source-Fixe) - *Nouveau*
+* **HOMEBREW_PAGE**
+  * `Playden` (0.14.0-beta.3) - *Mise à jour (Précédent: 0.14.0-beta.2)*
+  * `PS5Upload Play` (13.1.37) - *Mise à jour (Précédent: 13.1.35)*
+  * `BlackBox` (2.1.5) - *Mise à jour (Précédent: 2.1.3)*
+  * `SP FL 27` (1.1.1) - *Mise à jour (Précédent: 1.1.0)*
+  * `Drakengard 3 Recompiled` (0.8.6-alpha) - *Nouveau*
+  * `Daytona USA` (1.0.0) - *Nouveau*
+  * `OpenNOW PS5` (0.4.4) - *Mise à jour (Précédent: 0.4.1)*
+  * `PSSwanStation` (build30) - *Mise à jour (Précédent: build29)*
+  * `PS5 PC Game Launcher` (1.4.2) - *Mise à jour (Précédent: 1.4.0)*
+
 ## Build du 13/12/2026 à 21:20
 * **PAYLOADS**
   * `Onionhen V1.0.0-Beta7` (v1.0.0-beta7) - *Nouveau*

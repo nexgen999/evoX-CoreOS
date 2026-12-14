@@ -13,17 +13,6 @@
       "source": "https://github.com/ItsBlurf/PoorDS4/releases"
     },
     {
-      "name": "Poords4-Stop V0.2.0",
-      "filename": "PoorDS4-stop_v0.2.0.elf",
-      "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_pad_utility/PoorDS4/v0.2.0/PoorDS4-stop_v0.2.0.elf",
-      "local_path": "payloads/ps5_pad_utility/PoorDS4/v0.2.0/PoorDS4-stop_v0.2.0.elf",
-      "description": "PoorDS4 lets a wireless DualShock 4 paired with a jailbroken PS5.",
-      "version": "v0.2.0",
-      "category": "PS5 Pad Utility",
-      "checksum": "fab1ad04daf8346e5952c115f3a08621598d29e222ff80e328a14e73a0f968c8",
-      "source": "https://github.com/ItsBlurf/PoorDS4/releases"
-    },
-    {
       "name": "Poords4-Status V0.2.0",
       "filename": "PoorDS4-status_v0.2.0.elf",
       "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_pad_utility/PoorDS4/v0.2.0/PoorDS4-status_v0.2.0.elf",
@@ -32,6 +21,17 @@
       "version": "v0.2.0",
       "category": "PS5 Pad Utility",
       "checksum": "100a21631a86a1fed456d822bb923012252575adf9cb0ca8e5346ccdacb38da5",
+      "source": "https://github.com/ItsBlurf/PoorDS4/releases"
+    },
+    {
+      "name": "Poords4-Stop V0.2.0",
+      "filename": "PoorDS4-stop_v0.2.0.elf",
+      "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_pad_utility/PoorDS4/v0.2.0/PoorDS4-stop_v0.2.0.elf",
+      "local_path": "payloads/ps5_pad_utility/PoorDS4/v0.2.0/PoorDS4-stop_v0.2.0.elf",
+      "description": "PoorDS4 lets a wireless DualShock 4 paired with a jailbroken PS5.",
+      "version": "v0.2.0",
+      "category": "PS5 Pad Utility",
+      "checksum": "fab1ad04daf8346e5952c115f3a08621598d29e222ff80e328a14e73a0f968c8",
       "source": "https://github.com/ItsBlurf/PoorDS4/releases"
     },
     {
@@ -86,7 +86,7 @@
       "description": "Connect your Bluetooth controllers to your PS5 console.",
       "version": "Source-Fixe",
       "category": "PS5 Pad Utility",
-      "checksum": "1427f75f240a9adc3c7c3cba9c78b0a4383ac699a1a5135b1bc48ea3ca36463f",
+      "checksum": "4b5e699017e7867d320c69b0f1ea41c48ed7dd86202b32f2068b1a4fb62f6db1",
       "source": "https://github.com/nexgen999/evoX-CoreOS/blob/main/internal/payloads/ps5_pad_utility/AnyPad-PS5/v0.6.0/AnyPad-PS5_v0.6.0.elf"
     }
   ]

@@ -478,7 +478,7 @@
       "category": "game",
       "posterUrl": "https://pegasus-dl.dev/api/posters/0b3c1b9ba6678684ee27c894caa221245530176b10ec3dab75080d687a305cea",
       "originalPosterUrl": "https://pegasus-dl.dev/api/posters/6336e3d7e70196a1379abbe944666acece2952df8742973881d58d2be7d1e208",
-      "description": "Variant: USA 12.xx\nRegion: USA\nRelease note: Works on 12.xx and higher\n\nVariant: ASIA exFAT 01.001\nRegion: ASIA\nRelease note: exFAT format — FW 01.001 — 4.xx BackPort\nContributor: pippo",
+      "description": "Variant: USA 12.xx\nRegion: USA\nRelease note: Works on 12.xx and higher\nContributor: Thanks to Rapunzel for the Files and DecKerr97 GUI for the BackPort.\n\nVariant: ASIA exFAT 01.001\nRegion: ASIA\nRelease note: exFAT format — FW 01.001 — 4.xx BackPort\nContributor: pippo",
       "downloadSource": "https://dlpsgame.com/paw-patrol-dino-world-ps5/",
       "downloadLinks": [
         {
@@ -12310,16 +12310,32 @@
       "downloadSource": "https://dlpsgame.com/ship-of-fools-ps5/",
       "downloadLinks": [
         {
-          "name": "EUR 4.xx Base - Akirabox",
+          "name": "EUR 4.xx Base - Akirabox part 1",
           "url": "https://akirabox.com/LK0G1XxKZz91/file"
         },
         {
-          "name": "EUR 4.xx Base - Rootz",
+          "name": "EUR 4.xx Base - Rootz part 1",
           "url": "https://www.rootz.so/d/15L2cy"
         },
         {
-          "name": "EUR 4.xx Base - Vikingfile",
+          "name": "EUR 4.xx Base - Vikingfile part 1",
           "url": "https://vikingfile.com/f/cjFLHCtxG7"
+        },
+        {
+          "name": "EUR 4.xx Base - Akirabox part 2",
+          "url": "https://akirabox.com/Y2xm0Xw4LmRO/file"
+        },
+        {
+          "name": "EUR 4.xx Base - Rootz part 2",
+          "url": "https://www.rootz.so/d/2DO8Gm"
+        },
+        {
+          "name": "EUR 4.xx Base - Vikingfile part 2",
+          "url": "https://vikingfile.com/f/BtyWXjuRj1"
+        },
+        {
+          "name": "EUR 4.xx Base - 1fichier",
+          "url": "https://1fichier.com/?v6ktg8rbmx14jcfi5z0q"
         }
       ]
     },
@@ -162940,7 +162956,6 @@
       "titleId": "PPSA19936",
       "title": "[exFAT] Turok 3 Shadow of Oblivion",
       "createdAt": "2026-10-16T21:48:35.923Z",
-      "version": "01.000",
       "category": "game",
       "posterUrl": "https://pegasus-dl.dev/api/posters/caa05f7327fb10449175713409ec66a2a2bfa039a04e382c13c01377bc9f4c2b",
       "originalPosterUrl": "https://pegasus-dl.dev/api/posters/f0256d969d2b8ab0a48214d7f4ac13536366a7eac85de23322e74384d043c695",
