@@ -1,4 +1,4 @@
-### 🚀 Synthèse de la mise à jour (v2026.12.14-1237)
+### 🚀 Synthèse de la mise à jour (v2026.12.15-1410)
 
 Le store PlayStation 5 a été mis à jour avec succès.
 
@@ -151,8 +151,9 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `etaHEN_v2.5B.bin`
   * `PS5_Unified_Autoloader_v0.1.8-eb06156.elf`
   * `pldmgr_v0.6.6.elf`
+  * `ELF_Arsenal_v1.6.23.elf`
   * `PIZZA-HEN_v2.00.elf`
-  * `onionHEN_v1.0.0-beta7.elf`
+  * `onionHEN_v1.0.0-beta8.elf`
   * `etaHEN-2.6B.bin`
   * `ProsperoMgr.elf`
   * `savemnt-offset-dumper_v1.0.0.elf`
@@ -185,7 +186,6 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `ps5_overlay_shellui.elf`
   * `PS5X360_v0.5.7.elf`
   * `Kura_v1.6.60.elf`
-  * `ELF_Arsenal_v1.6.23.elf`
 
 </details>
 
@@ -226,7 +226,6 @@ Le store PlayStation 5 a été mis à jour avec succès.
 <summary><b>🛠 Pack APPS</b></summary>
 
 * **apps**
-  * `SpectrumLibrary_1.0.4.zip`
   * `flycast-ps5-2026.10.06.zip`
   * `PPSA50011.zip`
   * `PS5X360-Helper.elf`
@@ -331,6 +330,7 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `PPSA74126.zip`
   * `PPSA74207.zip`
   * `PPSA75837.zip`
+  * `PPSA75866.zip`
   * `PPSA76677.zip`
   * `PPSA76700.zip`
   * `PPSA77022.zip`
@@ -518,6 +518,7 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `PPSA99764.zip`
   * `PPSA99770.zip`
   * `PPSA99773.zip`
+  * `PPSA99777.zip`
   * `PPSA99808.zip`
   * `PPSA99810.zip`
   * `PPSA99813.zip`

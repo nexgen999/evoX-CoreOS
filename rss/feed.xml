@@ -623,16 +623,22 @@
       <pubDate>v0.6.6</pubDate>
     </item>
     <item>
+      <title>[Payloads] Elf Arsenal V1.6.23</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_hen_loader/ELF_Arsenal/v1.6.23/ELF_Arsenal_v1.6.23.elf</link>
+      <description>Boîte à outils regroupant une collection complète de payloads utilitaires pour les consoles jailbreakées.</description>
+      <pubDate>v1.6.23</pubDate>
+    </item>
+    <item>
       <title>[Payloads] Pizza-Hen V2.00</title>
       <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_hen_loader/PIZZA-HEN/v2.00/PIZZA-HEN_v2.00.elf</link>
       <description>PIZZA HEN is an experimental all-in-one PS5 homebrew environment.</description>
       <pubDate>v2.00</pubDate>
     </item>
     <item>
-      <title>[Payloads] Onionhen V1.0.0-Beta7</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_hen_loader/onionHEN/v1.0.0-beta7/onionHEN_v1.0.0-beta7.elf</link>
+      <title>[Payloads] Onionhen V1.0.0-Beta8</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_hen_loader/onionHEN/v1.0.0-beta8/onionHEN_v1.0.0-beta8.elf</link>
       <description>An all-in-one HEN and Toolbox for PlayStation 5.</description>
-      <pubDate>v1.0.0-beta7</pubDate>
+      <pubDate>v1.0.0-beta8</pubDate>
     </item>
     <item>
       <title>[Payloads] Etahen-2.6B</title>
@@ -827,12 +833,6 @@
       <pubDate>Kura</pubDate>
     </item>
     <item>
-      <title>[Payloads] Elf Arsenal V1.6.23</title>
-      <link/>
-      <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
-      <pubDate>ELF_Arsenal</pubDate>
-    </item>
-    <item>
       <title>[Packages PKG] Ps5Pkg Ps5Webit-Nexgen999 Installer V1.00</title>
       <link>https://github.com/nexgen999/Evox_PS5PKG_Private/releases/download/v1.0/PS5PKG_PS5Webit-Nexgen999_Installer_v1.00.pkg</link>
       <description>PS5Webit-Nexgen999_Installer.</description>
@@ -945,12 +945,6 @@
       <link>https://github.com/RastaFairy/Prospero_Radio_Vulkan/releases/download/02.000.055/PROSPERO_RADIO.ffpfsc</link>
       <description>An internet radio for PS5 with a real radio face — rendered with Vulkan.</description>
       <pubDate>02.000.055</pubDate>
-    </item>
-    <item>
-      <title>[Applications] Spectrumlibrary 1.0.4</title>
-      <link>https://github.com/Phoenixx1202/Spectrum-Library-PC/releases/download/1.0.4/SpectrumLibrary_1.0.4.zip</link>
-      <description>Spectrum-Library-PC</description>
-      <pubDate>1.0.4</pubDate>
     </item>
     <item>
       <title>[Applications] Flycast-Ps5-2026.10.06</title>
@@ -1160,7 +1154,7 @@
       <title>[ProsperoStore] Cyberworld Endless</title>
       <link>https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless</link>
       <description>A Battle Network roguelike: a new net every run, with viruses, Navis and chips from BN4, BN5 and BN6, and the Net Square online. It plays the original games from your own ROMs.</description>
-      <pubDate>0.27.0</pubDate>
+      <pubDate>0.28.0</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] Playden</title>
@@ -1184,7 +1178,7 @@
       <title>[ProsperoStore] PS5Upload Play</title>
       <link>https://github.com/phantomptr/ps5upload</link>
       <description>Play a friend's PS5 game on your own PS5 with your controller. Open or join Play Rooms, chat and talk with the room, and set up Remote Play from the couch.</description>
-      <pubDate>13.1.37</pubDate>
+      <pubDate>13.1.38</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] Zork I-II-III</title>
@@ -1268,7 +1262,7 @@
       <title>[ProsperoStore] BlackBox</title>
       <link>https://github.com/D3ATHLY/blackbox</link>
       <description>BlackBox is a homebrew storefront and download manager developed for PS5 consoles.</description>
-      <pubDate>2.1.5</pubDate>
+      <pubDate>2.1.6</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] SymphonyStation5</title>
@@ -1321,8 +1315,8 @@
     <item>
       <title>[ProsperoStore] Roblox</title>
       <link>https://github.com/OdobGames/roblox-ps5</link>
-      <description>Runs the Android Roblox client on the PS5 from your own arm64 APK or XAPK (not included): put it in /data/hydroid/games/ and start the app. Built on the Hydroid Android loader.</description>
-      <pubDate>01.001.000</pubDate>
+      <description>Runs the Android Roblox client natively on the PS5. The first start downloads Roblox (needs Internet) and verifies it, or use your own APK/XAPK in /data/hydroid/games/. Built on the Hydroid loader.</description>
+      <pubDate>01.003.001</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] SP FL 27</title>
@@ -1535,6 +1529,12 @@
       <pubDate>1.1.1</pubDate>
     </item>
     <item>
+      <title>[ProsperoStore] Among Us</title>
+      <link>https://github.com/OdobGames/amongus-ps5</link>
+      <description>Among Us (Android) for PS5, with online sign-in (Epic Online Services). Needs your own arm64 APK or XAPK (tested 2026.11.3) in the app's game/ folder. Built on the Hydroid Android loader.</description>
+      <pubDate>01.001.000</pubDate>
+    </item>
+    <item>
       <title>[ProsperoStore] RommPS</title>
       <link>https://github.com/s0liton/RommPS</link>
       <description>Syncs your emulator saves and states with a RomM server and downloads games from your RomM library.</description>
@@ -1598,7 +1598,7 @@
       <title>[ProsperoStore] TrinityX360</title>
       <link>https://github.com/grzegorz2047/TrinityX360</link>
       <description>Xbox 360 emulator for PS5 on Xenia Canary, built from BrinooTk's PS5X360 source, adding Kinect for more games via a phone, 2x resolution, anti-aliasing and game fixes.</description>
-      <pubDate>v1.0.9</pubDate>
+      <pubDate>v1.0.10</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] TrinityXSX</title>
@@ -1639,8 +1639,8 @@
     <item>
       <title>[ProsperoStore] ProsperoBlox</title>
       <link>https://github.com/donoigabriel6-a11y/ProsperoBlox</link>
-      <description>Runs the native Android Roblox client on a jailbroken PS5 from your own arm64 APK or XAPK (not included), with keyboard and mouse support and a frame-rate counter. Built on the Hydroid Android loader.</description>
-      <pubDate>v1.0.1</pubDate>
+      <description>Runs the native Android Roblox client on a jailbroken PS5 from your own arm64 APK or XAPK (not included), with keyboard, mouse, an FPS counter and a 720p performance mode.</description>
+      <pubDate>v1.0.2</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] Call of Duty 3</title>
@@ -1832,7 +1832,7 @@
       <title>[ProsperoStore] TubeBlock</title>
       <link>https://github.com/animatian112/ytps5-sponsorblock</link>
       <description>YouTube client in the style of SmartTube, built on ytps5, with SponsorBlock, channel pages, multiple accounts, shuffle and casting from the YouTube phone app.</description>
-      <pubDate>01.000.219</pubDate>
+      <pubDate>01.000.220</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] Engstrom</title>
@@ -1916,31 +1916,31 @@
       <title>[ProsperoStore] YmirStation</title>
       <link>https://github.com/JJBurtenshaw/YmirStation-PS5</link>
       <description>A PlayStation 5 port of the Ymir Sega Saturn Emulator.</description>
-      <pubDate>1.1.1</pubDate>
+      <pubDate>1.2.0</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] TurboStation</title>
       <link>https://github.com/JJBurtenshaw/TurboStation-PS5</link>
       <description>A PC Engine / TurboGrafx-16, CD-ROM² and SuperGrafx emulator for jailbroken PS5</description>
-      <pubDate>1.1.1</pubDate>
+      <pubDate>1.2.0</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] MegaStation</title>
       <link>https://github.com/JJBurtenshaw/MegaStation-PS5</link>
       <description>A Mega Drive / Genesis, Sega CD / Mega-CD and 32X emulator for jailbroken PS5</description>
-      <pubDate>1.1.2</pubDate>
+      <pubDate>1.2.0</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] CycleStation</title>
       <link>https://github.com/JJBurtenshaw/CycleStation-PS5</link>
       <description>A cycle-accurate Super Nintendo / Super Famicom emulator for jailbroken PS5</description>
-      <pubDate>1.1.1</pubDate>
+      <pubDate>1.2.0</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] RedStation</title>
       <link>https://github.com/JJBurtenshaw/RedStation-PS5</link>
       <description>Accurate Virtual Boy emulation for jailbroken PS5, in 3D with PS VR2 support.</description>
-      <pubDate>1.0.1</pubDate>
+      <pubDate>1.1.0</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] Breath of the Wild VR</title>
@@ -2075,10 +2075,10 @@
       <pubDate>0.14.0</pubDate>
     </item>
     <item>
-      <title>[ProsperoStore] AlQuran</title>
+      <title>[ProsperoStore] Noble Quran PS5</title>
       <link>https://github.com/jet2230/ps5-al-quran</link>
-      <description>Read and recite the complete Quran on your TV: 114 surahs in Arabic with Yasser Ad-Dussary verse-by-verse audio, search, bookmarks and day/night themes.</description>
-      <pubDate>01.000.001</pubDate>
+      <description>Read and recite the complete Quran on your TV: 114 surahs in Arabic, 114 translations in 44 languages, word-by-word recitation highlighting, search, bookmarks and day/night themes.</description>
+      <pubDate>01.000.006</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] Homebrew UI Lab</title>
@@ -2096,13 +2096,13 @@
       <title>[ProsperoStore] Padrino Store</title>
       <link>https://github.com/B4ckd0orl/Padrino-Store</link>
       <description>Padrino Store es una aplicación homebrew para PS5.</description>
-      <pubDate>1.57</pubDate>
+      <pubDate>1.60</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] EarthRitu</title>
       <link>https://github.com/MasterShivnath007/earthritu-ps5</link>
       <description>A native PS5 live Earth weather app with temperature, rain, pressure and wind filters, isobars, city readings and a frosted screensaver.</description>
-      <pubDate>01.200.009</pubDate>
+      <pubDate>01.200.032</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] Spot5</title>
@@ -2126,7 +2126,7 @@
       <title>[ProsperoStore] OpenNOW PS5</title>
       <link>https://github.com/OpenCloudGaming/OpenNOW-PS5</link>
       <description>Native PS5 GeForce NOW client with hardware video decoding, GPU presentation and keyboard/mouse forwarding.</description>
-      <pubDate>0.4.4</pubDate>
+      <pubDate>0.4.5</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] wiliwili</title>
@@ -2240,7 +2240,7 @@
       <title>[ProsperoStore] PSFlyCast</title>
       <link>https://github.com/Press5elect/PSFlycast</link>
       <description>Flycast (Dreamcast, NAOMI and Atomiswave) as a standalone PS5 title on RADV, with a controller-only interface.</description>
-      <pubDate>1.4.3</pubDate>
+      <pubDate>1.4.4</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] PSSwanStation</title>
@@ -2423,6 +2423,12 @@
       <pubDate>22.000.004</pubDate>
     </item>
     <item>
+      <title>[ProsperoStore] Switch Store (OdobGames fork)</title>
+      <link>https://github.com/OdobGames/switch-store</link>
+      <description>Switch game store that downloads and unpacks games on the console for EglantinePS5. Captures locked links with the PS5 browser, converts NSZ to NSP, no PC needed. Fork of Switch Store.</description>
+      <pubDate>01.000.002</pubDate>
+    </item>
+    <item>
       <title>[ProsperoStore] Kid Icarus Uprising</title>
       <link>https://github.com/KongaTime/Kid-Icarus-Uprising-PS5-Port</link>
       <description>Kid Icarus: Uprising on a homebrew-enabled PS5 at 4K and 60 FPS, from your own copy of the game. Unofficial fan port built on UprisingHack.</description>
@@ -2528,7 +2534,7 @@
       <title>[ProsperoStore] PS5 PC Game Launcher</title>
       <link>https://github.com/sysophelper-droid/ps5pcgl</link>
       <description>Launches your Steam, Epic, GOG and local Windows PC games natively on a jailbroken PS5, with QR sign-in, a private library and DualSense controls.</description>
-      <pubDate>1.4.2</pubDate>
+      <pubDate>1.4.3</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] Alembic</title>
@@ -2675,6 +2681,12 @@
       <pubDate>1.0</pubDate>
     </item>
     <item>
+      <title>[ProsperoStore] PCC - Player Cloud Connect</title>
+      <link>https://github.com/PlayerCloudConnect/PCC</link>
+      <description>Stream games you already own to a jailbroken PS5: PlayStation Remote Play, Steam Remote Play, and Xbox Cloud Gaming, behind one interface. Nothing is downloaded, decrypted or installed on the console.</description>
+      <pubDate>1.17.0</pubDate>
+    </item>
+    <item>
       <title>[ProsperoStore] PICO-8 for PS5</title>
       <link>https://github.com/RafaelNGP/pico8-ps5</link>
       <description>Unofficial loader that runs your own copy of the PICO-8 Linux build as a native PS5 app.</description>
@@ -2732,7 +2744,7 @@
       <title>[ProsperoStore] MHGURecomp PS5</title>
       <link>https://github.com/Fiqiri-Arifi/MHGURecomp-PS5</link>
       <description>Native PS5 port of Monster Hunter Generations Ultimate (up to 4K/120 Hz, DualSense, online play, mods). Requires the PC Helper from our GitHub release to add your Switch dump.</description>
-      <pubDate>0.1.1</pubDate>
+      <pubDate>0.1.2</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] Genesis Plus GX PS5</title>

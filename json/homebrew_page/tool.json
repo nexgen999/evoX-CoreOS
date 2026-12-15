@@ -422,17 +422,17 @@
       "source": "https://github.com/bizkut/ps5-forever"
     },
     {
-      "name": "AlQuran",
+      "name": "Noble Quran PS5",
       "filename": "PPSA99040.zip",
-      "url": "https://github.com/jet2230/ps5-al-quran/releases/download/01.000.001/PPSA99040.zip",
-      "local_path": "downloads/apps/homebrew_page/tool/PPSA99040/01.000.001/PPSA99040.zip",
-      "description": "Read and recite the complete Quran on your TV: 114 surahs in Arabic with Yasser Ad-Dussary verse-by-verse audio, search, bookmarks and day/night themes.",
-      "version": "01.000.001",
+      "url": "https://github.com/jet2230/ps5-al-quran/releases/download/01.000.006/PPSA99040.zip",
+      "local_path": "downloads/apps/homebrew_page/tool/PPSA99040/01.000.006/PPSA99040.zip",
+      "description": "Read and recite the complete Quran on your TV: 114 surahs in Arabic, 114 translations in 44 languages, word-by-word recitation highlighting, search, bookmarks and day/night themes.",
+      "version": "01.000.006",
       "category": "Tools",
       "kind": "tool",
       "titleid": "PPSA99040",
       "author": "Zahir Ali",
-      "checksum": "2d36bbbca469385de06faffbf922d25c4345d935712c0c778023f5ff0d7f6394",
+      "checksum": "198f66913bf360e6801b6e2337cc106ecb9351ba5ed948af9bcb9b87fe9b1d17",
       "source": "https://github.com/jet2230/ps5-al-quran"
     },
     {
@@ -466,15 +466,15 @@
     {
       "name": "EarthRitu",
       "filename": "PPSA99060.zip",
-      "url": "https://github.com/MasterShivnath007/earthritu-ps5/releases/download/01.200.009/PPSA99060-01.200.009.zip",
-      "local_path": "downloads/apps/homebrew_page/tool/PPSA99060/01.200.009/PPSA99060.zip",
+      "url": "https://github.com/MasterShivnath007/earthritu-ps5/releases/download/01.200.032/PPSA99060-01.200.032.zip",
+      "local_path": "downloads/apps/homebrew_page/tool/PPSA99060/01.200.032/PPSA99060.zip",
       "description": "A native PS5 live Earth weather app with temperature, rain, pressure and wind filters, isobars, city readings and a frosted screensaver.",
-      "version": "01.200.009",
+      "version": "01.200.032",
       "category": "Tools",
       "kind": "tool",
       "titleid": "PPSA99060",
       "author": "MasterShivnath007",
-      "checksum": "0d395d2f9f149bd975944031b92d489ce8b550d25cd95e41638c44cb8a6e7f49",
+      "checksum": "450a00531e38314bb6f47d3d47de71ea6fff56933904cec0c878fc31e5e6fa91",
       "source": "https://github.com/MasterShivnath007/earthritu-ps5"
     },
     {
@@ -704,15 +704,15 @@
     {
       "name": "PS5 PC Game Launcher",
       "filename": "PPSA99587.zip",
-      "url": "https://github.com/sysophelper-droid/ps5pcgl/releases/download/v1.4.2/PPSA99587-1.4.2.zip",
-      "local_path": "downloads/apps/homebrew_page/tool/PPSA99587/1.4.2/PPSA99587.zip",
+      "url": "https://github.com/sysophelper-droid/ps5pcgl/releases/download/v1.4.3/PPSA99587-1.4.3-test.zip",
+      "local_path": "downloads/apps/homebrew_page/tool/PPSA99587/1.4.3/PPSA99587.zip",
       "description": "Launches your Steam, Epic, GOG and local Windows PC games natively on a jailbroken PS5, with QR sign-in, a private library and DualSense controls.",
-      "version": "1.4.2",
+      "version": "1.4.3",
       "category": "Tools",
       "kind": "tool",
       "titleid": "PPSA99587",
       "author": "sysophelper",
-      "checksum": "3abd11324514275a28f09e1201eedaf4b441d2e6f6a061891f61c0676be70c73",
+      "checksum": "5e572aea90acf2f6de0aedd5ffc466393658d397d06c24277dc842365f4587d7",
       "source": "https://github.com/sysophelper-droid/ps5pcgl"
     },
     {

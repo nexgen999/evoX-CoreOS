@@ -3,6 +3,98 @@
   "version": 1,
   "packages": [
     {
+      "titleId": "PPSA25391",
+      "title": "Scholars Mate",
+      "createdAt": "2026-12-15T09:26:46.865Z",
+      "version": "v01.000",
+      "category": "game",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/191da0f8f32c3d067b721d5d679850237e4522addfac7f78c852adaec8466578",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/dc4cf98c64f16f90808f2b7fd3878324b1a53e5b6d3343a24f8311674c2f4556",
+      "description": "Builds: Dump, Fpkg\nTags: PPSA25391, v01.000, JPN, 4.xx BackPort\nSize: 9GB\nCredits: Files: PuCDoN; Backport: DecKerr97 GUI\nHow to play: FPKG atm is only working up to 13.60, use Dump if you are above. About Dump: SDK is 9.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated Original Files PKG included, optional.",
+      "downloadSource": "https://pippo26442999.github.io/.exFAT/exFAT.json?v=1780302680008",
+      "downloadLinks": [
+        {
+          "name": "Dump - AkiraBox",
+          "url": "https://link-vault.org/c/KobN9-dD#AkiraBox"
+        },
+        {
+          "name": "Dump - VikingFile",
+          "url": "https://link-vault.org/c/KobN9-dD#VikingFile"
+        },
+        {
+          "name": "Dump - DataNodes",
+          "url": "https://link-vault.org/c/KobN9-dD#DataNodes"
+        },
+        {
+          "name": "Dump - FileKeeper",
+          "url": "https://link-vault.org/c/KobN9-dD#FileKeeper"
+        },
+        {
+          "name": "Fpkg - AkiraBox",
+          "url": "https://link-vault.org/c/Pn6Z5UXJ#AkiraBox"
+        },
+        {
+          "name": "Fpkg - VikingFile",
+          "url": "https://link-vault.org/c/Pn6Z5UXJ#VikingFile"
+        },
+        {
+          "name": "Fpkg - DataNodes",
+          "url": "https://link-vault.org/c/Pn6Z5UXJ#DataNodes"
+        },
+        {
+          "name": "Fpkg - FileKeeper",
+          "url": "https://link-vault.org/c/Pn6Z5UXJ#FileKeeper"
+        }
+      ],
+      "sizeBytes": 9663676416
+    },
+    {
+      "titleId": "PPSA32313",
+      "title": "Project Songbird",
+      "createdAt": "2026-12-15T09:26:46.865Z",
+      "version": "v02.000",
+      "category": "game",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/8119fdf14e818935bdae0adddc2b405d453bff2ccae1a7e6b9e53f85b6c60c87",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/855811319a7b9ab2f7d5b9ad18afd0e93bd4a44eeb27e3f8fc23209ed75ca876",
+      "description": "Builds: Dump, Fpkg\nTags: PPSA32313, v02.000, JPN, 4.xx BackPort\nSize: 8GB\nCredits: Files: PuCDoN; Backport: DecKerr97 GUI\nHow to play: FPKG atm is only working up to 13.60, use Dump if you are above. About Dump: SDK is 11.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated Original Files PKG included, optional.",
+      "downloadSource": "https://pippo26442999.github.io/.exFAT/exFAT.json?v=1780302680008",
+      "downloadLinks": [
+        {
+          "name": "Dump - AkiraBox",
+          "url": "https://link-vault.org/c/Oq3vNGPW#AkiraBox"
+        },
+        {
+          "name": "Dump - VikingFile",
+          "url": "https://link-vault.org/c/Oq3vNGPW#VikingFile"
+        },
+        {
+          "name": "Dump - DataNodes",
+          "url": "https://link-vault.org/c/Oq3vNGPW#DataNodes"
+        },
+        {
+          "name": "Dump - FileKeeper",
+          "url": "https://link-vault.org/c/Oq3vNGPW#FileKeeper"
+        },
+        {
+          "name": "Fpkg - AkiraBox",
+          "url": "https://link-vault.org/c/Puu98DPA#AkiraBox"
+        },
+        {
+          "name": "Fpkg - VikingFile",
+          "url": "https://link-vault.org/c/Puu98DPA#VikingFile"
+        },
+        {
+          "name": "Fpkg - DataNodes",
+          "url": "https://link-vault.org/c/Puu98DPA#DataNodes"
+        },
+        {
+          "name": "Fpkg - FileKeeper",
+          "url": "https://link-vault.org/c/Puu98DPA#FileKeeper"
+        }
+      ],
+      "sizeBytes": 8589934592
+    },
+    {
       "titleId": "PPSA32745",
       "title": "Incantation",
       "createdAt": "2026-12-14T11:04:45.564Z",
