@@ -298,15 +298,15 @@
     {
       "name": "BlackBox",
       "filename": "PPSA11453.zip",
-      "url": "https://github.com/D3ATHLY/blackbox/releases/download/2.1.6/PPSA11453.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA11453/2.1.6/PPSA11453.zip",
+      "url": "https://github.com/D3ATHLY/blackbox/releases/download/2.1.7/PPSA11453.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA11453/2.1.7/PPSA11453.zip",
       "description": "BlackBox is a homebrew storefront and download manager developed for PS5 consoles.",
-      "version": "2.1.6",
+      "version": "2.1.7",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA11453",
       "author": "D3ATHLY",
-      "checksum": "20f914009e39557b5d2dbba0d7fd64fc3472ad1e22c736f1d30dadc5dc80fcaf",
+      "checksum": "a699cab5a934f46edceb8eee4bb228977941325e230609550cc5bde0c4d52007",
       "source": "https://github.com/D3ATHLY/blackbox"
     },
     {
@@ -424,29 +424,29 @@
     {
       "name": "Roblox",
       "filename": "PPSA26384.zip",
-      "url": "https://github.com/OdobGames/roblox-ps5/releases/download/01.003.001/PPSA26384.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA26384/01.003.001/PPSA26384.zip",
-      "description": "Runs the Android Roblox client natively on the PS5. The first start downloads Roblox (needs Internet) and verifies it, or use your own APK/XAPK in /data/hydroid/games/. Built on the Hydroid loader.",
-      "version": "01.003.001",
+      "url": "https://github.com/OdobGames/roblox-ps5/releases/download/01.004.000/PPSA26384.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA26384/01.004.000/PPSA26384.zip",
+      "description": "Runs the Android Roblox client natively on the PS5, with voice chat and USB/Bluetooth keyboard and mouse. Downloads Roblox on first start, or use your own APK/XAPK. Built on the Hydroid loader.",
+      "version": "01.004.000",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA26384",
       "author": "OdobGames",
-      "checksum": "49c4cc026ad13d1e1cbadf161e2bf7b82d477dee0dc5dc3143fe3f9b0c006ab7",
+      "checksum": "85393c4e412f5dbc10ba82ef49a50778155a31e47fdce823d740635e1a41f0f0",
       "source": "https://github.com/OdobGames/roblox-ps5"
     },
     {
-      "name": "SP FL 27",
+      "name": "FL 27 & PES 21",
       "filename": "PPSA27027.zip",
-      "url": "https://github.com/youss17x/SP-FL-27-PS5/releases/download/v1.1.1/PPSA27027-SP-FL-27-PS5.zip",
-      "local_path": "downloads/apps/homebrew_page/game/PPSA27027/1.1.1/PPSA27027.zip",
-      "description": "Runs SP Football Life 2027 on PS5 with built-in Sider (L3+R3), NOBK & PESBUL Online, PS5 Keyboard, Quick Launch, FL Switcher, Patch Installer, SSD Copy, and 4K/120 FPS settings. Needs kstuff SUD.",
-      "version": "1.1.1",
+      "url": "https://github.com/youss17x/SP-FL-27-PS5/releases/download/v1.2.0/PPSA27027-FL27-PES21-PS5-v1.2.0.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA27027/1.2.0/PPSA27027.zip",
+      "description": "Runs SP Football Life 2027 & eFootball PES 2021 on PS5 with L1/R1 switcher, built-in Voice Chat (DualSense & Headsets), Sider 7 (L3+R3), NOBK & PESBUL Online, FPS/Ping HUD, PS5 Keyboard, Patch...",
+      "version": "1.2.0",
       "category": "Games",
       "kind": "game",
       "titleid": "PPSA27027",
       "author": "Youss Riaal",
-      "checksum": "57f68cf02b463d8be3d7d5480d3ae981882b4c0a7db38f7c7e6c0c5f7fb9965a",
+      "checksum": "240a0b744361108a7ff8d9463c4567bd51f4bbf4752f48e90f74e2fd40fec594",
       "source": "https://github.com/youss17x/SP-FL-27-PS5"
     },
     {
@@ -536,15 +536,15 @@
     {
       "name": "ProsperoSunshine",
       "filename": "PPSA47989.zip",
-      "url": "https://github.com/Darkatek7/ProsperoSunshine/releases/download/v0.9.4/PPSA47989.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA47989/0.9.4/PPSA47989.zip",
+      "url": "https://github.com/Darkatek7/ProsperoSunshine/releases/download/v1.0.0-rc.2/PPSA47989.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA47989/1.0.0-rc.2/PPSA47989.zip",
       "description": "Sunshine-compatible game-stream host: play your PS5 on any Moonlight client in your LAN, with picture, game audio, controller, keyboard and mouse input, and a friend can join as a second player.",
-      "version": "0.9.4",
+      "version": "1.0.0-rc.2",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA47989",
       "author": "Darkatek7",
-      "checksum": "6f0fc119b38640778453c37835e5c6aa3ea240c0fe6f62d2120d4486a015d080",
+      "checksum": "faf9146f005b28ecea81b9d9230aef2eb0afa00c02099e7b09b52c8d63f47255",
       "source": "https://github.com/Darkatek7/ProsperoSunshine"
     },
     {
@@ -718,15 +718,15 @@
     {
       "name": "Mediathek",
       "filename": "PPSA66120.zip",
-      "url": "https://github.com/M0S4YSH3LL0/mediathek-ps5/releases/download/01.000.110/Mediathek-PPSA66120-01.000.110.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA66120/01.000.110/PPSA66120.zip",
+      "url": "https://github.com/M0S4YSH3LL0/mediathek-ps5/releases/download/01.000.120/Mediathek-PPSA66120-01.000.120.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA66120/01.000.120/PPSA66120.zip",
       "description": "A Netflix-style movie and series library for your PS5.",
-      "version": "01.000.110",
+      "version": "01.000.120",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA66120",
       "author": "m0",
-      "checksum": "3816663d8dfe0d9c93ca636c468c765924cb40b297a731953bbf7ae4fc441c32",
+      "checksum": "61a25fd9e55b2a7dbad4a4534914fe21739ebf2cbaf3f806418e65b45b12aad4",
       "source": "https://github.com/M0S4YSH3LL0/mediathek-ps5"
     },
     {
@@ -1180,15 +1180,15 @@
     {
       "name": "ProsperoBlox",
       "filename": "PPSA90001.zip",
-      "url": "https://github.com/donoigabriel6-a11y/ProsperoBlox/releases/download/v1.0.2/PPSA90001.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA90001/v1.0.2/PPSA90001.zip",
-      "description": "Runs the native Android Roblox client on a jailbroken PS5 from your own arm64 APK or XAPK (not included), with keyboard, mouse, an FPS counter and a 720p performance mode.",
-      "version": "v1.0.2",
+      "url": "https://github.com/donoigabriel6-a11y/ProsperoBlox/releases/download/v1.1.1/PPSA90001.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA90001/v1.1.1/PPSA90001.zip",
+      "description": "Runs Roblox natively on a jailbroken PS5, with Roblox's own x86-64 library and an ARM64 fallback, from your own APK or XAPK (not included), with keyboard, mouse, an FPS counter and full 1080p...",
+      "version": "v1.1.1",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA90001",
       "author": "grfn",
-      "checksum": "35edda20dba48a8525b1e3441827cf9c46d22e0023932081f27880f4a687883b",
+      "checksum": "7b27252b50f8f64bccfc7acc7a00397ed37c59a161a64e0d89aa5e648f0337ab",
       "source": "https://github.com/donoigabriel6-a11y/ProsperoBlox"
     },
     {
@@ -1600,15 +1600,15 @@
     {
       "name": "Home Screen Manager",
       "filename": "PPSA97979.zip",
-      "url": "https://github.com/lazyboy6791/PS5HomeScreenManager/releases/download/v2.3/PPSA97979.zip",
-      "local_path": "downloads/apps/homebrew_page/tool/PPSA97979/2.3/PPSA97979.zip",
+      "url": "https://github.com/lazyboy6791/PS5HomeScreenManager/releases/download/v2.4/PPSA97979.zip",
+      "local_path": "downloads/apps/homebrew_page/tool/PPSA97979/2.4/PPSA97979.zip",
       "description": "It only does everything on your PS5 home screen. Create Folders; Custom System Fonts, Music, Avatars, Tile Icons & Wallpapers; Rearrange, Rename & Hide any Tile and much more...",
-      "version": "2.3",
+      "version": "2.4",
       "category": "Tools",
       "kind": "tool",
       "titleid": "PPSA97979",
       "author": "lazyboy6791",
-      "checksum": "8734fe4923891ef362ba7a58966c8186f3910ad1cf876121517109bcdf1d9420",
+      "checksum": "e8080148536346ecd6ec3d015fae77efc183a29b92becf5e4de76fcf05fffadd",
       "source": "https://github.com/lazyboy6791/PS5HomeScreenManager"
     },
     {
@@ -2186,6 +2186,20 @@
       "source": "https://github.com/bystritskiy/ico-ps5"
     },
     {
+      "name": "Supermodel",
+      "filename": "PPSA99033.zip",
+      "url": "https://github.com/JJBurtenshaw/Supermodel-PS5/releases/download/v1.0.0/Supermodel-PS5-v1.0.0.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA99033/1.0.0/PPSA99033.zip",
+      "description": "Supermodel, the Sega Model 3 arcade emulator (plus Model 1, Model 2 and System 32), ported to jailbroken PS5 with Vulkan",
+      "version": "1.0.0",
+      "category": "Apps",
+      "kind": "app",
+      "titleid": "PPSA99033",
+      "author": "Jonathan Burtenshaw",
+      "checksum": "f3fa751d31ae73a77728334dde4554b7fd725b9ab7987509ea73b5dd15f5d156",
+      "source": "https://github.com/JJBurtenshaw/Supermodel-PS5"
+    },
+    {
       "name": "EVO Player",
       "filename": "PPSA99039.zip",
       "url": "https://github.com/sainsaji/EVO-PLAYER-PS5/releases/download/v0.14.0/EVOPlayer-v0.14.0-PPSA99039.zip",
@@ -2538,15 +2552,15 @@
     {
       "name": "Lost Odyssey",
       "filename": "PPSA99212.zip",
-      "url": "https://github.com/dragonscales123/LostOdysseyRecompPS5/releases/download/v1.002.064/LostOdyssey-PS5.zip",
-      "local_path": "downloads/apps/homebrew_page/game/PPSA99212/1.002.064/PPSA99212.zip",
+      "url": "https://github.com/dragonscales123/LostOdysseyRecompPS5/releases/download/v1.002.067/LostOdyssey-PS5.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA99212/1.002.067/PPSA99212.zip",
       "description": "PS5 port of Lost Odyssey using static recompilation. No game assets included.",
-      "version": "1.002.064",
+      "version": "1.002.067",
       "category": "Games",
       "kind": "game",
       "titleid": "PPSA99212",
       "author": "Dragonscales",
-      "checksum": "8a46594cc9676f0fa17954ad7528f24b111d0895dd5c572e489da4a7357add50",
+      "checksum": "46ee5160f1a8d3f8c64d7b86becaf736ca891ce394d9b95e6a47b040b4f9a109",
       "source": "https://github.com/dragonscales123/LostOdysseyRecompPS5"
     },
     {
@@ -3012,20 +3026,6 @@
       "source": "https://github.com/Notedop/xbmc-ps5"
     },
     {
-      "name": "Switch Store (OdobGames fork)",
-      "filename": "PPSA99420.zip",
-      "url": "https://github.com/OdobGames/switch-store/releases/download/01.000.002/PPSA99420.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA99420/01.000.002/PPSA99420.zip",
-      "description": "Switch game store that downloads and unpacks games on the console for EglantinePS5. Captures locked links with the PS5 browser, converts NSZ to NSP, no PC needed. Fork of Switch Store.",
-      "version": "01.000.002",
-      "category": "Apps",
-      "kind": "app",
-      "titleid": "PPSA99420",
-      "author": "OdobGames",
-      "checksum": "6566ff39abf15866feddcaac5c5e5fe2a28691ede73b0d368a8cbf2d5b70b4d6",
-      "source": "https://github.com/OdobGames/switch-store"
-    },
-    {
       "name": "Kid Icarus Uprising",
       "filename": "PPSA99423.zip",
       "url": "https://github.com/KongaTime/Kid-Icarus-Uprising-PS5-Port/releases/download/v1.2/PPSA99423.zip",
@@ -3266,15 +3266,15 @@
     {
       "name": "PS5 PC Game Launcher",
       "filename": "PPSA99587.zip",
-      "url": "https://github.com/sysophelper-droid/ps5pcgl/releases/download/v1.4.3/PPSA99587-1.4.3-test.zip",
-      "local_path": "downloads/apps/homebrew_page/tool/PPSA99587/1.4.3/PPSA99587.zip",
+      "url": "https://github.com/sysophelper-droid/ps5pcgl/releases/download/v1.4.4/PPSA99587-1.4.4-test.zip",
+      "local_path": "downloads/apps/homebrew_page/tool/PPSA99587/1.4.4/PPSA99587.zip",
       "description": "Launches your Steam, Epic, GOG and local Windows PC games natively on a jailbroken PS5, with QR sign-in, a private library and DualSense controls.",
-      "version": "1.4.3",
+      "version": "1.4.4",
       "category": "Tools",
       "kind": "tool",
       "titleid": "PPSA99587",
       "author": "sysophelper",
-      "checksum": "5e572aea90acf2f6de0aedd5ffc466393658d397d06c24277dc842365f4587d7",
+      "checksum": "731c52f71f600bd1679ea6d866f46ebcbb1edef59f46c1377be41a3b902ea862",
       "source": "https://github.com/sysophelper-droid/ps5pcgl"
     },
     {
@@ -3644,15 +3644,15 @@
     {
       "name": "PSBox Cloud Gaming",
       "filename": "PPSA99810.zip",
-      "url": "https://github.com/RafaelNGP/psbox-cloud-gaming/releases/download/v1.9.4/PPSA99810.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA99810/1.9.4/PPSA99810.zip",
+      "url": "https://github.com/RafaelNGP/psbox-cloud-gaming/releases/download/v1.9.6/PPSA99810.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA99810/1.9.6/PPSA99810.zip",
       "description": "Unofficial Xbox Cloud Gaming client: stream the cloud catalog, your own games and your own Xbox (Remote Play) at 1080p60 with sound, using the DualSense as an Xbox controller.",
-      "version": "1.9.4",
+      "version": "1.9.6",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA99810",
       "author": "RafaelNGP",
-      "checksum": "f1e66f3488f99aa43236de6163119632266aa6115d40137c9f4030dea11d7325",
+      "checksum": "5eac586773f0696d811e36b2602b5919e8d9145fb76d6227b131852f1197b659",
       "source": "https://github.com/RafaelNGP/psbox-cloud-gaming"
     },
     {

@@ -212,17 +212,17 @@
       "source": "https://github.com/ZiZc3/Infinity-Blade-PS5"
     },
     {
-      "name": "SP FL 27",
+      "name": "FL 27 & PES 21",
       "filename": "PPSA27027.zip",
-      "url": "https://github.com/youss17x/SP-FL-27-PS5/releases/download/v1.1.1/PPSA27027-SP-FL-27-PS5.zip",
-      "local_path": "downloads/apps/homebrew_page/game/PPSA27027/1.1.1/PPSA27027.zip",
-      "description": "Runs SP Football Life 2027 on PS5 with built-in Sider (L3+R3), NOBK & PESBUL Online, PS5 Keyboard, Quick Launch, FL Switcher, Patch Installer, SSD Copy, and 4K/120 FPS settings. Needs kstuff SUD.",
-      "version": "1.1.1",
+      "url": "https://github.com/youss17x/SP-FL-27-PS5/releases/download/v1.2.0/PPSA27027-FL27-PES21-PS5-v1.2.0.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA27027/1.2.0/PPSA27027.zip",
+      "description": "Runs SP Football Life 2027 & eFootball PES 2021 on PS5 with L1/R1 switcher, built-in Voice Chat (DualSense & Headsets), Sider 7 (L3+R3), NOBK & PESBUL Online, FPS/Ping HUD, PS5 Keyboard, Patch...",
+      "version": "1.2.0",
       "category": "Games",
       "kind": "game",
       "titleid": "PPSA27027",
       "author": "Youss Riaal",
-      "checksum": "57f68cf02b463d8be3d7d5480d3ae981882b4c0a7db38f7c7e6c0c5f7fb9965a",
+      "checksum": "240a0b744361108a7ff8d9463c4567bd51f4bbf4752f48e90f74e2fd40fec594",
       "source": "https://github.com/youss17x/SP-FL-27-PS5"
     },
     {
@@ -1040,15 +1040,15 @@
     {
       "name": "Lost Odyssey",
       "filename": "PPSA99212.zip",
-      "url": "https://github.com/dragonscales123/LostOdysseyRecompPS5/releases/download/v1.002.064/LostOdyssey-PS5.zip",
-      "local_path": "downloads/apps/homebrew_page/game/PPSA99212/1.002.064/PPSA99212.zip",
+      "url": "https://github.com/dragonscales123/LostOdysseyRecompPS5/releases/download/v1.002.067/LostOdyssey-PS5.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA99212/1.002.067/PPSA99212.zip",
       "description": "PS5 port of Lost Odyssey using static recompilation. No game assets included.",
-      "version": "1.002.064",
+      "version": "1.002.067",
       "category": "Games",
       "kind": "game",
       "titleid": "PPSA99212",
       "author": "Dragonscales",
-      "checksum": "8a46594cc9676f0fa17954ad7528f24b111d0895dd5c572e489da4a7357add50",
+      "checksum": "46ee5160f1a8d3f8c64d7b86becaf736ca891ce394d9b95e6a47b040b4f9a109",
       "source": "https://github.com/dragonscales123/LostOdysseyRecompPS5"
     },
     {

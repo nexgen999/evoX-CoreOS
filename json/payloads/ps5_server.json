@@ -90,14 +90,14 @@
       "source": "https://github.com/drakmor/ftpsrv/releases"
     },
     {
-      "name": "Ps5-Ezremote-Client V2.22",
-      "filename": "ps5-ezremote-client_v2.22.elf",
-      "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_server/ps5-ezremote-client/2.22/ps5-ezremote-client_v2.22.elf",
-      "local_path": "payloads/ps5_server/ps5-ezremote-client/2.22/ps5-ezremote-client_v2.22.elf",
+      "name": "Ps5-Ezremote-Client V2.23",
+      "filename": "ps5-ezremote-client_v2.23.elf",
+      "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_server/ps5-ezremote-client/2.23/ps5-ezremote-client_v2.23.elf",
+      "local_path": "payloads/ps5_server/ps5-ezremote-client/2.23/ps5-ezremote-client_v2.23.elf",
       "description": "Easy remote client application for PS5.",
-      "version": "2.22",
+      "version": "2.23",
       "category": "PS5 Server",
-      "checksum": "ae5b9593ef9f94b9b8a9eeed794119009d716cb4c32039ec750c5167ad7943da",
+      "checksum": "fbb4c63904bf5615de0fb143ac25dee5e37fd9381ab1a4852664b9d6a4c54cc0",
       "source": "https://github.com/cy33hc/ps5-ezremote-client/releases"
     },
     {

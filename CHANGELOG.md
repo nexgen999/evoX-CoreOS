@@ -1,5 +1,21 @@
 # 📜 Journal des Mises à Jour (Changelog)
 
+## Build du 16/12/2026 à 08:57
+* **PAYLOADS**
+  * `Ps5-Ezremote-Client V2.23` (2.23) - *Nouveau*
+* **HOMEBREW_PAGE**
+  * `BlackBox` (2.1.7) - *Mise à jour (Précédent: 2.1.6)*
+  * `Roblox` (01.004.000) - *Mise à jour (Précédent: 01.003.001)*
+  * `FL 27 & PES 21` (1.2.0) - *Nouveau*
+  * `ProsperoSunshine` (1.0.0-rc.2) - *Mise à jour (Précédent: 0.9.4)*
+  * `Mediathek` (01.000.120) - *Mise à jour (Précédent: 01.000.110)*
+  * `ProsperoBlox` (v1.1.1) - *Mise à jour (Précédent: v1.0.2)*
+  * `Home Screen Manager` (2.4) - *Mise à jour (Précédent: 2.3)*
+  * `Supermodel` (1.0.0) - *Nouveau*
+  * `Lost Odyssey` (1.002.067) - *Mise à jour (Précédent: 1.002.064)*
+  * `PS5 PC Game Launcher` (1.4.4) - *Mise à jour (Précédent: 1.4.3)*
+  * `PSBox Cloud Gaming` (1.9.6) - *Mise à jour (Précédent: 1.9.4)*
+
 ## Build du 15/12/2026 à 14:10
 * **PAYLOADS**
   * `Elf Arsenal V1.6.23` (v1.6.23) - *Mise à jour (Précédent: ELF_Arsenal)*

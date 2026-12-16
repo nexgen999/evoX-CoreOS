@@ -1,4 +1,4 @@
-### 🚀 Synthèse de la mise à jour (v2026.12.15-1410)
+### 🚀 Synthèse de la mise à jour (v2026.12.16-0857)
 
 Le store PlayStation 5 a été mis à jour avec succès.
 
@@ -115,7 +115,7 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `gdbsrv_v0.9.elf`
   * `klogsrv_v0.9.elf`
   * `ftpsrv_drakmor_v1.16-ng-stable.elf`
-  * `ps5-ezremote-client_v2.22.elf`
+  * `ps5-ezremote-client_v2.23.elf`
   * `ps5-ezremote-server_v1.13.elf`
   * `ps5upload_v9.5.1.elf`
   * `airpsx_v0.19.elf`
@@ -418,6 +418,7 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `PPSA99027.zip`
   * `PPSA99030.zip`
   * `PPSA99031.zip`
+  * `PPSA99033.zip`
   * `PPSA99039.zip`
   * `PPSA99040.zip`
   * `PPSA99050.zip`

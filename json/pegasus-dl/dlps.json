@@ -3,6 +3,100 @@
   "version": 1,
   "packages": [
     {
+      "titleId": "PPSA97884",
+      "title": "Dantes Inferno",
+      "createdAt": "2026-12-15T20:27:50.021Z",
+      "category": "game",
+      "posterUrl": "https://dlpsgame.com/wp-content/uploads/2026/12/5-rrr-1.jpg",
+      "downloadSource": "https://dlpsgame.com/dantes-inferno-ps5/",
+      "downloadLinks": [
+        {
+          "name": "Release 1 Base - Akirabox",
+          "url": "https://akirabox.to/k0emb1vKJGVb/file"
+        },
+        {
+          "name": "Release 1 Base - Rootz",
+          "url": "https://www.rootz.so/d/1K7a2C"
+        },
+        {
+          "name": "Release 1 Base - Vikingfile",
+          "url": "https://vikingfile.com/f/BeRrOStPvW"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA13561",
+      "title": "DYSCHRONIA Chronos Alternate",
+      "createdAt": "2026-12-15T20:27:50.021Z",
+      "category": "game",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/0720be8e75ff3000eeac832c77ca778aa1e6f12f18f3231913735fd2a8efe780",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/1598dbe20207b9952b5490ec30b7cf73386786b19c64a8f88bd6bd160fc84c19",
+      "description": "Region: EUR\nRelease note: Works on 5.xx and higher\nContributor: you, PuCDoN!",
+      "downloadSource": "https://dlpsgame.com/dyschronia-chronos-alternate-ps5/",
+      "downloadLinks": [
+        {
+          "name": "EUR 5.xx Base - Akirabox",
+          "url": "https://akirabox.to/qPez4DryqzOY/file"
+        },
+        {
+          "name": "EUR 5.xx Base - Rootz",
+          "url": "https://www.rootz.so/d/2JLAR6"
+        },
+        {
+          "name": "EUR 5.xx Base - Vikingfile",
+          "url": "https://vikingfile.com/f/8VlBLpIFhM"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA13680",
+      "title": "Lempo",
+      "createdAt": "2026-12-15T20:27:50.021Z",
+      "category": "game",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/42501dcbec8755dfe5887d19fb9905c9efa70bd100ccfb22c3e955fee96fd9f6",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/3d328b5e3f1349e0d970de4d8a98a988571a031b7474acfb363ca9020046d67b",
+      "description": "Region: USA\nRelease note: Works on 7.xx and higher\nContributor: you, PuCDoN!",
+      "downloadSource": "https://dlpsgame.com/lempo-ps5/",
+      "downloadLinks": [
+        {
+          "name": "USA 7.xx Base - Akirabox",
+          "url": "https://akirabox.to/l76mZERrxGan/file"
+        },
+        {
+          "name": "USA 7.xx Base - Rootz",
+          "url": "https://www.rootz.so/d/256iUi"
+        },
+        {
+          "name": "USA 7.xx Base - Vikingfile",
+          "url": "https://vikingfile.com/f/10JpYCOniK"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA22437",
+      "title": "Divine Dynamo Flamefrit",
+      "createdAt": "2026-12-15T20:27:50.021Z",
+      "category": "game",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/244d4e2884865efbca11d0dc39d4e5b927031e9582c34269b4d05190cb74f836",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/8ef900628d963b0a2ef450e6868b0032b87f359a38b4fe0d55296819efc2e371",
+      "description": "Region: JPN\nRelease note: Works on 9.xx and higher\nContributor: you, Rapunzel!",
+      "downloadSource": "https://dlpsgame.com/divine-dynamo-flamefrit-ps5/",
+      "downloadLinks": [
+        {
+          "name": "JPN 9.xx Base - Akirabox",
+          "url": "https://akirabox.to/E1x3AYkxd3yk/file"
+        },
+        {
+          "name": "JPN 9.xx Base - Rootz",
+          "url": "https://www.rootz.so/d/wSKf2"
+        },
+        {
+          "name": "JPN 9.xx Base - Vikingfile",
+          "url": "https://vikingfile.com/f/k4VDgj9aSm"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA30814",
       "title": "Jotunnslayer Hordes of Hel",
       "createdAt": "2026-12-14T12:56:47.179Z",

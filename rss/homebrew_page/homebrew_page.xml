@@ -134,7 +134,7 @@
       <title>BlackBox</title>
       <link>https://github.com/D3ATHLY/blackbox</link>
       <description>BlackBox is a homebrew storefront and download manager developed for PS5 consoles.</description>
-      <pubDate>2.1.6</pubDate>
+      <pubDate>2.1.7</pubDate>
     </item>
     <item>
       <title>SymphonyStation5</title>
@@ -187,14 +187,14 @@
     <item>
       <title>Roblox</title>
       <link>https://github.com/OdobGames/roblox-ps5</link>
-      <description>Runs the Android Roblox client natively on the PS5. The first start downloads Roblox (needs Internet) and verifies it, or use your own APK/XAPK in /data/hydroid/games/. Built on the Hydroid loader.</description>
-      <pubDate>01.003.001</pubDate>
+      <description>Runs the Android Roblox client natively on the PS5, with voice chat and USB/Bluetooth keyboard and mouse. Downloads Roblox on first start, or use your own APK/XAPK. Built on the Hydroid loader.</description>
+      <pubDate>01.004.000</pubDate>
     </item>
     <item>
-      <title>SP FL 27</title>
+      <title>FL 27 &amp; PES 21</title>
       <link>https://github.com/youss17x/SP-FL-27-PS5</link>
-      <description>Runs SP Football Life 2027 on PS5 with built-in Sider (L3+R3), NOBK &amp; PESBUL Online, PS5 Keyboard, Quick Launch, FL Switcher, Patch Installer, SSD Copy, and 4K/120 FPS settings. Needs kstuff SUD.</description>
-      <pubDate>1.1.1</pubDate>
+      <description>Runs SP Football Life 2027 &amp; eFootball PES 2021 on PS5 with L1/R1 switcher, built-in Voice Chat (DualSense &amp; Headsets), Sider 7 (L3+R3), NOBK &amp; PESBUL Online, FPS/Ping HUD, PS5 Keyboard, Patch...</description>
+      <pubDate>1.2.0</pubDate>
     </item>
     <item>
       <title>PS5NAS</title>
@@ -236,7 +236,7 @@
       <title>ProsperoSunshine</title>
       <link>https://github.com/Darkatek7/ProsperoSunshine</link>
       <description>Sunshine-compatible game-stream host: play your PS5 on any Moonlight client in your LAN, with picture, game audio, controller, keyboard and mouse input, and a friend can join as a second player.</description>
-      <pubDate>0.9.4</pubDate>
+      <pubDate>1.0.0-rc.2</pubDate>
     </item>
     <item>
       <title>SudokuZen</title>
@@ -314,7 +314,7 @@
       <title>Mediathek</title>
       <link>https://github.com/M0S4YSH3LL0/mediathek-ps5</link>
       <description>A Netflix-style movie and series library for your PS5.</description>
-      <pubDate>01.000.110</pubDate>
+      <pubDate>01.000.120</pubDate>
     </item>
     <item>
       <title>PayLoader</title>
@@ -511,8 +511,8 @@
     <item>
       <title>ProsperoBlox</title>
       <link>https://github.com/donoigabriel6-a11y/ProsperoBlox</link>
-      <description>Runs the native Android Roblox client on a jailbroken PS5 from your own arm64 APK or XAPK (not included), with keyboard, mouse, an FPS counter and a 720p performance mode.</description>
-      <pubDate>v1.0.2</pubDate>
+      <description>Runs Roblox natively on a jailbroken PS5, with Roblox's own x86-64 library and an ARM64 fallback, from your own APK or XAPK (not included), with keyboard, mouse, an FPS counter and full 1080p...</description>
+      <pubDate>v1.1.1</pubDate>
     </item>
     <item>
       <title>Call of Duty 3</title>
@@ -692,7 +692,7 @@
       <title>Home Screen Manager</title>
       <link>https://github.com/lazyboy6791/PS5HomeScreenManager</link>
       <description>It only does everything on your PS5 home screen. Create Folders; Custom System Fonts, Music, Avatars, Tile Icons &amp; Wallpapers; Rearrange, Rename &amp; Hide any Tile and much more...</description>
-      <pubDate>2.3</pubDate>
+      <pubDate>2.4</pubDate>
     </item>
     <item>
       <title>PokeMMO Prospero</title>
@@ -941,6 +941,12 @@
       <pubDate>01.001.000</pubDate>
     </item>
     <item>
+      <title>Supermodel</title>
+      <link>https://github.com/JJBurtenshaw/Supermodel-PS5</link>
+      <description>Supermodel, the Sega Model 3 arcade emulator (plus Model 1, Model 2 and System 32), ported to jailbroken PS5 with Vulkan</description>
+      <pubDate>1.0.0</pubDate>
+    </item>
+    <item>
       <title>EVO Player</title>
       <link>https://github.com/sainsaji/EVO-PLAYER-PS5</link>
       <description>Media player for PS5 that plays video from USB or internal storage, with hardware decoding up to 4K, 10-bit HDR and surround audio.</description>
@@ -1094,7 +1100,7 @@
       <title>Lost Odyssey</title>
       <link>https://github.com/dragonscales123/LostOdysseyRecompPS5</link>
       <description>PS5 port of Lost Odyssey using static recompilation. No game assets included.</description>
-      <pubDate>1.002.064</pubDate>
+      <pubDate>1.002.067</pubDate>
     </item>
     <item>
       <title>Blue Dragon</title>
@@ -1295,12 +1301,6 @@
       <pubDate>22.000.004</pubDate>
     </item>
     <item>
-      <title>Switch Store (OdobGames fork)</title>
-      <link>https://github.com/OdobGames/switch-store</link>
-      <description>Switch game store that downloads and unpacks games on the console for EglantinePS5. Captures locked links with the PS5 browser, converts NSZ to NSP, no PC needed. Fork of Switch Store.</description>
-      <pubDate>01.000.002</pubDate>
-    </item>
-    <item>
       <title>Kid Icarus Uprising</title>
       <link>https://github.com/KongaTime/Kid-Icarus-Uprising-PS5-Port</link>
       <description>Kid Icarus: Uprising on a homebrew-enabled PS5 at 4K and 60 FPS, from your own copy of the game. Unofficial fan port built on UprisingHack.</description>
@@ -1406,7 +1406,7 @@
       <title>PS5 PC Game Launcher</title>
       <link>https://github.com/sysophelper-droid/ps5pcgl</link>
       <description>Launches your Steam, Epic, GOG and local Windows PC games natively on a jailbroken PS5, with QR sign-in, a private library and DualSense controls.</description>
-      <pubDate>1.4.3</pubDate>
+      <pubDate>1.4.4</pubDate>
     </item>
     <item>
       <title>Alembic</title>
@@ -1568,7 +1568,7 @@
       <title>PSBox Cloud Gaming</title>
       <link>https://github.com/RafaelNGP/psbox-cloud-gaming</link>
       <description>Unofficial Xbox Cloud Gaming client: stream the cloud catalog, your own games and your own Xbox (Remote Play) at 1080p60 with sound, using the DualSense as an Xbox controller.</description>
-      <pubDate>1.9.4</pubDate>
+      <pubDate>1.9.6</pubDate>
     </item>
     <item>
       <title>Prospero Chain</title>
