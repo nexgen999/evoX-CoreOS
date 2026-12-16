@@ -690,15 +690,15 @@
     {
       "name": "Drakengard 3 Recompiled",
       "filename": "PPSA93100.zip",
-      "url": "https://github.com/soyjxck/dod3-recomp/releases/download/v0.8.6-alpha/dod3-recomp-v0.8.6-alpha-ps5.zip",
-      "local_path": "downloads/apps/homebrew_page/game/PPSA93100/0.8.6-alpha/PPSA93100.zip",
+      "url": "https://github.com/soyjxck/dod3-recomp/releases/download/v0.8.7-alpha/dod3-recomp-v0.8.7-alpha-ps5.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA93100/0.8.7-alpha/PPSA93100.zip",
       "description": "Drakengard 3 (PS3) static recompilation using ps3recomp",
-      "version": "0.8.6-alpha",
+      "version": "0.8.7-alpha",
       "category": "Games",
       "kind": "game",
       "titleid": "PPSA93100",
       "author": "SoyJack",
-      "checksum": "a7967022d78167c38997b38ffc644906d98745adbc3d2fe551c82a2ff83d914b",
+      "checksum": "28b79ca25d5e836c0d193393ae5f67f75e9c6684608bf04d08a373431a6815a8",
       "source": "https://github.com/soyjxck/dod3-recomp"
     },
     {
@@ -784,6 +784,34 @@
       "author": "ChaosTheory",
       "checksum": "9b7308cf93096d03b0192bce28791d790754886a29d962729a0cf5cb217f5f20",
       "source": "https://github.com/ChaosTheory1075/mp3-ps5"
+    },
+    {
+      "name": "BarrelRollPS64 (BRPS64)",
+      "filename": "PPSA96464.zip",
+      "url": "https://github.com/geeohgeesus/BRPS64/releases/download/v1.0.0/PPSA96464.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA96464/1.0.0/PPSA96464.zip",
+      "description": "Build and play your own Star Fox backup on PS5 with this port of SpaceAnimalsRecomp for update 2.0.0.",
+      "version": "1.0.0",
+      "category": "Games",
+      "kind": "game",
+      "titleid": "PPSA96464",
+      "author": "geeohgeesus",
+      "checksum": "47d7bdcf77a9c3e92bcf4fb5e86a645ab8dc92c1698d380a504984756e726f98",
+      "source": "https://github.com/geeohgeesus/BRPS64"
+    },
+    {
+      "name": "SmashStation Ultimate",
+      "filename": "PPSA96505.zip",
+      "url": "https://github.com/geeohgeesus/SmashStation-Ultimate/releases/download/v1.0.0/PPSA96505.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA96505/1.0.0/PPSA96505.zip",
+      "description": "Build and play your own Super Smash Bros. Ultimate backup on PS5 with OpenSmash online play and a GameBanana mod browser.",
+      "version": "1.0.0",
+      "category": "Games",
+      "kind": "game",
+      "titleid": "PPSA96505",
+      "author": "geeohgeesus",
+      "checksum": "272ef6dea8ebd3ebfd8261e02177251bc8e59b24b416afdc6bb6c4248085115d",
+      "source": "https://github.com/geeohgeesus/SmashStation-Ultimate"
     },
     {
       "name": "PokeMMO Prospero",
@@ -900,15 +928,15 @@
     {
       "name": "Daytona USA",
       "filename": "PPSA98638.zip",
-      "url": "https://github.com/JJBurtenshaw/DaytonaUSA-PS5/releases/download/v1.0.0/daytona-installer-1.0.zip",
-      "local_path": "downloads/apps/homebrew_page/game/PPSA98638/1.0.0/PPSA98638.zip",
+      "url": "https://github.com/JJBurtenshaw/DaytonaUSA-PS5/releases/download/v1.1.0/daytona-installer-1.1.0.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA98638/1.1.0/PPSA98638.zip",
       "description": "Native PlayStation 5 recompilation of the classic Daytona USA arcade racing experience.",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "category": "Games",
       "kind": "game",
       "titleid": "PPSA98638",
       "author": "Jonathan Burtenshaw",
-      "checksum": "0dbb14409ed8af83ceb72e1bd98b4637df3bcc3da99b682e54fcc82ccae7ff18",
+      "checksum": "0921c88abfae65229c823742e5e637dbde295524cc51a705741be0e8b1cf0fde",
       "source": "https://github.com/JJBurtenshaw/DaytonaUSA-PS5"
     },
     {

@@ -1,5 +1,25 @@
 # 📜 Journal des Mises à Jour (Changelog)
 
+## Build du 16/12/2026 à 21:13
+* **PAYLOADS**
+  * `Web-File-Mgr-V1.17` (v1.17) - *Nouveau*
+  * `Wfm-7Zip-Helper` (v1.17) - *Mise à jour (Précédent: v1.16)*
+  * `Web-File-Mgr-V1.16` (ps5-web-file-manager) - *Mise à jour (Précédent: v1.16)*
+* **HOMEBREW_PAGE**
+  * `WheelPad` (3.0.0) - *Nouveau*
+  * `Drakengard 3 Recompiled` (0.8.7-alpha) - *Mise à jour (Précédent: 0.8.6-alpha)*
+  * `BarrelRollPS64 (BRPS64)` (1.0.0) - *Nouveau*
+  * `SmashStation Ultimate` (1.0.0) - *Nouveau*
+  * `YmirPS5` (0.7.7) - *Mise à jour (Précédent: 0.7.6)*
+  * `Daytona USA` (1.1.0) - *Mise à jour (Précédent: 1.0.0)*
+  * `ProsperoLight` (1.000.320) - *Mise à jour (Précédent: 1.000.300)*
+  * `Noble Quran PS5` (01.000.008) - *Mise à jour (Précédent: 01.000.006)*
+  * `PSFlyCast` (1.4.5) - *Mise à jour (Précédent: 1.4.4)*
+  * `PSSwanStation` (build31) - *Mise à jour (Précédent: build30)*
+  * `Crux2` (v1.0.28) - *Mise à jour (Précédent: v1.0.27)*
+  * `Patch Radar` (01.000.001) - *Mise à jour (Précédent: 01.000.000)*
+  * `PSBox Cloud Gaming` (1.9.7) - *Mise à jour (Précédent: 1.9.6)*
+
 ## Build du 16/12/2026 à 08:57
 * **PAYLOADS**
   * `Ps5-Ezremote-Client V2.23` (2.23) - *Nouveau*

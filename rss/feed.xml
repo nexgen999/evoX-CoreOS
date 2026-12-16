@@ -113,16 +113,16 @@
       <pubDate>Source-Fixe</pubDate>
     </item>
     <item>
-      <title>[Payloads] Web-File-Mgr-V1.16</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_file_explorer/ps5-web-file-manager/v1.16/web-file-mgr-v1.16.elf</link>
+      <title>[Payloads] Web-File-Mgr-V1.17</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_file_explorer/ps5-web-file-manager/v1.17/web-file-mgr-v1.17.elf</link>
       <description>PS5 Web File Manager http://your-ps5-ip:8888.</description>
-      <pubDate>v1.16</pubDate>
+      <pubDate>v1.17</pubDate>
     </item>
     <item>
       <title>[Payloads] Wfm-7Zip-Helper</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_file_explorer/ps5-web-file-manager/v1.16/wfm-7zip-helper.elf</link>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_file_explorer/ps5-web-file-manager/v1.17/wfm-7zip-helper.elf</link>
       <description>PS5 Web File Manager http://your-ps5-ip:8888.</description>
-      <pubDate>v1.16</pubDate>
+      <pubDate>v1.17</pubDate>
     </item>
     <item>
       <title>[Payloads] Ps5-File-Explorer Vfile-Explorer-V0.2.1</title>
@@ -660,6 +660,12 @@
     </item>
     <item>
       <title>[Payloads] Web-File-Mgr-V1.14</title>
+      <link/>
+      <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
+      <pubDate>ps5-web-file-manager</pubDate>
+    </item>
+    <item>
+      <title>[Payloads] Web-File-Mgr-V1.16</title>
       <link/>
       <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
       <pubDate>ps5-web-file-manager</pubDate>
@@ -1667,6 +1673,12 @@
       <pubDate>01.000.004</pubDate>
     </item>
     <item>
+      <title>[ProsperoStore] WheelPad</title>
+      <link>https://github.com/Shadow1363/WheelSupport</link>
+      <description>Logitech G29 as a virtual DualSense on a jailbroken PS5 (13.60)</description>
+      <pubDate>3.0.0</pubDate>
+    </item>
+    <item>
       <title>[ProsperoStore] RecompStore</title>
       <link>https://github.com/elripalda/RecompStore</link>
       <description>RecompStore: the free homebrew app store for jailbroken PS5. Installs and updates recompiled game ports, emulators, apps and tools from the console. Bring your own disc.</description>
@@ -1736,7 +1748,7 @@
       <title>[ProsperoStore] Drakengard 3 Recompiled</title>
       <link>https://github.com/soyjxck/dod3-recomp</link>
       <description>Drakengard 3 (PS3) static recompilation using ps3recomp</description>
-      <pubDate>0.8.6-alpha</pubDate>
+      <pubDate>0.8.7-alpha</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] Shining Force III</title>
@@ -1791,6 +1803,18 @@
       <link>https://github.com/Herbrax/Chiral-FTP</link>
       <description>File manager, FTP server, FTP/SFTP client and browser web app for the PS5, with Quick connect to chiral-ftp on your Switch, Mac, Windows or Linux.</description>
       <pubDate>1.3</pubDate>
+    </item>
+    <item>
+      <title>[ProsperoStore] BarrelRollPS64 (BRPS64)</title>
+      <link>https://github.com/geeohgeesus/BRPS64</link>
+      <description>Build and play your own Star Fox backup on PS5 with this port of SpaceAnimalsRecomp for update 2.0.0.</description>
+      <pubDate>1.0.0</pubDate>
+    </item>
+    <item>
+      <title>[ProsperoStore] SmashStation Ultimate</title>
+      <link>https://github.com/geeohgeesus/SmashStation-Ultimate</link>
+      <description>Build and play your own Super Smash Bros. Ultimate backup on PS5 with OpenSmash online play and a GameBanana mod browser.</description>
+      <pubDate>1.0.0</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] XPSemu</title>
@@ -1904,13 +1928,13 @@
       <title>[ProsperoStore] YmirPS5</title>
       <link>https://github.com/Wamphyre/YmirPS5</link>
       <description>Play Sega Saturn games on PS5 with original CD support via an external USB optical drive, Vulkan rendering, FSR 1 upscaling, FSR 3 frame generation, built-in cheats, RAM expansion, and save states.</description>
-      <pubDate>0.7.6</pubDate>
+      <pubDate>0.7.7</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] Daytona USA</title>
       <link>https://github.com/JJBurtenshaw/DaytonaUSA-PS5</link>
       <description>Native PlayStation 5 recompilation of the classic Daytona USA arcade racing experience.</description>
-      <pubDate>1.0.0</pubDate>
+      <pubDate>1.1.0</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] YmirStation</title>
@@ -1976,7 +2000,7 @@
       <title>[ProsperoStore] ProsperoLight</title>
       <link>https://github.com/BlackBearRevived/ProsperoLight</link>
       <description>Unofficial Moonlight game streaming port for PS5.</description>
-      <pubDate>1.000.300</pubDate>
+      <pubDate>1.000.320</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] ProsperoTV</title>
@@ -2084,7 +2108,7 @@
       <title>[ProsperoStore] Noble Quran PS5</title>
       <link>https://github.com/jet2230/ps5-al-quran</link>
       <description>Read and recite the complete Quran on your TV: 114 surahs in Arabic, 114 translations in 44 languages, word-by-word recitation highlighting, search, bookmarks and day/night themes.</description>
-      <pubDate>01.000.006</pubDate>
+      <pubDate>01.000.008</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] Homebrew UI Lab</title>
@@ -2246,19 +2270,19 @@
       <title>[ProsperoStore] PSFlyCast</title>
       <link>https://github.com/Press5elect/PSFlycast</link>
       <description>Flycast (Dreamcast, NAOMI and Atomiswave) as a standalone PS5 title on RADV, with a controller-only interface.</description>
-      <pubDate>1.4.4</pubDate>
+      <pubDate>1.4.5</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] PSSwanStation</title>
       <link>https://github.com/Press5elect/PSSwanStation</link>
       <description>A PlayStation (PS1) emulator built on SwanStation, with a controller-first library, ES-DE themes and game videos, network shares, USB disc drives, CRT shaders and RetroAchievements.</description>
-      <pubDate>build30</pubDate>
+      <pubDate>build31</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] Crux2</title>
       <link>https://github.com/Press5elect/Crux2</link>
       <description>PCSX2 (PlayStation 2) as a standalone PS5 title on RADV, with a controller-first Big Picture library, network shares, USB disc drives and RetroAchievements.</description>
-      <pubDate>v1.0.27</pubDate>
+      <pubDate>v1.0.28</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] OGBox</title>
@@ -2504,7 +2528,7 @@
       <title>[ProsperoStore] Patch Radar</title>
       <link>https://github.com/Anostraca/patch-radar-ps5</link>
       <description>Shows whether newer versions of your installed games exist, with official dates, sizes and firmware needs; it reads version data only and never downloads anything.</description>
-      <pubDate>01.000.000</pubDate>
+      <pubDate>01.000.001</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] PS5LM</title>
@@ -2696,7 +2720,7 @@
       <title>[ProsperoStore] PSBox Cloud Gaming</title>
       <link>https://github.com/RafaelNGP/psbox-cloud-gaming</link>
       <description>Unofficial Xbox Cloud Gaming client: stream the cloud catalog, your own games and your own Xbox (Remote Play) at 1080p60 with sound, using the DualSense as an Xbox controller.</description>
-      <pubDate>1.9.6</pubDate>
+      <pubDate>1.9.7</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] Prospero Chain</title>

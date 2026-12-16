@@ -3,6 +3,98 @@
   "version": 1,
   "packages": [
     {
+      "titleId": "PPSA36140",
+      "title": "The Legend of Heroes Trails to Azure",
+      "createdAt": "2026-12-16T10:51:48.555Z",
+      "version": "v01.002.005",
+      "category": "game",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/80cc3338f0eba79803f0424ae0788c2f20d9f8f6230ec143e2cffb767042a81d",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/96e3b3c90d7d249929b131fca100ffc924e54130cf8369af739d9bd35e84866c",
+      "description": "Builds: Dump, Fpkg\nTags: PPSA36140, v01.002.005, USA, 4.xx BackPort\nSize: 7GB\nCredits: Files: Xan; Backport: DecKerr97 GUI\nHow to play: FPKG atm is only working up to 13.60, use Dump if you are above. About Dump: SDK is 12.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated Original Files PKG included, optional.",
+      "downloadSource": "https://pippo26442999.github.io/.exFAT/exFAT.json?v=1780302680008",
+      "downloadLinks": [
+        {
+          "name": "Dump - AkiraBox",
+          "url": "https://link-vault.org/c/1h1VdOtL#AkiraBox"
+        },
+        {
+          "name": "Dump - VikingFile",
+          "url": "https://link-vault.org/c/1h1VdOtL#VikingFile"
+        },
+        {
+          "name": "Dump - DataNodes",
+          "url": "https://link-vault.org/c/1h1VdOtL#DataNodes"
+        },
+        {
+          "name": "Dump - DataVaults",
+          "url": "https://link-vault.org/c/1h1VdOtL#DataVaults"
+        },
+        {
+          "name": "Fpkg - AkiraBox",
+          "url": "https://link-vault.org/c/605S6eCr#AkiraBox"
+        },
+        {
+          "name": "Fpkg - VikingFile",
+          "url": "https://link-vault.org/c/605S6eCr#VikingFile"
+        },
+        {
+          "name": "Fpkg - DataNodes",
+          "url": "https://link-vault.org/c/605S6eCr#DataNodes"
+        },
+        {
+          "name": "Fpkg - DataVaults",
+          "url": "https://link-vault.org/c/605S6eCr#DataVaults"
+        }
+      ],
+      "sizeBytes": 7516192768
+    },
+    {
+      "titleId": "PPSA18126",
+      "title": "Ancient Weapon Holly",
+      "createdAt": "2026-12-16T10:51:48.555Z",
+      "version": "v01.200.002",
+      "category": "game",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/f0daada427b43b74130c5cd589f3feded539d4e318ec544446cd21838d22bd83",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/7f701751c5528a3445d7383546851773e7dc6ef3f1e68ca626e234580bcf458c",
+      "description": "Builds: Dump, Fpkg\nTags: PPSA18126, v01.200.002, JPN, 4.xx BackPort\nSize: 681MB\nCredits: Files: Rapunzel; Backport: DecKerr97 GUI\nHow to play: FPKG atm is only working up to 13.60, use Dump if you are above. About Dump: SDK is 7.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated Original Files PKG included, optional.",
+      "downloadSource": "https://pippo26442999.github.io/.exFAT/exFAT.json?v=1780302680008",
+      "downloadLinks": [
+        {
+          "name": "Dump - AkiraBox",
+          "url": "https://link-vault.org/c/PZ7ynO6u#AkiraBox"
+        },
+        {
+          "name": "Dump - VikingFile",
+          "url": "https://link-vault.org/c/PZ7ynO6u#VikingFile"
+        },
+        {
+          "name": "Dump - DataNodes",
+          "url": "https://link-vault.org/c/PZ7ynO6u#DataNodes"
+        },
+        {
+          "name": "Dump - DataVaults",
+          "url": "https://link-vault.org/c/PZ7ynO6u#DataVaults"
+        },
+        {
+          "name": "Fpkg - AkiraBox",
+          "url": "https://link-vault.org/c/Sa3mPXvX#AkiraBox"
+        },
+        {
+          "name": "Fpkg - VikingFile",
+          "url": "https://link-vault.org/c/Sa3mPXvX#VikingFile"
+        },
+        {
+          "name": "Fpkg - DataNodes",
+          "url": "https://link-vault.org/c/Sa3mPXvX#DataNodes"
+        },
+        {
+          "name": "Fpkg - DataVaults",
+          "url": "https://link-vault.org/c/Sa3mPXvX#DataVaults"
+        }
+      ],
+      "sizeBytes": 714080256
+    },
+    {
       "titleId": "PPSA25391",
       "title": "Scholars Mate",
       "createdAt": "2026-12-15T09:26:46.865Z",

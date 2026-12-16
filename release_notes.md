@@ -1,4 +1,4 @@
-### 🚀 Synthèse de la mise à jour (v2026.12.16-0857)
+### 🚀 Synthèse de la mise à jour (v2026.12.16-2113)
 
 Le store PlayStation 5 a été mis à jour avec succès.
 
@@ -16,6 +16,7 @@ Le store PlayStation 5 a été mis à jour avec succès.
 - `PS5_ultimate_pack_part14_latest.zip`
 - `PS5_ultimate_pack_part15_latest.zip`
 - `PS5_ultimate_pack_part16_latest.zip`
+- `PS5_ultimate_pack_part17_latest.zip`
 - `PS5_ultimate_pack_part1_latest.zip`
 - `PS5_ultimate_pack_part2_latest.zip`
 - `PS5_ultimate_pack_part3_latest.zip`
@@ -66,7 +67,7 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `ps5-overlay-kus_v1.0.19.elf`
   * `BFpilot_v0.5.0.elf`
   * `lapy_jb_daemon.elf`
-  * `web-file-mgr-v1.16.elf`
+  * `web-file-mgr-v1.17.elf`
   * `wfm-7zip-helper.elf`
   * `PS5-File-Explorer_vfile-explorer-v0.2.1.elf`
   * `ps5-fan-control_v0.3.elf`
@@ -158,6 +159,7 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `ProsperoMgr.elf`
   * `savemnt-offset-dumper_v1.0.0.elf`
   * `web-file-mgr-v1.14.elf`
+  * `web-file-mgr-v1.16.elf`
   * `web-file-mgr_v1.9.elf`
   * `web-file-mgr-v1.9.elf`
   * `web-file-mgr-v1.12.elf`
@@ -353,6 +355,7 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `PPSA90210.zip`
   * `PPSA90212.zip`
   * `PPSA90505.zip`
+  * `PPSA91290.zip`
   * `PPSA92000.zip`
   * `PPSA92006.zip`
   * `PPSA92008.zip`
@@ -373,6 +376,8 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `PPSA94202.zip`
   * `PPSA95454.zip`
   * `PPSA96024.zip`
+  * `PPSA96464.zip`
+  * `PPSA96505.zip`
   * `PPSA97358.zip`
   * `PPSA97510.zip`
   * `PPSA97531.zip`
