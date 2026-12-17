@@ -38,7 +38,7 @@
       <title>Playmuth</title>
       <link>https://github.com/GabrielSilla/Playmuth</link>
       <description>Playmuth runs the Azimuth engine on PS5 as a native app. With it, you can run Forza Horizon 2 and Forza Horizon 3 in 4K, MSAA 4x and 60 FPS on PS5.</description>
-      <pubDate>1.63</pubDate>
+      <pubDate>v_1.64</pubDate>
     </item>
     <item>
       <title>PS5Term</title>
@@ -50,7 +50,7 @@
       <title>PS5Upload Play</title>
       <link>https://github.com/phantomptr/ps5upload</link>
       <description>Play a friend's PS5 game on your own PS5 with your controller. Open or join Play Rooms, chat and talk with the room, and set up Remote Play from the couch.</description>
-      <pubDate>13.1.39</pubDate>
+      <pubDate>13.1.40</pubDate>
     </item>
     <item>
       <title>Zork I-II-III</title>
@@ -386,7 +386,7 @@
       <title>MCVR</title>
       <link>https://github.com/Shadow1363/MCVR</link>
       <description>Native PS VR2 and Sense support for Minecraft Java with Prospero Craft, Vivecraft and Ghost-VR</description>
-      <pubDate>0.3.1</pubDate>
+      <pubDate>0.45</pubDate>
     </item>
     <item>
       <title>Stremio Plus</title>
@@ -518,7 +518,7 @@
       <title>ProsperoBlox</title>
       <link>https://github.com/donoigabriel6-a11y/ProsperoBlox</link>
       <description>Runs Roblox natively on a jailbroken PS5, with Roblox's own x86-64 library and an ARM64 fallback, from your own APK or XAPK (not included), with keyboard, mouse, an FPS counter and full 1080p...</description>
-      <pubDate>v1.1.1</pubDate>
+      <pubDate>v1.1.2</pubDate>
     </item>
     <item>
       <title>Call of Duty 3</title>
@@ -1347,6 +1347,12 @@
       <link>https://github.com/Richie133/RadioPS5</link>
       <description>Play music on the radio via the internet on ps5</description>
       <pubDate>01.102.000</pubDate>
+    </item>
+    <item>
+      <title>Ghost VR</title>
+      <link>https://github.com/theghostonline1/Ghost-VR</link>
+      <description>PS4 PS VR, PC VR, flat PC and Quest games on PS VR2, from one app on the PS5.</description>
+      <pubDate>1.1.0</pubDate>
     </item>
     <item>
       <title>Halo: Combat Evolved</title>

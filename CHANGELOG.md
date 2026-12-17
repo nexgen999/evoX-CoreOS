@@ -1,5 +1,15 @@
 # 📜 Journal des Mises à Jour (Changelog)
 
+## Build du 17/12/2026 à 22:14
+* **PAYLOADS**
+  * `Elf Arsenal V1.6.23` (v1.6.23) - *Mise à jour (Précédent: ELF_Arsenal)*
+* **HOMEBREW_PAGE**
+  * `Playmuth` (v_1.64) - *Mise à jour (Précédent: 1.63)*
+  * `PS5Upload Play` (13.1.40) - *Mise à jour (Précédent: 13.1.39)*
+  * `MCVR` (0.45) - *Mise à jour (Précédent: 0.3.1)*
+  * `ProsperoBlox` (v1.1.2) - *Mise à jour (Précédent: v1.1.1)*
+  * `Ghost VR` (1.1.0) - *Nouveau*
+
 ## Build du 17/12/2026 à 12:45
 * **PAYLOADS**
   * `Onionhen V1.0.0-Beta9` (v1.0.0-beta9) - *Nouveau*

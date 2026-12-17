@@ -74,15 +74,15 @@
     {
       "name": "Playmuth",
       "filename": "FAKE78002.zip",
-      "url": "https://github.com/GabrielSilla/Playmuth/releases/download/v1.63/Playmuth-1.63.zip",
-      "local_path": "downloads/apps/homebrew_page/game/FAKE78002/1.63/FAKE78002.zip",
+      "url": "https://github.com/GabrielSilla/Playmuth/releases/download/v_1.64/Playmuth-1.64.zip",
+      "local_path": "downloads/apps/homebrew_page/game/FAKE78002/v_1.64/FAKE78002.zip",
       "description": "Playmuth runs the Azimuth engine on PS5 as a native app. With it, you can run Forza Horizon 2 and Forza Horizon 3 in 4K, MSAA 4x and 60 FPS on PS5.",
-      "version": "1.63",
+      "version": "v_1.64",
       "category": "Games",
       "kind": "game",
       "titleid": "FAKE78002",
       "author": "Gabriel Silla",
-      "checksum": "843cd85ef2b59560c183843093b05a333f5f198d769b073a84b0755f314a16d8",
+      "checksum": "c09ecb47fb3906353a9210af93343017f055fd6b9bbfca4c1007dd04aa048f8d",
       "source": "https://github.com/GabrielSilla/Playmuth"
     },
     {
@@ -102,15 +102,15 @@
     {
       "name": "PS5Upload Play",
       "filename": "FAKE99261.zip",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.39/PS5Upload-Play-FAKE99261-13.1.39.zip",
-      "local_path": "downloads/apps/homebrew_page/app/FAKE99261/13.1.39/FAKE99261.zip",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.40/PS5Upload-Play-FAKE99261-13.1.40.zip",
+      "local_path": "downloads/apps/homebrew_page/app/FAKE99261/13.1.40/FAKE99261.zip",
       "description": "Play a friend's PS5 game on your own PS5 with your controller. Open or join Play Rooms, chat and talk with the room, and set up Remote Play from the couch.",
-      "version": "13.1.39",
+      "version": "13.1.40",
       "category": "Apps",
       "kind": "app",
       "titleid": "FAKE99261",
       "author": "phantomptr",
-      "checksum": "3f4bdd61df7c88c063626a519a5b041fdacf9484f3e2ae704fe90b50540d66e6",
+      "checksum": "595fc24d0d1f7b1751afca49c677010850eae1e229e140f296a86027cadef488",
       "source": "https://github.com/phantomptr/ps5upload"
     },
     {
@@ -886,15 +886,15 @@
     {
       "name": "MCVR",
       "filename": "PPSA73642.zip",
-      "url": "https://github.com/Shadow1363/MCVR/releases/download/v0.3.1/PPSA73642.zip",
-      "local_path": "downloads/apps/homebrew_page/game/PPSA73642/0.3.1/PPSA73642.zip",
+      "url": "https://github.com/Shadow1363/MCVR/releases/download/v0.45/PPSA73642.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA73642/0.45/PPSA73642.zip",
       "description": "Native PS VR2 and Sense support for Minecraft Java with Prospero Craft, Vivecraft and Ghost-VR",
-      "version": "0.3.1",
+      "version": "0.45",
       "category": "Games",
       "kind": "game",
       "titleid": "PPSA73642",
       "author": "Tom",
-      "checksum": "a4253986e9fa8924c5673dd9d5ca253a7b3f784a6409f93a1dd95cb39479cb4d",
+      "checksum": "7e0a58b644be811142916616cd28f0daa6017135ef8854a3591f26f7f352da88",
       "source": "https://github.com/Shadow1363/MCVR"
     },
     {
@@ -1194,15 +1194,15 @@
     {
       "name": "ProsperoBlox",
       "filename": "PPSA90001.zip",
-      "url": "https://github.com/donoigabriel6-a11y/ProsperoBlox/releases/download/v1.1.1/PPSA90001.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA90001/v1.1.1/PPSA90001.zip",
+      "url": "https://github.com/donoigabriel6-a11y/ProsperoBlox/releases/download/v1.1.2/PPSA90001.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA90001/v1.1.2/PPSA90001.zip",
       "description": "Runs Roblox natively on a jailbroken PS5, with Roblox's own x86-64 library and an ARM64 fallback, from your own APK or XAPK (not included), with keyboard, mouse, an FPS counter and full 1080p...",
-      "version": "v1.1.1",
+      "version": "v1.1.2",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA90001",
       "author": "grfn",
-      "checksum": "7b27252b50f8f64bccfc7acc7a00397ed37c59a161a64e0d89aa5e648f0337ab",
+      "checksum": "d7cec87a928db3677e1ff0e4816214ee9062fdeba4273c6e9a02834c118adbea",
       "source": "https://github.com/donoigabriel6-a11y/ProsperoBlox"
     },
     {
@@ -3136,6 +3136,20 @@
       "author": "Richie133",
       "checksum": "0bf58484a2f465d025004d4dade073d9660de9ae39b44bdee936e595cd45168f",
       "source": "https://github.com/Richie133/RadioPS5"
+    },
+    {
+      "name": "Ghost VR",
+      "filename": "PPSA99480.zip",
+      "url": "https://github.com/theghostonline1/Ghost-VR/releases/download/v1.1.0/Ghost-VR-PPSA99480.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA99480/1.1.0/PPSA99480.zip",
+      "description": "PS4 PS VR, PC VR, flat PC and Quest games on PS VR2, from one app on the PS5.",
+      "version": "1.1.0",
+      "category": "Apps",
+      "kind": "app",
+      "titleid": "PPSA99480",
+      "author": "theghostonline",
+      "checksum": "ad2282c895c4061caecc993c9e74d0f90d469728c72f5848ae076ae8f99cd0e6",
+      "source": "https://github.com/theghostonline1/Ghost-VR"
     },
     {
       "name": "Halo: Combat Evolved",

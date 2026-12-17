@@ -3,6 +3,44 @@
   "version": 1,
   "packages": [
     {
+      "titleId": "PPSA34579",
+      "title": "Phantom Blade Zero Deluxe Edition",
+      "createdAt": "2026-12-17T19:23:50.510Z",
+      "version": "v01.304.642",
+      "category": "game",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/b665fa657e5bbe7ec62b7e7398049f293fccc973c8f8ec70c63f0603baa61d08",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/2599558f4be31b9c621f6826aeb91c278a8931239be2236796c464efab6cc17f",
+      "description": "Builds: Dump, Fpkg\nTags: PPSA34579, v01.304.642, USA, DLCs Merged, 4.xx BackPort\nSize: 125GB\nCredits: Files: High-Speed007; Backport: DecKerr97; DLC: DecKerr97\nHow to play: FPKG atm is only working up to 13.60, use Dump if you are above. About Dump: SDK is 11.xx, separated BackPorts Folder included. About FPKG: 5.xx BackPort already included on Base, separated Pro Fix &amp; Original Files PKG included, optional.",
+      "downloadSource": "https://pippo26442999.github.io/.exFAT/exFAT.json?v=1780302680008",
+      "downloadLinks": [
+        {
+          "name": "Dump - VikingFile",
+          "url": "https://link-vault.org/c/2AzgkPtz#VikingFile"
+        },
+        {
+          "name": "Dump - DataNodes",
+          "url": "https://link-vault.org/c/2AzgkPtz#DataNodes"
+        },
+        {
+          "name": "Dump - DataVaults",
+          "url": "https://link-vault.org/c/2AzgkPtz#DataVaults"
+        },
+        {
+          "name": "Fpkg - VikingFile",
+          "url": "https://link-vault.org/c/TV-kes9v#VikingFile"
+        },
+        {
+          "name": "Fpkg - DataNodes",
+          "url": "https://link-vault.org/c/TV-kes9v#DataNodes"
+        },
+        {
+          "name": "Fpkg - DataVaults",
+          "url": "https://link-vault.org/c/TV-kes9v#DataVaults"
+        }
+      ],
+      "sizeBytes": 134217728000
+    },
+    {
       "titleId": "PPSA36140",
       "title": "The Legend of Heroes Trails to Azure",
       "createdAt": "2026-12-16T10:51:48.555Z",
