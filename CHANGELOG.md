@@ -1,5 +1,13 @@
 # 📜 Journal des Mises à Jour (Changelog)
 
+## Build du 17/12/2026 à 12:45
+* **PAYLOADS**
+  * `Onionhen V1.0.0-Beta9` (v1.0.0-beta9) - *Nouveau*
+  * `Elf Arsenal V1.6.23` (ELF_Arsenal) - *Mise à jour (Précédent: v1.6.23)*
+* **HOMEBREW_PAGE**
+  * `MCVR` (0.3.1) - *Mise à jour (Précédent: 0.3)*
+  * `SmashStation Ultimate` (1.0.4) - *Mise à jour (Précédent: 1.0.2)*
+
 ## Build du 17/12/2026 à 05:01
 * **PAYLOADS**
   * `Ftpsrv Ps5-Payload V0.23` (v0.23) - *Nouveau*

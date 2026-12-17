@@ -886,15 +886,15 @@
     {
       "name": "MCVR",
       "filename": "PPSA73642.zip",
-      "url": "https://github.com/Shadow1363/MCVR/releases/download/v0.3/PPSA73642.zip",
-      "local_path": "downloads/apps/homebrew_page/game/PPSA73642/0.3/PPSA73642.zip",
+      "url": "https://github.com/Shadow1363/MCVR/releases/download/v0.3.1/PPSA73642.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA73642/0.3.1/PPSA73642.zip",
       "description": "Native PS VR2 and Sense support for Minecraft Java with Prospero Craft, Vivecraft and Ghost-VR",
-      "version": "0.3",
+      "version": "0.3.1",
       "category": "Games",
       "kind": "game",
       "titleid": "PPSA73642",
       "author": "Tom",
-      "checksum": "a84ee0e0bac0a7ed14bc7b723f211659f938ad8160aab01a8ad3b0ad1cbaa042",
+      "checksum": "a4253986e9fa8924c5673dd9d5ca253a7b3f784a6409f93a1dd95cb39479cb4d",
       "source": "https://github.com/Shadow1363/MCVR"
     },
     {
@@ -1586,15 +1586,15 @@
     {
       "name": "SmashStation Ultimate",
       "filename": "PPSA96505.zip",
-      "url": "https://github.com/geeohgeesus/SmashStation-Ultimate/releases/download/v1.0.2/PPSA96505.zip",
-      "local_path": "downloads/apps/homebrew_page/game/PPSA96505/1.0.2/PPSA96505.zip",
+      "url": "https://github.com/geeohgeesus/SmashStation-Ultimate/releases/download/v1.0.4/PPSA96505.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA96505/1.0.4/PPSA96505.zip",
       "description": "Build and play your own Super Smash Bros. Ultimate backup on PS5 with OpenSmash online play and a GameBanana mod browser.",
-      "version": "1.0.2",
+      "version": "1.0.4",
       "category": "Games",
       "kind": "game",
       "titleid": "PPSA96505",
       "author": "geeohgeesus",
-      "checksum": "47e1bf2736eab84f679661ac03693e90ac2631e9511f05af71082181870af282",
+      "checksum": "fd4b48e75674e5143ce6b78ce0d2091ddf72a96620c20f86c3a184edf487ed35",
       "source": "https://github.com/geeohgeesus/SmashStation-Ultimate"
     },
     {

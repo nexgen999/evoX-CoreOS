@@ -623,22 +623,16 @@
       <pubDate>v0.6.6</pubDate>
     </item>
     <item>
-      <title>[Payloads] Elf Arsenal V1.6.23</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_hen_loader/ELF_Arsenal/v1.6.23/ELF_Arsenal_v1.6.23.elf</link>
-      <description>Boîte à outils regroupant une collection complète de payloads utilitaires pour les consoles jailbreakées.</description>
-      <pubDate>v1.6.23</pubDate>
-    </item>
-    <item>
       <title>[Payloads] Pizza-Hen V2.00</title>
       <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_hen_loader/PIZZA-HEN/v2.00/PIZZA-HEN_v2.00.elf</link>
       <description>PIZZA HEN is an experimental all-in-one PS5 homebrew environment.</description>
       <pubDate>v2.00</pubDate>
     </item>
     <item>
-      <title>[Payloads] Onionhen V1.0.0-Beta8</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_hen_loader/onionHEN/v1.0.0-beta8/onionHEN_v1.0.0-beta8.elf</link>
+      <title>[Payloads] Onionhen V1.0.0-Beta9</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_hen_loader/onionHEN/v1.0.0-beta9/onionHEN_v1.0.0-beta9.elf</link>
       <description>An all-in-one HEN and Toolbox for PlayStation 5.</description>
-      <pubDate>v1.0.0-beta8</pubDate>
+      <pubDate>v1.0.0-beta9</pubDate>
     </item>
     <item>
       <title>[Payloads] Etahen-2.6B</title>
@@ -837,6 +831,12 @@
       <link/>
       <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
       <pubDate>Kura</pubDate>
+    </item>
+    <item>
+      <title>[Payloads] Elf Arsenal V1.6.23</title>
+      <link/>
+      <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
+      <pubDate>ELF_Arsenal</pubDate>
     </item>
     <item>
       <title>[Packages PKG] Ps5Pkg Ps5Webit-Nexgen999 Installer V1.00</title>
@@ -1520,7 +1520,7 @@
       <title>[ProsperoStore] MCVR</title>
       <link>https://github.com/Shadow1363/MCVR</link>
       <description>Native PS VR2 and Sense support for Minecraft Java with Prospero Craft, Vivecraft and Ghost-VR</description>
-      <pubDate>0.3</pubDate>
+      <pubDate>0.3.1</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] Stremio Plus</title>
@@ -1820,7 +1820,7 @@
       <title>[ProsperoStore] SmashStation Ultimate</title>
       <link>https://github.com/geeohgeesus/SmashStation-Ultimate</link>
       <description>Build and play your own Super Smash Bros. Ultimate backup on PS5 with OpenSmash online play and a GameBanana mod browser.</description>
-      <pubDate>1.0.2</pubDate>
+      <pubDate>1.0.4</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] XPSemu</title>
