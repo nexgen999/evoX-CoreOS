@@ -60,15 +60,15 @@
         {
             "name": "Playden",
             "filename": "FAKE77031.zip",
-            "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.14.0-beta.3/playden-ps5-0.14.0-beta.3.zip",
-            "local_path": "downloads/apps/homebrew_page/app/FAKE77031/0.14.0-beta.3/FAKE77031.zip",
+            "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.14.0-beta.4/playden-ps5-0.14.0-beta.4.zip",
+            "local_path": "downloads/apps/homebrew_page/app/FAKE77031/0.14.0-beta.4/FAKE77031.zip",
             "description": "Plays your Steam games on the PS5: sign in to Steam, download your Windows games and run each one through Wine as its own title.",
-            "version": "0.14.0-beta.3",
+            "version": "0.14.0-beta.4",
             "category": "Apps",
             "kind": "app",
             "titleid": "FAKE77031",
             "author": "leolobato",
-            "checksum": "585969b692aa8bd838f2f83cac6b2b0f579a14e68e3c740dda5cfd0bce3ab0c6",
+            "checksum": "52118cbcd9d92bbcf10b965a213fc79b6fd4b60127f2e278015de88d8c3e518a",
             "source": "https://github.com/leolobato/playden-ps5"
         },
         {
@@ -102,15 +102,15 @@
         {
             "name": "PS5Upload Play",
             "filename": "FAKE99261.zip",
-            "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.38/PS5Upload-Play-FAKE99261-13.1.38.zip",
-            "local_path": "downloads/apps/homebrew_page/app/FAKE99261/13.1.38/FAKE99261.zip",
+            "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.39/PS5Upload-Play-FAKE99261-13.1.39.zip",
+            "local_path": "downloads/apps/homebrew_page/app/FAKE99261/13.1.39/FAKE99261.zip",
             "description": "Play a friend's PS5 game on your own PS5 with your controller. Open or join Play Rooms, chat and talk with the room, and set up Remote Play from the couch.",
-            "version": "13.1.38",
+            "version": "13.1.39",
             "category": "Apps",
             "kind": "app",
             "titleid": "FAKE99261",
             "author": "phantomptr",
-            "checksum": "79f2a576f8ac01564db506383f823d2a4395c63b90f4dfb615c57b3bde15b9a3",
+            "checksum": "3f4bdd61df7c88c063626a519a5b041fdacf9484f3e2ae704fe90b50540d66e6",
             "source": "https://github.com/phantomptr/ps5upload"
         },
         {
@@ -884,6 +884,20 @@
             "source": "https://github.com/actuallyssstaris/ProjectCadence"
         },
         {
+            "name": "MCVR",
+            "filename": "PPSA73642.zip",
+            "url": "https://github.com/Shadow1363/MCVR/releases/download/v0.3/PPSA73642.zip",
+            "local_path": "downloads/apps/homebrew_page/game/PPSA73642/0.3/PPSA73642.zip",
+            "description": "Native PS VR2 and Sense support for Minecraft Java with Prospero Craft, Vivecraft and Ghost-VR",
+            "version": "0.3",
+            "category": "Games",
+            "kind": "game",
+            "titleid": "PPSA73642",
+            "author": "Tom",
+            "checksum": "a84ee0e0bac0a7ed14bc7b723f211659f938ad8160aab01a8ad3b0ad1cbaa042",
+            "source": "https://github.com/Shadow1363/MCVR"
+        },
+        {
             "name": "Stremio Plus",
             "filename": "PPSA74126.zip",
             "url": "https://github.com/LoZazaMastro/Stremio-Plus/releases/download/0.6.00/PPSA74126.zip",
@@ -970,15 +984,15 @@
         {
             "name": "Parasite Eve PS5",
             "filename": "PPSA77022.zip",
-            "url": "https://github.com/GUMMIBRI/parasite-eve-ps5/releases/download/v1.3.0b/Parasite-Eve-PS5-v1.3.0b.zip",
-            "local_path": "downloads/apps/homebrew_page/game/PPSA77022/1.3.0b/PPSA77022.zip",
-            "description": "Parasite Eve 1&2 Port community: https://discord.gg/Yg88tHYXK. Requires your own North American discs in app/parasite-eve-data/discs/{disc1,disc2}.bin. Unified controller menu: L3+R3 opens, L1/R1...",
-            "version": "1.3.0b",
+            "url": "https://github.com/GUMMIBRI/parasite-eve-ps5/releases/download/v1.3.1/Parasite-Eve-PS5-v1.3.1.zip",
+            "local_path": "downloads/apps/homebrew_page/game/PPSA77022/1.3.1/PPSA77022.zip",
+            "description": "Bring your own North American discs. Put disc1.bin and disc2.bin in PPSA77022/parasite-eve-data/discs. Press L3+R3 for settings and L1/R1 to switch tabs. Preserve the user folder when updating.",
+            "version": "1.3.1",
             "category": "Games",
             "kind": "game",
             "titleid": "PPSA77022",
             "author": "GUMMIBRI",
-            "checksum": "c09047b750f25f87ac09a7c9d581641883e146f2e8136245319cf36dd80872c0",
+            "checksum": "7e3a812e500f161bf8274391bb041b63d689ca0fba6b0b4c4b2019d33d8b9e16",
             "source": "https://github.com/GUMMIBRI/parasite-eve-ps5"
         },
         {
@@ -1376,15 +1390,15 @@
         {
             "name": "Conker's Bad Fur Day Recompiled",
             "filename": "PPSA92064.zip",
-            "url": "https://github.com/DevOldSchool/conkers-bfd-recomp-ps/releases/download/00.001.002/PPSA92064.zip",
-            "local_path": "downloads/apps/homebrew_page/game/PPSA92064/00.001.002/PPSA92064.zip",
+            "url": "https://github.com/DevOldSchool/conkers-bfd-recomp-ps/releases/download/00.001.003/PPSA92064.zip",
+            "local_path": "downloads/apps/homebrew_page/game/PPSA92064/00.001.003/PPSA92064.zip",
             "description": "Native recompilation of Conker’s Bad Fur Day for PS5, with widescreen, online multiplayer, and more. Requires your own ROM.",
-            "version": "00.001.002",
+            "version": "00.001.003",
             "category": "Games",
             "kind": "game",
             "titleid": "PPSA92064",
             "author": "DevOldSchool",
-            "checksum": "fee0101e907298085ec0bc1e7cf7c86a293d8a59c075798a3add0c411a3cead1",
+            "checksum": "d7edc29e37066ceae0c421dbba2f15fd083c4bc6760b28c3be188e63925d65db",
             "source": "https://github.com/DevOldSchool/conkers-bfd-recomp-ps"
         },
         {
@@ -1572,15 +1586,15 @@
         {
             "name": "SmashStation Ultimate",
             "filename": "PPSA96505.zip",
-            "url": "https://github.com/geeohgeesus/SmashStation-Ultimate/releases/download/v1.0.0/PPSA96505.zip",
-            "local_path": "downloads/apps/homebrew_page/game/PPSA96505/1.0.0/PPSA96505.zip",
+            "url": "https://github.com/geeohgeesus/SmashStation-Ultimate/releases/download/v1.0.2/PPSA96505.zip",
+            "local_path": "downloads/apps/homebrew_page/game/PPSA96505/1.0.2/PPSA96505.zip",
             "description": "Build and play your own Super Smash Bros. Ultimate backup on PS5 with OpenSmash online play and a GameBanana mod browser.",
-            "version": "1.0.0",
+            "version": "1.0.2",
             "category": "Games",
             "kind": "game",
             "titleid": "PPSA96505",
             "author": "geeohgeesus",
-            "checksum": "272ef6dea8ebd3ebfd8261e02177251bc8e59b24b416afdc6bb6c4248085115d",
+            "checksum": "47e1bf2736eab84f679661ac03693e90ac2631e9511f05af71082181870af282",
             "source": "https://github.com/geeohgeesus/SmashStation-Ultimate"
         },
         {
@@ -3308,15 +3322,15 @@
         {
             "name": "PS5 PC Game Launcher",
             "filename": "PPSA99587.zip",
-            "url": "https://github.com/sysophelper-droid/ps5pcgl/releases/download/v1.4.4/PPSA99587-1.4.4-test.zip",
-            "local_path": "downloads/apps/homebrew_page/tool/PPSA99587/1.4.4/PPSA99587.zip",
+            "url": "https://github.com/sysophelper-droid/ps5pcgl/releases/download/v1.4.5/PPSA99587-1.4.5-test.zip",
+            "local_path": "downloads/apps/homebrew_page/tool/PPSA99587/1.4.5/PPSA99587.zip",
             "description": "Launches your Steam, Epic, GOG and local Windows PC games natively on a jailbroken PS5, with QR sign-in, a private library and DualSense controls.",
-            "version": "1.4.4",
+            "version": "1.4.5",
             "category": "Tools",
             "kind": "tool",
             "titleid": "PPSA99587",
             "author": "sysophelper",
-            "checksum": "731c52f71f600bd1679ea6d866f46ebcbb1edef59f46c1377be41a3b902ea862",
+            "checksum": "d417fd88b4ede512b15274c96c463bcfaca0104de90b9b9871d375ca2a02e428",
             "source": "https://github.com/sysophelper-droid/ps5pcgl"
         },
         {
@@ -3798,10 +3812,10 @@
         {
             "name": "MHGURecomp PS5",
             "filename": "PPSA99888.zip",
-            "url": "https://github.com/Fiqiri-Arifi/MHGURecomp-PS5/releases/download/v0.1.2/PPSA99888-v0.1.2.zip",
-            "local_path": "downloads/apps/homebrew_page/game/PPSA99888/0.1.2/PPSA99888.zip",
+            "url": "https://github.com/Fiqiri-Arifi/MHGURecomp-PS5/releases/download/v0.1.5/PPSA99888-v0.1.2.zip",
+            "local_path": "downloads/apps/homebrew_page/game/PPSA99888/0.1.5/PPSA99888.zip",
             "description": "Native PS5 port of Monster Hunter Generations Ultimate (up to 4K/120 Hz, DualSense, online play, mods). Requires the PC Helper from our GitHub release to add your Switch dump.",
-            "version": "0.1.2",
+            "version": "0.1.5",
             "category": "Games",
             "kind": "game",
             "titleid": "PPSA99888",

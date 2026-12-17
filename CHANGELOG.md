@@ -1,5 +1,18 @@
 # 📜 Journal des Mises à Jour (Changelog)
 
+## Build du 17/12/2026 à 05:01
+* **PAYLOADS**
+  * `Ftpsrv Ps5-Payload V0.23` (v0.23) - *Nouveau*
+* **HOMEBREW_PAGE**
+  * `Playden` (0.14.0-beta.4) - *Mise à jour (Précédent: 0.14.0-beta.3)*
+  * `PS5Upload Play` (13.1.39) - *Mise à jour (Précédent: 13.1.38)*
+  * `MCVR` (0.3) - *Nouveau*
+  * `Parasite Eve PS5` (1.3.1) - *Mise à jour (Précédent: 1.3.0b)*
+  * `Conker's Bad Fur Day Recompiled` (00.001.003) - *Mise à jour (Précédent: 00.001.002)*
+  * `SmashStation Ultimate` (1.0.2) - *Mise à jour (Précédent: 1.0.0)*
+  * `PS5 PC Game Launcher` (1.4.5) - *Mise à jour (Précédent: 1.4.4)*
+  * `MHGURecomp PS5` (0.1.5) - *Mise à jour (Précédent: 0.1.2)*
+
 ## Build du 16/12/2026 à 21:13
 * **PAYLOADS**
   * `Web-File-Mgr-V1.17` (v1.17) - *Nouveau*

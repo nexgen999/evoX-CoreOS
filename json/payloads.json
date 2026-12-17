@@ -676,14 +676,14 @@
       "source": "https://github.com/ps5-payload-dev/elfldr/releases"
     },
     {
-      "name": "Ftpsrv Ps5-Payload V0.22",
-      "filename": "ftpsrv_ps5-payload_v0.22.elf",
-      "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_server/ftpsrv_ps5-payload/v0.22/ftpsrv_ps5-payload_v0.22.elf",
-      "local_path": "payloads/ps5_server/ftpsrv_ps5-payload/v0.22/ftpsrv_ps5-payload_v0.22.elf",
+      "name": "Ftpsrv Ps5-Payload V0.23",
+      "filename": "ftpsrv_ps5-payload_v0.23.elf",
+      "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_server/ftpsrv_ps5-payload/v0.23/ftpsrv_ps5-payload_v0.23.elf",
+      "local_path": "payloads/ps5_server/ftpsrv_ps5-payload/v0.23/ftpsrv_ps5-payload_v0.23.elf",
       "description": "FTP server background daemon. Port: 21",
-      "version": "v0.22",
+      "version": "v0.23",
       "category": "PS5 Server",
-      "checksum": "5e845b93dac8906f15f72dbe5b3ee07d3a4c47474a3afd4126d8ba4a280b106d",
+      "checksum": "50f413e2b5f35958fefec315a210fa39ee6f64bcc3f82f2c7568fd82fc889888",
       "source": "https://github.com/ps5-payload-dev/ftpsrv/releases"
     },
     {
@@ -923,7 +923,7 @@
       "description": "Connect your Bluetooth controllers to your PS5 console.",
       "version": "Source-Fixe",
       "category": "PS5 Pad Utility",
-      "checksum": "b712975e84c379e8253a4ee449f610a3e5d2ac46461d4d72235d9f4554d9972c",
+      "checksum": "65a9a6d4e9ff744e55739c52cba927b2dfdbf026eb4c18c41536abe044d97c8b",
       "source": "https://github.com/nexgen999/evoX-CoreOS/blob/main/internal/payloads/ps5_pad_utility/AnyPad-PS5/v0.6.0/AnyPad-PS5_v0.6.0.elf"
     },
     {

@@ -35,14 +35,14 @@
       "source": "https://github.com/ps5-payload-dev/elfldr/releases"
     },
     {
-      "name": "Ftpsrv Ps5-Payload V0.22",
-      "filename": "ftpsrv_ps5-payload_v0.22.elf",
-      "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_server/ftpsrv_ps5-payload/v0.22/ftpsrv_ps5-payload_v0.22.elf",
-      "local_path": "payloads/ps5_server/ftpsrv_ps5-payload/v0.22/ftpsrv_ps5-payload_v0.22.elf",
+      "name": "Ftpsrv Ps5-Payload V0.23",
+      "filename": "ftpsrv_ps5-payload_v0.23.elf",
+      "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_server/ftpsrv_ps5-payload/v0.23/ftpsrv_ps5-payload_v0.23.elf",
+      "local_path": "payloads/ps5_server/ftpsrv_ps5-payload/v0.23/ftpsrv_ps5-payload_v0.23.elf",
       "description": "FTP server background daemon. Port: 21",
-      "version": "v0.22",
+      "version": "v0.23",
       "category": "PS5 Server",
-      "checksum": "5e845b93dac8906f15f72dbe5b3ee07d3a4c47474a3afd4126d8ba4a280b106d",
+      "checksum": "50f413e2b5f35958fefec315a210fa39ee6f64bcc3f82f2c7568fd82fc889888",
       "source": "https://github.com/ps5-payload-dev/ftpsrv/releases"
     },
     {
@@ -112,14 +112,14 @@
       "source": "https://github.com/cy33hc/ps5-ezremote-server/releases"
     },
     {
-      "name": "Ps5Upload V13.1.38",
-      "filename": "ps5upload_v13.1.38.elf",
-      "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_server/ps5upload/v13.1.38/ps5upload_v13.1.38.elf",
-      "local_path": "payloads/ps5_server/ps5upload/v13.1.38/ps5upload_v13.1.38.elf",
+      "name": "Ps5Upload V13.1.39",
+      "filename": "ps5upload_v13.1.39.elf",
+      "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_server/ps5upload/v13.1.39/ps5upload_v13.1.39.elf",
+      "local_path": "payloads/ps5_server/ps5upload/v13.1.39/ps5upload_v13.1.39.elf",
       "description": "PS5 Upload server / tool. Port: 9025",
-      "version": "v13.1.38",
+      "version": "v13.1.39",
       "category": "PS5 Server",
-      "checksum": "5db9d90a1a1e9fdcd681dc5aee755ccd72cca87ca2e36a8818b7727f078b0720",
+      "checksum": "6579c7f0d39c33751804cc71378ae682ab18b04349ce471f19efd8e524a17b94",
       "source": "https://github.com/phantomptr/ps5upload/releases"
     },
     {

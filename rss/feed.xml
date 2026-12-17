@@ -377,10 +377,10 @@
       <pubDate>v0.28</pubDate>
     </item>
     <item>
-      <title>[Payloads] Ftpsrv Ps5-Payload V0.22</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_server/ftpsrv_ps5-payload/v0.22/ftpsrv_ps5-payload_v0.22.elf</link>
+      <title>[Payloads] Ftpsrv Ps5-Payload V0.23</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_server/ftpsrv_ps5-payload/v0.23/ftpsrv_ps5-payload_v0.23.elf</link>
       <description>FTP server background daemon. Port: 21</description>
-      <pubDate>v0.22</pubDate>
+      <pubDate>v0.23</pubDate>
     </item>
     <item>
       <title>[Payloads] Websrv V0.34</title>
@@ -1166,7 +1166,7 @@
       <title>[ProsperoStore] Playden</title>
       <link>https://github.com/leolobato/playden-ps5</link>
       <description>Plays your Steam games on the PS5: sign in to Steam, download your Windows games and run each one through Wine as its own title.</description>
-      <pubDate>0.14.0-beta.3</pubDate>
+      <pubDate>0.14.0-beta.4</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] Playmuth</title>
@@ -1184,7 +1184,7 @@
       <title>[ProsperoStore] PS5Upload Play</title>
       <link>https://github.com/phantomptr/ps5upload</link>
       <description>Play a friend's PS5 game on your own PS5 with your controller. Open or join Play Rooms, chat and talk with the room, and set up Remote Play from the couch.</description>
-      <pubDate>13.1.38</pubDate>
+      <pubDate>13.1.39</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] Zork I-II-III</title>
@@ -1517,6 +1517,12 @@
       <pubDate>3.0.0</pubDate>
     </item>
     <item>
+      <title>[ProsperoStore] MCVR</title>
+      <link>https://github.com/Shadow1363/MCVR</link>
+      <description>Native PS VR2 and Sense support for Minecraft Java with Prospero Craft, Vivecraft and Ghost-VR</description>
+      <pubDate>0.3</pubDate>
+    </item>
+    <item>
       <title>[ProsperoStore] Stremio Plus</title>
       <link>https://github.com/LoZazaMastro/Stremio-Plus</link>
       <description>Unofficial native Stremio client for PS5 with Prospero UI, add-on sync, torrent streaming, offline downloads, enhanced playback stability and sortable high-resolution download artwork.</description>
@@ -1555,8 +1561,8 @@
     <item>
       <title>[ProsperoStore] Parasite Eve PS5</title>
       <link>https://github.com/GUMMIBRI/parasite-eve-ps5</link>
-      <description>Parasite Eve 1&amp;2 Port community: https://discord.gg/Yg88tHYXK. Requires your own North American discs in app/parasite-eve-data/discs/{disc1,disc2}.bin. Unified controller menu: L3+R3 opens, L1/R1...</description>
-      <pubDate>1.3.0b</pubDate>
+      <description>Bring your own North American discs. Put disc1.bin and disc2.bin in PPSA77022/parasite-eve-data/discs. Press L3+R3 for settings and L1/R1 to switch tabs. Preserve the user folder when updating.</description>
+      <pubDate>1.3.1</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] Parasite Eve 2 PS5</title>
@@ -1730,7 +1736,7 @@
       <title>[ProsperoStore] Conker's Bad Fur Day Recompiled</title>
       <link>https://github.com/DevOldSchool/conkers-bfd-recomp-ps</link>
       <description>Native recompilation of Conker’s Bad Fur Day for PS5, with widescreen, online multiplayer, and more. Requires your own ROM.</description>
-      <pubDate>00.001.002</pubDate>
+      <pubDate>00.001.003</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] Capy Mobile</title>
@@ -1814,7 +1820,7 @@
       <title>[ProsperoStore] SmashStation Ultimate</title>
       <link>https://github.com/geeohgeesus/SmashStation-Ultimate</link>
       <description>Build and play your own Super Smash Bros. Ultimate backup on PS5 with OpenSmash online play and a GameBanana mod browser.</description>
-      <pubDate>1.0.0</pubDate>
+      <pubDate>1.0.2</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] XPSemu</title>
@@ -2558,7 +2564,7 @@
       <title>[ProsperoStore] PS5 PC Game Launcher</title>
       <link>https://github.com/sysophelper-droid/ps5pcgl</link>
       <description>Launches your Steam, Epic, GOG and local Windows PC games natively on a jailbroken PS5, with QR sign-in, a private library and DualSense controls.</description>
-      <pubDate>1.4.4</pubDate>
+      <pubDate>1.4.5</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] Alembic</title>
@@ -2768,7 +2774,7 @@
       <title>[ProsperoStore] MHGURecomp PS5</title>
       <link>https://github.com/Fiqiri-Arifi/MHGURecomp-PS5</link>
       <description>Native PS5 port of Monster Hunter Generations Ultimate (up to 4K/120 Hz, DualSense, online play, mods). Requires the PC Helper from our GitHub release to add your Switch dump.</description>
-      <pubDate>0.1.2</pubDate>
+      <pubDate>0.1.5</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] Genesis Plus GX PS5</title>

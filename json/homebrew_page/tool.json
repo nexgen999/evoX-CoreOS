@@ -718,15 +718,15 @@
     {
       "name": "PS5 PC Game Launcher",
       "filename": "PPSA99587.zip",
-      "url": "https://github.com/sysophelper-droid/ps5pcgl/releases/download/v1.4.4/PPSA99587-1.4.4-test.zip",
-      "local_path": "downloads/apps/homebrew_page/tool/PPSA99587/1.4.4/PPSA99587.zip",
+      "url": "https://github.com/sysophelper-droid/ps5pcgl/releases/download/v1.4.5/PPSA99587-1.4.5-test.zip",
+      "local_path": "downloads/apps/homebrew_page/tool/PPSA99587/1.4.5/PPSA99587.zip",
       "description": "Launches your Steam, Epic, GOG and local Windows PC games natively on a jailbroken PS5, with QR sign-in, a private library and DualSense controls.",
-      "version": "1.4.4",
+      "version": "1.4.5",
       "category": "Tools",
       "kind": "tool",
       "titleid": "PPSA99587",
       "author": "sysophelper",
-      "checksum": "731c52f71f600bd1679ea6d866f46ebcbb1edef59f46c1377be41a3b902ea862",
+      "checksum": "d417fd88b4ede512b15274c96c463bcfaca0104de90b9b9871d375ca2a02e428",
       "source": "https://github.com/sysophelper-droid/ps5pcgl"
     },
     {

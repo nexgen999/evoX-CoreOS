@@ -436,6 +436,20 @@
       "source": "https://github.com/actuallyssstaris/ProjectCadence"
     },
     {
+      "name": "MCVR",
+      "filename": "PPSA73642.zip",
+      "url": "https://github.com/Shadow1363/MCVR/releases/download/v0.3/PPSA73642.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA73642/0.3/PPSA73642.zip",
+      "description": "Native PS VR2 and Sense support for Minecraft Java with Prospero Craft, Vivecraft and Ghost-VR",
+      "version": "0.3",
+      "category": "Games",
+      "kind": "game",
+      "titleid": "PPSA73642",
+      "author": "Tom",
+      "checksum": "a84ee0e0bac0a7ed14bc7b723f211659f938ad8160aab01a8ad3b0ad1cbaa042",
+      "source": "https://github.com/Shadow1363/MCVR"
+    },
+    {
       "name": "The Simpsons Game",
       "filename": "PPSA74207.zip",
       "url": "https://github.com/LoZazaMastro/TheSimpsonsGame-PS5-Builder/releases/download/v3.10.6/TheSimpsonsGame-PS5-Builder-v3.10.6-Source.zip",
@@ -466,15 +480,15 @@
     {
       "name": "Parasite Eve PS5",
       "filename": "PPSA77022.zip",
-      "url": "https://github.com/GUMMIBRI/parasite-eve-ps5/releases/download/v1.3.0b/Parasite-Eve-PS5-v1.3.0b.zip",
-      "local_path": "downloads/apps/homebrew_page/game/PPSA77022/1.3.0b/PPSA77022.zip",
-      "description": "Parasite Eve 1&2 Port community: https://discord.gg/Yg88tHYXK. Requires your own North American discs in app/parasite-eve-data/discs/{disc1,disc2}.bin. Unified controller menu: L3+R3 opens, L1/R1...",
-      "version": "1.3.0b",
+      "url": "https://github.com/GUMMIBRI/parasite-eve-ps5/releases/download/v1.3.1/Parasite-Eve-PS5-v1.3.1.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA77022/1.3.1/PPSA77022.zip",
+      "description": "Bring your own North American discs. Put disc1.bin and disc2.bin in PPSA77022/parasite-eve-data/discs. Press L3+R3 for settings and L1/R1 to switch tabs. Preserve the user folder when updating.",
+      "version": "1.3.1",
       "category": "Games",
       "kind": "game",
       "titleid": "PPSA77022",
       "author": "GUMMIBRI",
-      "checksum": "c09047b750f25f87ac09a7c9d581641883e146f2e8136245319cf36dd80872c0",
+      "checksum": "7e3a812e500f161bf8274391bb041b63d689ca0fba6b0b4c4b2019d33d8b9e16",
       "source": "https://github.com/GUMMIBRI/parasite-eve-ps5"
     },
     {
@@ -676,15 +690,15 @@
     {
       "name": "Conker's Bad Fur Day Recompiled",
       "filename": "PPSA92064.zip",
-      "url": "https://github.com/DevOldSchool/conkers-bfd-recomp-ps/releases/download/00.001.002/PPSA92064.zip",
-      "local_path": "downloads/apps/homebrew_page/game/PPSA92064/00.001.002/PPSA92064.zip",
+      "url": "https://github.com/DevOldSchool/conkers-bfd-recomp-ps/releases/download/00.001.003/PPSA92064.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA92064/00.001.003/PPSA92064.zip",
       "description": "Native recompilation of Conker’s Bad Fur Day for PS5, with widescreen, online multiplayer, and more. Requires your own ROM.",
-      "version": "00.001.002",
+      "version": "00.001.003",
       "category": "Games",
       "kind": "game",
       "titleid": "PPSA92064",
       "author": "DevOldSchool",
-      "checksum": "fee0101e907298085ec0bc1e7cf7c86a293d8a59c075798a3add0c411a3cead1",
+      "checksum": "d7edc29e37066ceae0c421dbba2f15fd083c4bc6760b28c3be188e63925d65db",
       "source": "https://github.com/DevOldSchool/conkers-bfd-recomp-ps"
     },
     {
@@ -802,15 +816,15 @@
     {
       "name": "SmashStation Ultimate",
       "filename": "PPSA96505.zip",
-      "url": "https://github.com/geeohgeesus/SmashStation-Ultimate/releases/download/v1.0.0/PPSA96505.zip",
-      "local_path": "downloads/apps/homebrew_page/game/PPSA96505/1.0.0/PPSA96505.zip",
+      "url": "https://github.com/geeohgeesus/SmashStation-Ultimate/releases/download/v1.0.2/PPSA96505.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA96505/1.0.2/PPSA96505.zip",
       "description": "Build and play your own Super Smash Bros. Ultimate backup on PS5 with OpenSmash online play and a GameBanana mod browser.",
-      "version": "1.0.0",
+      "version": "1.0.2",
       "category": "Games",
       "kind": "game",
       "titleid": "PPSA96505",
       "author": "geeohgeesus",
-      "checksum": "272ef6dea8ebd3ebfd8261e02177251bc8e59b24b416afdc6bb6c4248085115d",
+      "checksum": "47e1bf2736eab84f679661ac03693e90ac2631e9511f05af71082181870af282",
       "source": "https://github.com/geeohgeesus/SmashStation-Ultimate"
     },
     {
@@ -1698,10 +1712,10 @@
     {
       "name": "MHGURecomp PS5",
       "filename": "PPSA99888.zip",
-      "url": "https://github.com/Fiqiri-Arifi/MHGURecomp-PS5/releases/download/v0.1.2/PPSA99888-v0.1.2.zip",
-      "local_path": "downloads/apps/homebrew_page/game/PPSA99888/0.1.2/PPSA99888.zip",
+      "url": "https://github.com/Fiqiri-Arifi/MHGURecomp-PS5/releases/download/v0.1.5/PPSA99888-v0.1.2.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA99888/0.1.5/PPSA99888.zip",
       "description": "Native PS5 port of Monster Hunter Generations Ultimate (up to 4K/120 Hz, DualSense, online play, mods). Requires the PC Helper from our GitHub release to add your Switch dump.",
-      "version": "0.1.2",
+      "version": "0.1.5",
       "category": "Games",
       "kind": "game",
       "titleid": "PPSA99888",
