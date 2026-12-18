@@ -1,5 +1,12 @@
 # 📜 Journal des Mises à Jour (Changelog)
 
+## Build du 18/12/2026 à 17:51
+* **HOMEBREW_PAGE**
+  * `PS5Upload Play` (13.1.42) - *Mise à jour (Précédent: 13.1.41)*
+  * `ApazPlayer` (1.0.8) - *Mise à jour (Précédent: 1.0.3)*
+  * `Super Odyssey` (0.2.0) - *Nouveau*
+  * `PS5LM` (0.12.0) - *Mise à jour (Précédent: 0.11.0)*
+
 ## Build du 18/12/2026 à 12:26
 * **HOMEBREW_PAGE**
   * `PS5Upload Play` (13.1.41) - *Mise à jour (Précédent: 13.1.40)*

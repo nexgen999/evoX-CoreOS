@@ -576,6 +576,20 @@
       "source": "https://github.com/bizkut/SavageWindRecomp"
     },
     {
+      "name": "Super Odyssey",
+      "filename": "PPSA90310.zip",
+      "url": "https://github.com/MooBooMaboo/super-odyssey-ps5/releases/download/v0.2.0/SuperOdyssey-PS5-0.2.0.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA90310/0.2.0/PPSA90310.zip",
+      "description": "Native PS5 port of Super Odyssey PC Recomp (Super Mario Odyssey) at 60 fps in 4K output. Builds the game code on the console from your own game files and keys; no game data included.",
+      "version": "0.2.0",
+      "category": "Games",
+      "kind": "game",
+      "titleid": "PPSA90310",
+      "author": "MooBooMaboo, Simon3Sarkis (Super Odyssey), bizkut",
+      "checksum": "8e6df6eb3be19377aefb9680aeee77e6a30b046f1f915b35cae43ad6954dc3a6",
+      "source": "https://github.com/MooBooMaboo/super-odyssey-ps5"
+    },
+    {
       "name": "SpeedBreaker (NFS: Most Wanted)",
       "filename": "PPSA90505.zip",
       "url": "https://github.com/bystritskiy/speedbreaker-ps5/releases/download/01.000.004/PPSA90505.zip",

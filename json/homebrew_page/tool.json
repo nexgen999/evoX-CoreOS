@@ -676,15 +676,15 @@
     {
       "name": "PS5LM",
       "filename": "PPSA99575.zip",
-      "url": "https://github.com/cobanov/PS5LM/releases/download/v0.11.0/ps5lm-app-v0.11.0.zip",
-      "local_path": "downloads/apps/homebrew_page/tool/PPSA99575/0.11.0/PPSA99575.zip",
+      "url": "https://github.com/cobanov/PS5LM/releases/download/v0.12.0/ps5lm-app-v0.12.0.zip",
+      "local_path": "downloads/apps/homebrew_page/tool/PPSA99575/0.12.0/PPSA99575.zip",
       "description": "Runs language and decision models on the PS5's GPU with llama.cpp and serves them to your network over OpenAI and Anthropic APIs. Decision models powered by Ollaya.",
-      "version": "0.11.0",
+      "version": "0.12.0",
       "category": "Tools",
       "kind": "tool",
       "titleid": "PPSA99575",
       "author": "Mert Cobanov",
-      "checksum": "5421748f70080d212dfe99cfedb6bee3bc465eaea7883588497574490df5b42b",
+      "checksum": "c6e512fed9ae8a00dc89bef0e922d456f0f2b48a376720676890d155a12dd64b",
       "source": "https://github.com/cobanov/PS5LM"
     },
     {

@@ -18,15 +18,15 @@
     {
       "name": "PS5Upload Play",
       "filename": "FAKE99261.zip",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.41/PS5Upload-Play-FAKE99261-13.1.41.zip",
-      "local_path": "downloads/apps/homebrew_page/app/FAKE99261/13.1.41/FAKE99261.zip",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.42/PS5Upload-Play-FAKE99261-13.1.42.zip",
+      "local_path": "downloads/apps/homebrew_page/app/FAKE99261/13.1.42/FAKE99261.zip",
       "description": "Play a friend's PS5 game on your own PS5 with your controller. Open or join Play Rooms, chat and talk with the room, and set up Remote Play from the couch.",
-      "version": "13.1.41",
+      "version": "13.1.42",
       "category": "Apps",
       "kind": "app",
       "titleid": "FAKE99261",
       "author": "phantomptr",
-      "checksum": "5272b36643d9a4804abe78ea14e2736141086f3eea5b2e67371c9e2ff63d81d5",
+      "checksum": "231564ca346589038824d6d7a3952d54bd0de00c1d2620c3e11cb48a209db0cc",
       "source": "https://github.com/phantomptr/ps5upload"
     },
     {
@@ -396,15 +396,15 @@
     {
       "name": "ApazPlayer",
       "filename": "PPSA88127.zip",
-      "url": "https://github.com/apazplayertv/apazplayer-ps5/releases/download/v1.0.3/ApazPlayer-PS5-1.0.3-PPSA88127.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA88127/1.0.3/PPSA88127.zip",
+      "url": "https://github.com/apazplayertv/apazplayer-ps5/releases/download/v1.0.8/ApazPlayer-PS5-1.0.8-PPSA88127.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA88127/1.0.8/PPSA88127.zip",
       "description": "Native 4K OpenGL IPTV & media player (M3U/Xtream) with 5-language UI (incl. Arabic RTL), multiview, and QR code web portal (14-day trial + paid activation).",
-      "version": "1.0.3",
+      "version": "1.0.8",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA88127",
       "author": "ApazPlayer",
-      "checksum": "dd72bfee1a1ea2851300b0d5df39a69239784b62b645461fb46d4c51857bf6fb",
+      "checksum": "12b88577ad4a75f95cde5f3e3a7838da73f29f4fbf192f1ef5faf9c1cc2d5d5a",
       "source": "https://github.com/apazplayertv/apazplayer-ps5"
     },
     {
