@@ -3,6 +3,94 @@
   "version": 1,
   "packages": [
     {
+      "titleId": "PPSA17744",
+      "title": "Solasta",
+      "createdAt": "2026-12-18T20:39:50.605Z",
+      "version": "01.000.003",
+      "category": "game",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/22135f8fa3d79f896cae6e84729000a63d2e668b156003feebd1f9f384c8c19d",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/0a8eac123421c73196d9acb4b0a43563737424198c44f39c8f517a212b956fab",
+      "description": "Format: zstd\nSolasta: Crown of the Magister brings back the thrill, tactics, and deep storytelling of tabletop games. As you play, you'll feel yourself reaching for your dice and miniatures. It's time to dive into the world of Solasta! Roll for initiative, take attacks of opportunity, manage player location and the verticality of the battle field. Set yourself up for the finishing strike and possibly roll a natural 20 at that key moment of a battle. In Solasta, you take control of four heroes, each with unique skills that complement one another. Every hero expresses themselves in the adventure, making each action and dialogue choice a dynamic part of the story. Players will create their heroes just as they would in a pen-and-paper game by choosing their race, class, personality, and rolling for their stats.​ You make the choices, dice decide your destiny. An Epic Team Adventure Discover the shattered world of Solasta. Explore ruins and dungeons for legendary treasures, learn the truth of an age-old cataclysm—and stop it from happening again. Create your very own party of adventurers with our Character Creation Tool in the classic tabletop RPG tradition. Breathe life into your heroes, and see their personalities reflected in their dialogue. Tailor your squad to your preferred strategy and maximize your party's abilities. The choice is yours. Online Multiplayer Co-op Play any campaign with up to 4 players for more fun and shenanigans! The best part? The host shares all their DLC with the other players! Time to fireball some friends. Discover a Mysterious &amp; Dynamic World Delve into long-forgotten dungeons to unearth ancient artifacts, but stay watchful of light and darkness: many dangers hide in the dark, but a light can attract monsters. Some enemies have darkvision, some may flee from your torch... Successful adventurers will learn to use it to their advantage. Fight monsters in squad-level, turn-based, tactical combat. Solasta's dynamic environment offers some interesting tactical options. Bridges can collapse, leaving enemies stranded and vulnerable. Walls and columns can be pushed over—on top of your foes, if you do it right. The world is your playground. Prepare to Think in Three Dimensions The dungeons in Solasta are more than flat game boards. Climb, jump, or fly around obstacles. Evade or surprise foes from above or below. Push them into chasms or drop things on their heads. Position yourself on high grounds to start the fight with an advantage. Size also matters. Escape through narrow passages where bigger enemies won't fit and crawl through tunnels to find secret areas. Take advantage of the environment to find cover suited to your own size. Watch out, though—the monsters are also thinking vertically. Custom Campaigns In Solasta, the adventure does not stop after the official campaign is over. Download and play new Custom Campaigns with friends, made by the community with a push of a button! From the room layout, monster composition, and treasure the party will find, down to the decoration and lighting of each room or the music track playing—everything is handcrafted with love and care.\nRegion: EUR\nFirmware: 7.xx+\nAPR: ampr-emu ng 0.5 (latest: apr-emu-v0.4.2.1)\nNotes: Voice: English Text: Russian, German, Chinese, French, Portuguese (Brazil), English\nCredits: Thank you, VAiR3Z1610!\nUpdated: 2026-12-18T20:20:26.203Z",
+      "downloadSource": "https://catalog.gfs-dlps.workers.dev/api/packages",
+      "downloadLinks": [
+        {
+          "name": "zstd · Data",
+          "url": "https://datanodes.to/u2poqs32z61a"
+        },
+        {
+          "name": "zstd · Viki",
+          "url": "https://vikingfile.com/f/gbogGihrBL"
+        }
+      ],
+      "sizeBytes": 26886495273
+    },
+    {
+      "titleId": "PPSA27603",
+      "title": "Chains of Freedom",
+      "createdAt": "2026-12-18T20:39:50.605Z",
+      "version": "01.000.003",
+      "category": "game",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/b2ef05c735cb89427daa2c5eebf1f4c783689333cd8f5aea3ea36ab4c09a304a",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/87e4c1e66674c3529be12ab3cdc466baf73331866c2c1709f128420d193238a3",
+      "description": "Format: zstd\nStep into a thrilling turn-based tactics game set in a fictional, dystopian Eastern European state. Lead an elite military squad as you navigate perilous missions filled with danger, deceit, and moral dilemmas. As you delve deeper into a conspiracy threatening your nation, engage in high-stakes tactical combat that demands precision with every move. Arm your team with a variety of weapons and gear, adapt their skills to meet ever-changing challenges, and confront intense missions that push your resolve to its limits. Uncover the truth in a world where the nation’s fate lies in your hands. Turn-Based Combat Meticulously plan each move in high-stakes tactical battles, where every decision shapes the outcome. Leverage your squad’s unique abilities to outmaneuver and outgun your enemies. Gripping Storyline Unravel a complex plot involving a rogue scientist, mind control serums, and a government teetering on the edge of collapse. Navigate through layers of conspiracy and betrayal to protect your nation. Gear Up for Survival Outfit your squad with an array of weapons, ranging from meat hooks and axes to flamethrowers and mortars, and enhance your characters with unique abilities by mixing and matching biocrystals found in the world. Scavenge for ammo and make use of diverse consumables, such as healing kits and Molotov cocktails, to adapt and thrive in a world under constant threat. Post-Apocalyptic World Explore the mysterious and atmospheric regions of a fictional post-apocalyptic Eastern Europe, from grimy, abandoned urban landscapes to hidden forest laboratories and fortified military bases.\nRegion: EUR\nFirmware: 10.xx+\nAPR: ampr-emu ng 0.5 (latest: apr-emu-v0.4.2.1)\nNotes: Voice: English Text: German, English, Spanish, French, Japanese, Polish, Portuguese (Brazil), Russian, Chinese\nCredits: Thank you, VAiR3Z1610!\nUpdated: 2026-12-18T20:18:39.651Z",
+      "downloadSource": "https://catalog.gfs-dlps.workers.dev/api/packages",
+      "downloadLinks": [
+        {
+          "name": "zstd · Data",
+          "url": "https://datanodes.to/ogz5fdt84izk"
+        },
+        {
+          "name": "zstd · Viki",
+          "url": "https://vikingfile.com/f/LbLxRf8AnN"
+        }
+      ],
+      "sizeBytes": 2856153252
+    },
+    {
+      "titleId": "PPSA17744",
+      "title": "Solasta",
+      "createdAt": "2026-12-18T20:39:50.605Z",
+      "version": "01.000.003",
+      "category": "game",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/22135f8fa3d79f896cae6e84729000a63d2e668b156003feebd1f9f384c8c19d",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/0a8eac123421c73196d9acb4b0a43563737424198c44f39c8f517a212b956fab",
+      "description": "Format: Folder\nA journey into the Northern Peaks Although the heroes of Caer Cyflen managed to prevent the Soraks' attempt at reopening the Rift to unleash their foul god upon Solasta, the threat is far from over. With the Kingdom of Gallivan suddenly declaring war on its neighbors, there is little doubt that these insidious foes have agents everywhere—and that they always had contingency plans well prepared. The Palace of Ice DLC is a high-level 10–16 campaign that will take your party into the frozen lands of the Snow Alliance. The allies of Caer Cyflen need your help now more than ever, for Soraks are not the only foes that have been sighted lately. Other ancestral creatures have joined the battle, and there is little hope for victory without experienced adventurers to face them. This adventure features: - 2 New Ancestries. The Gnome and the Tiefling are now available in the Character Creator! - A continuation of the Crown of the Magister campaign. Unveil the Soraks' master plan and put an end to this threat once and for all! - Returning faces. Import your save file from a previous campaign to continue playing your previous party at higher levels, and meet characters from before! Note that you can also create new characters if you desire, as they will start at level 10 in Palace of Ice. - High-level encounters. Ready yourself, for you are not facing just goblins anymore! Grow ever stronger up to level 16 to defeat the mightiest of foes! - Co-op with up to 4 players! Like the two other official adventures, Palace of Ice is ready to be tackled solo or with friends.\nRegion: EUR\nFirmware: 7.xx+\nAPR: ampr-emu ng 0.5 (latest: apr-emu-v0.4.2.1)\nNotes: Voice: English Text: Russian, German, Chinese, French, Portuguese (Brazil), English\nCredits: Thank you, VAiR3Z1610!\nUpdated: 2026-12-18T20:17:04.959Z",
+      "downloadSource": "https://catalog.gfs-dlps.workers.dev/api/packages",
+      "downloadLinks": [
+        {
+          "name": "Folder · Data",
+          "url": "https://datanodes.to/jkj5bxac39y8"
+        },
+        {
+          "name": "Folder · Viki",
+          "url": "https://vikingfile.com/f/dMgzDBofNE"
+        }
+      ],
+      "sizeBytes": 29334626632
+    },
+    {
+      "titleId": "PPSA27603",
+      "title": "Chains of Freedom",
+      "createdAt": "2026-12-18T20:39:50.605Z",
+      "version": "01.000.003",
+      "category": "game",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/b2ef05c735cb89427daa2c5eebf1f4c783689333cd8f5aea3ea36ab4c09a304a",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/87e4c1e66674c3529be12ab3cdc466baf73331866c2c1709f128420d193238a3",
+      "description": "Format: Folder\nStep into a thrilling turn-based tactics game set in a fictional, dystopian Eastern European state. Lead an elite military squad as you navigate perilous missions filled with danger, deceit, and moral dilemmas. As you delve deeper into a conspiracy threatening your nation, engage in high-stakes tactical combat that demands precision with every move. Arm your team with a variety of weapons and gear, adapt their skills to meet ever-changing challenges, and confront intense missions that push your resolve to its limits. Uncover the truth in a world where the nation’s fate lies in your hands. Turn-Based Combat Meticulously plan each move in high-stakes tactical battles, where every decision shapes the outcome. Leverage your squad’s unique abilities to outmaneuver and outgun your enemies. Gripping Storyline Unravel a complex plot involving a rogue scientist, mind control serums, and a government teetering on the edge of collapse. Navigate through layers of conspiracy and betrayal to protect your nation. Gear Up for Survival Outfit your squad with an array of weapons, ranging from meat hooks and axes to flamethrowers and mortars, and enhance your characters with unique abilities by mixing and matching biocrystals found in the world. Scavenge for ammo and make use of diverse consumables, such as healing kits and Molotov cocktails, to adapt and thrive in a world under constant threat. Post-Apocalyptic World Explore the mysterious and atmospheric regions of a fictional post-apocalyptic Eastern Europe, from grimy, abandoned urban landscapes to hidden forest laboratories and fortified military bases.\nRegion: EUR\nFirmware: 10.xx+\nAPR: ampr-emu ng 0.5 (latest: apr-emu-v0.4.2.1)\nNotes: Voice: English Text: German, English, Spanish, French, Japanese, Polish, Portuguese (Brazil), Russian, Chinese\nCredits: Thank you, VAiR3Z1610!\nUpdated: 2026-12-18T20:14:45.939Z",
+      "downloadSource": "https://catalog.gfs-dlps.workers.dev/api/packages",
+      "downloadLinks": [
+        {
+          "name": "Folder · Data",
+          "url": "https://datanodes.to/40r9aabq2pwr"
+        },
+        {
+          "name": "Folder · Viki",
+          "url": "https://vikingfile.com/f/eT7ehLqn1M"
+        }
+      ],
+      "sizeBytes": 4327179551
+    },
+    {
       "titleId": "PPSA17518",
       "title": "Legendary Tales",
       "createdAt": "2026-12-18T12:31:52.241Z",
@@ -1500,19 +1588,19 @@
       "category": "game",
       "posterUrl": "https://pegasus-dl.dev/api/posters/0720be8e75ff3000eeac832c77ca778aa1e6f12f18f3231913735fd2a8efe780",
       "originalPosterUrl": "https://pegasus-dl.dev/api/posters/1598dbe20207b9952b5490ec30b7cf73386786b19c64a8f88bd6bd160fc84c19",
-      "description": "Format: Folder\nIn Episode I, you play as Special Supervisor Hal Scion, tasked with unraveling the mystery threatening to plunge the city into disaster. You live in Astrum Close. An artificial marine city sealed off from the outside world under a vast dome. This safe haven is seen as the last paradise for humanity as it stands on the brink of destruction. Astrum Close is a scientifically-advanced city that has a 0.001% crime rate. Revolutionary new technology predicts crime before it ever happens, thanks to the tireless efforts of city founder Albert Rumford. But the very foundations of Astrum Close are shaken when Rumford himself is found murdered in a crime that by all rights should not have been possible. Your name is Hal Scion, and you are an investigator with a difference. You are known as a \"variant human\", a person who has the unique ability to both see into and alter the past. And your unique skills are exactly what is needed now. There'll be menacing forces that will test your mental agility. Hide, Run, Sneak and escape from danger as you gather evidence. Then accuse the perpetrators in exciting courtroom sequences where you must prove their culpability even when they’re fighting you every step of the way.\nRegion: EUR\nFirmware: 5.xx+\nAPR: apr-emu-v0.4.2.1\nNotes: Password to extract: PuCDoN\nCredits: Thank you, PuCDoN!\nUpdated: 2026-12-15T10:04:24.063Z",
+      "description": "Format: psvr2\nIn Episode I, you play as Special Supervisor Hal Scion, tasked with unraveling the mystery threatening to plunge the city into disaster. You live in Astrum Close. An artificial marine city sealed off from the outside world under a vast dome. This safe haven is seen as the last paradise for humanity as it stands on the brink of destruction. Astrum Close is a scientifically-advanced city that has a 0.001% crime rate. Revolutionary new technology predicts crime before it ever happens, thanks to the tireless efforts of city founder Albert Rumford. But the very foundations of Astrum Close are shaken when Rumford himself is found murdered in a crime that by all rights should not have been possible. Your name is Hal Scion, and you are an investigator with a difference. You are known as a \"variant human\", a person who has the unique ability to both see into and alter the past. And your unique skills are exactly what is needed now. There'll be menacing forces that will test your mental agility. Hide, Run, Sneak and escape from danger as you gather evidence. Then accuse the perpetrators in exciting courtroom sequences where you must prove their culpability even when they’re fighting you every step of the way.\nRegion: EUR\nFirmware: 5.xx+\nAPR: apr-emu-v0.4.2.1\nNotes: Password to extract: PuCDoN\nCredits: Thank you, PuCDoN!\nUpdated: 2026-12-15T10:04:24.063Z",
       "downloadSource": "https://catalog.gfs-dlps.workers.dev/api/packages",
       "downloadLinks": [
         {
-          "name": "Folder · GF",
+          "name": "psvr2 · GF",
           "url": "https://gofile.io/d/SqQRAeGD"
         },
         {
-          "name": "Folder · Data",
+          "name": "psvr2 · Data",
           "url": "https://datanodes.to/1nuu4svpv0vf"
         },
         {
-          "name": "Folder · Viki",
+          "name": "psvr2 · Viki",
           "url": "https://vikingfile.com/f/ZfNG3KFlso"
         }
       ],

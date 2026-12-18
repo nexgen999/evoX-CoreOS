@@ -4,15 +4,15 @@
     {
       "name": "Playden",
       "filename": "FAKE77031.zip",
-      "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.14.0-beta.4/playden-ps5-0.14.0-beta.4.zip",
-      "local_path": "downloads/apps/homebrew_page/app/FAKE77031/0.14.0-beta.4/FAKE77031.zip",
+      "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.14.0-beta.5/playden-ps5-0.14.0-beta.5.zip",
+      "local_path": "downloads/apps/homebrew_page/app/FAKE77031/0.14.0-beta.5/FAKE77031.zip",
       "description": "Plays your Steam games on the PS5: sign in to Steam, download your Windows games and run each one through Wine as its own title.",
-      "version": "0.14.0-beta.4",
+      "version": "0.14.0-beta.5",
       "category": "Apps",
       "kind": "app",
       "titleid": "FAKE77031",
       "author": "leolobato",
-      "checksum": "52118cbcd9d92bbcf10b965a213fc79b6fd4b60127f2e278015de88d8c3e518a",
+      "checksum": "82b724f213548a17906314cbe32669dffbcab46b2c69c9ddd58d50ad4b9cf4e1",
       "source": "https://github.com/leolobato/playden-ps5"
     },
     {
@@ -410,15 +410,15 @@
     {
       "name": "ProsperoBlox",
       "filename": "PPSA90001.zip",
-      "url": "https://github.com/donoigabriel6-a11y/ProsperoBlox/releases/download/v1.1.2/PPSA90001.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA90001/v1.1.2/PPSA90001.zip",
+      "url": "https://github.com/donoigabriel6-a11y/ProsperoBlox/releases/download/v1.1.3/PPSA90001.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA90001/v1.1.3/PPSA90001.zip",
       "description": "Runs Roblox natively on a jailbroken PS5, with Roblox's own x86-64 library and an ARM64 fallback, from your own APK or XAPK (not included), with keyboard, mouse, an FPS counter and full 1080p...",
-      "version": "v1.1.2",
+      "version": "v1.1.3",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA90001",
       "author": "grfn",
-      "checksum": "d7cec87a928db3677e1ff0e4816214ee9062fdeba4273c6e9a02834c118adbea",
+      "checksum": "3606a8e44fc4127cae1ee9847d4e6ae31288504e4557db879ba007aea3e11df0",
       "source": "https://github.com/donoigabriel6-a11y/ProsperoBlox"
     },
     {
@@ -830,15 +830,15 @@
     {
       "name": "OpenNOW PS5",
       "filename": "PPSA99082.zip",
-      "url": "https://github.com/OpenCloudGaming/OpenNOW-PS5/releases/download/0.4.5/OpenNOW-PS5-0.4.5.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA99082/0.4.5/PPSA99082.zip",
+      "url": "https://github.com/OpenCloudGaming/OpenNOW-PS5/releases/download/0.4.6/OpenNOW-PS5-0.4.6.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA99082/0.4.6/PPSA99082.zip",
       "description": "Native PS5 GeForce NOW client with hardware video decoding, GPU presentation and keyboard/mouse forwarding.",
-      "version": "0.4.5",
+      "version": "0.4.6",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA99082",
       "author": "OpenCloudGaming",
-      "checksum": "e5e38cfc50797cd07b688a058c10c52595022cdf05803435a465abf9c1b8b5ad",
+      "checksum": "cbbbf3f64e3eb6c2d292c6d04014c250b12def2aa6e07b926ce12d1a8b65b44f",
       "source": "https://github.com/OpenCloudGaming/OpenNOW-PS5"
     },
     {

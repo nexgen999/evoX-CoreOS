@@ -32,7 +32,7 @@
       <title>Playden</title>
       <link>https://github.com/leolobato/playden-ps5</link>
       <description>Plays your Steam games on the PS5: sign in to Steam, download your Windows games and run each one through Wine as its own title.</description>
-      <pubDate>0.14.0-beta.4</pubDate>
+      <pubDate>0.14.0-beta.5</pubDate>
     </item>
     <item>
       <title>Playmuth</title>
@@ -385,8 +385,8 @@
     <item>
       <title>MCVR</title>
       <link>https://github.com/Shadow1363/MCVR</link>
-      <description>Native PS VR2 and Sense support for Minecraft Java with Prospero Craft, Vivecraft and Ghost-VR</description>
-      <pubDate>0.45</pubDate>
+      <description>Minecraft Java on PS5 with up to four players in local or online split screen, native PS VR2 and Sense controllers, up to 120 fps and shaders. Requires Java Edition.</description>
+      <pubDate>0.7</pubDate>
     </item>
     <item>
       <title>Stremio Plus</title>
@@ -524,7 +524,7 @@
       <title>ProsperoBlox</title>
       <link>https://github.com/donoigabriel6-a11y/ProsperoBlox</link>
       <description>Runs Roblox natively on a jailbroken PS5, with Roblox's own x86-64 library and an ARM64 fallback, from your own APK or XAPK (not included), with keyboard, mouse, an FPS counter and full 1080p...</description>
-      <pubDate>v1.1.2</pubDate>
+      <pubDate>v1.1.3</pubDate>
     </item>
     <item>
       <title>Call of Duty 3</title>
@@ -548,7 +548,7 @@
       <title>Super Odyssey</title>
       <link>https://github.com/MooBooMaboo/super-odyssey-ps5</link>
       <description>Native PS5 port of Super Odyssey PC Recomp (Super Mario Odyssey) at 60 fps in 4K output. Builds the game code on the console from your own game files and keys; no game data included.</description>
-      <pubDate>0.2.0</pubDate>
+      <pubDate>0.3.0</pubDate>
     </item>
     <item>
       <title>SpeedBreaker (NFS: Most Wanted)</title>
@@ -1046,7 +1046,7 @@
       <title>OpenNOW PS5</title>
       <link>https://github.com/OpenCloudGaming/OpenNOW-PS5</link>
       <description>Native PS5 GeForce NOW client with hardware video decoding, GPU presentation and keyboard/mouse forwarding.</description>
-      <pubDate>0.4.5</pubDate>
+      <pubDate>0.4.6</pubDate>
     </item>
     <item>
       <title>wiliwili</title>
@@ -1454,7 +1454,7 @@
       <title>PS5 PC Game Launcher</title>
       <link>https://github.com/sysophelper-droid/ps5pcgl</link>
       <description>Launches your Steam, Epic, GOG and local Windows PC games natively on a jailbroken PS5, with QR sign-in, a private library and DualSense controls.</description>
-      <pubDate>1.4.5</pubDate>
+      <pubDate>1.4.6</pubDate>
     </item>
     <item>
       <title>Alembic</title>

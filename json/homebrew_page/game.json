@@ -438,15 +438,15 @@
     {
       "name": "MCVR",
       "filename": "PPSA73642.zip",
-      "url": "https://github.com/Shadow1363/MCVR/releases/download/v0.45/PPSA73642.zip",
-      "local_path": "downloads/apps/homebrew_page/game/PPSA73642/0.45/PPSA73642.zip",
-      "description": "Native PS VR2 and Sense support for Minecraft Java with Prospero Craft, Vivecraft and Ghost-VR",
-      "version": "0.45",
+      "url": "https://github.com/Shadow1363/MCVR/releases/download/v0.7/PPSA73642.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA73642/0.7/PPSA73642.zip",
+      "description": "Minecraft Java on PS5 with up to four players in local or online split screen, native PS VR2 and Sense controllers, up to 120 fps and shaders. Requires Java Edition.",
+      "version": "0.7",
       "category": "Games",
       "kind": "game",
       "titleid": "PPSA73642",
       "author": "Tom",
-      "checksum": "7e0a58b644be811142916616cd28f0daa6017135ef8854a3591f26f7f352da88",
+      "checksum": "3223befaa8c67af4e77e2b6e66dbcab617db1ee3dd2217d82b4224be79d00ef4",
       "source": "https://github.com/Shadow1363/MCVR"
     },
     {
@@ -578,15 +578,15 @@
     {
       "name": "Super Odyssey",
       "filename": "PPSA90310.zip",
-      "url": "https://github.com/MooBooMaboo/super-odyssey-ps5/releases/download/v0.2.0/SuperOdyssey-PS5-0.2.0.zip",
-      "local_path": "downloads/apps/homebrew_page/game/PPSA90310/0.2.0/PPSA90310.zip",
+      "url": "https://github.com/MooBooMaboo/super-odyssey-ps5/releases/download/v0.3.0/SuperOdyssey-PS5-0.3.0.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA90310/0.3.0/PPSA90310.zip",
       "description": "Native PS5 port of Super Odyssey PC Recomp (Super Mario Odyssey) at 60 fps in 4K output. Builds the game code on the console from your own game files and keys; no game data included.",
-      "version": "0.2.0",
+      "version": "0.3.0",
       "category": "Games",
       "kind": "game",
       "titleid": "PPSA90310",
       "author": "MooBooMaboo, Simon3Sarkis (Super Odyssey), bizkut",
-      "checksum": "8e6df6eb3be19377aefb9680aeee77e6a30b046f1f915b35cae43ad6954dc3a6",
+      "checksum": "15c4762b9d941fa01adcb6dc0384f544ced0f1cfbaf574cbbfee11a65d4c1f6a",
       "source": "https://github.com/MooBooMaboo/super-odyssey-ps5"
     },
     {

@@ -75,7 +75,7 @@
       "description": "Use the 8BitDo Ultimate 2C Wireless controller on a jailbroken PS5 as a second DualSense, through its 2.4G USB dongle - no Bluetooth.",
       "version": "v2.2.0",
       "category": "PS5 Pad Utility",
-      "checksum": "748c0e291546054822608cdbe83668833c55901c1b3808b51b150fe102d131be",
+      "checksum": "0a05fab160a53cc19e7e46e1f365eec55c38ae9f8019159091787b75d7722562",
       "source": "https://github.com/sub0x00001/pad2c/releases"
     },
     {
@@ -86,7 +86,7 @@
       "description": "Connect your Bluetooth controllers to your PS5 console.",
       "version": "Source-Fixe",
       "category": "PS5 Pad Utility",
-      "checksum": "0339770b812b778ab7ed05c13fb3e4a19e41339e62a203c3ac1ca0298ab42b8a",
+      "checksum": "d6fb243809b5b53569132a0fa5147e22676ab2dc96026ed712f5dafacec60989",
       "source": "https://github.com/nexgen999/evoX-CoreOS/blob/main/internal/payloads/ps5_pad_utility/AnyPad-PS5/v0.6.0/AnyPad-PS5_v0.6.0.elf"
     }
   ]

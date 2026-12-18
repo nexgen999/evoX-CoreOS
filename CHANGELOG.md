@@ -1,5 +1,14 @@
 # 📜 Journal des Mises à Jour (Changelog)
 
+## Build du 18/12/2026 à 22:03
+* **HOMEBREW_PAGE**
+  * `Playden` (0.14.0-beta.5) - *Mise à jour (Précédent: 0.14.0-beta.4)*
+  * `MCVR` (0.7) - *Mise à jour (Précédent: 0.45)*
+  * `ProsperoBlox` (v1.1.3) - *Mise à jour (Précédent: v1.1.2)*
+  * `Super Odyssey` (0.3.0) - *Mise à jour (Précédent: 0.2.0)*
+  * `OpenNOW PS5` (0.4.6) - *Mise à jour (Précédent: 0.4.5)*
+  * `PS5 PC Game Launcher` (1.4.6) - *Mise à jour (Précédent: 1.4.5)*
+
 ## Build du 18/12/2026 à 17:51
 * **HOMEBREW_PAGE**
   * `PS5Upload Play` (13.1.42) - *Mise à jour (Précédent: 13.1.41)*
