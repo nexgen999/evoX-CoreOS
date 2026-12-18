@@ -1,5 +1,15 @@
 # 📜 Journal des Mises à Jour (Changelog)
 
+## Build du 18/12/2026 à 04:33
+* **HOMEBREW_PAGE**
+  * `Cyberworld Endless` (0.28.1) - *Mise à jour (Précédent: 0.28.0)*
+  * `FL 27 & PES 21` (1.3.0) - *Mise à jour (Précédent: 1.2.0)*
+  * `ProsperoSunshine` (1.0.0-rc.3) - *Mise à jour (Précédent: 1.0.0-rc.2)*
+  * `ApazPlayer` (1.0.1) - *Nouveau*
+  * `OGBox` (1.1.4) - *Mise à jour (Précédent: 1.1.3)*
+  * `Ghost VR` (1.2.2) - *Mise à jour (Précédent: 1.1.0)*
+  * `Alembic` (0.8.5) - *Mise à jour (Précédent: 0.8.4)*
+
 ## Build du 17/12/2026 à 22:14
 * **PAYLOADS**
   * `Elf Arsenal V1.6.23` (v1.6.23) - *Mise à jour (Précédent: ELF_Arsenal)*

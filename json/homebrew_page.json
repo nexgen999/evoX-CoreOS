@@ -46,15 +46,15 @@
     {
       "name": "Cyberworld Endless",
       "filename": "CWEN00001.zip",
-      "url": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.28.0/cyberworld-endless-ps5.zip",
-      "local_path": "downloads/apps/homebrew_page/game/CWEN00001/0.28.0/CWEN00001.zip",
+      "url": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.28.1/cyberworld-endless-ps5.zip",
+      "local_path": "downloads/apps/homebrew_page/game/CWEN00001/0.28.1/CWEN00001.zip",
       "description": "A Battle Network roguelike: a new net every run, with viruses, Navis and chips from BN4, BN5 and BN6, and the Net Square online. It plays the original games from your own ROMs.",
-      "version": "0.28.0",
+      "version": "0.28.1",
       "category": "Games",
       "kind": "game",
       "titleid": "CWEN00001",
       "author": "Saschb2b",
-      "checksum": "f7be16c92ae59baed7a1a7501508e8a481a02ed7a0921921b8210d972dae3009",
+      "checksum": "65ce299e0b00f3bd38181196bbbb1b147351c897237f18dde3b2cf09aeafce6b",
       "source": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless"
     },
     {
@@ -438,15 +438,15 @@
     {
       "name": "FL 27 & PES 21",
       "filename": "PPSA27027.zip",
-      "url": "https://github.com/youss17x/SP-FL-27-PS5/releases/download/v1.2.0/PPSA27027-FL27-PES21-PS5-v1.2.0.zip",
-      "local_path": "downloads/apps/homebrew_page/game/PPSA27027/1.2.0/PPSA27027.zip",
+      "url": "https://github.com/youss17x/SP-FL-27-PS5/releases/download/v1.3.0/PPSA27027-FL27-PES21-PS5-v1.3.0.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA27027/1.3.0/PPSA27027.zip",
       "description": "Runs SP Football Life 2027 & eFootball PES 2021 on PS5 with L1/R1 switcher, built-in Voice Chat (DualSense & Headsets), Sider 7 (L3+R3), NOBK & PESBUL Online, FPS/Ping HUD, PS5 Keyboard, Patch...",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "category": "Games",
       "kind": "game",
       "titleid": "PPSA27027",
       "author": "Youss Riaal",
-      "checksum": "240a0b744361108a7ff8d9463c4567bd51f4bbf4752f48e90f74e2fd40fec594",
+      "checksum": "6a84d3c05e2a68f728d0d03b5ee99763d2c3c190f9780955d884630e119aa8c1",
       "source": "https://github.com/youss17x/SP-FL-27-PS5"
     },
     {
@@ -536,15 +536,15 @@
     {
       "name": "ProsperoSunshine",
       "filename": "PPSA47989.zip",
-      "url": "https://github.com/Darkatek7/ProsperoSunshine/releases/download/v1.0.0-rc.2/PPSA47989.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA47989/1.0.0-rc.2/PPSA47989.zip",
+      "url": "https://github.com/Darkatek7/ProsperoSunshine/releases/download/v1.0.0-rc.3/PPSA47989.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA47989/1.0.0-rc.3/PPSA47989.zip",
       "description": "Sunshine-compatible game-stream host: play your PS5 on any Moonlight client in your LAN, with picture, game audio, controller, keyboard and mouse input, and a friend can join as a second player.",
-      "version": "1.0.0-rc.2",
+      "version": "1.0.0-rc.3",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA47989",
       "author": "Darkatek7",
-      "checksum": "faf9146f005b28ecea81b9d9230aef2eb0afa00c02099e7b09b52c8d63f47255",
+      "checksum": "2763adf90040fbb3b519d9e8f84d78d3c6e896cffb796ba041d8f3a400e7168b",
       "source": "https://github.com/Darkatek7/ProsperoSunshine"
     },
     {
@@ -1190,6 +1190,20 @@
       "author": "MrRobotto512",
       "checksum": "402f08b63d0e76668cd5f271f71fab12d9bd5fb95b166e0c7457f2a4cdfd852e",
       "source": "https://github.com/MrRobotto512/GameLib"
+    },
+    {
+      "name": "ApazPlayer",
+      "filename": "PPSA88127.zip",
+      "url": "https://github.com/apazplayertv/apazplayer-ps5/releases/download/v1.0.1/ApazPlayer-PS5-1.0.1-PPSA88127.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA88127/1.0.1/PPSA88127.zip",
+      "description": "Native 4K OpenGL IPTV & media player (M3U/Xtream) with 5-language UI (incl. Arabic RTL), multiview, and QR code web portal (14-day trial + paid activation).",
+      "version": "1.0.1",
+      "category": "Apps",
+      "kind": "app",
+      "titleid": "PPSA88127",
+      "author": "ApazPlayer",
+      "checksum": "d738d3a9035403b9402e1816431adf3d656f1ff528f57c9766f2749447437ffd",
+      "source": "https://github.com/apazplayertv/apazplayer-ps5"
     },
     {
       "name": "ProsperoBlox",
@@ -2692,15 +2706,15 @@
     {
       "name": "OGBox",
       "filename": "PPSA99251.zip",
-      "url": "https://github.com/Press5elect/OGBox/releases/download/v1.1.3/OGBox-v1.1.3.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA99251/1.1.3/PPSA99251.zip",
+      "url": "https://github.com/Press5elect/OGBox/releases/download/v1.1.4/OGBox-v1.1.4.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA99251/1.1.4/PPSA99251.zip",
       "description": "XBOX emulator for PS5",
-      "version": "1.1.3",
+      "version": "1.1.4",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA99251",
       "author": "Press5elect",
-      "checksum": "eb4915e7698996ccadd7ab22686f6338a6d845ce310cbe50179c0bbe5bb18b16",
+      "checksum": "64b5898766118ad7545221f773efc630e17a2f8f33a5da9b1371e9d3a421dddf",
       "source": "https://github.com/Press5elect/OGBox"
     },
     {
@@ -3140,15 +3154,15 @@
     {
       "name": "Ghost VR",
       "filename": "PPSA99480.zip",
-      "url": "https://github.com/theghostonline1/Ghost-VR/releases/download/v1.1.0/Ghost-VR-PPSA99480.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA99480/1.1.0/PPSA99480.zip",
+      "url": "https://github.com/theghostonline1/Ghost-VR/releases/download/v1.2.2/Ghost-VR-PPSA99480.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA99480/1.2.2/PPSA99480.zip",
       "description": "PS4 PS VR, PC VR, flat PC and Quest games on PS VR2, from one app on the PS5.",
-      "version": "1.1.0",
+      "version": "1.2.2",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA99480",
       "author": "theghostonline",
-      "checksum": "ad2282c895c4061caecc993c9e74d0f90d469728c72f5848ae076ae8f99cd0e6",
+      "checksum": "497e961b085c9715e76a54bc3a0e0b4e2813ce6fcea5213d3c157370b1324d1b",
       "source": "https://github.com/theghostonline1/Ghost-VR"
     },
     {
@@ -3350,15 +3364,15 @@
     {
       "name": "Alembic",
       "filename": "PPSA99594.zip",
-      "url": "https://github.com/fthdgn-gh/Alembic/releases/download/v0.8.4/alembic-app-v0.8.4.zip",
-      "local_path": "downloads/apps/homebrew_page/tool/PPSA99594/0.8.4/PPSA99594.zip",
+      "url": "https://github.com/fthdgn-gh/Alembic/releases/download/v0.8.5/alembic-app-v0.8.5.zip",
+      "local_path": "downloads/apps/homebrew_page/tool/PPSA99594/0.8.5/PPSA99594.zip",
       "description": "Converts PS5 and PS4 packages and game dumps between FPKG, exFAT, FFPKG, FFPFS and FFPFSC images, on the console or with a PC, also on SMB, NFS, WebDAV and FTP servers.",
-      "version": "0.8.4",
+      "version": "0.8.5",
       "category": "Tools",
       "kind": "tool",
       "titleid": "PPSA99594",
       "author": "Fatih Doğan",
-      "checksum": "db04fe01aaacba5fafe93d62af01a668039c973fbde25d81e34822da14bf5765",
+      "checksum": "4a1231e53b9b300962b9bb1b322db12b0ac392ff7f58717b6ea852cbb478eccb",
       "source": "https://github.com/fthdgn-gh/Alembic"
     },
     {

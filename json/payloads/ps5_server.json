@@ -2,17 +2,6 @@
   "name": "PS5 Server",
   "payloads": [
     {
-      "name": "Zftpd-Ps5-V1.7.1",
-      "filename": "zftpd-ps5-v1.7.1.elf",
-      "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_server/zftpd/v1.7.1/zftpd-ps5-v1.7.1.elf",
-      "local_path": "payloads/ps5_server/zftpd/v1.7.1/zftpd-ps5-v1.7.1.elf",
-      "description": "FTP server payload for PS5. Port: 21",
-      "version": "v1.7.1",
-      "category": "PS5 Server",
-      "checksum": "5a7cf2ff5d73418ea0109468fa7d77fc99356eaa338d58c35198affe60b96ea1",
-      "source": "https://github.com/seregonwar/zftpd/releases"
-    },
-    {
       "name": "Zftpd-Ps5-Zhttp-V1.7.1",
       "filename": "zftpd-ps5-zhttp-v1.7.1.elf",
       "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_server/zftpd/v1.7.1/zftpd-ps5-zhttp-v1.7.1.elf",
@@ -21,6 +10,17 @@
       "version": "v1.7.1",
       "category": "PS5 Server",
       "checksum": "833adfc1f2274c63a0a1f60a274427ef6f1bc97d2077d13cbc8b91e62f0da6bf",
+      "source": "https://github.com/seregonwar/zftpd/releases"
+    },
+    {
+      "name": "Zftpd-Ps5-V1.7.1",
+      "filename": "zftpd-ps5-v1.7.1.elf",
+      "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_server/zftpd/v1.7.1/zftpd-ps5-v1.7.1.elf",
+      "local_path": "payloads/ps5_server/zftpd/v1.7.1/zftpd-ps5-v1.7.1.elf",
+      "description": "FTP server payload for PS5. Port: 21",
+      "version": "v1.7.1",
+      "category": "PS5 Server",
+      "checksum": "5a7cf2ff5d73418ea0109468fa7d77fc99356eaa338d58c35198affe60b96ea1",
       "source": "https://github.com/seregonwar/zftpd/releases"
     },
     {
@@ -42,7 +42,7 @@
       "description": "FTP server background daemon. Port: 21",
       "version": "v0.23",
       "category": "PS5 Server",
-      "checksum": "c8d81fdbc075f45470363a50d2e6be0be63f1ebb862efebbeb9be671d2ac6330",
+      "checksum": "50f413e2b5f35958fefec315a210fa39ee6f64bcc3f82f2c7568fd82fc889888",
       "source": "https://github.com/ps5-payload-dev/ftpsrv/releases"
     },
     {

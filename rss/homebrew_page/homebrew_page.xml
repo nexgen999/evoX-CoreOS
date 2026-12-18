@@ -26,7 +26,7 @@
       <title>Cyberworld Endless</title>
       <link>https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless</link>
       <description>A Battle Network roguelike: a new net every run, with viruses, Navis and chips from BN4, BN5 and BN6, and the Net Square online. It plays the original games from your own ROMs.</description>
-      <pubDate>0.28.0</pubDate>
+      <pubDate>0.28.1</pubDate>
     </item>
     <item>
       <title>Playden</title>
@@ -194,7 +194,7 @@
       <title>FL 27 &amp; PES 21</title>
       <link>https://github.com/youss17x/SP-FL-27-PS5</link>
       <description>Runs SP Football Life 2027 &amp; eFootball PES 2021 on PS5 with L1/R1 switcher, built-in Voice Chat (DualSense &amp; Headsets), Sider 7 (L3+R3), NOBK &amp; PESBUL Online, FPS/Ping HUD, PS5 Keyboard, Patch...</description>
-      <pubDate>1.2.0</pubDate>
+      <pubDate>1.3.0</pubDate>
     </item>
     <item>
       <title>PS5NAS</title>
@@ -236,7 +236,7 @@
       <title>ProsperoSunshine</title>
       <link>https://github.com/Darkatek7/ProsperoSunshine</link>
       <description>Sunshine-compatible game-stream host: play your PS5 on any Moonlight client in your LAN, with picture, game audio, controller, keyboard and mouse input, and a friend can join as a second player.</description>
-      <pubDate>1.0.0-rc.2</pubDate>
+      <pubDate>1.0.0-rc.3</pubDate>
     </item>
     <item>
       <title>SudokuZen</title>
@@ -513,6 +513,12 @@
       <link>https://github.com/MrRobotto512/GameLib</link>
       <description>A storefront for your own game backups: browse your library on the PS5 and download titles to the console over your home network.</description>
       <pubDate>01.000.000</pubDate>
+    </item>
+    <item>
+      <title>ApazPlayer</title>
+      <link>https://github.com/apazplayertv/apazplayer-ps5</link>
+      <description>Native 4K OpenGL IPTV &amp; media player (M3U/Xtream) with 5-language UI (incl. Arabic RTL), multiview, and QR code web portal (14-day trial + paid activation).</description>
+      <pubDate>1.0.1</pubDate>
     </item>
     <item>
       <title>ProsperoBlox</title>
@@ -1160,7 +1166,7 @@
       <title>OGBox</title>
       <link>https://github.com/Press5elect/OGBox</link>
       <description>XBOX emulator for PS5</description>
-      <pubDate>1.1.3</pubDate>
+      <pubDate>1.1.4</pubDate>
     </item>
     <item>
       <title>PS5 Browser</title>
@@ -1352,7 +1358,7 @@
       <title>Ghost VR</title>
       <link>https://github.com/theghostonline1/Ghost-VR</link>
       <description>PS4 PS VR, PC VR, flat PC and Quest games on PS VR2, from one app on the PS5.</description>
-      <pubDate>1.1.0</pubDate>
+      <pubDate>1.2.2</pubDate>
     </item>
     <item>
       <title>Halo: Combat Evolved</title>
@@ -1442,7 +1448,7 @@
       <title>Alembic</title>
       <link>https://github.com/fthdgn-gh/Alembic</link>
       <description>Converts PS5 and PS4 packages and game dumps between FPKG, exFAT, FFPKG, FFPFS and FFPFSC images, on the console or with a PC, also on SMB, NFS, WebDAV and FTP servers.</description>
-      <pubDate>0.8.4</pubDate>
+      <pubDate>0.8.5</pubDate>
     </item>
     <item>
       <title>Cloud Play</title>

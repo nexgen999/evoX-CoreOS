@@ -10,7 +10,7 @@
       "category": "game",
       "posterUrl": "https://pegasus-dl.dev/api/posters/b665fa657e5bbe7ec62b7e7398049f293fccc973c8f8ec70c63f0603baa61d08",
       "originalPosterUrl": "https://pegasus-dl.dev/api/posters/2599558f4be31b9c621f6826aeb91c278a8931239be2236796c464efab6cc17f",
-      "description": "Builds: Dump, Fpkg\nTags: PPSA34579, v01.304.642, USA, DLCs Merged, 4.xx BackPort\nSize: 125GB\nCredits: Files: High-Speed007; Backport: DecKerr97; DLC: DecKerr97\nHow to play: FPKG atm is only working up to 13.60, use Dump if you are above. About Dump: SDK is 11.xx, separated BackPorts Folder included. About FPKG: 5.xx BackPort already included on Base, separated Pro Fix &amp; Original Files PKG included, optional.",
+      "description": "Builds: Dump, Fpkg\nTags: PPSA34579, v01.304.642, USA, DLCs Merged, 4.xx BackPort + 5.xx BackPort\nSize: 125GB\nCredits: Files: High-Speed007; Backport: DecKerr97; DLC: DecKerr97\nHow to play: FPKG atm is only working up to 13.60, use Dump if you are above. About Dump: SDK is 11.xx, separated BackPorts Folder included. About FPKG: 5.xx BackPort already included on Base, separated Pro Fix &amp; Original Files PKG included, optional.",
       "downloadSource": "https://pippo26442999.github.io/.exFAT/exFAT.json?v=1780302680008",
       "downloadLinks": [
         {
@@ -22,8 +22,16 @@
           "url": "https://link-vault.org/c/2AzgkPtz#DataNodes"
         },
         {
+          "name": "Dump - AkiraBox",
+          "url": "https://link-vault.org/c/2AzgkPtz#AkiraBox"
+        },
+        {
           "name": "Dump - DataVaults",
           "url": "https://link-vault.org/c/2AzgkPtz#DataVaults"
+        },
+        {
+          "name": "Fpkg - AkiraBox",
+          "url": "https://link-vault.org/c/TV-kes9v#AkiraBox"
         },
         {
           "name": "Fpkg - VikingFile",
@@ -36,6 +44,10 @@
         {
           "name": "Fpkg - DataVaults",
           "url": "https://link-vault.org/c/TV-kes9v#DataVaults"
+        },
+        {
+          "name": "Fpkg - FileKeeper",
+          "url": "https://link-vault.org/c/TV-kes9v#FileKeeper"
         }
       ],
       "sizeBytes": 134217728000
