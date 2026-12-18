@@ -3,6 +3,98 @@
   "version": 1,
   "packages": [
     {
+      "titleId": "PPSA36136",
+      "title": "The Legend of Heroes Trails from Zero",
+      "createdAt": "2026-12-18T09:37:50.031Z",
+      "version": "v01.005.005",
+      "category": "game",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/e617951b8665866ab6eb142b45628defcfc882beaf33ebe04d59b5befc18ee1e",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/eefec2669527b45479452c8331ef297e3bd32483646620000197af5668c23bcc",
+      "description": "Builds: Dump, Fpkg\nTags: PPSA36136, v01.005.005, USA, 4.xx BackPort\nSize: 4GB\nCredits: Files: Xan; Backport: DecKerr97 GUI\nHow to play: FPKG atm is only working up to 13.60, use Dump if you are above. About Dump: SDK is 12.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated Original Files PKG included, optional.",
+      "downloadSource": "https://pippo26442999.github.io/.exFAT/exFAT.json?v=1780302680008",
+      "downloadLinks": [
+        {
+          "name": "Dump - AkiraBox",
+          "url": "https://link-vault.org/c/B3g5gGvi#AkiraBox"
+        },
+        {
+          "name": "Dump - VikingFile",
+          "url": "https://link-vault.org/c/B3g5gGvi#VikingFile"
+        },
+        {
+          "name": "Dump - DataNodes",
+          "url": "https://link-vault.org/c/B3g5gGvi#DataNodes"
+        },
+        {
+          "name": "Dump - DataVaults",
+          "url": "https://link-vault.org/c/B3g5gGvi#DataVaults"
+        },
+        {
+          "name": "Fpkg - AkiraBox",
+          "url": "https://link-vault.org/c/nXjGIOrY#AkiraBox"
+        },
+        {
+          "name": "Fpkg - VikingFile",
+          "url": "https://link-vault.org/c/nXjGIOrY#VikingFile"
+        },
+        {
+          "name": "Fpkg - DataNodes",
+          "url": "https://link-vault.org/c/nXjGIOrY#DataNodes"
+        },
+        {
+          "name": "Fpkg - DataVaults",
+          "url": "https://link-vault.org/c/nXjGIOrY#DataVaults"
+        }
+      ],
+      "sizeBytes": 4294967296
+    },
+    {
+      "titleId": "PPSA28502",
+      "title": "Pure Pool Pro",
+      "createdAt": "2026-12-18T09:37:50.031Z",
+      "version": "v01.011",
+      "category": "game",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/4de496d3c121a54db8723ea3355e669d3d434c71ba485ea9a7604ee3264cc843",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/351f83369d6d9f5015b4388ccbe72d1b8b7ab54575678e87a51e811f32e2c7a5",
+      "description": "Builds: Dump, Fpkg\nTags: PPSA28502, v01.011, EUR, 4.xx BackPort\nSize: 48GB\nCredits: Files: b0mba1992; Backport: DecKerr97\nHow to play: FPKG atm is only working up to 13.60, use Dump if you are above. About Dump: SDK is 4.xx, BackPort already included. About FPKG: BackPort already included on Base.",
+      "downloadSource": "https://pippo26442999.github.io/.exFAT/exFAT.json?v=1780302680008",
+      "downloadLinks": [
+        {
+          "name": "Dump - AkiraBox",
+          "url": "https://link-vault.org/c/JhZIYois#AkiraBox"
+        },
+        {
+          "name": "Dump - VikingFile",
+          "url": "https://link-vault.org/c/JhZIYois#VikingFile"
+        },
+        {
+          "name": "Dump - DataNodes",
+          "url": "https://link-vault.org/c/JhZIYois#DataNodes"
+        },
+        {
+          "name": "Dump - DataVaults",
+          "url": "https://link-vault.org/c/JhZIYois#DataVaults"
+        },
+        {
+          "name": "Fpkg - AkiraBox",
+          "url": "https://link-vault.org/c/tCTAcLrg#AkiraBox"
+        },
+        {
+          "name": "Fpkg - VikingFile",
+          "url": "https://link-vault.org/c/tCTAcLrg#VikingFile"
+        },
+        {
+          "name": "Fpkg - DataNodes",
+          "url": "https://link-vault.org/c/tCTAcLrg#DataNodes"
+        },
+        {
+          "name": "Fpkg - DataVaults",
+          "url": "https://link-vault.org/c/tCTAcLrg#DataVaults"
+        }
+      ],
+      "sizeBytes": 51539607552
+    },
+    {
       "titleId": "PPSA34579",
       "title": "Phantom Blade Zero Deluxe Edition",
       "createdAt": "2026-12-17T19:23:50.510Z",

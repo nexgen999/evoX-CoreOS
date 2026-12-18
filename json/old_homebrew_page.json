@@ -102,15 +102,15 @@
         {
             "name": "PS5Upload Play",
             "filename": "FAKE99261.zip",
-            "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.40/PS5Upload-Play-FAKE99261-13.1.40.zip",
-            "local_path": "downloads/apps/homebrew_page/app/FAKE99261/13.1.40/FAKE99261.zip",
+            "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.41/PS5Upload-Play-FAKE99261-13.1.41.zip",
+            "local_path": "downloads/apps/homebrew_page/app/FAKE99261/13.1.41/FAKE99261.zip",
             "description": "Play a friend's PS5 game on your own PS5 with your controller. Open or join Play Rooms, chat and talk with the room, and set up Remote Play from the couch.",
-            "version": "13.1.40",
+            "version": "13.1.41",
             "category": "Apps",
             "kind": "app",
             "titleid": "FAKE99261",
             "author": "phantomptr",
-            "checksum": "595fc24d0d1f7b1751afca49c677010850eae1e229e140f296a86027cadef488",
+            "checksum": "5272b36643d9a4804abe78ea14e2736141086f3eea5b2e67371c9e2ff63d81d5",
             "source": "https://github.com/phantomptr/ps5upload"
         },
         {
@@ -718,15 +718,15 @@
         {
             "name": "Mediathek",
             "filename": "PPSA66120.zip",
-            "url": "https://github.com/M0S4YSH3LL0/mediathek-ps5/releases/download/01.000.120/Mediathek-PPSA66120-01.000.120.zip",
-            "local_path": "downloads/apps/homebrew_page/app/PPSA66120/01.000.120/PPSA66120.zip",
+            "url": "https://github.com/M0S4YSH3LL0/mediathek-ps5/releases/download/01.000.130/Mediathek-PPSA66120-01.000.130.zip",
+            "local_path": "downloads/apps/homebrew_page/app/PPSA66120/01.000.130/PPSA66120.zip",
             "description": "A Netflix-style movie and series library for your PS5.",
-            "version": "01.000.120",
+            "version": "01.000.130",
             "category": "Apps",
             "kind": "app",
             "titleid": "PPSA66120",
             "author": "m0",
-            "checksum": "61a25fd9e55b2a7dbad4a4534914fe21739ebf2cbaf3f806418e65b45b12aad4",
+            "checksum": "27de3e441c3ced9d4795316e747a7f1f6d22a2bdca3b16d8cbb22fd18370c64c",
             "source": "https://github.com/M0S4YSH3LL0/mediathek-ps5"
         },
         {
@@ -1194,15 +1194,15 @@
         {
             "name": "ApazPlayer",
             "filename": "PPSA88127.zip",
-            "url": "https://github.com/apazplayertv/apazplayer-ps5/releases/download/v1.0.1/ApazPlayer-PS5-1.0.1-PPSA88127.zip",
-            "local_path": "downloads/apps/homebrew_page/app/PPSA88127/1.0.1/PPSA88127.zip",
+            "url": "https://github.com/apazplayertv/apazplayer-ps5/releases/download/v1.0.3/ApazPlayer-PS5-1.0.3-PPSA88127.zip",
+            "local_path": "downloads/apps/homebrew_page/app/PPSA88127/1.0.3/PPSA88127.zip",
             "description": "Native 4K OpenGL IPTV & media player (M3U/Xtream) with 5-language UI (incl. Arabic RTL), multiview, and QR code web portal (14-day trial + paid activation).",
-            "version": "1.0.1",
+            "version": "1.0.3",
             "category": "Apps",
             "kind": "app",
             "titleid": "PPSA88127",
             "author": "ApazPlayer",
-            "checksum": "d738d3a9035403b9402e1816431adf3d656f1ff528f57c9766f2749447437ffd",
+            "checksum": "dd72bfee1a1ea2851300b0d5df39a69239784b62b645461fb46d4c51857bf6fb",
             "source": "https://github.com/apazplayertv/apazplayer-ps5"
         },
         {
@@ -1274,6 +1274,20 @@
             "author": "bystritskiy",
             "checksum": "e573f69fce53eeeb2d0433d8457005a55565398c2ba57b4a51d0aa3804e8d582",
             "source": "https://github.com/bystritskiy/speedbreaker-ps5"
+        },
+        {
+            "name": "PS5 Volume Bridge",
+            "filename": "PPSA91085.zip",
+            "url": "https://github.com/HulkHogan420/ps5-volbridge/releases/download/v2.3.0/PPSA91085.zip",
+            "local_path": "downloads/apps/homebrew_page/tool/PPSA91085/2.3.0/PPSA91085.zip",
+            "description": "Control your TV or amplifier volume and mute from DualSense gestures on a jailbroken PS5, with 17 built-in output adapters and custom HTTP profiles.",
+            "version": "2.3.0",
+            "category": "Tools",
+            "kind": "tool",
+            "titleid": "PPSA91085",
+            "author": "HulkHogan420",
+            "checksum": "99bf584cb614a55f10e3878d10af5b726a4974d304f2e2640b3cf8eae79b580f",
+            "source": "https://github.com/HulkHogan420/ps5-volbridge"
         },
         {
             "name": "WheelPad",
@@ -2034,15 +2048,15 @@
         {
             "name": "ProsperoLight",
             "filename": "PPSA99002.zip",
-            "url": "https://github.com/BlackBearRevived/ProsperoLight/releases/download/1.000.320/PPSA99002.zip",
-            "local_path": "downloads/apps/homebrew_page/app/PPSA99002/1.000.320/PPSA99002.zip",
+            "url": "https://github.com/BlackBearRevived/ProsperoLight/releases/download/1.000.350/PPSA99002.zip",
+            "local_path": "downloads/apps/homebrew_page/app/PPSA99002/1.000.350/PPSA99002.zip",
             "description": "Unofficial Moonlight game streaming port for PS5.",
-            "version": "1.000.320",
+            "version": "1.000.350",
             "category": "Apps",
             "kind": "app",
             "titleid": "PPSA99002",
             "author": "BlackBearRevived",
-            "checksum": "28aea45b7b241c322bce47a50fffe16901ef3c28bf1f076cee9f9fca6f9fc4d5",
+            "checksum": "80d559e12847fd3f22eb6b85aeee46c8d6b1f2972d94f6c78b1326e7138b02d7",
             "source": "https://github.com/BlackBearRevived/ProsperoLight"
         },
         {
@@ -3154,15 +3168,15 @@
         {
             "name": "Ghost VR",
             "filename": "PPSA99480.zip",
-            "url": "https://github.com/theghostonline1/Ghost-VR/releases/download/v1.2.2/Ghost-VR-PPSA99480.zip",
-            "local_path": "downloads/apps/homebrew_page/app/PPSA99480/1.2.2/PPSA99480.zip",
+            "url": "https://github.com/theghostonline1/Ghost-VR/releases/download/v1.3.0/Ghost-VR-PPSA99480.zip",
+            "local_path": "downloads/apps/homebrew_page/app/PPSA99480/1.3.0/PPSA99480.zip",
             "description": "PS4 PS VR, PC VR, flat PC and Quest games on PS VR2, from one app on the PS5.",
-            "version": "1.2.2",
+            "version": "1.3.0",
             "category": "Apps",
             "kind": "app",
             "titleid": "PPSA99480",
             "author": "theghostonline",
-            "checksum": "497e961b085c9715e76a54bc3a0e0b4e2813ce6fcea5213d3c157370b1324d1b",
+            "checksum": "2e0d437ecc846d660998a30bb0e5e270f062cae4c6420ee8c9eebd2536a2afc1",
             "source": "https://github.com/theghostonline1/Ghost-VR"
         },
         {
@@ -3728,15 +3742,15 @@
         {
             "name": "PSBox Cloud Gaming",
             "filename": "PPSA99810.zip",
-            "url": "https://github.com/RafaelNGP/psbox-cloud-gaming/releases/download/v1.9.7/PPSA99810.zip",
-            "local_path": "downloads/apps/homebrew_page/app/PPSA99810/1.9.7/PPSA99810.zip",
+            "url": "https://github.com/RafaelNGP/psbox-cloud-gaming/releases/download/v1.9.8/PPSA99810.zip",
+            "local_path": "downloads/apps/homebrew_page/app/PPSA99810/1.9.8/PPSA99810.zip",
             "description": "Unofficial Xbox Cloud Gaming client: stream the cloud catalog, your own games and your own Xbox (Remote Play) at 1080p60 with sound, using the DualSense as an Xbox controller.",
-            "version": "1.9.7",
+            "version": "1.9.8",
             "category": "Apps",
             "kind": "app",
             "titleid": "PPSA99810",
             "author": "RafaelNGP",
-            "checksum": "fce3352d2e1168fa3fe0a261fcba2717bc8e6d16df9d68fab1c7527887559916",
+            "checksum": "5ec93cd801a1c6b7e3a17d328ed2f136ca6d9d141058ba1fb571a65b1291b32f",
             "source": "https://github.com/RafaelNGP/psbox-cloud-gaming"
         },
         {

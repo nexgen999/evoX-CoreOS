@@ -50,7 +50,7 @@
       <title>PS5Upload Play</title>
       <link>https://github.com/phantomptr/ps5upload</link>
       <description>Play a friend's PS5 game on your own PS5 with your controller. Open or join Play Rooms, chat and talk with the room, and set up Remote Play from the couch.</description>
-      <pubDate>13.1.40</pubDate>
+      <pubDate>13.1.41</pubDate>
     </item>
     <item>
       <title>Zork I-II-III</title>
@@ -314,7 +314,7 @@
       <title>Mediathek</title>
       <link>https://github.com/M0S4YSH3LL0/mediathek-ps5</link>
       <description>A Netflix-style movie and series library for your PS5.</description>
-      <pubDate>01.000.120</pubDate>
+      <pubDate>01.000.130</pubDate>
     </item>
     <item>
       <title>PayLoader</title>
@@ -518,7 +518,7 @@
       <title>ApazPlayer</title>
       <link>https://github.com/apazplayertv/apazplayer-ps5</link>
       <description>Native 4K OpenGL IPTV &amp; media player (M3U/Xtream) with 5-language UI (incl. Arabic RTL), multiview, and QR code web portal (14-day trial + paid activation).</description>
-      <pubDate>1.0.1</pubDate>
+      <pubDate>1.0.3</pubDate>
     </item>
     <item>
       <title>ProsperoBlox</title>
@@ -549,6 +549,12 @@
       <link>https://github.com/bystritskiy/speedbreaker-ps5</link>
       <description>Need for Speed: Most Wanted (2005), the Xbox 360 version statically recompiled to run natively on PS5. Bring your own disc.</description>
       <pubDate>01.000.004</pubDate>
+    </item>
+    <item>
+      <title>PS5 Volume Bridge</title>
+      <link>https://github.com/HulkHogan420/ps5-volbridge</link>
+      <description>Control your TV or amplifier volume and mute from DualSense gestures on a jailbroken PS5, with 17 built-in output adapters and custom HTTP profiles.</description>
+      <pubDate>2.3.0</pubDate>
     </item>
     <item>
       <title>WheelPad</title>
@@ -878,7 +884,7 @@
       <title>ProsperoLight</title>
       <link>https://github.com/BlackBearRevived/ProsperoLight</link>
       <description>Unofficial Moonlight game streaming port for PS5.</description>
-      <pubDate>1.000.320</pubDate>
+      <pubDate>1.000.350</pubDate>
     </item>
     <item>
       <title>ProsperoTV</title>
@@ -1358,7 +1364,7 @@
       <title>Ghost VR</title>
       <link>https://github.com/theghostonline1/Ghost-VR</link>
       <description>PS4 PS VR, PC VR, flat PC and Quest games on PS VR2, from one app on the PS5.</description>
-      <pubDate>1.2.2</pubDate>
+      <pubDate>1.3.0</pubDate>
     </item>
     <item>
       <title>Halo: Combat Evolved</title>
@@ -1604,7 +1610,7 @@
       <title>PSBox Cloud Gaming</title>
       <link>https://github.com/RafaelNGP/psbox-cloud-gaming</link>
       <description>Unofficial Xbox Cloud Gaming client: stream the cloud catalog, your own games and your own Xbox (Remote Play) at 1080p60 with sound, using the DualSense as an Xbox controller.</description>
-      <pubDate>1.9.7</pubDate>
+      <pubDate>1.9.8</pubDate>
     </item>
     <item>
       <title>Prospero Chain</title>

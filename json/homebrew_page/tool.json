@@ -268,6 +268,20 @@
       "source": "https://github.com/Darkatek7/ProsperoThemes"
     },
     {
+      "name": "PS5 Volume Bridge",
+      "filename": "PPSA91085.zip",
+      "url": "https://github.com/HulkHogan420/ps5-volbridge/releases/download/v2.3.0/PPSA91085.zip",
+      "local_path": "downloads/apps/homebrew_page/tool/PPSA91085/2.3.0/PPSA91085.zip",
+      "description": "Control your TV or amplifier volume and mute from DualSense gestures on a jailbroken PS5, with 17 built-in output adapters and custom HTTP profiles.",
+      "version": "2.3.0",
+      "category": "Tools",
+      "kind": "tool",
+      "titleid": "PPSA91085",
+      "author": "HulkHogan420",
+      "checksum": "99bf584cb614a55f10e3878d10af5b726a4974d304f2e2640b3cf8eae79b580f",
+      "source": "https://github.com/HulkHogan420/ps5-volbridge"
+    },
+    {
       "name": "WheelPad",
       "filename": "PPSA91290.zip",
       "url": "https://github.com/Shadow1363/WheelSupport/releases/download/v3.0.0/PPSA91290.zip",

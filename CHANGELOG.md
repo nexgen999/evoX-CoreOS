@@ -1,5 +1,15 @@
 # 📜 Journal des Mises à Jour (Changelog)
 
+## Build du 18/12/2026 à 12:26
+* **HOMEBREW_PAGE**
+  * `PS5Upload Play` (13.1.41) - *Mise à jour (Précédent: 13.1.40)*
+  * `Mediathek` (01.000.130) - *Mise à jour (Précédent: 01.000.120)*
+  * `ApazPlayer` (1.0.3) - *Mise à jour (Précédent: 1.0.1)*
+  * `PS5 Volume Bridge` (2.3.0) - *Nouveau*
+  * `ProsperoLight` (1.000.350) - *Mise à jour (Précédent: 1.000.320)*
+  * `Ghost VR` (1.3.0) - *Mise à jour (Précédent: 1.2.2)*
+  * `PSBox Cloud Gaming` (1.9.8) - *Mise à jour (Précédent: 1.9.7)*
+
 ## Build du 18/12/2026 à 04:33
 * **HOMEBREW_PAGE**
   * `Cyberworld Endless` (0.28.1) - *Mise à jour (Précédent: 0.28.0)*
