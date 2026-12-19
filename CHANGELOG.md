@@ -1,5 +1,11 @@
 # 📜 Journal des Mises à Jour (Changelog)
 
+## Build du 19/12/2026 à 21:13
+* **HOMEBREW_PAGE**
+  * `ApazPlayer` (1.0.16) - *Mise à jour (Précédent: 1.0.15)*
+  * `Engstrom` (0.2.2) - *Mise à jour (Précédent: 0.2.0)*
+  * `Ghost VR` (1.4.1) - *Mise à jour (Précédent: 1.4.0)*
+
 ## Build du 19/12/2026 à 17:00
 * **HOMEBREW_PAGE**
   * `ApazPlayer` (1.0.15) - *Mise à jour (Précédent: 1.0.14)*
