@@ -1,5 +1,17 @@
 # 📜 Journal des Mises à Jour (Changelog)
 
+## Build du 19/12/2026 à 12:04
+* **FFPFSC**
+  * `Evoplayer-V0.14.5-Ppsa99039-Pro` (v0.14.5) - *Nouveau*
+  * `Evoplayer-V0.14.5-Ppsa99039` (v0.14.5) - *Nouveau*
+* **HOMEBREW_PAGE**
+  * `PS5Upload Play` (13.1.45) - *Mise à jour (Précédent: 13.1.44)*
+  * `MCVR` (0.8.2) - *Mise à jour (Précédent: 0.8.1)*
+  * `ProsperoTV` (01.000.130) - *Mise à jour (Précédent: 01.000.120)*
+  * `EVO Player` (0.14.5) - *Mise à jour (Précédent: 0.14.0)*
+  * `Noble Quran PS5` (01.000.009) - *Mise à jour (Précédent: 01.000.008)*
+  * `Padrino Store` (1.67) - *Mise à jour (Précédent: 1.65)*
+
 ## Build du 19/12/2026 à 04:05
 * **HOMEBREW_PAGE**
   * `PS5Upload Play` (13.1.44) - *Mise à jour (Précédent: 13.1.42)*
