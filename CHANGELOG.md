@@ -1,5 +1,16 @@
 # 📜 Journal des Mises à Jour (Changelog)
 
+## Build du 19/12/2026 à 17:00
+* **HOMEBREW_PAGE**
+  * `ApazPlayer` (1.0.15) - *Mise à jour (Précédent: 1.0.14)*
+  * `Drakengard 3 Recompiled` (0.8.10-alpha) - *Mise à jour (Précédent: 0.8.9-alpha)*
+  * `Noble Quran PS5` (01.000.012) - *Mise à jour (Précédent: 01.000.009)*
+  * `Ghost Stream` (1.0.1) - *Nouveau*
+  * `Ghost Play` (1.2.0) - *Nouveau*
+  * `Ghost VR` (1.4.0) - *Mise à jour (Précédent: 1.3.0)*
+  * `Ghost Launcher` (2.0.1) - *Nouveau*
+  * `PS5 PC Game Launcher` (1.4.7) - *Mise à jour (Précédent: 1.4.6)*
+
 ## Build du 19/12/2026 à 12:04
 * **FFPFSC**
   * `Evoplayer-V0.14.5-Ppsa99039-Pro` (v0.14.5) - *Nouveau*
