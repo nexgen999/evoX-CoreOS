@@ -438,15 +438,15 @@
     {
       "name": "MCVR",
       "filename": "PPSA73642.zip",
-      "url": "https://github.com/Shadow1363/MCVR/releases/download/v0.7/PPSA73642.zip",
-      "local_path": "downloads/apps/homebrew_page/game/PPSA73642/0.7/PPSA73642.zip",
+      "url": "https://github.com/Shadow1363/MCVR/releases/download/v0.8.1/PPSA73642.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA73642/0.8.1/PPSA73642.zip",
       "description": "Minecraft Java on PS5 with up to four players in local or online split screen, native PS VR2 and Sense controllers, up to 120 fps and shaders. Requires Java Edition.",
-      "version": "0.7",
+      "version": "0.8.1",
       "category": "Games",
       "kind": "game",
       "titleid": "PPSA73642",
       "author": "Tom",
-      "checksum": "3223befaa8c67af4e77e2b6e66dbcab617db1ee3dd2217d82b4224be79d00ef4",
+      "checksum": "dfb4db57e28e6c9a06693928350c37abdcee9c8a83c151ae54eccda15a1372ee",
       "source": "https://github.com/Shadow1363/MCVR"
     },
     {
@@ -718,15 +718,15 @@
     {
       "name": "Drakengard 3 Recompiled",
       "filename": "PPSA93100.zip",
-      "url": "https://github.com/soyjxck/dod3-recomp/releases/download/v0.8.7-alpha/dod3-recomp-v0.8.7-alpha-ps5.zip",
-      "local_path": "downloads/apps/homebrew_page/game/PPSA93100/0.8.7-alpha/PPSA93100.zip",
+      "url": "https://github.com/soyjxck/dod3-recomp/releases/download/v0.8.9-alpha/dod3-recomp-v0.8.9-alpha-ps5.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA93100/0.8.9-alpha/PPSA93100.zip",
       "description": "Drakengard 3 (PS3) static recompilation using ps3recomp",
-      "version": "0.8.7-alpha",
+      "version": "0.8.9-alpha",
       "category": "Games",
       "kind": "game",
       "titleid": "PPSA93100",
       "author": "SoyJack",
-      "checksum": "28b79ca25d5e836c0d193393ae5f67f75e9c6684608bf04d08a373431a6815a8",
+      "checksum": "ac433b99a3d313dca80f0bc8d7b8c663f0488801521a78f932752932c1df7f5d",
       "source": "https://github.com/soyjxck/dod3-recomp"
     },
     {
@@ -1264,15 +1264,15 @@
     {
       "name": "Eternal Darkness",
       "filename": "PPSA99314.zip",
-      "url": "https://github.com/griches/PS5_EternalDarkness/releases/download/v0.9.5/EternalDarkness-PS5-0.9.5.zip",
-      "local_path": "downloads/apps/homebrew_page/game/PPSA99314/0.9.5/PPSA99314.zip",
-      "description": "Eternal Darkness: Sanity's Requiem (GameCube) for PlayStation 5, recompiled to run natively at 4K and up to 120 fps with widescreen and HD texture packs. Bring your own European disc.",
-      "version": "0.9.5",
+      "url": "https://github.com/griches/PS5_EternalDarkness/releases/download/v0.10.0/EternalDarkness-PS5-0.10.0.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA99314/0.10.0/PPSA99314.zip",
+      "description": "Eternal Darkness: Sanity's Requiem (GameCube) recompiled for PS5: native 4K, up to 120 fps, widescreen and HD textures. Bring your own European, USA, Japanese or Korean disc.",
+      "version": "0.10.0",
       "category": "Games",
       "kind": "game",
       "titleid": "PPSA99314",
       "author": "Gary Riches",
-      "checksum": "b467dbd86b2a53223f5c4e209d4025371aa911bfaf37985a9a783310aafcb465",
+      "checksum": "cd8d1884fd415d61567dafe3c37bf590fdff72d154ab4acceceac926c46f5b4d",
       "source": "https://github.com/griches/PS5_EternalDarkness"
     },
     {
@@ -1740,15 +1740,15 @@
     {
       "name": "New Blitz 2027",
       "filename": "PPSA99961.zip",
-      "url": "https://github.com/blitzrecomp/newblitz/releases/download/v1.1.0/PPSA99961.zip",
-      "local_path": "downloads/apps/homebrew_page/game/PPSA99961/v1.1.0/PPSA99961.zip",
+      "url": "https://github.com/blitzrecomp/newblitz/releases/download/v1.1.1/PPSA99961.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA99961/v1.1.1/PPSA99961.zip",
       "description": "Native PS5 port of New Blitz 2027, a recompilation of NFL Blitz 2000 (N64). Needs your own USA v1.1 ROM; no game data included. 1.0.2 was tested on a PS5; newer builds aren't yet. Testers wanted!",
-      "version": "v1.1.0",
+      "version": "v1.1.1",
       "category": "Games",
       "kind": "game",
       "titleid": "PPSA99961",
       "author": "Blitz Recomp",
-      "checksum": "9172f6eb707a6a14e01a116000aa6bf1a0fd19f3f38d88896fdcfb1369ff8b5a",
+      "checksum": "5f7584eb16f237e73e922da35fc46d6c092b2b019b4a12b87159c0605dd8d6d4",
       "source": "https://github.com/blitzrecomp/newblitz"
     },
     {

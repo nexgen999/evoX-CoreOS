@@ -102,15 +102,15 @@
     {
       "name": "PS5Upload Play",
       "filename": "FAKE99261.zip",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.42/PS5Upload-Play-FAKE99261-13.1.42.zip",
-      "local_path": "downloads/apps/homebrew_page/app/FAKE99261/13.1.42/FAKE99261.zip",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.44/PS5Upload-Play-FAKE99261-13.1.44.zip",
+      "local_path": "downloads/apps/homebrew_page/app/FAKE99261/13.1.44/FAKE99261.zip",
       "description": "Play a friend's PS5 game on your own PS5 with your controller. Open or join Play Rooms, chat and talk with the room, and set up Remote Play from the couch.",
-      "version": "13.1.42",
+      "version": "13.1.44",
       "category": "Apps",
       "kind": "app",
       "titleid": "FAKE99261",
       "author": "phantomptr",
-      "checksum": "231564ca346589038824d6d7a3952d54bd0de00c1d2620c3e11cb48a209db0cc",
+      "checksum": "66775109b51559553919a590f54663b7f5a6d9b5c40bd98e960e2fe37e156e59",
       "source": "https://github.com/phantomptr/ps5upload"
     },
     {
@@ -158,15 +158,15 @@
     {
       "name": "Navi5",
       "filename": "NAVI00001.zip",
-      "url": "https://github.com/willindiana/navi5/releases/download/v1.0.4/Navi5-01.000.004.zip",
-      "local_path": "downloads/apps/homebrew_page/app/NAVI00001/1.0.4/NAVI00001.zip",
+      "url": "https://github.com/willindiana/navi5/releases/download/v1.0.5/Navi5-01.000.005.zip",
+      "local_path": "downloads/apps/homebrew_page/app/NAVI00001/1.0.5/NAVI00001.zip",
       "description": "Navidrome/OpenSubsonic music client for jailbroken PS5, featuring a minimalist liquid-glass UI, artist, album and playlist browsing, search, and gapless playback.",
-      "version": "1.0.4",
+      "version": "1.0.5",
       "category": "Apps",
       "kind": "app",
       "titleid": "NAVI00001",
       "author": "willindiana",
-      "checksum": "3f13e6b99b8268ea3fcf88cc69a48d46b16636e9e7bc6c28350c5cc5240658f5",
+      "checksum": "ee6f1e34306ca60bd15de53fafb33d9ba17bac72051531d549d303c502952d30",
       "source": "https://github.com/willindiana/navi5"
     },
     {
@@ -886,15 +886,15 @@
     {
       "name": "MCVR",
       "filename": "PPSA73642.zip",
-      "url": "https://github.com/Shadow1363/MCVR/releases/download/v0.7/PPSA73642.zip",
-      "local_path": "downloads/apps/homebrew_page/game/PPSA73642/0.7/PPSA73642.zip",
+      "url": "https://github.com/Shadow1363/MCVR/releases/download/v0.8.1/PPSA73642.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA73642/0.8.1/PPSA73642.zip",
       "description": "Minecraft Java on PS5 with up to four players in local or online split screen, native PS VR2 and Sense controllers, up to 120 fps and shaders. Requires Java Edition.",
-      "version": "0.7",
+      "version": "0.8.1",
       "category": "Games",
       "kind": "game",
       "titleid": "PPSA73642",
       "author": "Tom",
-      "checksum": "3223befaa8c67af4e77e2b6e66dbcab617db1ee3dd2217d82b4224be79d00ef4",
+      "checksum": "dfb4db57e28e6c9a06693928350c37abdcee9c8a83c151ae54eccda15a1372ee",
       "source": "https://github.com/Shadow1363/MCVR"
     },
     {
@@ -1194,15 +1194,15 @@
     {
       "name": "ApazPlayer",
       "filename": "PPSA88127.zip",
-      "url": "https://github.com/apazplayertv/apazplayer-ps5/releases/download/v1.0.8/ApazPlayer-PS5-1.0.8-PPSA88127.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA88127/1.0.8/PPSA88127.zip",
+      "url": "https://github.com/apazplayertv/apazplayer-ps5/releases/download/v1.0.14/ApazPlayer-PS5-1.0.14-PPSA88127.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA88127/1.0.14/PPSA88127.zip",
       "description": "Native 4K OpenGL IPTV & media player (M3U/Xtream) with 5-language UI (incl. Arabic RTL), multiview, and QR code web portal (14-day trial + paid activation).",
-      "version": "1.0.8",
+      "version": "1.0.14",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA88127",
       "author": "ApazPlayer",
-      "checksum": "12b88577ad4a75f95cde5f3e3a7838da73f29f4fbf192f1ef5faf9c1cc2d5d5a",
+      "checksum": "734ac0f425890434f40c04368ec5bcf3b86ef6691c935d7b4106fc71cde35fdc",
       "source": "https://github.com/apazplayertv/apazplayer-ps5"
     },
     {
@@ -1474,15 +1474,15 @@
     {
       "name": "Drakengard 3 Recompiled",
       "filename": "PPSA93100.zip",
-      "url": "https://github.com/soyjxck/dod3-recomp/releases/download/v0.8.7-alpha/dod3-recomp-v0.8.7-alpha-ps5.zip",
-      "local_path": "downloads/apps/homebrew_page/game/PPSA93100/0.8.7-alpha/PPSA93100.zip",
+      "url": "https://github.com/soyjxck/dod3-recomp/releases/download/v0.8.9-alpha/dod3-recomp-v0.8.9-alpha-ps5.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA93100/0.8.9-alpha/PPSA93100.zip",
       "description": "Drakengard 3 (PS3) static recompilation using ps3recomp",
-      "version": "0.8.7-alpha",
+      "version": "0.8.9-alpha",
       "category": "Games",
       "kind": "game",
       "titleid": "PPSA93100",
       "author": "SoyJack",
-      "checksum": "28b79ca25d5e836c0d193393ae5f67f75e9c6684608bf04d08a373431a6815a8",
+      "checksum": "ac433b99a3d313dca80f0bc8d7b8c663f0488801521a78f932752932c1df7f5d",
       "source": "https://github.com/soyjxck/dod3-recomp"
     },
     {
@@ -2286,15 +2286,15 @@
     {
       "name": "Supermodel",
       "filename": "PPSA99033.zip",
-      "url": "https://github.com/JJBurtenshaw/Supermodel-PS5/releases/download/v1.0.0/Supermodel-PS5-v1.0.0.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA99033/1.0.0/PPSA99033.zip",
+      "url": "https://github.com/JJBurtenshaw/Supermodel-PS5/releases/download/v1.1.0/Supermodel-PS5-v1.1.0.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA99033/1.1.0/PPSA99033.zip",
       "description": "Supermodel, the Sega Model 3 arcade emulator (plus Model 1, Model 2 and System 32), ported to jailbroken PS5 with Vulkan",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA99033",
       "author": "Jonathan Burtenshaw",
-      "checksum": "f3fa751d31ae73a77728334dde4554b7fd725b9ab7987509ea73b5dd15f5d156",
+      "checksum": "3c81e2997a456030e3fee96442ccc827a2472a9535b49d1c51ae9df9b014343c",
       "source": "https://github.com/JJBurtenshaw/Supermodel-PS5"
     },
     {
@@ -2356,15 +2356,15 @@
     {
       "name": "Padrino Store",
       "filename": "PPSA99059.zip",
-      "url": "https://github.com/B4ckd0orl/Padrino-Store/releases/download/v1.60/update-app.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA99059/1.60/PPSA99059.zip",
+      "url": "https://github.com/B4ckd0orl/Padrino-Store/releases/download/v1.65/update-app.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA99059/1.65/PPSA99059.zip",
       "description": "Padrino Store es una aplicación homebrew para PS5.",
-      "version": "1.60",
+      "version": "1.65",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA99059",
       "author": "Padrino",
-      "checksum": "3918226bea3453c7fa66339cfad67bceff214059fba7efd48737346f554d928d",
+      "checksum": "8e75d1f66b410ea319a2b75756695c5b8b32820e2aea6ceebcadf88211b8a260",
       "source": "https://github.com/B4ckd0orl/Padrino-Store"
     },
     {
@@ -2930,15 +2930,15 @@
     {
       "name": "Eternal Darkness",
       "filename": "PPSA99314.zip",
-      "url": "https://github.com/griches/PS5_EternalDarkness/releases/download/v0.9.5/EternalDarkness-PS5-0.9.5.zip",
-      "local_path": "downloads/apps/homebrew_page/game/PPSA99314/0.9.5/PPSA99314.zip",
-      "description": "Eternal Darkness: Sanity's Requiem (GameCube) for PlayStation 5, recompiled to run natively at 4K and up to 120 fps with widescreen and HD texture packs. Bring your own European disc.",
-      "version": "0.9.5",
+      "url": "https://github.com/griches/PS5_EternalDarkness/releases/download/v0.10.0/EternalDarkness-PS5-0.10.0.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA99314/0.10.0/PPSA99314.zip",
+      "description": "Eternal Darkness: Sanity's Requiem (GameCube) recompiled for PS5: native 4K, up to 120 fps, widescreen and HD textures. Bring your own European, USA, Japanese or Korean disc.",
+      "version": "0.10.0",
       "category": "Games",
       "kind": "game",
       "titleid": "PPSA99314",
       "author": "Gary Riches",
-      "checksum": "b467dbd86b2a53223f5c4e209d4025371aa911bfaf37985a9a783310aafcb465",
+      "checksum": "cd8d1884fd415d61567dafe3c37bf590fdff72d154ab4acceceac926c46f5b4d",
       "source": "https://github.com/griches/PS5_EternalDarkness"
     },
     {
@@ -3056,15 +3056,15 @@
     {
       "name": "PS5-ECAM",
       "filename": "PPSA99360.zip",
-      "url": "https://github.com/premohq/PlayTendoh/releases/download/v5.1.0/PS5-ECAM-v5.1.0.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA99360/5.1.0/PPSA99360.zip",
+      "url": "https://github.com/premohq/PlayTendoh/releases/download/es-de-1/ES-DE-PS5.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA99360/es-de-1/PPSA99360.zip",
       "description": "Wii U, 3DS, DS and Switch emulation for jailbroken PS5, built on Cemu, Azahar, melonDS and Eden, with one launcher for all four.",
-      "version": "5.1.0",
+      "version": "es-de-1",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA99360",
       "author": "premohq",
-      "checksum": "c6a0c0b50617d923a5e7a5cb37d799c746118342cd850d5bca634c3670a6562f",
+      "checksum": "c89af0df51ffbd1b665de962e506dcd3e18b5fb23fee06cd3e2669105d39c796",
       "source": "https://github.com/premohq/PlayTendoh"
     },
     {
@@ -4008,15 +4008,15 @@
     {
       "name": "New Blitz 2027",
       "filename": "PPSA99961.zip",
-      "url": "https://github.com/blitzrecomp/newblitz/releases/download/v1.1.0/PPSA99961.zip",
-      "local_path": "downloads/apps/homebrew_page/game/PPSA99961/v1.1.0/PPSA99961.zip",
+      "url": "https://github.com/blitzrecomp/newblitz/releases/download/v1.1.1/PPSA99961.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA99961/v1.1.1/PPSA99961.zip",
       "description": "Native PS5 port of New Blitz 2027, a recompilation of NFL Blitz 2000 (N64). Needs your own USA v1.1 ROM; no game data included. 1.0.2 was tested on a PS5; newer builds aren't yet. Testers wanted!",
-      "version": "v1.1.0",
+      "version": "v1.1.1",
       "category": "Games",
       "kind": "game",
       "titleid": "PPSA99961",
       "author": "Blitz Recomp",
-      "checksum": "9172f6eb707a6a14e01a116000aa6bf1a0fd19f3f38d88896fdcfb1369ff8b5a",
+      "checksum": "5f7584eb16f237e73e922da35fc46d6c092b2b019b4a12b87159c0605dd8d6d4",
       "source": "https://github.com/blitzrecomp/newblitz"
     },
     {

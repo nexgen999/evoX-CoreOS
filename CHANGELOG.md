@@ -1,5 +1,18 @@
 # 📜 Journal des Mises à Jour (Changelog)
 
+## Build du 19/12/2026 à 04:05
+* **HOMEBREW_PAGE**
+  * `PS5Upload Play` (13.1.44) - *Mise à jour (Précédent: 13.1.42)*
+  * `Navi5` (1.0.5) - *Mise à jour (Précédent: 1.0.4)*
+  * `MCVR` (0.8.1) - *Mise à jour (Précédent: 0.7)*
+  * `ApazPlayer` (1.0.14) - *Mise à jour (Précédent: 1.0.8)*
+  * `Drakengard 3 Recompiled` (0.8.9-alpha) - *Mise à jour (Précédent: 0.8.7-alpha)*
+  * `Supermodel` (1.1.0) - *Mise à jour (Précédent: 1.0.0)*
+  * `Padrino Store` (1.65) - *Mise à jour (Précédent: 1.60)*
+  * `Eternal Darkness` (0.10.0) - *Mise à jour (Précédent: 0.9.5)*
+  * `PS5-ECAM` (es-de-1) - *Mise à jour (Précédent: 5.1.0)*
+  * `New Blitz 2027` (v1.1.1) - *Mise à jour (Précédent: v1.1.0)*
+
 ## Build du 18/12/2026 à 22:03
 * **HOMEBREW_PAGE**
   * `Playden` (0.14.0-beta.5) - *Mise à jour (Précédent: 0.14.0-beta.4)*

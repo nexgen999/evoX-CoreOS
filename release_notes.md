@@ -1,4 +1,4 @@
-### 🚀 Synthèse de la mise à jour (v2026.12.18-2203)
+### 🚀 Synthèse de la mise à jour (v2026.12.19-0405)
 
 Le store PlayStation 5 a été mis à jour avec succès.
 
@@ -17,6 +17,7 @@ Le store PlayStation 5 a été mis à jour avec succès.
 - `PS5_ultimate_pack_part15_latest.zip`
 - `PS5_ultimate_pack_part16_latest.zip`
 - `PS5_ultimate_pack_part17_latest.zip`
+- `PS5_ultimate_pack_part18_latest.zip`
 - `PS5_ultimate_pack_part1_latest.zip`
 - `PS5_ultimate_pack_part2_latest.zip`
 - `PS5_ultimate_pack_part3_latest.zip`
