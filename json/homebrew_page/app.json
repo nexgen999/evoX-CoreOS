@@ -396,15 +396,15 @@
     {
       "name": "ApazPlayer",
       "filename": "PPSA88127.zip",
-      "url": "https://github.com/apazplayertv/apazplayer-ps5/releases/download/v1.0.18/ApazPlayer-PS5-1.0.18-PPSA88127.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA88127/1.0.18/PPSA88127.zip",
-      "description": "Native 4K OpenGL IPTV player (M3U/Xtream) with 8 languages (incl. ZH/RU/JA/AR), 2-panel Live TV with deduplication, smart 4K-first VOD sorting, and 1-scan QR portal (14-day trial).",
-      "version": "1.0.18",
+      "url": "https://github.com/apazplayertv/apazplayer-ps5/releases/download/v1.0.20/ApazPlayer-PS5-1.0.20-PPSA88127.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA88127/1.0.20/PPSA88127.zip",
+      "description": "Fast native 4K 60fps IPTV player (M3U/Xtream) built for DualSense — EPG, Catch-up, VOD, Multiview & 1-scan QR phone setup.",
+      "version": "1.0.20",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA88127",
       "author": "ApazPlayer",
-      "checksum": "a007730833c762c38291a02de683f0dc78070f0f94b0de1eec661f3c87c17aa4",
+      "checksum": "55c793d7424dac1398a8431710fa11d4a9f7de1ae3b592d96e9f321fd9ac7855",
       "source": "https://github.com/apazplayertv/apazplayer-ps5"
     },
     {
@@ -662,15 +662,15 @@
     {
       "name": "ProsperoStore",
       "filename": "PPSA99000.zip",
-      "url": "https://github.com/darkxex/ProsperoStore/releases/download/v1.000.122/PPSA99000.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA99000/1.000.122/PPSA99000.zip",
+      "url": "https://github.com/darkxex/ProsperoStore/releases/download/v1.000.123/PPSA99000.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA99000/1.000.123/PPSA99000.zip",
       "description": "Native app store for PS5 homebrew: browse this catalog, install apps and keep them up to date.",
-      "version": "1.000.122",
+      "version": "1.000.123",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA99000",
       "author": "AngelXex",
-      "checksum": "104a09a9b2c9a4d23ff3689071150debbcf5550156dd635134473fb56b52d0c0",
+      "checksum": "a7e5818ef1ef85cc540d8550c8091bb1a89038cccaa24c85b02ba739f9f1500c",
       "source": "https://github.com/darkxex/ProsperoStore"
     },
     {
@@ -760,15 +760,15 @@
     {
       "name": "Mariachii",
       "filename": "PPSA99021.zip",
-      "url": "https://github.com/mihawk-99/PS5_Mariachii/releases/download/01.000.001/PPSA99021.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA99021/01.000.001/PPSA99021.zip",
-      "description": "Mariachii is a Switch 2 emulator built from scratch for PS5 and PS5 Pro, not a fork of Lichii or any Yuzu-derived project. Its high-level emulation (HLE) needs no firmware, prod.keys or other keys.",
-      "version": "01.000.001",
+      "url": "https://github.com/mihawk-99/PS5_Mariachii/releases/download/01.000.002/PPSA99021.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA99021/01.000.002/PPSA99021.zip",
+      "description": "Mariachii is an independent Switch 2 emulator for PS5 and PS5 Pro with a purpose-built core that uses high-level emulation (HLE) without guest firmware or game decryption keys.",
+      "version": "01.000.002",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA99021",
       "author": "Mihawk",
-      "checksum": "1beda236229429e73b3da5d1f2b059214fb1644fb72966e29939b6adf77c6748",
+      "checksum": "98e82ce9e7807d17e4a0a62a36e1d9bfde390b3cf64b7615a5068b6e04c0940f",
       "source": "https://github.com/mihawk-99/PS5_Mariachii"
     },
     {
@@ -802,15 +802,15 @@
     {
       "name": "Padrino Store",
       "filename": "PPSA99059.zip",
-      "url": "https://github.com/B4ckd0orl/Padrino-Store/releases/download/v1.72/update-app.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA99059/1.72/PPSA99059.zip",
+      "url": "https://github.com/B4ckd0orl/Padrino-Store/releases/download/v1.73/update-app.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA99059/1.73/PPSA99059.zip",
       "description": "Padrino Store es una aplicación homebrew para PS5.",
-      "version": "1.72",
+      "version": "1.73",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA99059",
       "author": "Padrino",
-      "checksum": "3ae6e87def4e410a470472ed7a230ca33e48ad28a4873110207c6e08e700d661",
+      "checksum": "ff88ed33960ac9ebe47a36e31fefd7cfc521cada2cb6383ca7ac30231c446df8",
       "source": "https://github.com/B4ckd0orl/Padrino-Store"
     },
     {
@@ -1194,15 +1194,15 @@
     {
       "name": "Ghost VR",
       "filename": "PPSA99480.zip",
-      "url": "https://github.com/theghostonline1/Ghost-VR/releases/download/v1.4.4/Ghost-VR-PPSA99480.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA99480/1.4.4/PPSA99480.zip",
+      "url": "https://github.com/theghostonline1/Ghost-VR/releases/download/v1.4.5/Ghost-VR-PPSA99480.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA99480/1.4.5/PPSA99480.zip",
       "description": "PS4 PS VR, PC VR, flat PC and Quest games on PS VR2, from one app on the PS5.",
-      "version": "1.4.4",
+      "version": "1.4.5",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA99480",
       "author": "theghostonline",
-      "checksum": "1c8e67fabd824242023d9774857fd5a5aea9d73c431e4ff76fb0202b6148a347",
+      "checksum": "f63c4710229aafc036ec4337eb6fd3c76afc4c2acf1e8d3ad216b3708b632581",
       "source": "https://github.com/theghostonline1/Ghost-VR"
     },
     {

@@ -386,7 +386,7 @@
       <title>MCVR</title>
       <link>https://github.com/Shadow1363/MCVR</link>
       <description>Minecraft Java on PS5 with up to four players in local or online split screen, native PS VR2 and Sense controllers, up to 120 fps and shaders. Requires Java Edition.</description>
-      <pubDate>0.8.2</pubDate>
+      <pubDate>0.8.4</pubDate>
     </item>
     <item>
       <title>Stremio Plus</title>
@@ -517,8 +517,8 @@
     <item>
       <title>ApazPlayer</title>
       <link>https://github.com/apazplayertv/apazplayer-ps5</link>
-      <description>Native 4K OpenGL IPTV player (M3U/Xtream) with 8 languages (incl. ZH/RU/JA/AR), 2-panel Live TV with deduplication, smart 4K-first VOD sorting, and 1-scan QR portal (14-day trial).</description>
-      <pubDate>1.0.18</pubDate>
+      <description>Fast native 4K 60fps IPTV player (M3U/Xtream) built for DualSense — EPG, Catch-up, VOD, Multiview &amp; 1-scan QR phone setup.</description>
+      <pubDate>1.0.20</pubDate>
     </item>
     <item>
       <title>ProsperoBlox</title>
@@ -872,7 +872,7 @@
       <title>ProsperoStore</title>
       <link>https://github.com/darkxex/ProsperoStore</link>
       <description>Native app store for PS5 homebrew: browse this catalog, install apps and keep them up to date.</description>
-      <pubDate>1.000.122</pubDate>
+      <pubDate>1.000.123</pubDate>
     </item>
     <item>
       <title>ProsperoRadio</title>
@@ -961,8 +961,8 @@
     <item>
       <title>Mariachii</title>
       <link>https://github.com/mihawk-99/PS5_Mariachii</link>
-      <description>Mariachii is a Switch 2 emulator built from scratch for PS5 and PS5 Pro, not a fork of Lichii or any Yuzu-derived project. Its high-level emulation (HLE) needs no firmware, prod.keys or other keys.</description>
-      <pubDate>01.000.001</pubDate>
+      <description>Mariachii is an independent Switch 2 emulator for PS5 and PS5 Pro with a purpose-built core that uses high-level emulation (HLE) without guest firmware or game decryption keys.</description>
+      <pubDate>01.000.002</pubDate>
     </item>
     <item>
       <title>reSOT (Prince of Persia: The Sands of Time)</title>
@@ -1028,7 +1028,7 @@
       <title>Padrino Store</title>
       <link>https://github.com/B4ckd0orl/Padrino-Store</link>
       <description>Padrino Store es una aplicación homebrew para PS5.</description>
-      <pubDate>1.72</pubDate>
+      <pubDate>1.73</pubDate>
     </item>
     <item>
       <title>EarthRitu</title>
@@ -1394,7 +1394,7 @@
       <title>Ghost VR</title>
       <link>https://github.com/theghostonline1/Ghost-VR</link>
       <description>PS4 PS VR, PC VR, flat PC and Quest games on PS VR2, from one app on the PS5.</description>
-      <pubDate>1.4.4</pubDate>
+      <pubDate>1.4.5</pubDate>
     </item>
     <item>
       <title>Ghost Launcher</title>
@@ -1425,6 +1425,12 @@
       <link>https://github.com/bornaradusin/Emby5</link>
       <description>A native Emby/Jellyfin client for PlayStation 5 with media playback, optional Seerr requests, IPTV and VOD</description>
       <pubDate>1.3.6</pubDate>
+    </item>
+    <item>
+      <title>World of Padman</title>
+      <link>https://github.com/chrhaeusler/worldofpadman</link>
+      <description>World of Padman (WoP) is a free ioquake3-based first-person shooter where you battle as miniature action figures in giant everyday rooms. Play solo with bots or online in native 4K at 60 FPS.</description>
+      <pubDate>1.7.0-ports-beta1</pubDate>
     </item>
     <item>
       <title>Régie5</title>

@@ -1,5 +1,17 @@
 # 📜 Journal des Mises à Jour (Changelog)
 
+## Build du 20/12/2026 à 21:37
+* **APPS**
+  * `Ppsa99000` (v1.000.123) - *Mise à jour (Précédent: v1.000.122)*
+* **HOMEBREW_PAGE**
+  * `MCVR` (0.8.4) - *Mise à jour (Précédent: 0.8.2)*
+  * `ApazPlayer` (1.0.20) - *Mise à jour (Précédent: 1.0.18)*
+  * `ProsperoStore` (1.000.123) - *Mise à jour (Précédent: 1.000.122)*
+  * `Mariachii` (01.000.002) - *Mise à jour (Précédent: 01.000.001)*
+  * `Padrino Store` (1.73) - *Mise à jour (Précédent: 1.72)*
+  * `Ghost VR` (1.4.5) - *Mise à jour (Précédent: 1.4.4)*
+  * `World of Padman` (1.7.0-ports-beta1) - *Nouveau*
+
 ## Build du 20/12/2026 à 17:18
 * **HOMEBREW_PAGE**
   * `Engstrom` (0.2.4) - *Mise à jour (Précédent: 0.2.2)*

@@ -1,4 +1,4 @@
-### 🚀 Synthèse de la mise à jour (v2026.12.20-1718)
+### 🚀 Synthèse de la mise à jour (v2026.12.20-2137)
 
 Le store PlayStation 5 a été mis à jour avec succès.
 
@@ -500,6 +500,7 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `PPSA99505.zip`
   * `PPSA99510.zip`
   * `PPSA99515.zip`
+  * `PPSA99517.zip`
   * `PPSA99520.zip`
   * `PPSA99536.zip`
   * `PPSA99541.zip`

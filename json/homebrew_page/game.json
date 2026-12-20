@@ -438,15 +438,15 @@
     {
       "name": "MCVR",
       "filename": "PPSA73642.zip",
-      "url": "https://github.com/Shadow1363/MCVR/releases/download/v0.8.2/PPSA73642.zip",
-      "local_path": "downloads/apps/homebrew_page/game/PPSA73642/0.8.2/PPSA73642.zip",
+      "url": "https://github.com/Shadow1363/MCVR/releases/download/v0.8.4/PPSA73642.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA73642/0.8.4/PPSA73642.zip",
       "description": "Minecraft Java on PS5 with up to four players in local or online split screen, native PS VR2 and Sense controllers, up to 120 fps and shaders. Requires Java Edition.",
-      "version": "0.8.2",
+      "version": "0.8.4",
       "category": "Games",
       "kind": "game",
       "titleid": "PPSA73642",
       "author": "Tom",
-      "checksum": "dd9fddc82ec5f6801e89164ccb2ed7eeda9304918c9cc3b110c24e4ed759763b",
+      "checksum": "f820a6fa1613edbfd42f96561af854e227d3454e3dc052a7a9380ee7515a2ee7",
       "source": "https://github.com/Shadow1363/MCVR"
     },
     {
@@ -1442,6 +1442,20 @@
       "author": "thelinkin3000",
       "checksum": "852ee699c1989b7fcc728db76373192503ce492ff496128e11e099ade6d74cbf",
       "source": "https://github.com/thelinkin3000/SlipstreamCE"
+    },
+    {
+      "name": "World of Padman",
+      "filename": "PPSA99517.zip",
+      "url": "https://github.com/chrhaeusler/worldofpadman/releases/download/v1.7.0-ports-beta1/wop-1.7.0-beta1-ps5-PPSA99517.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA99517/1.7.0-ports-beta1/PPSA99517.zip",
+      "description": "World of Padman (WoP) is a free ioquake3-based first-person shooter where you battle as miniature action figures in giant everyday rooms. Play solo with bots or online in native 4K at 60 FPS.",
+      "version": "1.7.0-ports-beta1",
+      "category": "Games",
+      "kind": "game",
+      "titleid": "PPSA99517",
+      "author": "chrhaeusler",
+      "checksum": "fdac3e948b1d8f817bb5003a4a34d57b5d8a7f3e8702b6276af3988c23bc1776",
+      "source": "https://github.com/chrhaeusler/worldofpadman"
     },
     {
       "name": "Tekken Tag Tournament 2",
