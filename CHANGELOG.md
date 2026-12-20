@@ -1,5 +1,16 @@
 # 📜 Journal des Mises à Jour (Changelog)
 
+## Build du 20/12/2026 à 11:56
+* **HOMEBREW_PAGE**
+  * `PS5Upload Play` (13.1.49) - *Mise à jour (Précédent: 13.1.47)*
+  * `PC5` (2.7.0) - *Mise à jour (Précédent: 2.6.2)*
+  * `Pulsar` (0.8.0) - *Mise à jour (Précédent: 0.7.0)*
+  * `TrinityXSX` (v0.3.0) - *Mise à jour (Précédent: v0.2.21)*
+  * `ApazPlayer` (1.0.18) - *Mise à jour (Précédent: 1.0.16)*
+  * `Mariachii` (01.000.001) - *Nouveau*
+  * `Padrino Store` (1.72) - *Mise à jour (Précédent: 1.68)*
+  * `Ghost VR` (1.4.4) - *Mise à jour (Précédent: 1.4.1)*
+
 ## Build du 20/12/2026 à 04:04
 * **PAYLOADS**
   * `Poords4-Stop V0.3.0` (v0.3.0) - *Nouveau*

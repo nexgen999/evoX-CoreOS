@@ -1184,7 +1184,7 @@
       <title>[ProsperoStore] PS5Upload Play</title>
       <link>https://github.com/phantomptr/ps5upload</link>
       <description>Play a friend's PS5 game on your own PS5 with your controller. Open or join Play Rooms, chat and talk with the room, and set up Remote Play from the couch.</description>
-      <pubDate>13.1.47</pubDate>
+      <pubDate>13.1.49</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] Zork I-II-III</title>
@@ -1256,7 +1256,7 @@
       <title>[ProsperoStore] PC5</title>
       <link>https://github.com/bornaradusin/PC5</link>
       <description>Launcher for your own PC games via Wine, DXVK and VKD3D-Proton: console or USB installs, Steam emulator, covers, DualSense, up to four players, web page, crash reports and updates.</description>
-      <pubDate>2.6.2</pubDate>
+      <pubDate>2.7.0</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] Home5</title>
@@ -1598,7 +1598,7 @@
       <title>[ProsperoStore] Pulsar</title>
       <link>https://github.com/PulsarDesk/pulsar-embedded</link>
       <description>Remote desktop and game streaming: play your PC or another PS5 on this console, or stream this PS5 to a PC, phone or TV, with HDR, DualSense haptics and up to four players.</description>
-      <pubDate>0.7.0</pubDate>
+      <pubDate>0.8.0</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] multiMAN</title>
@@ -1615,8 +1615,8 @@
     <item>
       <title>[ProsperoStore] TrinityXSX</title>
       <link>https://github.com/grzegorz2047/TrinityXSX</link>
-      <description>Standalone Xbox Series X|S (GDK) &amp; DRM-free PC/GOG game library and runtime for PS5 with on-console GOG installer, Wine Mono, Touchpad HUD &amp; Mouse+KB toggle, LAN PC input, Web Companion &amp; FrameGen.</description>
-      <pubDate>v0.2.21</pubDate>
+      <description>Standalone Xbox Series X|S (GDK), preliminary Xbox One &amp; PC/GOG game library/runtime for PS5: GOG installer, Wine Mono, Touchpad HUD, Mouse+KB toggle, LAN input, Web Companion &amp; FrameGen.</description>
+      <pubDate>v0.3.0</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] PS5Buddy</title>
@@ -1651,8 +1651,8 @@
     <item>
       <title>[ProsperoStore] ApazPlayer</title>
       <link>https://github.com/apazplayertv/apazplayer-ps5</link>
-      <description>Native 4K OpenGL IPTV &amp; media player (M3U/Xtream) with 6-language UI (incl. Japanese &amp; Arabic RTL), multiview, and unified 1-scan QR Member Portal (14-day trial + paid activation).</description>
-      <pubDate>1.0.16</pubDate>
+      <description>Native 4K OpenGL IPTV player (M3U/Xtream) with 8 languages (incl. ZH/RU/JA/AR), 2-panel Live TV with deduplication, smart 4K-first VOD sorting, and 1-scan QR portal (14-day trial).</description>
+      <pubDate>1.0.18</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] ProsperoBlox</title>
@@ -2093,6 +2093,12 @@
       <pubDate>0.6.3</pubDate>
     </item>
     <item>
+      <title>[ProsperoStore] Mariachii</title>
+      <link>https://github.com/mihawk-99/PS5_Mariachii</link>
+      <description>Mariachii is a Switch 2 emulator built from scratch for PS5 and PS5 Pro, not a fork of Lichii or any Yuzu-derived project. Its high-level emulation (HLE) needs no firmware, prod.keys or other keys.</description>
+      <pubDate>01.000.001</pubDate>
+    </item>
+    <item>
       <title>[ProsperoStore] reSOT (Prince of Persia: The Sands of Time)</title>
       <link>https://github.com/bystritskiy/rePOP-ps5</link>
       <description>Prince of Persia: The Sands of Time, built from the reSOT recompilation of the Xbox game. Needs your own Xbox retail disc files.</description>
@@ -2156,7 +2162,7 @@
       <title>[ProsperoStore] Padrino Store</title>
       <link>https://github.com/B4ckd0orl/Padrino-Store</link>
       <description>Padrino Store es una aplicación homebrew para PS5.</description>
-      <pubDate>1.68</pubDate>
+      <pubDate>1.72</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] EarthRitu</title>
@@ -2522,7 +2528,7 @@
       <title>[ProsperoStore] Ghost VR</title>
       <link>https://github.com/theghostonline1/Ghost-VR</link>
       <description>PS4 PS VR, PC VR, flat PC and Quest games on PS VR2, from one app on the PS5.</description>
-      <pubDate>1.4.1</pubDate>
+      <pubDate>1.4.4</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] Ghost Launcher</title>

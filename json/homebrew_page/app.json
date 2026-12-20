@@ -18,15 +18,15 @@
     {
       "name": "PS5Upload Play",
       "filename": "FAKE99261.zip",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.47/PS5Upload-Play-FAKE99261-13.1.47.zip",
-      "local_path": "downloads/apps/homebrew_page/app/FAKE99261/13.1.47/FAKE99261.zip",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.49/PS5Upload-Play-FAKE99261-13.1.49.zip",
+      "local_path": "downloads/apps/homebrew_page/app/FAKE99261/13.1.49/FAKE99261.zip",
       "description": "Play a friend's PS5 game on your own PS5 with your controller. Open or join Play Rooms, chat and talk with the room, and set up Remote Play from the couch.",
-      "version": "13.1.47",
+      "version": "13.1.49",
       "category": "Apps",
       "kind": "app",
       "titleid": "FAKE99261",
       "author": "phantomptr",
-      "checksum": "a9c4558d4aef7ecf3a033fbb3a6d03bf91b71b2d2bcb0dcf19a88b685a21eed0",
+      "checksum": "1b57c8db769503723c3dcb8bc7d1bc2edc375224575b7b6d580586b8194d12d5",
       "source": "https://github.com/phantomptr/ps5upload"
     },
     {
@@ -88,15 +88,15 @@
     {
       "name": "PC5",
       "filename": "PPSA11018.zip",
-      "url": "https://github.com/bornaradusin/PC5/releases/download/v2.6.2/PPSA11018.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA11018/2.6.2/PPSA11018.zip",
+      "url": "https://github.com/bornaradusin/PC5/releases/download/v2.7.0/PPSA11018.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA11018/2.7.0/PPSA11018.zip",
       "description": "Launcher for your own PC games via Wine, DXVK and VKD3D-Proton: console or USB installs, Steam emulator, covers, DualSense, up to four players, web page, crash reports and updates.",
-      "version": "2.6.2",
+      "version": "2.7.0",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA11018",
       "author": "bornaradusin",
-      "checksum": "8028730c856ce069fe8edf689dab9a507fe03f972c9eda226eea77332a57ff22",
+      "checksum": "0e1839a5050003e3f196554244de6f2bd7e59b43c5dc17da5e2fa2fa3a06091e",
       "source": "https://github.com/bornaradusin/PC5"
     },
     {
@@ -312,15 +312,15 @@
     {
       "name": "Pulsar",
       "filename": "PPSA78572.zip",
-      "url": "https://github.com/PulsarDesk/pulsar-embedded/releases/download/v0.7.0/pulsar-ps5-v0.7.0.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA78572/0.7.0/PPSA78572.zip",
+      "url": "https://github.com/PulsarDesk/pulsar-embedded/releases/download/v0.8.0/pulsar-ps5-v0.8.0.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA78572/0.8.0/PPSA78572.zip",
       "description": "Remote desktop and game streaming: play your PC or another PS5 on this console, or stream this PS5 to a PC, phone or TV, with HDR, DualSense haptics and up to four players.",
-      "version": "0.7.0",
+      "version": "0.8.0",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA78572",
       "author": "PulsarDesk",
-      "checksum": "d03982164f40cee9f424c94d69100d670144f29ddd74b2f71f5c483482b84b72",
+      "checksum": "7e7c93a19057247351cff22ddb51c589061dde46a43924f81dcafa35d11ae66d",
       "source": "https://github.com/PulsarDesk/pulsar-embedded"
     },
     {
@@ -340,15 +340,15 @@
     {
       "name": "TrinityXSX",
       "filename": "PPSA83601.zip",
-      "url": "https://github.com/grzegorz2047/TrinityXSX/releases/download/v0.2.21/PPSA83601.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA83601/v0.2.21/PPSA83601.zip",
-      "description": "Standalone Xbox Series X|S (GDK) & DRM-free PC/GOG game library and runtime for PS5 with on-console GOG installer, Wine Mono, Touchpad HUD & Mouse+KB toggle, LAN PC input, Web Companion & FrameGen.",
-      "version": "v0.2.21",
+      "url": "https://github.com/grzegorz2047/TrinityXSX/releases/download/v0.3.0/PPSA83601.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA83601/v0.3.0/PPSA83601.zip",
+      "description": "Standalone Xbox Series X|S (GDK), preliminary Xbox One & PC/GOG game library/runtime for PS5: GOG installer, Wine Mono, Touchpad HUD, Mouse+KB toggle, LAN input, Web Companion & FrameGen.",
+      "version": "v0.3.0",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA83601",
       "author": "grzegorz2047",
-      "checksum": "96ae9e74120799022e20abfc3e294a9267ed64b9e524a8c59259f0bfc156e359",
+      "checksum": "d68a3d8e2b18fc3430fa8dfd55938e44bb77cfafda75b40d2b89317306f51085",
       "source": "https://github.com/grzegorz2047/TrinityXSX"
     },
     {
@@ -396,15 +396,15 @@
     {
       "name": "ApazPlayer",
       "filename": "PPSA88127.zip",
-      "url": "https://github.com/apazplayertv/apazplayer-ps5/releases/download/v1.0.16/ApazPlayer-PS5-1.0.16-PPSA88127.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA88127/1.0.16/PPSA88127.zip",
-      "description": "Native 4K OpenGL IPTV & media player (M3U/Xtream) with 6-language UI (incl. Japanese & Arabic RTL), multiview, and unified 1-scan QR Member Portal (14-day trial + paid activation).",
-      "version": "1.0.16",
+      "url": "https://github.com/apazplayertv/apazplayer-ps5/releases/download/v1.0.18/ApazPlayer-PS5-1.0.18-PPSA88127.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA88127/1.0.18/PPSA88127.zip",
+      "description": "Native 4K OpenGL IPTV player (M3U/Xtream) with 8 languages (incl. ZH/RU/JA/AR), 2-panel Live TV with deduplication, smart 4K-first VOD sorting, and 1-scan QR portal (14-day trial).",
+      "version": "1.0.18",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA88127",
       "author": "ApazPlayer",
-      "checksum": "bd0f302b1a2c48d430bbba961c77b92b8465042fdf63569e9484e7bdbafa9003",
+      "checksum": "a007730833c762c38291a02de683f0dc78070f0f94b0de1eec661f3c87c17aa4",
       "source": "https://github.com/apazplayertv/apazplayer-ps5"
     },
     {
@@ -758,6 +758,20 @@
       "source": "https://github.com/heydemoura/ProsperoEden"
     },
     {
+      "name": "Mariachii",
+      "filename": "PPSA99021.zip",
+      "url": "https://github.com/mihawk-99/PS5_Mariachii/releases/download/01.000.001/PPSA99021.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA99021/01.000.001/PPSA99021.zip",
+      "description": "Mariachii is a Switch 2 emulator built from scratch for PS5 and PS5 Pro, not a fork of Lichii or any Yuzu-derived project. Its high-level emulation (HLE) needs no firmware, prod.keys or other keys.",
+      "version": "01.000.001",
+      "category": "Apps",
+      "kind": "app",
+      "titleid": "PPSA99021",
+      "author": "Mihawk",
+      "checksum": "1beda236229429e73b3da5d1f2b059214fb1644fb72966e29939b6adf77c6748",
+      "source": "https://github.com/mihawk-99/PS5_Mariachii"
+    },
+    {
       "name": "Supermodel",
       "filename": "PPSA99033.zip",
       "url": "https://github.com/JJBurtenshaw/Supermodel-PS5/releases/download/v1.1.0/Supermodel-PS5-v1.1.0.zip",
@@ -788,15 +802,15 @@
     {
       "name": "Padrino Store",
       "filename": "PPSA99059.zip",
-      "url": "https://github.com/B4ckd0orl/Padrino-Store/releases/download/v1.68/update-app.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA99059/1.68/PPSA99059.zip",
+      "url": "https://github.com/B4ckd0orl/Padrino-Store/releases/download/v1.72/update-app.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA99059/1.72/PPSA99059.zip",
       "description": "Padrino Store es una aplicación homebrew para PS5.",
-      "version": "1.68",
+      "version": "1.72",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA99059",
       "author": "Padrino",
-      "checksum": "04b5f1a35c90482d82af45f993cf96f4b40594622a297f39e7a90fd5d40876a4",
+      "checksum": "3ae6e87def4e410a470472ed7a230ca33e48ad28a4873110207c6e08e700d661",
       "source": "https://github.com/B4ckd0orl/Padrino-Store"
     },
     {
@@ -1180,15 +1194,15 @@
     {
       "name": "Ghost VR",
       "filename": "PPSA99480.zip",
-      "url": "https://github.com/theghostonline1/Ghost-VR/releases/download/v1.4.1/Ghost-VR-PPSA99480.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA99480/1.4.1/PPSA99480.zip",
+      "url": "https://github.com/theghostonline1/Ghost-VR/releases/download/v1.4.4/Ghost-VR-PPSA99480.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA99480/1.4.4/PPSA99480.zip",
       "description": "PS4 PS VR, PC VR, flat PC and Quest games on PS VR2, from one app on the PS5.",
-      "version": "1.4.1",
+      "version": "1.4.4",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA99480",
       "author": "theghostonline",
-      "checksum": "742daff002d43ffb38573588f16259b977f05e5f024f30b19d29906693db7521",
+      "checksum": "1c8e67fabd824242023d9774857fd5a5aea9d73c431e4ff76fb0202b6148a347",
       "source": "https://github.com/theghostonline1/Ghost-VR"
     },
     {
