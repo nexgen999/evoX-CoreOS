@@ -718,15 +718,15 @@
     {
       "name": "Drakengard 3 Recompiled",
       "filename": "PPSA93100.zip",
-      "url": "https://github.com/soyjxck/dod3-recomp/releases/download/v0.8.10-alpha/dod3-recomp-v0.8.10-alpha-ps5.zip",
-      "local_path": "downloads/apps/homebrew_page/game/PPSA93100/0.8.10-alpha/PPSA93100.zip",
+      "url": "https://github.com/soyjxck/dod3-recomp/releases/download/v0.8.11-alpha/dod3-recomp-v0.8.11-alpha-ps5.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA93100/0.8.11-alpha/PPSA93100.zip",
       "description": "Drakengard 3 (PS3) static recompilation using ps3recomp",
-      "version": "0.8.10-alpha",
+      "version": "0.8.11-alpha",
       "category": "Games",
       "kind": "game",
       "titleid": "PPSA93100",
       "author": "SoyJack",
-      "checksum": "95ec101f98e17eee51981b7ff587b4b7f23c8c8ef1f35a1c510fe8700321a6c5",
+      "checksum": "257e1755b2cc01ed651c0fcfad4f2de5014bbf33e64cd4926ad32688e511fa38",
       "source": "https://github.com/soyjxck/dod3-recomp"
     },
     {
@@ -980,6 +980,20 @@
       "author": "BlackBearRevived",
       "checksum": "b947fdd077e034f298332d685bd1c225842391f4cd4f1a9c77e92356ac82275d",
       "source": "https://github.com/BlackBearRevived/ProsperoPuzzles"
+    },
+    {
+      "name": "Yamagi Quake II",
+      "filename": "PPSA99007.zip",
+      "url": "https://github.com/BlackBearRevived/ps5-yamagi-quake2/releases/download/1.000.010/PPSA99007.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA99007/1.000.010/PPSA99007.zip",
+      "description": "Native PS5 port of Yamagi Quake II with DualSense controls and a 120 FPS target at up to 4K. Includes the Quake II 3.14 demo.",
+      "version": "1.000.010",
+      "category": "Games",
+      "kind": "game",
+      "titleid": "PPSA99007",
+      "author": "BlackBearRevived",
+      "checksum": "0b59c55a90e8d0a05465c87d2bd0cae2f2d72fd6c4fd5d91fe1c7a96b68ea293",
+      "source": "https://github.com/BlackBearRevived/ps5-yamagi-quake2"
     },
     {
       "name": "ProsperoLichess",

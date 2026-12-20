@@ -1,5 +1,20 @@
 # 📜 Journal des Mises à Jour (Changelog)
 
+## Build du 20/12/2026 à 04:04
+* **PAYLOADS**
+  * `Poords4-Stop V0.3.0` (v0.3.0) - *Nouveau*
+  * `Poords4-Status V0.3.0` (v0.3.0) - *Nouveau*
+  * `Poords4 V0.3.0` (v0.3.0) - *Nouveau*
+  * `Bfpilot V0.5.0` (v0.5.0) - *Mise à jour (Précédent: BFpilot)*
+* **HOMEBREW_PAGE**
+  * `Playden` (0.14.0-beta.6) - *Mise à jour (Précédent: 0.14.0-beta.5)*
+  * `PS5Upload Play` (13.1.47) - *Mise à jour (Précédent: 13.1.45)*
+  * `Drakengard 3 Recompiled` (0.8.11-alpha) - *Mise à jour (Précédent: 0.8.10-alpha)*
+  * `Yamagi Quake II` (1.000.010) - *Nouveau*
+  * `Padrino Store` (1.68) - *Mise à jour (Précédent: 1.67)*
+  * `OpenNOW PS5` (0.4.7) - *Mise à jour (Précédent: 0.4.6)*
+  * `Ghost Launcher` (2.0.2) - *Mise à jour (Précédent: 2.0.1)*
+
 ## Build du 19/12/2026 à 21:13
 * **HOMEBREW_PAGE**
   * `ApazPlayer` (1.0.16) - *Mise à jour (Précédent: 1.0.15)*

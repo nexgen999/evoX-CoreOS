@@ -32,7 +32,7 @@
       <title>Playden</title>
       <link>https://github.com/leolobato/playden-ps5</link>
       <description>Plays your Steam games on the PS5: sign in to Steam, download your Windows games and run each one through Wine as its own title.</description>
-      <pubDate>0.14.0-beta.5</pubDate>
+      <pubDate>0.14.0-beta.6</pubDate>
     </item>
     <item>
       <title>Playmuth</title>
@@ -50,7 +50,7 @@
       <title>PS5Upload Play</title>
       <link>https://github.com/phantomptr/ps5upload</link>
       <description>Play a friend's PS5 game on your own PS5 with your controller. Open or join Play Rooms, chat and talk with the room, and set up Remote Play from the couch.</description>
-      <pubDate>13.1.45</pubDate>
+      <pubDate>13.1.47</pubDate>
     </item>
     <item>
       <title>Zork I-II-III</title>
@@ -638,7 +638,7 @@
       <title>Drakengard 3 Recompiled</title>
       <link>https://github.com/soyjxck/dod3-recomp</link>
       <description>Drakengard 3 (PS3) static recompilation using ps3recomp</description>
-      <pubDate>0.8.10-alpha</pubDate>
+      <pubDate>0.8.11-alpha</pubDate>
     </item>
     <item>
       <title>Shining Force III</title>
@@ -917,6 +917,12 @@
       <pubDate>1.000.030</pubDate>
     </item>
     <item>
+      <title>Yamagi Quake II</title>
+      <link>https://github.com/BlackBearRevived/ps5-yamagi-quake2</link>
+      <description>Native PS5 port of Yamagi Quake II with DualSense controls and a 120 FPS target at up to 4K. Includes the Quake II 3.14 demo.</description>
+      <pubDate>1.000.010</pubDate>
+    </item>
+    <item>
       <title>ProsperoLichess</title>
       <link>https://github.com/BlackBearRevived/ProsperoLichess</link>
       <description>Native Lichess client: play online, puzzles and Lichess TV</description>
@@ -1016,7 +1022,7 @@
       <title>Padrino Store</title>
       <link>https://github.com/B4ckd0orl/Padrino-Store</link>
       <description>Padrino Store es una aplicación homebrew para PS5.</description>
-      <pubDate>1.67</pubDate>
+      <pubDate>1.68</pubDate>
     </item>
     <item>
       <title>EarthRitu</title>
@@ -1046,7 +1052,7 @@
       <title>OpenNOW PS5</title>
       <link>https://github.com/OpenCloudGaming/OpenNOW-PS5</link>
       <description>Native PS5 GeForce NOW client with hardware video decoding, GPU presentation and keyboard/mouse forwarding.</description>
-      <pubDate>0.4.6</pubDate>
+      <pubDate>0.4.7</pubDate>
     </item>
     <item>
       <title>wiliwili</title>
@@ -1388,7 +1394,7 @@
       <title>Ghost Launcher</title>
       <link>https://github.com/theghostonline1/Ghost-Launcher</link>
       <description>A homebrew store: every theghostonline app plus community homebrew, installed, updated, rolled back and opened from the console.</description>
-      <pubDate>2.0.1</pubDate>
+      <pubDate>2.0.2</pubDate>
     </item>
     <item>
       <title>Halo: Combat Evolved</title>

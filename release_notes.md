@@ -1,4 +1,4 @@
-### 🚀 Synthèse de la mise à jour (v2026.12.19-2113)
+### 🚀 Synthèse de la mise à jour (v2026.12.20-0404)
 
 Le store PlayStation 5 a été mis à jour avec succès.
 
@@ -112,9 +112,9 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `ps5-remoteplay-get-pin_v0.1.1.elf`
   * `MemDBG_vnightly-20261112-g6e31144.elf`
   * `ps5-hwinfo_v0.1.elf`
-  * `PoorDS4-stop_v0.2.0.elf`
-  * `PoorDS4-status_v0.2.0.elf`
-  * `PoorDS4_v0.2.0.elf`
+  * `PoorDS4-stop_v0.3.0.elf`
+  * `PoorDS4-status_v0.3.0.elf`
+  * `PoorDS4_v0.3.0.elf`
   * `OmniPad-PS5_v1.0.4-hotfix1.elf`
   * `FGG-XSense_v1.1.elf`
   * `ghost-toothAPI.elf`
@@ -417,6 +417,7 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `PPSA99004.zip`
   * `PPSA99005.zip`
   * `PPSA99006.zip`
+  * `PPSA99007.zip`
   * `PPSA99009.zip`
   * `PPSA99010.zip`
   * `PPSA99011.zip`
