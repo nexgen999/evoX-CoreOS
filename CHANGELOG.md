@@ -1,5 +1,10 @@
 # 📜 Journal des Mises à Jour (Changelog)
 
+## Build du 20/12/2026 à 17:18
+* **HOMEBREW_PAGE**
+  * `Engstrom` (0.2.4) - *Mise à jour (Précédent: 0.2.2)*
+  * `OpenNOW PS5` (0.4.8) - *Mise à jour (Précédent: 0.4.7)*
+
 ## Build du 20/12/2026 à 11:56
 * **HOMEBREW_PAGE**
   * `PS5Upload Play` (13.1.49) - *Mise à jour (Précédent: 13.1.47)*

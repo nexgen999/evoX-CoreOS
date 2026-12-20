@@ -1740,15 +1740,15 @@
         {
             "name": "Engstrom",
             "filename": "PPSA98371.zip",
-            "url": "https://github.com/fthdgn-gh/Engstrom/releases/download/v0.2.2/PPSA98371.zip",
-            "local_path": "downloads/apps/homebrew_page/game/PPSA98371/0.2.2/PPSA98371.zip",
+            "url": "https://github.com/fthdgn-gh/Engstrom/releases/download/v0.2.4/PPSA98371.zip",
+            "local_path": "downloads/apps/homebrew_page/game/PPSA98371/0.2.4/PPSA98371.zip",
             "description": "An open-source engine for Juiced (2005): street racing, crews, bets and pink slips. Needs your own copy of the PC game's files.",
-            "version": "0.2.2",
+            "version": "0.2.4",
             "category": "Games",
             "kind": "game",
             "titleid": "PPSA98371",
             "author": "Fatih Doğan",
-            "checksum": "b4c5297aed38e71a6781b1f078f993deed6f8b0943ac7f56d76130133a6cabc0",
+            "checksum": "89f399d2803b808aa2b5875bfffca7096b6cce8496580772fce963bcc291f060",
             "source": "https://github.com/fthdgn-gh/Engstrom"
         },
         {
@@ -2454,15 +2454,15 @@
         {
             "name": "OpenNOW PS5",
             "filename": "PPSA99082.zip",
-            "url": "https://github.com/OpenCloudGaming/OpenNOW-PS5/releases/download/0.4.7/OpenNOW-PS5-0.4.7.zip",
-            "local_path": "downloads/apps/homebrew_page/app/PPSA99082/0.4.7/PPSA99082.zip",
+            "url": "https://github.com/OpenCloudGaming/OpenNOW-PS5/releases/download/0.4.8/OpenNOW-PS5-0.4.8.zip",
+            "local_path": "downloads/apps/homebrew_page/app/PPSA99082/0.4.8/PPSA99082.zip",
             "description": "Native PS5 GeForce NOW client with hardware video decoding, GPU presentation and keyboard/mouse forwarding.",
-            "version": "0.4.7",
+            "version": "0.4.8",
             "category": "Apps",
             "kind": "app",
             "titleid": "PPSA99082",
             "author": "OpenCloudGaming",
-            "checksum": "743f0e27f0323001ecb75fb27aebafccb30de2df286c0e7bccb9dd2eb832061d",
+            "checksum": "d8362786572f1df5e5b8316a2295f9d9ba4aedcd6a9394d1024999e177d4e130",
             "source": "https://github.com/OpenCloudGaming/OpenNOW-PS5"
         },
         {
