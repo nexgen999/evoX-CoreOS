@@ -46,29 +46,29 @@
         {
             "name": "Cyberworld Endless",
             "filename": "CWEN00001.zip",
-            "url": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.28.1/cyberworld-endless-ps5.zip",
-            "local_path": "downloads/apps/homebrew_page/game/CWEN00001/0.28.1/CWEN00001.zip",
+            "url": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.29.0/cyberworld-endless-ps5.zip",
+            "local_path": "downloads/apps/homebrew_page/game/CWEN00001/0.29.0/CWEN00001.zip",
             "description": "A Battle Network roguelike: a new net every run, with viruses, Navis and chips from BN4, BN5 and BN6, and the Net Square online. It plays the original games from your own ROMs.",
-            "version": "0.28.1",
+            "version": "0.29.0",
             "category": "Games",
             "kind": "game",
             "titleid": "CWEN00001",
             "author": "Saschb2b",
-            "checksum": "65ce299e0b00f3bd38181196bbbb1b147351c897237f18dde3b2cf09aeafce6b",
+            "checksum": "2dbb2f3cc6104dc0bc221b00e174bd4cbca4f8edc648386eacffdac294733b8f",
             "source": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless"
         },
         {
             "name": "Playden",
             "filename": "FAKE77031.zip",
-            "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.14.0-beta.6/playden-ps5-0.14.0-beta.6.zip",
-            "local_path": "downloads/apps/homebrew_page/app/FAKE77031/0.14.0-beta.6/FAKE77031.zip",
+            "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.14.0-beta.7/playden-ps5-0.14.0-beta.7.zip",
+            "local_path": "downloads/apps/homebrew_page/app/FAKE77031/0.14.0-beta.7/FAKE77031.zip",
             "description": "Plays your Steam games on the PS5: sign in to Steam, download your Windows games and run each one through Wine as its own title.",
-            "version": "0.14.0-beta.6",
+            "version": "0.14.0-beta.7",
             "category": "Apps",
             "kind": "app",
             "titleid": "FAKE77031",
             "author": "leolobato",
-            "checksum": "ce7e5180838fa34c366899c4a1a97b17e41ffcbd5c40754585fe6a4fcce75336",
+            "checksum": "bb441daf1280e3ffe457dfad8fc0f1ab9f53d3a524a3fdfc50c41dc613ddf265",
             "source": "https://github.com/leolobato/playden-ps5"
         },
         {
@@ -102,15 +102,15 @@
         {
             "name": "PS5Upload Play",
             "filename": "FAKE99261.zip",
-            "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.49/PS5Upload-Play-FAKE99261-13.1.49.zip",
-            "local_path": "downloads/apps/homebrew_page/app/FAKE99261/13.1.49/FAKE99261.zip",
+            "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.51/PS5Upload-Play-FAKE99261-13.1.51.zip",
+            "local_path": "downloads/apps/homebrew_page/app/FAKE99261/13.1.51/FAKE99261.zip",
             "description": "Play a friend's PS5 game on your own PS5 with your controller. Open or join Play Rooms, chat and talk with the room, and set up Remote Play from the couch.",
-            "version": "13.1.49",
+            "version": "13.1.51",
             "category": "Apps",
             "kind": "app",
             "titleid": "FAKE99261",
             "author": "phantomptr",
-            "checksum": "1b57c8db769503723c3dcb8bc7d1bc2edc375224575b7b6d580586b8194d12d5",
+            "checksum": "eda41696b6d09603bdb96edd8e0834dc179e4f3b773d97fb4f18f6484e86e2ea",
             "source": "https://github.com/phantomptr/ps5upload"
         },
         {
@@ -1068,15 +1068,15 @@
         {
             "name": "Pulsar",
             "filename": "PPSA78572.zip",
-            "url": "https://github.com/PulsarDesk/pulsar-embedded/releases/download/v0.8.0/pulsar-ps5-v0.8.0.zip",
-            "local_path": "downloads/apps/homebrew_page/app/PPSA78572/0.8.0/PPSA78572.zip",
+            "url": "https://github.com/PulsarDesk/pulsar-embedded/releases/download/v0.8.1/pulsar-ps5-v0.8.1.zip",
+            "local_path": "downloads/apps/homebrew_page/app/PPSA78572/0.8.1/PPSA78572.zip",
             "description": "Remote desktop and game streaming: play your PC or another PS5 on this console, or stream this PS5 to a PC, phone or TV, with HDR, DualSense haptics and up to four players.",
-            "version": "0.8.0",
+            "version": "0.8.1",
             "category": "Apps",
             "kind": "app",
             "titleid": "PPSA78572",
             "author": "PulsarDesk",
-            "checksum": "7e7c93a19057247351cff22ddb51c589061dde46a43924f81dcafa35d11ae66d",
+            "checksum": "c7c64a5c20ab3140c5dfcb59394bbcb8d4cdeb745c21ebbd63cc03f4e52c4b38",
             "source": "https://github.com/PulsarDesk/pulsar-embedded"
         },
         {
@@ -1194,15 +1194,15 @@
         {
             "name": "ApazPlayer",
             "filename": "PPSA88127.zip",
-            "url": "https://github.com/apazplayertv/apazplayer-ps5/releases/download/v1.0.20/ApazPlayer-PS5-1.0.20-PPSA88127.zip",
-            "local_path": "downloads/apps/homebrew_page/app/PPSA88127/1.0.20/PPSA88127.zip",
-            "description": "Fast native 4K 60fps IPTV player (M3U/Xtream) built for DualSense — EPG, Catch-up, VOD, Multiview & 1-scan QR phone setup.",
-            "version": "1.0.20",
+            "url": "https://github.com/apazplayertv/apazplayer-ps5/releases/download/v1.0.25/ApazPlayer-PS5-1.0.25-PPSA88127.zip",
+            "local_path": "downloads/apps/homebrew_page/app/PPSA88127/1.0.25/PPSA88127.zip",
+            "description": "Fast native 4K 60fps IPTV player (M3U/Xtream) built for DualSense — 1-Year Free PS5 License, EPG, Catch-up, VOD, Multiview & 1-scan QR phone setup.",
+            "version": "1.0.25",
             "category": "Apps",
             "kind": "app",
             "titleid": "PPSA88127",
             "author": "ApazPlayer",
-            "checksum": "55c793d7424dac1398a8431710fa11d4a9f7de1ae3b592d96e9f321fd9ac7855",
+            "checksum": "a5bbc936847f6d136bcd2a5cbf1864815a0a46648dda2e03ce26f9511a03db55",
             "source": "https://github.com/apazplayertv/apazplayer-ps5"
         },
         {
@@ -1348,15 +1348,15 @@
         {
             "name": "Pokémon Prosperous Platinum",
             "filename": "PPSA92008.zip",
-            "url": "https://github.com/cybervisi0n/pokeplatinum/releases/download/v0.2.8/release_ps5.zip",
-            "local_path": "downloads/apps/homebrew_page/game/PPSA92008/0.2.8/PPSA92008.zip",
+            "url": "https://github.com/cybervisi0n/pokeplatinum/releases/download/v0.2.9/release_ps5.zip",
+            "local_path": "downloads/apps/homebrew_page/game/PPSA92008/0.2.9/PPSA92008.zip",
             "description": "Pokémon Platinum decomp port for the PS5",
-            "version": "0.2.8",
+            "version": "0.2.9",
             "category": "Games",
             "kind": "game",
             "titleid": "PPSA92008",
             "author": "cybervisi0n",
-            "checksum": "f1a2d1d9cdf41de8c29329ad0b912abc15f5770a63f62ac1e04ab76659c4e056",
+            "checksum": "f773fee901543a4c863a3fa530f1c1f95f5366537c5c77fb3ee48171489527fb",
             "source": "https://github.com/cybervisi0n/pokeplatinum"
         },
         {
@@ -2097,7 +2097,7 @@
             "category": "Tools",
             "kind": "tool",
             "titleid": "PPSA99004",
-            "author": "BlackBearReloaded",
+            "author": "BlackBearRevived",
             "checksum": "68759ee86af6a018c3a1b4203aa97b80ee12fcd9472f673ef177d3fb1dacc7aa",
             "source": "https://github.com/quatrixone/ProsperoAI"
         },
@@ -2111,7 +2111,7 @@
             "category": "Tools",
             "kind": "tool",
             "titleid": "PPSA99005",
-            "author": "BlackBearReloaded",
+            "author": "BlackBearRevived",
             "checksum": "2b00e567901e88eebfec8f50dcd512621d7482cfcbb52ed6512a34a1575d889c",
             "source": "https://github.com/BlackBearRevived/ps5-opengl"
         },
@@ -2181,7 +2181,7 @@
             "category": "Tools",
             "kind": "tool",
             "titleid": "PPSA99011",
-            "author": "BlackBearReloaded",
+            "author": "BlackBearRevived",
             "checksum": "3441ac0e0214c4e9c2c3019054695c8d6023c70fb69fd9577624d12bcd259386",
             "source": "https://github.com/BlackBearRevived/ps5-fsr4"
         },
@@ -2209,7 +2209,7 @@
             "category": "Apps",
             "kind": "app",
             "titleid": "PPSA99016",
-            "author": "BlackBearReloaded",
+            "author": "BlackBearRevived",
             "checksum": "5177d7cfa47be6b207e28b1b68c94c7ef6b475168ebc8d23942da135eda8ebf2",
             "source": "https://github.com/heydemoura/ProsperoEden"
         },
@@ -2363,7 +2363,7 @@
             "category": "Tools",
             "kind": "tool",
             "titleid": "PPSA99050",
-            "author": "BlackBearReloaded",
+            "author": "BlackBearRevived",
             "checksum": "c8dc58374cde36e1e6c365a01bfd9c0a7b28e331d7ba002ab9146cc917e672b5",
             "source": "https://github.com/BlackBearRevived/ps5-homebrew-ui"
         },
@@ -2454,15 +2454,15 @@
         {
             "name": "OpenNOW PS5",
             "filename": "PPSA99082.zip",
-            "url": "https://github.com/OpenCloudGaming/OpenNOW-PS5/releases/download/0.4.8/OpenNOW-PS5-0.4.8.zip",
-            "local_path": "downloads/apps/homebrew_page/app/PPSA99082/0.4.8/PPSA99082.zip",
+            "url": "https://github.com/OpenCloudGaming/OpenNOW-PS5/releases/download/0.4.9/OpenNOW-PS5-0.4.9.zip",
+            "local_path": "downloads/apps/homebrew_page/app/PPSA99082/0.4.9/PPSA99082.zip",
             "description": "Native PS5 GeForce NOW client with hardware video decoding, GPU presentation and keyboard/mouse forwarding.",
-            "version": "0.4.8",
+            "version": "0.4.9",
             "category": "Apps",
             "kind": "app",
             "titleid": "PPSA99082",
             "author": "OpenCloudGaming",
-            "checksum": "d8362786572f1df5e5b8316a2295f9d9ba4aedcd6a9394d1024999e177d4e130",
+            "checksum": "2dba3dbc97d017acc407ebb967d183ff0303796a72ef321bb8b5b3a557ebf492",
             "source": "https://github.com/OpenCloudGaming/OpenNOW-PS5"
         },
         {
@@ -3238,15 +3238,15 @@
         {
             "name": "Ghost VR",
             "filename": "PPSA99480.zip",
-            "url": "https://github.com/theghostonline1/Ghost-VR/releases/download/v1.4.5/Ghost-VR-PPSA99480.zip",
-            "local_path": "downloads/apps/homebrew_page/app/PPSA99480/1.4.5/PPSA99480.zip",
+            "url": "https://github.com/theghostonline1/Ghost-VR/releases/download/v1.4.6/Ghost-VR-PPSA99480.zip",
+            "local_path": "downloads/apps/homebrew_page/app/PPSA99480/1.4.6/PPSA99480.zip",
             "description": "PS4 PS VR, PC VR, flat PC and Quest games on PS VR2, from one app on the PS5.",
-            "version": "1.4.5",
+            "version": "1.4.6",
             "category": "Apps",
             "kind": "app",
             "titleid": "PPSA99480",
             "author": "theghostonline",
-            "checksum": "f63c4710229aafc036ec4337eb6fd3c76afc4c2acf1e8d3ad216b3708b632581",
+            "checksum": "8405650be267e62561ae1ab62872b41420ae2633c34f5a91747723675f157716",
             "source": "https://github.com/theghostonline1/Ghost-VR"
         },
         {
@@ -3952,15 +3952,15 @@
         {
             "name": "MHGURecomp PS5",
             "filename": "PPSA99888.zip",
-            "url": "https://github.com/Fiqiri-Arifi/MHGURecomp-PS5/releases/download/v0.1.5/PPSA99888-v0.1.2.zip",
-            "local_path": "downloads/apps/homebrew_page/game/PPSA99888/0.1.5/PPSA99888.zip",
+            "url": "https://github.com/Fiqiri-Arifi/MHGURecomp-PS5/releases/download/v0.1.6/PPSA99888-v0.1.3.zip",
+            "local_path": "downloads/apps/homebrew_page/game/PPSA99888/0.1.6/PPSA99888.zip",
             "description": "Native PS5 port of Monster Hunter Generations Ultimate (up to 4K/120 Hz, DualSense, online play, mods). Requires the PC Helper from our GitHub release to add your Switch dump.",
-            "version": "0.1.5",
+            "version": "0.1.6",
             "category": "Games",
             "kind": "game",
             "titleid": "PPSA99888",
             "author": "Fiqiri-Arifi",
-            "checksum": "4ae01ca2b08c219067968427c350a264b5290581257e3c3d0d2607cbc4210422",
+            "checksum": "fb552820ea49213a12f8045481d535727c467dcb023ae5f75dbe3e7289d35803",
             "source": "https://github.com/Fiqiri-Arifi/MHGURecomp-PS5"
         },
         {

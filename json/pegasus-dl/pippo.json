@@ -3,6 +3,52 @@
   "version": 1,
   "packages": [
     {
+      "titleId": "PPSA01649",
+      "title": "Call of Duty Modern Warfare 4",
+      "createdAt": "2026-12-20T23:38:53.516Z",
+      "version": "v01.113",
+      "category": "game",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/e677dd6f28a08ccdab03cfa4d213cd2fe22dd1928b13ba1c3fe5014ed0079109",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/b2081da46e51d322432d4e1b18e5a5e53249e28b9f5f41aa00090f454872ce2e",
+      "description": "Builds: Dump, Fpkg\nTags: PPSA01649, v01.113, USA, 4.xx BackPort\nSize: 127GB\nCredits: Files: High-Speed007 &amp; PSVIETHOA; Backport: DecKerr97; DLC: High-Speed007 &amp; PSVIETHOA\nHow to play: Note: Campaign Only. FPKG atm is only working up to 13.60, use Dump if you are above. About Dump: SDK is 13.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated Pro Fix &amp; Original Files PKG included, optional.",
+      "downloadSource": "https://pippo26442999.github.io/.exFAT/exFAT.json?v=1780302680008",
+      "downloadLinks": [
+        {
+          "name": "Dump - AkiraBox",
+          "url": "https://link-vault.org/c/5ciXnF3g#AkiraBox"
+        },
+        {
+          "name": "Dump - VikingFile",
+          "url": "https://link-vault.org/c/5ciXnF3g#VikingFile"
+        },
+        {
+          "name": "Dump - DataNodes",
+          "url": "https://link-vault.org/c/5ciXnF3g#DataNodes"
+        },
+        {
+          "name": "Dump - FileKeeper",
+          "url": "https://link-vault.org/c/5ciXnF3g#FileKeeper"
+        },
+        {
+          "name": "Fpkg - AkiraBox",
+          "url": "https://link-vault.org/c/O96nITsn#AkiraBox"
+        },
+        {
+          "name": "Fpkg - VikingFile",
+          "url": "https://link-vault.org/c/O96nITsn#VikingFile"
+        },
+        {
+          "name": "Fpkg - DataNodes",
+          "url": "https://link-vault.org/c/O96nITsn#DataNodes"
+        },
+        {
+          "name": "Fpkg - FileKeeper",
+          "url": "https://link-vault.org/c/O96nITsn#FileKeeper"
+        }
+      ],
+      "sizeBytes": 136365211648
+    },
+    {
       "titleId": "PPSA36136",
       "title": "The Legend of Heroes Trails from Zero",
       "createdAt": "2026-12-18T09:37:50.031Z",

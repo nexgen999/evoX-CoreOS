@@ -1,5 +1,17 @@
 # 📜 Journal des Mises à Jour (Changelog)
 
+## Build du 21/12/2026 à 04:20
+* **HOMEBREW_PAGE**
+  * `Cyberworld Endless` (0.29.0) - *Mise à jour (Précédent: 0.28.1)*
+  * `Playden` (0.14.0-beta.7) - *Mise à jour (Précédent: 0.14.0-beta.6)*
+  * `PS5Upload Play` (13.1.51) - *Mise à jour (Précédent: 13.1.49)*
+  * `Pulsar` (0.8.1) - *Mise à jour (Précédent: 0.8.0)*
+  * `ApazPlayer` (1.0.25) - *Mise à jour (Précédent: 1.0.20)*
+  * `Pokémon Prosperous Platinum` (0.2.9) - *Mise à jour (Précédent: 0.2.8)*
+  * `OpenNOW PS5` (0.4.9) - *Mise à jour (Précédent: 0.4.8)*
+  * `Ghost VR` (1.4.6) - *Mise à jour (Précédent: 1.4.5)*
+  * `MHGURecomp PS5` (0.1.6) - *Mise à jour (Précédent: 0.1.5)*
+
 ## Build du 20/12/2026 à 21:37
 * **APPS**
   * `Ppsa99000` (v1.000.123) - *Mise à jour (Précédent: v1.000.122)*
