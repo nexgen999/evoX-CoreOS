@@ -1,4 +1,4 @@
-### 🚀 Synthèse de la mise à jour (v2026.12.21-0420)
+### 🚀 Synthèse de la mise à jour (v2026.12.21-1449)
 
 Le store PlayStation 5 a été mis à jour avec succès.
 
@@ -32,6 +32,7 @@ Le store PlayStation 5 a été mis à jour avec succès.
 - `prosperostore-app_aio_part3_latest.zip`
 - `prosperostore-app_aio_part4_latest.zip`
 - `prosperostore-app_aio_part5_latest.zip`
+- `prosperostore-app_aio_part6_latest.zip`
 - `prosperostore-game_aio_part1_latest.zip`
 - `prosperostore-game_aio_part2_latest.zip`
 - `prosperostore-game_aio_part3_latest.zip`
@@ -123,7 +124,7 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `snes9xPS5_v2.9.elf`
   * `genplusgxPS5_v2.4.0.elf`
   * `ps5-romm_v1.4.5.elf`
-  * `fbneo-ps5_v2.5.elf`
+  * `fbneo-ps5_v2.6.elf`
   * `PHU-Sandbox.Exit_v1.0.elf`
   * `pkg-manager_v1.5.1.elf`
   * `pkg-receiver_v1.2.9.elf`
@@ -383,6 +384,7 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `PPSA96024.zip`
   * `PPSA96464.zip`
   * `PPSA96505.zip`
+  * `PPSA97350.zip`
   * `PPSA97358.zip`
   * `PPSA97510.zip`
   * `PPSA97531.zip`

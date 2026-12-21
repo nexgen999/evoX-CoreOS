@@ -1,5 +1,17 @@
 # 📜 Journal des Mises à Jour (Changelog)
 
+## Build du 21/12/2026 à 14:49
+* **PAYLOADS**
+  * `Fbneo-Ps5 V2.6` (v2.6) - *Nouveau*
+* **HOMEBREW_PAGE**
+  * `PS5Upload Play` (13.1.52) - *Mise à jour (Précédent: 13.1.51)*
+  * `MCVR` (0.9) - *Mise à jour (Précédent: 0.8.4)*
+  * `ApazPlayer` (1.0.27) - *Mise à jour (Précédent: 1.0.25)*
+  * `PS5VR` (1.3.42) - *Nouveau*
+  * `Noble Quran PS5` (01.000.014) - *Mise à jour (Précédent: 01.000.012)*
+  * `PCC - Player Cloud Connect` (1.18.0) - *Mise à jour (Précédent: 1.17.0)*
+  * `FBNeo PS5` (v2.6) - *Mise à jour (Précédent: v2.5)*
+
 ## Build du 21/12/2026 à 04:20
 * **HOMEBREW_PAGE**
   * `Cyberworld Endless` (0.29.0) - *Mise à jour (Précédent: 0.28.1)*

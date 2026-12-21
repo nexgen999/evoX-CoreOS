@@ -102,15 +102,15 @@
     {
       "name": "PS5Upload Play",
       "filename": "FAKE99261.zip",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.51/PS5Upload-Play-FAKE99261-13.1.51.zip",
-      "local_path": "downloads/apps/homebrew_page/app/FAKE99261/13.1.51/FAKE99261.zip",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.52/PS5Upload-Play-FAKE99261-13.1.52.zip",
+      "local_path": "downloads/apps/homebrew_page/app/FAKE99261/13.1.52/FAKE99261.zip",
       "description": "Play a friend's PS5 game on your own PS5 with your controller. Open or join Play Rooms, chat and talk with the room, and set up Remote Play from the couch.",
-      "version": "13.1.51",
+      "version": "13.1.52",
       "category": "Apps",
       "kind": "app",
       "titleid": "FAKE99261",
       "author": "phantomptr",
-      "checksum": "eda41696b6d09603bdb96edd8e0834dc179e4f3b773d97fb4f18f6484e86e2ea",
+      "checksum": "1b9434fbba8098cd3d06376a26887a7b6abf1df3436e2e3a53f44d2d4103befd",
       "source": "https://github.com/phantomptr/ps5upload"
     },
     {
@@ -886,15 +886,15 @@
     {
       "name": "MCVR",
       "filename": "PPSA73642.zip",
-      "url": "https://github.com/Shadow1363/MCVR/releases/download/v0.8.4/PPSA73642.zip",
-      "local_path": "downloads/apps/homebrew_page/game/PPSA73642/0.8.4/PPSA73642.zip",
+      "url": "https://github.com/Shadow1363/MCVR/releases/download/v0.9/PPSA73642.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA73642/0.9/PPSA73642.zip",
       "description": "Minecraft Java on PS5 with up to four players in local or online split screen, native PS VR2 and Sense controllers, up to 120 fps and shaders. Requires Java Edition.",
-      "version": "0.8.4",
+      "version": "0.9",
       "category": "Games",
       "kind": "game",
       "titleid": "PPSA73642",
       "author": "Tom",
-      "checksum": "f820a6fa1613edbfd42f96561af854e227d3454e3dc052a7a9380ee7515a2ee7",
+      "checksum": "70dc904bc3d335d98c5a6db32d080aaf41461e6cfed04a832910dfd99eff03d4",
       "source": "https://github.com/Shadow1363/MCVR"
     },
     {
@@ -1194,15 +1194,15 @@
     {
       "name": "ApazPlayer",
       "filename": "PPSA88127.zip",
-      "url": "https://github.com/apazplayertv/apazplayer-ps5/releases/download/v1.0.25/ApazPlayer-PS5-1.0.25-PPSA88127.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA88127/1.0.25/PPSA88127.zip",
+      "url": "https://github.com/apazplayertv/apazplayer-ps5/releases/download/v1.0.27/ApazPlayer-PS5-1.0.27-PPSA88127.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA88127/1.0.27/PPSA88127.zip",
       "description": "Fast native 4K 60fps IPTV player (M3U/Xtream) built for DualSense — 1-Year Free PS5 License, EPG, Catch-up, VOD, Multiview & 1-scan QR phone setup.",
-      "version": "1.0.25",
+      "version": "1.0.27",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA88127",
       "author": "ApazPlayer",
-      "checksum": "a5bbc936847f6d136bcd2a5cbf1864815a0a46648dda2e03ce26f9511a03db55",
+      "checksum": "d29567ff7a7a1ad808c63ff55324f727be0cbea9011c2cb0d74963ca9bf29c84",
       "source": "https://github.com/apazplayertv/apazplayer-ps5"
     },
     {
@@ -1638,6 +1638,20 @@
       "author": "geeohgeesus",
       "checksum": "fd4b48e75674e5143ce6b78ce0d2091ddf72a96620c20f86c3a184edf487ed35",
       "source": "https://github.com/geeohgeesus/SmashStation-Ultimate"
+    },
+    {
+      "name": "PS5VR",
+      "filename": "PPSA97350.zip",
+      "url": "https://github.com/theghostonline1/PS5VR/releases/download/v1.3.42/PPSA97350.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA97350/1.3.42/PPSA97350.zip",
+      "description": "A VR video player for PS VR2: 180, 360, 3D and up to 8K.",
+      "version": "1.3.42",
+      "category": "Apps",
+      "kind": "app",
+      "titleid": "PPSA97350",
+      "author": "theghostonline",
+      "checksum": "f4522b31de356e196ce50bd3f56c1fa4f84b4f3e5f3ce6155f3a87951088205a",
+      "source": "https://github.com/theghostonline1/PS5VR"
     },
     {
       "name": "XPSemu",
@@ -2342,15 +2356,15 @@
     {
       "name": "Noble Quran PS5",
       "filename": "PPSA99040.zip",
-      "url": "https://github.com/jet2230/ps5-al-quran/releases/download/01.000.012/PPSA99040.zip",
-      "local_path": "downloads/apps/homebrew_page/tool/PPSA99040/01.000.012/PPSA99040.zip",
+      "url": "https://github.com/jet2230/ps5-al-quran/releases/download/01.000.014/PPSA99040.zip",
+      "local_path": "downloads/apps/homebrew_page/tool/PPSA99040/01.000.014/PPSA99040.zip",
       "description": "Read and recite the complete Quran on your TV: 114 surahs in Arabic, 111 translations in 44 languages, word-by-word recitation highlighting, search, bookmarks and day/night themes.",
-      "version": "01.000.012",
+      "version": "01.000.014",
       "category": "Tools",
       "kind": "tool",
       "titleid": "PPSA99040",
       "author": "Zahir Ali",
-      "checksum": "cdc40b673ed2d2223bf20d2f4adbe8af8516f94e65db27b5356c10a974272790",
+      "checksum": "b255fc5830745295e7b3f050a92ca75939659ae4606f9c65e2f56272e6477865",
       "source": "https://github.com/jet2230/ps5-al-quran"
     },
     {
@@ -3812,15 +3826,15 @@
     {
       "name": "PCC - Player Cloud Connect",
       "filename": "PPSA99777.zip",
-      "url": "https://github.com/PlayerCloudConnect/PCC/releases/download/v1.17.0/PPSA99777.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA99777/1.17.0/PPSA99777.zip",
+      "url": "https://github.com/PlayerCloudConnect/PCC/releases/download/v1.18.0/PPSA99777.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA99777/1.18.0/PPSA99777.zip",
       "description": "Stream games you already own to a jailbroken PS5: PlayStation Remote Play, Steam Remote Play, and Xbox Cloud Gaming, behind one interface. Nothing is downloaded, decrypted or installed on the console.",
-      "version": "1.17.0",
+      "version": "1.18.0",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA99777",
       "author": "PlayerCloudConnect",
-      "checksum": "8539db33b84f7c2fa469b8869818adbd0bb915987d8ad709d55dfe3c508f7799",
+      "checksum": "a8ed6f46cab1962507ecff9fba9a1b2f003554444588336fa038c0a1419f575c",
       "source": "https://github.com/PlayerCloudConnect/PCC"
     },
     {
@@ -4008,15 +4022,15 @@
     {
       "name": "FBNeo PS5",
       "filename": "PPSA99924.zip",
-      "url": "https://github.com/MisterTemaki/fbneo-ps5/releases/download/v2.5/FBNeoPS5-v2.5-PPSA99924.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA99924/v2.5/PPSA99924.zip",
+      "url": "https://github.com/MisterTemaki/fbneo-ps5/releases/download/v2.6/FBNeoPS5-v2.6-PPSA99924.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA99924/v2.6/PPSA99924.zip",
       "description": "FinalBurn Neo (arcade) as a native PS5 app.",
-      "version": "v2.5",
+      "version": "v2.6",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA99924",
       "author": "MisterTemaki",
-      "checksum": "c9943b1f2e586ea1ae542e528bb0d3d1bcb4e7c915c2c9724602bc1b902b2e4b",
+      "checksum": "d5351da74efcf6976f4431b8d2fca297bfdfdca63c4e698828ec60fb033ca1c1",
       "source": "https://github.com/MisterTemaki/fbneo-ps5"
     },
     {
