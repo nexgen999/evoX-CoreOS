@@ -17,6 +17,18 @@
       <pubDate>v1.0</pubDate>
     </item>
     <item>
+      <title>[Payloads] Garlic-Savemgr V2.0</title>
+      <link/>
+      <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
+      <pubDate>garlic-savemgr</pubDate>
+    </item>
+    <item>
+      <title>[Payloads] Garlic-Worker V1.6.6</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_saves/garlic-worker/v1.6.6/garlic-worker_v1.6.6.elf</link>
+      <description>Garlic worker payload component.</description>
+      <pubDate>v1.6.6</pubDate>
+    </item>
+    <item>
       <title>[Payloads] Savemnt-Offset-Dumper V1.0.0</title>
       <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_saves/savemnt-offset-dumper/1.0.0/savemnt-offset-dumper_v1.0.0.elf</link>
       <description>Offset dumper for save mounting utilities.</description>
@@ -467,6 +479,12 @@
       <pubDate>v1.2.9</pubDate>
     </item>
     <item>
+      <title>[Payloads] Np-Fake-Signin-Ps5</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/PS5_Activation/np-fake-signin/v1.4/np-fake-signin-ps5.elf</link>
+      <description>Fake activate PS5 without PSN.</description>
+      <pubDate>v1.4</pubDate>
+    </item>
+    <item>
       <title>[Payloads] Ps5-Fan-Control V0.3</title>
       <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_fan/ps5-fan-control/v0.3/ps5-fan-control_v0.3.elf</link>
       <description>Small PS5 daemon payload ELF that sets the system fan temperature.</description>
@@ -771,18 +789,6 @@
       <link/>
       <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
       <pubDate>PoorDS4</pubDate>
-    </item>
-    <item>
-      <title>[Payloads] Garlic-Worker V1.5.6</title>
-      <link/>
-      <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
-      <pubDate>garlic-worker</pubDate>
-    </item>
-    <item>
-      <title>[Payloads] Garlic-Savemgr V2.0</title>
-      <link/>
-      <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
-      <pubDate>garlic-savemgr</pubDate>
     </item>
     <item>
       <title>[Payloads] Ps5X360 V0.5.7</title>
@@ -1160,7 +1166,7 @@
       <title>[ProsperoStore] Cyberworld Endless</title>
       <link>https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless</link>
       <description>A Battle Network roguelike: a new net every run, with viruses, Navis and chips from BN4, BN5 and BN6, and the Net Square online. It plays the original games from your own ROMs.</description>
-      <pubDate>0.29.1</pubDate>
+      <pubDate>0.29.2</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] Playden</title>
@@ -1184,7 +1190,7 @@
       <title>[ProsperoStore] PS5Upload Play</title>
       <link>https://github.com/phantomptr/ps5upload</link>
       <description>Play a friend's PS5 game on your own PS5 with your controller. Open or join Play Rooms, chat and talk with the room, and set up Remote Play from the couch.</description>
-      <pubDate>13.1.52</pubDate>
+      <pubDate>13.1.53</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] Zork I-II-III</title>
@@ -1328,7 +1334,7 @@
       <title>[ProsperoStore] FL 27 &amp; PES 21</title>
       <link>https://github.com/youss17x/SP-FL-27-PS5</link>
       <description>Runs SP Football Life 2027 &amp; eFootball PES 2021 on PS5 with L1/R1 switcher, built-in Voice Chat (DualSense &amp; Headsets), Sider 7 (L3+R3), NOBK &amp; PESBUL Online, FPS/Ping HUD, PS5 Keyboard, Patch...</description>
-      <pubDate>1.3.0</pubDate>
+      <pubDate>1.3.1</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] PS5NAS</title>
@@ -1520,7 +1526,7 @@
       <title>[ProsperoStore] MCVR</title>
       <link>https://github.com/Shadow1363/MCVR</link>
       <description>Minecraft Java on PS5 with up to four players in local or online split screen, native PS VR2 and Sense controllers, up to 120 fps and shaders. Requires Java Edition.</description>
-      <pubDate>0.9</pubDate>
+      <pubDate>0.9.2</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] Stremio Plus</title>
@@ -1591,7 +1597,7 @@
     <item>
       <title>[ProsperoStore] Disc Dumper</title>
       <link>https://github.com/Spolaryzowany/Disc-Dumper-PS5</link>
-      <description>Copies the disc in the drive to an ISO image, a ZIP archive or a folder, with MD5 and SHA-256 checksums and retry of unreadable sectors.</description>
+      <description>Dumps DVD discs to an ISO image, a ZIP archive or a folder, with MD5 and SHA-256 checksums and retry of unreadable sectors.</description>
       <pubDate>01.000.000</pubDate>
     </item>
     <item>
@@ -1658,7 +1664,7 @@
       <title>[ProsperoStore] ApazPlayer</title>
       <link>https://github.com/apazplayertv/apazplayer-ps5</link>
       <description>Fast native 4K 60fps IPTV player (M3U/Xtream) for PS5 up to FW 14.00/14.10 — 11 languages, 1-Year Free License, EPG, VOD &amp; 1-scan QR setup.</description>
-      <pubDate>1.0.28</pubDate>
+      <pubDate>1.0.29</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] ProsperoBlox</title>

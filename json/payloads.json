@@ -24,6 +24,26 @@
       "source": "https://github.com/hgr9519/ps5-wallpaper-modd/releases"
     },
     {
+      "name": "Garlic-Savemgr V2.0",
+      "filename": "garlic-savemgr_v2.0.elf",
+      "url": "",
+      "local_path": "payloads/ps5_saves/garlic-savemgr/v2.0/garlic-savemgr_v2.0.elf",
+      "description": "Récupéré depuis le stockage local (Interne / Fallback)",
+      "version": "garlic-savemgr",
+      "checksum": "805902a1ef3d54854850518b11602e0ab973192e0338fc30b28a3a9e4aae5be6"
+    },
+    {
+      "name": "Garlic-Worker V1.6.6",
+      "filename": "garlic-worker_v1.6.6.elf",
+      "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_saves/garlic-worker/v1.6.6/garlic-worker_v1.6.6.elf",
+      "local_path": "payloads/ps5_saves/garlic-worker/v1.6.6/garlic-worker_v1.6.6.elf",
+      "description": "Garlic worker payload component.",
+      "version": "v1.6.6",
+      "category": "PS5 Saves",
+      "checksum": "4dc08204d76809500037bdecb4050c61bbdd210396cee5c4b08692e898253660",
+      "source": "https://git.etawen.dev/earthonion/garlic-worker/releases"
+    },
+    {
       "name": "Savemnt-Offset-Dumper V1.0.0",
       "filename": "savemnt-offset-dumper_v1.0.0.elf",
       "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_saves/savemnt-offset-dumper/1.0.0/savemnt-offset-dumper_v1.0.0.elf",
@@ -764,7 +784,7 @@
       "description": "Connect your Bluetooth controllers to your PS5 console.",
       "version": "Source-Fixe",
       "category": "PS5 Pad Utility",
-      "checksum": "9fdd7e4a29dd1d6ceb94b862ed98a5a91b8f22a5d131bf639526da35be122b07",
+      "checksum": "1fada24ad6f9bd4b6facb1b4e362969f810f833a55308ba32a9c12731dab8736",
       "source": "https://github.com/nexgen999/evoX-CoreOS/blob/main/internal/payloads/ps5_pad_utility/AnyPad-PS5/v0.6.0/AnyPad-PS5_v0.6.0.elf"
     },
     {
@@ -841,6 +861,17 @@
       "category": "PS5 Pkg Tool",
       "checksum": "6946d52c6c04a3f43d3141a505394ba8e0c6923f17fe471054e11567c9a526c7",
       "source": "https://github.com/Loopayeh/pkg-sender/releases"
+    },
+    {
+      "name": "Np-Fake-Signin-Ps5",
+      "filename": "np-fake-signin-ps5.elf",
+      "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/PS5_Activation/np-fake-signin/v1.4/np-fake-signin-ps5.elf",
+      "local_path": "payloads/PS5_Activation/np-fake-signin/v1.4/np-fake-signin-ps5.elf",
+      "description": "Fake activate PS5 without PSN.",
+      "version": "v1.4",
+      "category": "PS5 Activation",
+      "checksum": "9ec8562b3e3f6508071e280037e225371d8a6c297e74b8ae4d240e357ee38eca",
+      "source": "https://git.etawen.dev/earthonion/np-fake-signin/releases"
     },
     {
       "name": "Ps5-Fan-Control V0.3",
@@ -1360,24 +1391,6 @@
       "description": "Récupéré depuis le stockage local (Interne / Fallback)",
       "version": "PoorDS4",
       "checksum": "e1b9f257f51678a977edaeafd4ca1f8a03e9df0afda7d5dd84435841fa20795d"
-    },
-    {
-      "name": "Garlic-Worker V1.5.6",
-      "filename": "garlic-worker_v1.5.6.elf",
-      "url": "",
-      "local_path": "payloads/ps5_saves/garlic-worker/v1.5.6/garlic-worker_v1.5.6.elf",
-      "description": "Récupéré depuis le stockage local (Interne / Fallback)",
-      "version": "garlic-worker",
-      "checksum": "9cee1b261cc257e08997c0da109109b24d829c362117ebb293f277087033f5c2"
-    },
-    {
-      "name": "Garlic-Savemgr V2.0",
-      "filename": "garlic-savemgr_v2.0.elf",
-      "url": "",
-      "local_path": "payloads/ps5_saves/garlic-savemgr/v2.0/garlic-savemgr_v2.0.elf",
-      "description": "Récupéré depuis le stockage local (Interne / Fallback)",
-      "version": "garlic-savemgr",
-      "checksum": "805902a1ef3d54854850518b11602e0ab973192e0338fc30b28a3a9e4aae5be6"
     },
     {
       "name": "Ps5X360 V0.5.7",

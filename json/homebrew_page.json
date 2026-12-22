@@ -46,15 +46,15 @@
     {
       "name": "Cyberworld Endless",
       "filename": "CWEN00001.zip",
-      "url": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.29.1/cyberworld-endless-ps5.zip",
-      "local_path": "downloads/apps/homebrew_page/game/CWEN00001/0.29.1/CWEN00001.zip",
+      "url": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.29.2/cyberworld-endless-ps5.zip",
+      "local_path": "downloads/apps/homebrew_page/game/CWEN00001/0.29.2/CWEN00001.zip",
       "description": "A Battle Network roguelike: a new net every run, with viruses, Navis and chips from BN4, BN5 and BN6, and the Net Square online. It plays the original games from your own ROMs.",
-      "version": "0.29.1",
+      "version": "0.29.2",
       "category": "Games",
       "kind": "game",
       "titleid": "CWEN00001",
       "author": "Saschb2b",
-      "checksum": "982480db544b2a17987d1a844542e138bea6e6a313bbbcf88a7663c978331c4e",
+      "checksum": "0664e4bd5fd880f94be937e64c955db302136671f7fe86c6a492c11cdff9bc4f",
       "source": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless"
     },
     {
@@ -102,15 +102,15 @@
     {
       "name": "PS5Upload Play",
       "filename": "FAKE99261.zip",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.52/PS5Upload-Play-FAKE99261-13.1.52.zip",
-      "local_path": "downloads/apps/homebrew_page/app/FAKE99261/13.1.52/FAKE99261.zip",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.53/PS5Upload-Play-FAKE99261-13.1.53.zip",
+      "local_path": "downloads/apps/homebrew_page/app/FAKE99261/13.1.53/FAKE99261.zip",
       "description": "Play a friend's PS5 game on your own PS5 with your controller. Open or join Play Rooms, chat and talk with the room, and set up Remote Play from the couch.",
-      "version": "13.1.52",
+      "version": "13.1.53",
       "category": "Apps",
       "kind": "app",
       "titleid": "FAKE99261",
       "author": "phantomptr",
-      "checksum": "1b9434fbba8098cd3d06376a26887a7b6abf1df3436e2e3a53f44d2d4103befd",
+      "checksum": "75f8802b1099566d186609c5920c3d5f4baf1d13d70e3aa064ea1398a5815921",
       "source": "https://github.com/phantomptr/ps5upload"
     },
     {
@@ -438,15 +438,15 @@
     {
       "name": "FL 27 & PES 21",
       "filename": "PPSA27027.zip",
-      "url": "https://github.com/youss17x/SP-FL-27-PS5/releases/download/v1.3.0/PPSA27027-FL27-PES21-PS5-v1.3.0.zip",
-      "local_path": "downloads/apps/homebrew_page/game/PPSA27027/1.3.0/PPSA27027.zip",
+      "url": "https://github.com/youss17x/SP-FL-27-PS5/releases/download/v1.3.1/PPSA27027-FL27-PES21-PS5-v1.3.1.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA27027/1.3.1/PPSA27027.zip",
       "description": "Runs SP Football Life 2027 & eFootball PES 2021 on PS5 with L1/R1 switcher, built-in Voice Chat (DualSense & Headsets), Sider 7 (L3+R3), NOBK & PESBUL Online, FPS/Ping HUD, PS5 Keyboard, Patch...",
-      "version": "1.3.0",
+      "version": "1.3.1",
       "category": "Games",
       "kind": "game",
       "titleid": "PPSA27027",
       "author": "Youss Riaal",
-      "checksum": "6a84d3c05e2a68f728d0d03b5ee99763d2c3c190f9780955d884630e119aa8c1",
+      "checksum": "512b93163a70339654a1676ac1238a67ac0e5e659bfacf9990969879532fcd3e",
       "source": "https://github.com/youss17x/SP-FL-27-PS5"
     },
     {
@@ -886,15 +886,15 @@
     {
       "name": "MCVR",
       "filename": "PPSA73642.zip",
-      "url": "https://github.com/Shadow1363/MCVR/releases/download/v0.9/PPSA73642.zip",
-      "local_path": "downloads/apps/homebrew_page/game/PPSA73642/0.9/PPSA73642.zip",
+      "url": "https://github.com/Shadow1363/MCVR/releases/download/v0.9.2/PPSA73642.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA73642/0.9.2/PPSA73642.zip",
       "description": "Minecraft Java on PS5 with up to four players in local or online split screen, native PS VR2 and Sense controllers, up to 120 fps and shaders. Requires Java Edition.",
-      "version": "0.9",
+      "version": "0.9.2",
       "category": "Games",
       "kind": "game",
       "titleid": "PPSA73642",
       "author": "Tom",
-      "checksum": "70dc904bc3d335d98c5a6db32d080aaf41461e6cfed04a832910dfd99eff03d4",
+      "checksum": "714e280f7c2b3fc662a9088885717b1daba0e55b2f589d7f506c364b781de73f",
       "source": "https://github.com/Shadow1363/MCVR"
     },
     {
@@ -1056,7 +1056,7 @@
       "filename": "PPSA77450.zip",
       "url": "https://github.com/Spolaryzowany/Disc-Dumper-PS5/releases/download/01.000.000/PPSA77450.zip",
       "local_path": "downloads/apps/homebrew_page/tool/PPSA77450/01.000.000/PPSA77450.zip",
-      "description": "Copies the disc in the drive to an ISO image, a ZIP archive or a folder, with MD5 and SHA-256 checksums and retry of unreadable sectors.",
+      "description": "Dumps DVD discs to an ISO image, a ZIP archive or a folder, with MD5 and SHA-256 checksums and retry of unreadable sectors.",
       "version": "01.000.000",
       "category": "Tools",
       "kind": "tool",
@@ -1208,15 +1208,15 @@
     {
       "name": "ApazPlayer",
       "filename": "PPSA88127.zip",
-      "url": "https://github.com/apazplayertv/apazplayer-ps5/releases/download/v1.0.28/ApazPlayer-PS5-1.0.28-PPSA88127.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA88127/1.0.28/PPSA88127.zip",
+      "url": "https://github.com/apazplayertv/apazplayer-ps5/releases/download/v1.0.29/ApazPlayer-PS5-1.0.29-PPSA88127.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA88127/1.0.29/PPSA88127.zip",
       "description": "Fast native 4K 60fps IPTV player (M3U/Xtream) for PS5 up to FW 14.00/14.10 — 11 languages, 1-Year Free License, EPG, VOD & 1-scan QR setup.",
-      "version": "1.0.28",
+      "version": "1.0.29",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA88127",
       "author": "ApazPlayer",
-      "checksum": "4eba4090ddaa5b4cf4c8e80856917427f6d3032b8dab13514e486f8b29b108c6",
+      "checksum": "41ea7934c5c1e0d8c6a675b90ea704679fae10a708feaf2d255bd29277d21db5",
       "source": "https://github.com/apazplayertv/apazplayer-ps5"
     },
     {

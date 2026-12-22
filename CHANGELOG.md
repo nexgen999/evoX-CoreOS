@@ -1,5 +1,16 @@
 # 📜 Journal des Mises à Jour (Changelog)
 
+## Build du 22/12/2026 à 06:58
+* **PAYLOADS**
+  * `Garlic-Worker V1.6.6` (v1.6.6) - *Nouveau*
+  * `Np-Fake-Signin-Ps5` (v1.4) - *Nouveau*
+* **HOMEBREW_PAGE**
+  * `Cyberworld Endless` (0.29.2) - *Mise à jour (Précédent: 0.29.1)*
+  * `PS5Upload Play` (13.1.53) - *Mise à jour (Précédent: 13.1.52)*
+  * `FL 27 & PES 21` (1.3.1) - *Mise à jour (Précédent: 1.3.0)*
+  * `MCVR` (0.9.2) - *Mise à jour (Précédent: 0.9)*
+  * `ApazPlayer` (1.0.29) - *Mise à jour (Précédent: 1.0.28)*
+
 ## Build du 22/12/2026 à 00:36
 * **PAYLOADS**
   * `Ps5-Ezremote-Client V2.24` (2.24) - *Nouveau*

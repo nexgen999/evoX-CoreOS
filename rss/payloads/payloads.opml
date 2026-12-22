@@ -6,6 +6,8 @@
   <body>
     <outline text="Ps5-Custom-Tool-Manager- Vcustom" title="Ps5-Custom-Tool-Manager- Vcustom" type="rss" xmlUrl="https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_themes-avatars/PS5-Custom-Tool-Manager-/Custom/PS5-Custom-Tool-Manager-_vCustom.elf" description="Custom manager tool for PS5 personalization."/>
     <outline text="Ps5-Wallpaper-Modd V1.0" title="Ps5-Wallpaper-Modd V1.0" type="rss" xmlUrl="https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_themes-avatars/ps5-wallpaper-modd/v1.0/ps5-wallpaper-modd_v1.0.elf" description="Wallpaper modification utility for PS5."/>
+    <outline text="Garlic-Savemgr V2.0" title="Garlic-Savemgr V2.0" type="rss" xmlUrl="" description="Récupéré depuis le stockage local (Interne / Fallback)"/>
+    <outline text="Garlic-Worker V1.6.6" title="Garlic-Worker V1.6.6" type="rss" xmlUrl="https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_saves/garlic-worker/v1.6.6/garlic-worker_v1.6.6.elf" description="Garlic worker payload component."/>
     <outline text="Savemnt-Offset-Dumper V1.0.0" title="Savemnt-Offset-Dumper V1.0.0" type="rss" xmlUrl="https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_saves/savemnt-offset-dumper/1.0.0/savemnt-offset-dumper_v1.0.0.elf" description="Offset dumper for save mounting utilities."/>
     <outline text="Cheatrunner V0.18" title="Cheatrunner V0.18" type="rss" xmlUrl="" description="Récupéré depuis le stockage local (Interne / Fallback)"/>
     <outline text="Common Fps Ps5 V1.2.6" title="Common Fps Ps5 V1.2.6" type="rss" xmlUrl="https://nexgen999.github.io/evoX-CoreOS/payloads/PS5_Overlay/Common-FPS-for-PS5/v1.2.6/Common_FPS_PS5_v1.2.6.elf" description="A lightweight, open-source real-time FPS counter for PlayStation 5."/>
@@ -81,6 +83,7 @@
     <outline text="Phu-Sandbox.Exit V1.0" title="Phu-Sandbox.Exit V1.0" type="rss" xmlUrl="https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_emulator/PHU-Sandbox.Exit/Source-Fixe/PHU-Sandbox.Exit_v1.0.elf" description="addon for Markus-PHU Emupack"/>
     <outline text="Pkg-Manager V1.5.1" title="Pkg-Manager V1.5.1" type="rss" xmlUrl="https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_pkg_tool/ps5-pkg-manager/v1.5.1/pkg-manager_v1.5.1.elf" description="A clean and intuitive package manager for PlayStation 5"/>
     <outline text="Pkg-Receiver V1.2.9" title="Pkg-Receiver V1.2.9" type="rss" xmlUrl="https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_pkg_tool/pkg-receiver/v1.2.9/pkg-receiver_v1.2.9.elf" description="A package manager for PlayStation 5 need PkgSender android app or windows app"/>
+    <outline text="Np-Fake-Signin-Ps5" title="Np-Fake-Signin-Ps5" type="rss" xmlUrl="https://nexgen999.github.io/evoX-CoreOS/payloads/PS5_Activation/np-fake-signin/v1.4/np-fake-signin-ps5.elf" description="Fake activate PS5 without PSN."/>
     <outline text="Ps5-Fan-Control V0.3" title="Ps5-Fan-Control V0.3" type="rss" xmlUrl="https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_fan/ps5-fan-control/v0.3/ps5-fan-control_v0.3.elf" description="Small PS5 daemon payload ELF that sets the system fan temperature."/>
     <outline text="Fan Target 75C V0.1" title="Fan Target 75C V0.1" type="rss" xmlUrl="https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_fan/fan_target/0.1/fan_target_75c_v0.1.elf" description="fan_target keeps the PS5 fan controller at a selected target temperature while leaving the console"/>
     <outline text="Fan Target 85C V0.1" title="Fan Target 85C V0.1" type="rss" xmlUrl="https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_fan/fan_target/0.1/fan_target_85c_v0.1.elf" description="fan_target keeps the PS5 fan controller at a selected target temperature while leaving the console"/>
@@ -132,8 +135,6 @@
     <outline text="Web-File-Mgr-V1.10" title="Web-File-Mgr-V1.10" type="rss" xmlUrl="" description="Récupéré depuis le stockage local (Interne / Fallback)"/>
     <outline text="Kura V1.6.60" title="Kura V1.6.60" type="rss" xmlUrl="" description="Récupéré depuis le stockage local (Interne / Fallback)"/>
     <outline text="Poords4Rc51 V0.1.0-Rc51" title="Poords4Rc51 V0.1.0-Rc51" type="rss" xmlUrl="" description="Récupéré depuis le stockage local (Interne / Fallback)"/>
-    <outline text="Garlic-Worker V1.5.6" title="Garlic-Worker V1.5.6" type="rss" xmlUrl="" description="Récupéré depuis le stockage local (Interne / Fallback)"/>
-    <outline text="Garlic-Savemgr V2.0" title="Garlic-Savemgr V2.0" type="rss" xmlUrl="" description="Récupéré depuis le stockage local (Interne / Fallback)"/>
     <outline text="Ps5X360 V0.5.7" title="Ps5X360 V0.5.7" type="rss" xmlUrl="" description="Récupéré depuis le stockage local (Interne / Fallback)"/>
     <outline text="Ps5 Overlay Shellui" title="Ps5 Overlay Shellui" type="rss" xmlUrl="" description="Récupéré depuis le stockage local (Interne / Fallback)"/>
     <outline text="Ps5 Overlay" title="Ps5 Overlay" type="rss" xmlUrl="" description="Récupéré depuis le stockage local (Interne / Fallback)"/>
