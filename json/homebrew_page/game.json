@@ -18,15 +18,15 @@
     {
       "name": "Cyberworld Endless",
       "filename": "CWEN00001.zip",
-      "url": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.29.0/cyberworld-endless-ps5.zip",
-      "local_path": "downloads/apps/homebrew_page/game/CWEN00001/0.29.0/CWEN00001.zip",
+      "url": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.29.1/cyberworld-endless-ps5.zip",
+      "local_path": "downloads/apps/homebrew_page/game/CWEN00001/0.29.1/CWEN00001.zip",
       "description": "A Battle Network roguelike: a new net every run, with viruses, Navis and chips from BN4, BN5 and BN6, and the Net Square online. It plays the original games from your own ROMs.",
-      "version": "0.29.0",
+      "version": "0.29.1",
       "category": "Games",
       "kind": "game",
       "titleid": "CWEN00001",
       "author": "Saschb2b",
-      "checksum": "2dbb2f3cc6104dc0bc221b00e174bd4cbca4f8edc648386eacffdac294733b8f",
+      "checksum": "982480db544b2a17987d1a844542e138bea6e6a313bbbcf88a7663c978331c4e",
       "source": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless"
     },
     {
@@ -606,15 +606,15 @@
     {
       "name": "Xerenge (Burnout Revenge)",
       "filename": "PPSA92006.zip",
-      "url": "https://github.com/bystritskiy/xerenge-ps5/releases/download/01.001.000/Xerenge-PS5-01.001.000.zip",
-      "local_path": "downloads/apps/homebrew_page/game/PPSA92006/01.001.000/PPSA92006.zip",
+      "url": "https://github.com/bystritskiy/xerenge-ps5/releases/download/01.002.000/Xerenge-PS5-01.002.000.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA92006/01.002.000/PPSA92006.zip",
       "description": "Burnout Revenge (Xbox 360), recompiled to run natively on PS5. Bring your own disc.",
-      "version": "01.001.000",
+      "version": "01.002.000",
       "category": "Games",
       "kind": "game",
       "titleid": "PPSA92006",
       "author": "bystritskiy",
-      "checksum": "2f63e29b657f262fea5f40d183fca7749961142c3ea82d1758016c023456e475",
+      "checksum": "26b269915db4db332fc733b3b72a46c6e46a1eb4781c55e12284bf621678bb65",
       "source": "https://github.com/bystritskiy/xerenge-ps5"
     },
     {
@@ -1682,6 +1682,20 @@
       "source": "https://github.com/mshivam019/fh-ps5"
     },
     {
+      "name": "Homebrew Mania",
+      "filename": "PPSA99707.zip",
+      "url": "https://github.com/ryonsagain/Homebrew-Mania-PS5/releases/download/v1.0.1/Homebrew-Mania-PS5-v1.0.1.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA99707/1.0.1/PPSA99707.zip",
+      "description": "Native PS5 four-panel rhythm game with SM/SSC charts, multiplayer, doubles, L-TEK pad support, workout mode, and optional GrooveStats.",
+      "version": "1.0.1",
+      "category": "Games",
+      "kind": "game",
+      "titleid": "PPSA99707",
+      "author": "ryonsagain",
+      "checksum": "40cd5081a5dbfdd9efd42d4470353b985106a23f96e06584b44975238d66a665",
+      "source": "https://github.com/ryonsagain/Homebrew-Mania-PS5"
+    },
+    {
       "name": "OpenRCT2 Native Port",
       "filename": "PPSA99728.zip",
       "url": "https://github.com/lowbit/ps5-openrct2/releases/download/v1.0.0/PPSA99728.zip",
@@ -1726,15 +1740,15 @@
     {
       "name": "ProsperoCraft",
       "filename": "PPSA99874.zip",
-      "url": "https://github.com/mateo-cogeanu/ProsperoCraft/releases/download/01.000.316/PPSA99874.zip",
-      "local_path": "downloads/apps/homebrew_page/game/PPSA99874/01.000.316/PPSA99874.zip",
+      "url": "https://github.com/mateo-cogeanu/ProsperoCraft/releases/download/01.000.330/PPSA99874.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA99874/01.000.330/PPSA99874.zip",
       "description": "Minecraft Java runs natively on PS5 with a Native Java 25 Runtime. Java ownership required. GUI: mihawk-99/PS5_VKHomebrewUI; icons: MultiMC/Prism.",
-      "version": "01.000.316",
+      "version": "01.000.330",
       "category": "Games",
       "kind": "game",
       "titleid": "PPSA99874",
       "author": "mateo-cogeanu",
-      "checksum": "2d85a2fabd172f73efbf06e164cfe193f5778b13aa8eef3ac49d07c2e5f78af1",
+      "checksum": "3d075484a0f536e0f4eaf02574593202582c969cc4c29a122798335b8c390e4f",
       "source": "https://github.com/mateo-cogeanu/ProsperoCraft"
     },
     {

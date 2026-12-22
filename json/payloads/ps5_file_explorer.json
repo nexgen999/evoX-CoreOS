@@ -2,14 +2,14 @@
   "name": "PS5 File Explorer",
   "payloads": [
     {
-      "name": "Bfpilot V0.5.0",
-      "filename": "BFpilot_v0.5.0.elf",
-      "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_file_explorer/BFpilot/v0.5.0/BFpilot_v0.5.0.elf",
-      "local_path": "payloads/ps5_file_explorer/BFpilot/v0.5.0/BFpilot_v0.5.0.elf",
+      "name": "Bfpilot V0.5.1",
+      "filename": "BFpilot_v0.5.1.elf",
+      "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_file_explorer/BFpilot/v0.5.1/BFpilot_v0.5.1.elf",
+      "local_path": "payloads/ps5_file_explorer/BFpilot/v0.5.1/BFpilot_v0.5.1.elf",
       "description": "BFpilot is a lightweight PS5 payload that serves a browser-based file manager.",
-      "version": "v0.5.0",
+      "version": "v0.5.1",
       "category": "PS5 File Explorer",
-      "checksum": "a27b950bc3465f998bc83ab63770be5441327a19f2c4f9b0e93188f3a7920bfd",
+      "checksum": "5056adf7ee1a1d3b8d46aefec8ba660e63616b2ce6d9cae8fb5dceaca40a3b56",
       "source": "https://github.com/ItsBlurf/BFpilot/releases"
     },
     {

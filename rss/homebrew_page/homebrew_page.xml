@@ -26,7 +26,7 @@
       <title>Cyberworld Endless</title>
       <link>https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless</link>
       <description>A Battle Network roguelike: a new net every run, with viruses, Navis and chips from BN4, BN5 and BN6, and the Net Square online. It plays the original games from your own ROMs.</description>
-      <pubDate>0.29.0</pubDate>
+      <pubDate>0.29.1</pubDate>
     </item>
     <item>
       <title>Playden</title>
@@ -122,7 +122,7 @@
       <title>PC5</title>
       <link>https://github.com/bornaradusin/PC5</link>
       <description>Launcher for your own PC games via Wine, DXVK and VKD3D-Proton: console or USB installs, Steam emulator, covers, DualSense, up to four players, web page, crash reports and updates.</description>
-      <pubDate>2.7.0</pubDate>
+      <pubDate>2.7.1</pubDate>
     </item>
     <item>
       <title>Home5</title>
@@ -455,6 +455,12 @@
       <pubDate>01.004.002</pubDate>
     </item>
     <item>
+      <title>Disc Dumper</title>
+      <link>https://github.com/Spolaryzowany/Disc-Dumper-PS5</link>
+      <description>Copies the disc in the drive to an ISO image, a ZIP archive or a folder, with MD5 and SHA-256 checksums and retry of unreadable sectors.</description>
+      <pubDate>01.000.000</pubDate>
+    </item>
+    <item>
       <title>Stremio</title>
       <link>https://github.com/Sp9nky/unofficial-stremio-ps5-port</link>
       <description>Unofficial Stremio client for the PS5</description>
@@ -517,14 +523,14 @@
     <item>
       <title>ApazPlayer</title>
       <link>https://github.com/apazplayertv/apazplayer-ps5</link>
-      <description>Fast native 4K 60fps IPTV player (M3U/Xtream) built for DualSense — 1-Year Free PS5 License, EPG, Catch-up, VOD, Multiview &amp; 1-scan QR phone setup.</description>
-      <pubDate>1.0.27</pubDate>
+      <description>Fast native 4K 60fps IPTV player (M3U/Xtream) for PS5 up to FW 14.00/14.10 — 11 languages, 1-Year Free License, EPG, VOD &amp; 1-scan QR setup.</description>
+      <pubDate>1.0.28</pubDate>
     </item>
     <item>
       <title>ProsperoBlox</title>
       <link>https://github.com/donoigabriel6-a11y/ProsperoBlox</link>
       <description>Runs Roblox natively on a jailbroken PS5, with Roblox's own x86-64 library and an ARM64 fallback, from your own APK or XAPK (not included), with keyboard, mouse, an FPS counter and full 1080p...</description>
-      <pubDate>v1.1.3</pubDate>
+      <pubDate>v1.1.4</pubDate>
     </item>
     <item>
       <title>Call of Duty 3</title>
@@ -578,7 +584,7 @@
       <title>Xerenge (Burnout Revenge)</title>
       <link>https://github.com/bystritskiy/xerenge-ps5</link>
       <description>Burnout Revenge (Xbox 360), recompiled to run natively on PS5. Bring your own disc.</description>
-      <pubDate>01.001.000</pubDate>
+      <pubDate>01.002.000</pubDate>
     </item>
     <item>
       <title>Pokémon Prosperous Platinum</title>
@@ -863,10 +869,16 @@
       <pubDate>1.1.0</pubDate>
     </item>
     <item>
+      <title>OdinStation</title>
+      <link>https://github.com/JJBurtenshaw/OdinStation-PS5</link>
+      <description>Odin, the Sega Hikaru and Gaelco 3D arcade emulator, ported to jailbroken PS5 with Vulkan</description>
+      <pubDate>1.0.0</pubDate>
+    </item>
+    <item>
       <title>Breath of the Wild VR</title>
       <link>https://github.com/Papyszoo/botw-bettervr-ps5</link>
-      <description>Plays your Breath of the Wild dump in PS VR2 with Sense controllers via Crementif's BetterVR 1.0.0 in Cemu (experimental; firmware 5.50, 7.61, 8.40, 9.00, 10.00, 11.60, 12.40, 13.60; tested 13.60).</description>
-      <pubDate>0.9.0</pubDate>
+      <description>Plays your Breath of the Wild dump in VR on PS VR2 with the Sense controllers: Crementif's BetterVR 1.0.3 running in Cemu on the console itself, no PC (firmware 5.50, 7.61, 8.40, 9.00, 10.00...</description>
+      <pubDate>1.0.0</pubDate>
     </item>
     <item>
       <title>DriftCheck</title>
@@ -896,7 +908,7 @@
       <title>ProsperoLight</title>
       <link>https://github.com/BlackBearRevived/ProsperoLight</link>
       <description>Unofficial Moonlight game streaming port for PS5.</description>
-      <pubDate>1.000.350</pubDate>
+      <pubDate>1.000.380</pubDate>
     </item>
     <item>
       <title>ProsperoTV</title>
@@ -950,7 +962,7 @@
       <title>Media Player Classic PS5</title>
       <link>https://github.com/MisterTemaki/MediaPlayerClassicPS5</link>
       <description>Media Player Classic Home Cinema's window and controls as a native PS5 app, playing local, USB, SMB and network media with FFmpeg.</description>
-      <pubDate>1.7.1</pubDate>
+      <pubDate>1.7.2</pubDate>
     </item>
     <item>
       <title>ProsperoEden (Mirror)</title>
@@ -968,7 +980,7 @@
       <title>Mariachii</title>
       <link>https://github.com/mihawk-99/PS5_Mariachii</link>
       <description>Mariachii is an independent Switch 2 emulator for PS5 and PS5 Pro with a purpose-built core that uses high-level emulation (HLE) without guest firmware or game decryption keys.</description>
-      <pubDate>01.000.002</pubDate>
+      <pubDate>01.000.003</pubDate>
     </item>
     <item>
       <title>reSOT (Prince of Persia: The Sands of Time)</title>
@@ -1052,7 +1064,7 @@
       <title>ORION Media Center</title>
       <link>https://github.com/XeN-Made/Orion-Media-Center</link>
       <description>A launcher that shows your PS5 and PS4 games, homebrew, media apps and emulated games in one library, with box art, tabs, themes and autoboot.</description>
-      <pubDate>01.201.000</pubDate>
+      <pubDate>01.202.000</pubDate>
     </item>
     <item>
       <title>Mupen64Plus PS5</title>
@@ -1400,7 +1412,7 @@
       <title>Ghost VR</title>
       <link>https://github.com/theghostonline1/Ghost-VR</link>
       <description>PS4 PS VR, PC VR, flat PC and Quest games on PS VR2, from one app on the PS5.</description>
-      <pubDate>1.4.6</pubDate>
+      <pubDate>1.4.9</pubDate>
     </item>
     <item>
       <title>Ghost Launcher</title>
@@ -1613,6 +1625,12 @@
       <pubDate>1.3.17</pubDate>
     </item>
     <item>
+      <title>Homebrew Mania</title>
+      <link>https://github.com/ryonsagain/Homebrew-Mania-PS5</link>
+      <description>Native PS5 four-panel rhythm game with SM/SSC charts, multiplayer, doubles, L-TEK pad support, workout mode, and optional GrooveStats.</description>
+      <pubDate>1.0.1</pubDate>
+    </item>
+    <item>
       <title>Punktfunk</title>
       <link>https://github.com/punktfunk/client-ps5</link>
       <description>Low-latency game and desktop streaming from a Punktfunk host, up to 4K at 120 Hz with HDR10 and DualSense rumble and adaptive triggers.</description>
@@ -1694,7 +1712,7 @@
       <title>ProsperoCraft</title>
       <link>https://github.com/mateo-cogeanu/ProsperoCraft</link>
       <description>Minecraft Java runs natively on PS5 with a Native Java 25 Runtime. Java ownership required. GUI: mihawk-99/PS5_VKHomebrewUI; icons: MultiMC/Prism.</description>
-      <pubDate>01.000.316</pubDate>
+      <pubDate>01.000.330</pubDate>
     </item>
     <item>
       <title>RingOut</title>

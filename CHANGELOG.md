@@ -1,5 +1,27 @@
 # 📜 Journal des Mises à Jour (Changelog)
 
+## Build du 22/12/2026 à 00:36
+* **PAYLOADS**
+  * `Ps5-Ezremote-Client V2.24` (2.24) - *Nouveau*
+  * `Bfpilot V0.5.1` (v0.5.1) - *Nouveau*
+  * `Onionhen V1.0.0-Beta9` (onionHEN) - *Mise à jour (Précédent: v1.0.0-beta9)*
+* **HOMEBREW_PAGE**
+  * `Cyberworld Endless` (0.29.1) - *Mise à jour (Précédent: 0.29.0)*
+  * `PC5` (2.7.1) - *Mise à jour (Précédent: 2.7.0)*
+  * `Disc Dumper` (01.000.000) - *Nouveau*
+  * `ApazPlayer` (1.0.28) - *Mise à jour (Précédent: 1.0.27)*
+  * `ProsperoBlox` (v1.1.4) - *Mise à jour (Précédent: v1.1.3)*
+  * `Xerenge (Burnout Revenge)` (01.002.000) - *Mise à jour (Précédent: 01.001.000)*
+  * `OdinStation` (1.0.0) - *Nouveau*
+  * `Breath of the Wild VR` (1.0.0) - *Mise à jour (Précédent: 0.9.0)*
+  * `ProsperoLight` (1.000.380) - *Mise à jour (Précédent: 1.000.350)*
+  * `Media Player Classic PS5` (1.7.2) - *Mise à jour (Précédent: 1.7.1)*
+  * `Mariachii` (01.000.003) - *Mise à jour (Précédent: 01.000.002)*
+  * `ORION Media Center` (01.202.000) - *Mise à jour (Précédent: 01.201.000)*
+  * `Ghost VR` (1.4.9) - *Mise à jour (Précédent: 1.4.6)*
+  * `Homebrew Mania` (1.0.1) - *Nouveau*
+  * `ProsperoCraft` (01.000.330) - *Mise à jour (Précédent: 01.000.316)*
+
 ## Build du 21/12/2026 à 14:49
 * **PAYLOADS**
   * `Fbneo-Ps5 V2.6` (v2.6) - *Nouveau*

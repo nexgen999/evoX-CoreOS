@@ -473,12 +473,12 @@
       "source": "https://github.com/drakmor/ftpsrv/releases"
     },
     {
-      "name": "Ps5-Ezremote-Client V2.23",
-      "filename": "ps5-ezremote-client_v2.23.elf",
-      "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_server/ps5-ezremote-client/2.23/ps5-ezremote-client_v2.23.elf",
-      "local_path": "payloads/ps5_server/ps5-ezremote-client/2.23/ps5-ezremote-client_v2.23.elf",
+      "name": "Ps5-Ezremote-Client V2.24",
+      "filename": "ps5-ezremote-client_v2.24.elf",
+      "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_server/ps5-ezremote-client/2.24/ps5-ezremote-client_v2.24.elf",
+      "local_path": "payloads/ps5_server/ps5-ezremote-client/2.24/ps5-ezremote-client_v2.24.elf",
       "description": "Easy remote client application for PS5.",
-      "version": "2.23",
+      "version": "2.24",
       "category": "PS5 Server",
       "checksum": "fbb4c63904bf5615de0fb143ac25dee5e37fd9381ab1a4852664b9d6a4c54cc0",
       "source": "https://github.com/cy33hc/ps5-ezremote-client/releases"
@@ -764,7 +764,7 @@
       "description": "Connect your Bluetooth controllers to your PS5 console.",
       "version": "Source-Fixe",
       "category": "PS5 Pad Utility",
-      "checksum": "5d1c7e82c3c7626208864657d2a3e4c2a2d6991064a97a8ea502dd2868b6bbd9",
+      "checksum": "9fdd7e4a29dd1d6ceb94b862ed98a5a91b8f22a5d131bf639526da35be122b07",
       "source": "https://github.com/nexgen999/evoX-CoreOS/blob/main/internal/payloads/ps5_pad_utility/AnyPad-PS5/v0.6.0/AnyPad-PS5_v0.6.0.elf"
     },
     {
@@ -962,14 +962,14 @@
       "source": "https://github.com/Soonniicc/kstuff-a53/releases"
     },
     {
-      "name": "Bfpilot V0.5.0",
-      "filename": "BFpilot_v0.5.0.elf",
-      "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_file_explorer/BFpilot/v0.5.0/BFpilot_v0.5.0.elf",
-      "local_path": "payloads/ps5_file_explorer/BFpilot/v0.5.0/BFpilot_v0.5.0.elf",
+      "name": "Bfpilot V0.5.1",
+      "filename": "BFpilot_v0.5.1.elf",
+      "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_file_explorer/BFpilot/v0.5.1/BFpilot_v0.5.1.elf",
+      "local_path": "payloads/ps5_file_explorer/BFpilot/v0.5.1/BFpilot_v0.5.1.elf",
       "description": "BFpilot is a lightweight PS5 payload that serves a browser-based file manager.",
-      "version": "v0.5.0",
+      "version": "v0.5.1",
       "category": "PS5 File Explorer",
-      "checksum": "a27b950bc3465f998bc83ab63770be5441327a19f2c4f9b0e93188f3a7920bfd",
+      "checksum": "5056adf7ee1a1d3b8d46aefec8ba660e63616b2ce6d9cae8fb5dceaca40a3b56",
       "source": "https://github.com/ItsBlurf/BFpilot/releases"
     },
     {
@@ -1074,13 +1074,11 @@
     {
       "name": "Onionhen V1.0.0-Beta9",
       "filename": "onionHEN_v1.0.0-beta9.elf",
-      "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_hen_loader/onionHEN/v1.0.0-beta9/onionHEN_v1.0.0-beta9.elf",
+      "url": "",
       "local_path": "payloads/ps5_hen_loader/onionHEN/v1.0.0-beta9/onionHEN_v1.0.0-beta9.elf",
-      "description": "An all-in-one HEN and Toolbox for PlayStation 5.",
-      "version": "v1.0.0-beta9",
-      "category": "PS5 HEN Loader",
-      "checksum": "f2d4877d42f0a8ecb5595772eea76ecc415da4a71084e89151d745adf32c5515",
-      "source": "https://github.com/aydencharles/onionHEN/releases"
+      "description": "Récupéré depuis le stockage local (Interne / Fallback)",
+      "version": "onionHEN",
+      "checksum": "f2d4877d42f0a8ecb5595772eea76ecc415da4a71084e89151d745adf32c5515"
     },
     {
       "name": "Etahen-2.6B",

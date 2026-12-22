@@ -212,6 +212,20 @@
       "source": "https://github.com/s0liton/RipperPS"
     },
     {
+      "name": "Disc Dumper",
+      "filename": "PPSA77450.zip",
+      "url": "https://github.com/Spolaryzowany/Disc-Dumper-PS5/releases/download/01.000.000/PPSA77450.zip",
+      "local_path": "downloads/apps/homebrew_page/tool/PPSA77450/01.000.000/PPSA77450.zip",
+      "description": "Copies the disc in the drive to an ISO image, a ZIP archive or a folder, with MD5 and SHA-256 checksums and retry of unreadable sectors.",
+      "version": "01.000.000",
+      "category": "Tools",
+      "kind": "tool",
+      "titleid": "PPSA77450",
+      "author": "Spolaryzowany",
+      "checksum": "8b612d6bdd5076e9b7ed899637bdae0412bf471dddd96243fbcd8e3e79e91c38",
+      "source": "https://github.com/Spolaryzowany/Disc-Dumper-PS5"
+    },
+    {
       "name": "multiMAN",
       "filename": "PPSA80608.zip",
       "url": "https://github.com/XxZer0ModZxX/PS5multiMAN/releases/download/v01.00/PPSA80608.zip",
@@ -508,15 +522,15 @@
     {
       "name": "ORION Media Center",
       "filename": "PPSA99062.zip",
-      "url": "https://github.com/XeN-Made/Orion-Media-Center/releases/download/01.201.000/PPSA99062.zip",
-      "local_path": "downloads/apps/homebrew_page/tool/PPSA99062/01.201.000/PPSA99062.zip",
+      "url": "https://github.com/XeN-Made/Orion-Media-Center/releases/download/01.202.000/PPSA99062.zip",
+      "local_path": "downloads/apps/homebrew_page/tool/PPSA99062/01.202.000/PPSA99062.zip",
       "description": "A launcher that shows your PS5 and PS4 games, homebrew, media apps and emulated games in one library, with box art, tabs, themes and autoboot.",
-      "version": "01.201.000",
+      "version": "01.202.000",
       "category": "Tools",
       "kind": "tool",
       "titleid": "PPSA99062",
       "author": "XeN-Made",
-      "checksum": "f8303cfe41a520daeffc7a190fdf68ad94a731665925253ed15b1b7acf79ced6",
+      "checksum": "e039606cce6f16f80def0e60129ed5683e5cfe7e14e492cadad4084c6a89465b",
       "source": "https://github.com/XeN-Made/Orion-Media-Center"
     },
     {

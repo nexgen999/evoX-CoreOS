@@ -1,4 +1,4 @@
-### 🚀 Synthèse de la mise à jour (v2026.12.21-1449)
+### 🚀 Synthèse de la mise à jour (v2026.12.22-0036)
 
 Le store PlayStation 5 a été mis à jour avec succès.
 
@@ -94,7 +94,7 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `gdbsrv_v0.9.elf`
   * `klogsrv_v0.9.elf`
   * `ftpsrv_drakmor_v1.16-ng-stable.elf`
-  * `ps5-ezremote-client_v2.23.elf`
+  * `ps5-ezremote-client_v2.24.elf`
   * `ps5-ezremote-server_v1.13.elf`
   * `ps5upload_v9.5.1.elf`
   * `airpsx_v0.19.elf`
@@ -139,7 +139,7 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `kstuff-lite_EchoStretch_v1.11.elf`
   * `kstuff-lite_drakmor_v1.2-dr-test2.elf`
   * `kstuff-a53_SoNic_vkstuffbackport.elf`
-  * `BFpilot_v0.5.0.elf`
+  * `BFpilot_v0.5.1.elf`
   * `lapy_jb_daemon.elf`
   * `web-file-mgr-v1.17.elf`
   * `wfm-7zip-helper.elf`
@@ -343,6 +343,7 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `PPSA77025.zip`
   * `PPSA77028.zip`
   * `PPSA77305.zip`
+  * `PPSA77450.zip`
   * `PPSA77711.zip`
   * `PPSA78572.zip`
   * `PPSA80608.zip`
@@ -410,6 +411,7 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `PPSA98645.zip`
   * `PPSA98646.zip`
   * `PPSA98647.zip`
+  * `PPSA98649.zip`
   * `PPSA98720.zip`
   * `PPSA98766.zip`
   * `PPSA99000.zip`
@@ -532,6 +534,7 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `PPSA99690.zip`
   * `PPSA99699.zip`
   * `PPSA99700.zip`
+  * `PPSA99707.zip`
   * `PPSA99724.zip`
   * `PPSA99728.zip`
   * `PPSA99764.zip`
