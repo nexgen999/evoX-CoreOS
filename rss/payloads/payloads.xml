@@ -71,12 +71,6 @@
       <pubDate>v2.10</pubDate>
     </item>
     <item>
-      <title>Shadowmountplus</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_game_dump/ShadowMountPlus/1.7beta12/shadowmountplus.elf</link>
-      <description>ShadowMountPlus payload for game mounting.</description>
-      <pubDate>1.7beta12</pubDate>
-    </item>
-    <item>
       <title>Backpork V0.1</title>
       <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_game_dump/BackPork/0.1/BackPork_v0.1.elf</link>
       <description>BackPork PS5 tool.</description>
@@ -563,16 +557,16 @@
       <pubDate>Source-Fixe</pubDate>
     </item>
     <item>
-      <title>Web-File-Mgr-V1.17</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_file_explorer/ps5-web-file-manager/v1.17/web-file-mgr-v1.17.elf</link>
+      <title>Web-File-Mgr-V1.18</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_file_explorer/ps5-web-file-manager/v1.18/web-file-mgr-v1.18.elf</link>
       <description>PS5 Web File Manager http://your-ps5-ip:8888.</description>
-      <pubDate>v1.17</pubDate>
+      <pubDate>v1.18</pubDate>
     </item>
     <item>
       <title>Wfm-7Zip-Helper</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_file_explorer/ps5-web-file-manager/v1.17/wfm-7zip-helper.elf</link>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_file_explorer/ps5-web-file-manager/v1.18/wfm-7zip-helper.elf</link>
       <description>PS5 Web File Manager http://your-ps5-ip:8888.</description>
-      <pubDate>v1.17</pubDate>
+      <pubDate>v1.18</pubDate>
     </item>
     <item>
       <title>Ps5-File-Explorer Vfile-Explorer-V0.2.1</title>
@@ -737,6 +731,12 @@
       <pubDate>ps5-web-file-manager</pubDate>
     </item>
     <item>
+      <title>Web-File-Mgr-V1.17</title>
+      <link/>
+      <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
+      <pubDate>ps5-web-file-manager</pubDate>
+    </item>
+    <item>
       <title>Web-File-Mgr-V1.12</title>
       <link/>
       <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
@@ -807,6 +807,12 @@
       <link/>
       <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
       <pubDate>ps5-new-overlay</pubDate>
+    </item>
+    <item>
+      <title>Shadowmountplus</title>
+      <link/>
+      <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
+      <pubDate>ShadowMountPlus</pubDate>
     </item>
     <item>
       <title>Kylin-Core V2.0.0-Community-Lite</title>

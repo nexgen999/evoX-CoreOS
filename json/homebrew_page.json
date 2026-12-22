@@ -102,15 +102,15 @@
     {
       "name": "PS5Upload Play",
       "filename": "FAKE99261.zip",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.53/PS5Upload-Play-FAKE99261-13.1.53.zip",
-      "local_path": "downloads/apps/homebrew_page/app/FAKE99261/13.1.53/FAKE99261.zip",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.55/PS5Upload-Play-FAKE99261-13.1.55.zip",
+      "local_path": "downloads/apps/homebrew_page/app/FAKE99261/13.1.55/FAKE99261.zip",
       "description": "Play a friend's PS5 game on your own PS5 with your controller. Open or join Play Rooms, chat and talk with the room, and set up Remote Play from the couch.",
-      "version": "13.1.53",
+      "version": "13.1.55",
       "category": "Apps",
       "kind": "app",
       "titleid": "FAKE99261",
       "author": "phantomptr",
-      "checksum": "75f8802b1099566d186609c5920c3d5f4baf1d13d70e3aa064ea1398a5815921",
+      "checksum": "517f67b9c2fe2a8cf00f68a12c644decb5c5c28acc5427b86e66111aa3d18bb0",
       "source": "https://github.com/phantomptr/ps5upload"
     },
     {
@@ -270,15 +270,15 @@
     {
       "name": "PC5",
       "filename": "PPSA11018.zip",
-      "url": "https://github.com/bornaradusin/PC5/releases/download/v2.7.1/PPSA11018.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA11018/2.7.1/PPSA11018.zip",
+      "url": "https://github.com/bornaradusin/PC5/releases/download/v2.7.2/PPSA11018.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA11018/2.7.2/PPSA11018.zip",
       "description": "Launcher for your own PC games via Wine, DXVK and VKD3D-Proton: console or USB installs, Steam emulator, covers, DualSense, up to four players, web page, crash reports and updates.",
-      "version": "2.7.1",
+      "version": "2.7.2",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA11018",
       "author": "bornaradusin",
-      "checksum": "ea9215ef423c4fe6208d7b0249cec150cb2544d5617f20c6b76da38a2e015a14",
+      "checksum": "66620100e2711f5da24fe4bb1acafc8b2a9dc530a147d1924051656830668f16",
       "source": "https://github.com/bornaradusin/PC5"
     },
     {
@@ -1222,15 +1222,15 @@
     {
       "name": "ProsperoBlox",
       "filename": "PPSA90001.zip",
-      "url": "https://github.com/donoigabriel6-a11y/ProsperoBlox/releases/download/v1.1.4/PPSA90001.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA90001/v1.1.4/PPSA90001.zip",
+      "url": "https://github.com/donoigabriel6-a11y/ProsperoBlox/releases/download/v1.1.5/PPSA90001.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA90001/v1.1.5/PPSA90001.zip",
       "description": "Runs Roblox natively on a jailbroken PS5, with Roblox's own x86-64 library and an ARM64 fallback, from your own APK or XAPK (not included), with keyboard, mouse, an FPS counter and full 1080p...",
-      "version": "v1.1.4",
+      "version": "v1.1.5",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA90001",
       "author": "grfn",
-      "checksum": "ec6e86f70307d98657741e3b2b79c7cf75ffc806526d7ce329a78c91dcbd1f17",
+      "checksum": "19fb88cd83507bcd924bf847c88037129fe7b79f990517f43d342f3c034568a3",
       "source": "https://github.com/donoigabriel6-a11y/ProsperoBlox"
     },
     {
@@ -2088,20 +2088,6 @@
       "source": "https://github.com/BlackBearRevived/ProsperoRadio"
     },
     {
-      "name": "ProsperoRadio (Fork)",
-      "filename": "PPSA99001.zip",
-      "url": "https://github.com/bornaradusin/ProsperoRadio/releases/download/01.000.010/PPSA99001.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA99001/01.000.010/PPSA99001.zip",
-      "description": "Internet radio player for PlayStation 5 featuring thousands of stations worldwide, Radio Browser integration, favourites, DualSense controls, native audio playback, and a modern OpenGL interface.",
-      "version": "01.000.010",
-      "category": "Apps",
-      "kind": "app",
-      "titleid": "PPSA99001",
-      "author": "bornaradusin",
-      "checksum": "cadcb62e3a55ed0f81fa449dd53a9e52edbc2ebb1cb0e4148c9b1d7a3085e370",
-      "source": "https://github.com/bornaradusin/ProsperoRadio"
-    },
-    {
       "name": "ProsperoLight",
       "filename": "PPSA99002.zip",
       "url": "https://github.com/BlackBearRevived/ProsperoLight/releases/download/1.000.380/PPSA99002.zip",
@@ -2776,15 +2762,15 @@
     {
       "name": "PSSwanStation",
       "filename": "PPSA99248.zip",
-      "url": "https://github.com/Press5elect/PSSwanStation/releases/download/build31/PSSwanStation-PS5-PPSA99248-build31.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA99248/build31/PPSA99248.zip",
+      "url": "https://github.com/Press5elect/PSSwanStation/releases/download/build32/PSSwanStation-PS5-PPSA99248-build32.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA99248/build32/PPSA99248.zip",
       "description": "A PlayStation (PS1) emulator built on SwanStation, with a controller-first library, ES-DE themes and game videos, network shares, USB disc drives, CRT shaders and RetroAchievements.",
-      "version": "build31",
+      "version": "build32",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA99248",
       "author": "Press5elect",
-      "checksum": "210798fbb6a496ba7b713e6c450581ff2e72d9acd43affe044333be8be4bcdb2",
+      "checksum": "6ef563f64c47202886316ae0283cf61099a9522c5b669062387a7b6353c13d33",
       "source": "https://github.com/Press5elect/PSSwanStation"
     },
     {
@@ -2832,15 +2818,15 @@
     {
       "name": "BattleShip Remix",
       "filename": "PPSA99264.zip",
-      "url": "https://github.com/lucasliet/BattleShip-remix/releases/download/v2.0.1-port.16/BattleShip-Remix-ps5-PPSA99264.zip",
-      "local_path": "downloads/apps/homebrew_page/game/PPSA99264/v2.0.1-port.16/PPSA99264.zip",
+      "url": "https://github.com/lucasliet/BattleShip-remix/releases/download/v2.0.1-port.17/BattleShip-Remix-ps5-PPSA99264.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA99264/v2.0.1-port.17/PPSA99264.zip",
       "description": "Native PS5 port of Smash Remix, the Super Smash Bros. 64 mod, built on the SSB64 decompilation and libultraship. Bring your own Smash Remix ROM.",
-      "version": "v2.0.1-port.16",
+      "version": "v2.0.1-port.17",
       "category": "Games",
       "kind": "game",
       "titleid": "PPSA99264",
       "author": "Lucas Oliveira",
-      "checksum": "7feea5dd7b1875030e4da69ecb93ae4a2b071fc039a191da3f4834baac6cdb7f",
+      "checksum": "49ec0b25e6ecf3f29fcacfa33ad31ae7c48e2700e27576afc566d83fea58d12f",
       "source": "https://github.com/lucasliet/BattleShip-remix"
     },
     {
@@ -2874,15 +2860,15 @@
     {
       "name": "Nuvio Max'd",
       "filename": "PPSA99288.zip",
-      "url": "https://github.com/HandshakeHackin/Nuvio-maxd-releases/releases/download/v1.0.1.4-native-experimental/PPSA99288.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA99288/1.0.1.4-native-experimental/PPSA99288.zip",
-      "description": "Experimental PS5 media app with profiles, IPTV, media servers and an optional privileged USB reader. Updated playback/network/text dependencies need console confirmation.",
-      "version": "1.0.1.4-native-experimental",
+      "url": "https://github.com/HandshakeHackin/Nuvio-maxd-releases/releases/download/v1.0.1.11-native-experimental/PPSA99288.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA99288/1.0.1.11-native-experimental/PPSA99288.zip",
+      "description": "PS5 media app with profiles, IPTV and optional free TV, unified guide, Pick for Me, live game details, downloads, controller mapping, Connection Health and optional live TV recovery/rewind.",
+      "version": "1.0.1.11-native-experimental",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA99288",
       "author": "HandshakeHackin",
-      "checksum": "322e0396a149889e95d65132599af04e48c2faa8068ebcb6848937f0eebc8cd0",
+      "checksum": "9c1e7e5e6311da8ac4af6631b1499e64174e40bc807a8f39d99b133d09387b8c",
       "source": "https://github.com/HandshakeHackin/Nuvio-maxd-releases"
     },
     {
@@ -3280,15 +3266,15 @@
     {
       "name": "Ghost VR",
       "filename": "PPSA99480.zip",
-      "url": "https://github.com/theghostonline1/Ghost-VR/releases/download/v1.4.9/Ghost-VR-PPSA99480.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA99480/1.4.9/PPSA99480.zip",
+      "url": "https://github.com/theghostonline1/Ghost-VR/releases/download/v1.4.10/Ghost-VR-PPSA99480.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA99480/1.4.10/PPSA99480.zip",
       "description": "PS4 PS VR, PC VR, flat PC and Quest games on PS VR2, from one app on the PS5.",
-      "version": "1.4.9",
+      "version": "1.4.10",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA99480",
       "author": "theghostonline",
-      "checksum": "ded37f7e4f87b2ed0e4a6bd2ffdf3450c6bb1f3ce1d618807fae81170528fc5a",
+      "checksum": "f944d00b305340e256949479594ef03af2a797bfe8c4d4763ddf68f2f01b87c1",
       "source": "https://github.com/theghostonline1/Ghost-VR"
     },
     {
@@ -3434,15 +3420,15 @@
     {
       "name": "Patch Radar",
       "filename": "PPSA99562.zip",
-      "url": "https://github.com/Anostraca/patch-radar-ps5/releases/download/01.000.001/PPSA99562.zip",
-      "local_path": "downloads/apps/homebrew_page/tool/PPSA99562/01.000.001/PPSA99562.zip",
+      "url": "https://github.com/Anostraca/patch-radar-ps5/releases/download/01.000.004/PPSA99562.zip",
+      "local_path": "downloads/apps/homebrew_page/tool/PPSA99562/01.000.004/PPSA99562.zip",
       "description": "Shows whether newer versions of your installed games exist, with official dates, sizes and firmware needs; it reads version data only and never downloads anything.",
-      "version": "01.000.001",
+      "version": "01.000.004",
       "category": "Tools",
       "kind": "tool",
       "titleid": "PPSA99562",
       "author": "Anostraca",
-      "checksum": "f03c8556c33f3b8a46f97525dd9e6a6dedb34d9d628dede285e776a6dd6cc1a6",
+      "checksum": "4a5265ce5827d848d9ea6c38f27f4f3d3ce410353b03fe6fab247fcea875c053",
       "source": "https://github.com/Anostraca/patch-radar-ps5"
     },
     {
@@ -4218,15 +4204,15 @@
     {
       "name": "Nuvio Pro",
       "filename": "PPSA99996.zip",
-      "url": "https://github.com/speed-y/nuvio-pro-ps5/releases/download/v0.2.0-alpha.8/PPSA99996.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA99996/0.2.0-alpha.8/PPSA99996.zip",
+      "url": "https://github.com/speed-y/nuvio-pro-ps5/releases/download/v0.3.0-alpha.1/PPSA99996.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA99996/0.3.0-alpha.1/PPSA99996.zip",
       "description": "Nuvio Pro is a controller-first streaming app for jailbroken PS5s, with EVO Player playback, PS5 keyboard search, profiles and resume support. The console hosts its own UI. Tested on firmware 12.70.",
-      "version": "0.2.0-alpha.8",
+      "version": "0.3.0-alpha.1",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA99996",
       "author": "Shashank",
-      "checksum": "2c5b8b24b2ce9404ddc7d37b7afcab3e1948ea44aa16ba91781ab887bc8f8f50",
+      "checksum": "d507009ff87004fecc5ff0ab976a5c8f91242ced1d0982f40e79d75c736ece1e",
       "source": "https://github.com/speed-y/nuvio-pro-ps5"
     },
     {

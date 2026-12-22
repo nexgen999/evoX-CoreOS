@@ -1,5 +1,22 @@
 # 📜 Journal des Mises à Jour (Changelog)
 
+## Build du 22/12/2026 à 19:20
+* **PAYLOADS**
+  * `Web-File-Mgr-V1.18` (v1.18) - *Nouveau*
+  * `Wfm-7Zip-Helper` (v1.18) - *Mise à jour (Précédent: v1.17)*
+  * `Web-File-Mgr-V1.17` (ps5-web-file-manager) - *Mise à jour (Précédent: v1.17)*
+  * `Shadowmountplus` (ShadowMountPlus) - *Mise à jour (Précédent: 1.7beta12)*
+* **HOMEBREW_PAGE**
+  * `PS5Upload Play` (13.1.55) - *Mise à jour (Précédent: 13.1.53)*
+  * `PC5` (2.7.2) - *Mise à jour (Précédent: 2.7.1)*
+  * `ProsperoBlox` (v1.1.5) - *Mise à jour (Précédent: v1.1.4)*
+  * `PSSwanStation` (build32) - *Mise à jour (Précédent: build31)*
+  * `BattleShip Remix` (v2.0.1-port.17) - *Mise à jour (Précédent: v2.0.1-port.16)*
+  * `Nuvio Max'd` (1.0.1.11-native-experimental) - *Mise à jour (Précédent: 1.0.1.4-native-experimental)*
+  * `Ghost VR` (1.4.10) - *Mise à jour (Précédent: 1.4.9)*
+  * `Patch Radar` (01.000.004) - *Mise à jour (Précédent: 01.000.001)*
+  * `Nuvio Pro` (0.3.0-alpha.1) - *Mise à jour (Précédent: 0.2.0-alpha.8)*
+
 ## Build du 22/12/2026 à 06:58
 * **PAYLOADS**
   * `Garlic-Worker V1.6.6` (v1.6.6) - *Nouveau*

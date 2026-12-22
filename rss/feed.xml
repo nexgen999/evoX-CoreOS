@@ -71,12 +71,6 @@
       <pubDate>v2.10</pubDate>
     </item>
     <item>
-      <title>[Payloads] Shadowmountplus</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_game_dump/ShadowMountPlus/1.7beta12/shadowmountplus.elf</link>
-      <description>ShadowMountPlus payload for game mounting.</description>
-      <pubDate>1.7beta12</pubDate>
-    </item>
-    <item>
       <title>[Payloads] Backpork V0.1</title>
       <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_game_dump/BackPork/0.1/BackPork_v0.1.elf</link>
       <description>BackPork PS5 tool.</description>
@@ -563,16 +557,16 @@
       <pubDate>Source-Fixe</pubDate>
     </item>
     <item>
-      <title>[Payloads] Web-File-Mgr-V1.17</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_file_explorer/ps5-web-file-manager/v1.17/web-file-mgr-v1.17.elf</link>
+      <title>[Payloads] Web-File-Mgr-V1.18</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_file_explorer/ps5-web-file-manager/v1.18/web-file-mgr-v1.18.elf</link>
       <description>PS5 Web File Manager http://your-ps5-ip:8888.</description>
-      <pubDate>v1.17</pubDate>
+      <pubDate>v1.18</pubDate>
     </item>
     <item>
       <title>[Payloads] Wfm-7Zip-Helper</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_file_explorer/ps5-web-file-manager/v1.17/wfm-7zip-helper.elf</link>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_file_explorer/ps5-web-file-manager/v1.18/wfm-7zip-helper.elf</link>
       <description>PS5 Web File Manager http://your-ps5-ip:8888.</description>
-      <pubDate>v1.17</pubDate>
+      <pubDate>v1.18</pubDate>
     </item>
     <item>
       <title>[Payloads] Ps5-File-Explorer Vfile-Explorer-V0.2.1</title>
@@ -737,6 +731,12 @@
       <pubDate>ps5-web-file-manager</pubDate>
     </item>
     <item>
+      <title>[Payloads] Web-File-Mgr-V1.17</title>
+      <link/>
+      <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
+      <pubDate>ps5-web-file-manager</pubDate>
+    </item>
+    <item>
       <title>[Payloads] Web-File-Mgr-V1.12</title>
       <link/>
       <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
@@ -807,6 +807,12 @@
       <link/>
       <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
       <pubDate>ps5-new-overlay</pubDate>
+    </item>
+    <item>
+      <title>[Payloads] Shadowmountplus</title>
+      <link/>
+      <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
+      <pubDate>ShadowMountPlus</pubDate>
     </item>
     <item>
       <title>[Payloads] Kylin-Core V2.0.0-Community-Lite</title>
@@ -1190,7 +1196,7 @@
       <title>[ProsperoStore] PS5Upload Play</title>
       <link>https://github.com/phantomptr/ps5upload</link>
       <description>Play a friend's PS5 game on your own PS5 with your controller. Open or join Play Rooms, chat and talk with the room, and set up Remote Play from the couch.</description>
-      <pubDate>13.1.53</pubDate>
+      <pubDate>13.1.55</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] Zork I-II-III</title>
@@ -1262,7 +1268,7 @@
       <title>[ProsperoStore] PC5</title>
       <link>https://github.com/bornaradusin/PC5</link>
       <description>Launcher for your own PC games via Wine, DXVK and VKD3D-Proton: console or USB installs, Steam emulator, covers, DualSense, up to four players, web page, crash reports and updates.</description>
-      <pubDate>2.7.1</pubDate>
+      <pubDate>2.7.2</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] Home5</title>
@@ -1670,7 +1676,7 @@
       <title>[ProsperoStore] ProsperoBlox</title>
       <link>https://github.com/donoigabriel6-a11y/ProsperoBlox</link>
       <description>Runs Roblox natively on a jailbroken PS5, with Roblox's own x86-64 library and an ARM64 fallback, from your own APK or XAPK (not included), with keyboard, mouse, an FPS counter and full 1080p...</description>
-      <pubDate>v1.1.4</pubDate>
+      <pubDate>v1.1.5</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] Call of Duty 3</title>
@@ -2039,12 +2045,6 @@
       <pubDate>1.000.100</pubDate>
     </item>
     <item>
-      <title>[ProsperoStore] ProsperoRadio (Fork)</title>
-      <link>https://github.com/bornaradusin/ProsperoRadio</link>
-      <description>Internet radio player for PlayStation 5 featuring thousands of stations worldwide, Radio Browser integration, favourites, DualSense controls, native audio playback, and a modern OpenGL interface.</description>
-      <pubDate>01.000.010</pubDate>
-    </item>
-    <item>
       <title>[ProsperoStore] ProsperoLight</title>
       <link>https://github.com/BlackBearRevived/ProsperoLight</link>
       <description>Unofficial Moonlight game streaming port for PS5.</description>
@@ -2336,7 +2336,7 @@
       <title>[ProsperoStore] PSSwanStation</title>
       <link>https://github.com/Press5elect/PSSwanStation</link>
       <description>A PlayStation (PS1) emulator built on SwanStation, with a controller-first library, ES-DE themes and game videos, network shares, USB disc drives, CRT shaders and RetroAchievements.</description>
-      <pubDate>build31</pubDate>
+      <pubDate>build32</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] Crux2</title>
@@ -2360,7 +2360,7 @@
       <title>[ProsperoStore] BattleShip Remix</title>
       <link>https://github.com/lucasliet/BattleShip-remix</link>
       <description>Native PS5 port of Smash Remix, the Super Smash Bros. 64 mod, built on the SSB64 decompilation and libultraship. Bring your own Smash Remix ROM.</description>
-      <pubDate>v2.0.1-port.16</pubDate>
+      <pubDate>v2.0.1-port.17</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] PSGopher</title>
@@ -2377,8 +2377,8 @@
     <item>
       <title>[ProsperoStore] Nuvio Max'd</title>
       <link>https://github.com/HandshakeHackin/Nuvio-maxd-releases</link>
-      <description>Experimental PS5 media app with profiles, IPTV, media servers and an optional privileged USB reader. Updated playback/network/text dependencies need console confirmation.</description>
-      <pubDate>1.0.1.4-native-experimental</pubDate>
+      <description>PS5 media app with profiles, IPTV and optional free TV, unified guide, Pick for Me, live game details, downloads, controller mapping, Connection Health and optional live TV recovery/rewind.</description>
+      <pubDate>1.0.1.11-native-experimental</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] Spider-Man: Edge of Time</title>
@@ -2552,7 +2552,7 @@
       <title>[ProsperoStore] Ghost VR</title>
       <link>https://github.com/theghostonline1/Ghost-VR</link>
       <description>PS4 PS VR, PC VR, flat PC and Quest games on PS VR2, from one app on the PS5.</description>
-      <pubDate>1.4.9</pubDate>
+      <pubDate>1.4.10</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] Ghost Launcher</title>
@@ -2618,7 +2618,7 @@
       <title>[ProsperoStore] Patch Radar</title>
       <link>https://github.com/Anostraca/patch-radar-ps5</link>
       <description>Shows whether newer versions of your installed games exist, with official dates, sizes and firmware needs; it reads version data only and never downloads anything.</description>
-      <pubDate>01.000.001</pubDate>
+      <pubDate>01.000.004</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] PS5LM</title>
@@ -2954,7 +2954,7 @@
       <title>[ProsperoStore] Nuvio Pro</title>
       <link>https://github.com/speed-y/nuvio-pro-ps5</link>
       <description>Nuvio Pro is a controller-first streaming app for jailbroken PS5s, with EVO Player playback, PS5 keyboard search, profiles and resume support. The console hosts its own UI. Tested on firmware 12.70.</description>
-      <pubDate>0.2.0-alpha.8</pubDate>
+      <pubDate>0.3.0-alpha.1</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] Nuvio PS5</title>
