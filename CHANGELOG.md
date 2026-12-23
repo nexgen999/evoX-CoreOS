@@ -1,5 +1,16 @@
 # 📜 Journal des Mises à Jour (Changelog)
 
+## Build du 23/12/2026 à 13:31
+* **APPS**
+  * `Porpoise-5.1` (v5.1) - *Nouveau*
+  * `Source-Code-Porpoise-5.1` (v5.1) - *Nouveau*
+* **HOMEBREW_PAGE**
+  * `RecompStore` (4.0.0) - *Mise à jour (Précédent: 3.0.0)*
+  * `PSSwanStation` (build33) - *Mise à jour (Précédent: build32)*
+  * `Homebrew Mania` (1.0.2) - *Mise à jour (Précédent: 1.0.1)*
+  * `Porpoise` (5.1) - *Mise à jour (Précédent: 5.0)*
+  * `PSBox Cloud Gaming` (1.9.9) - *Mise à jour (Précédent: 1.9.8)*
+
 ## Build du 23/12/2026 à 05:16
 * **HOMEBREW_PAGE**
   * `Playden` (0.14.0-beta.8) - *Mise à jour (Précédent: 0.14.0-beta.7)*

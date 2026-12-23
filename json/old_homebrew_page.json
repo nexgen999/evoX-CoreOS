@@ -1334,15 +1334,15 @@
         {
             "name": "RecompStore",
             "filename": "PPSA92000.zip",
-            "url": "https://github.com/elripalda/RecompStore/releases/download/v3.0.0/PPSA92000.zip",
-            "local_path": "downloads/apps/homebrew_page/app/PPSA92000/3.0.0/PPSA92000.zip",
+            "url": "https://github.com/elripalda/RecompStore/releases/download/v4.0.0/PPSA92000.zip",
+            "local_path": "downloads/apps/homebrew_page/app/PPSA92000/4.0.0/PPSA92000.zip",
             "description": "RecompStore: the free homebrew app store for jailbroken PS5. Installs and updates recompiled game ports, emulators, apps and tools from the console. Bring your own disc.",
-            "version": "3.0.0",
+            "version": "4.0.0",
             "category": "Apps",
             "kind": "app",
             "titleid": "PPSA92000",
             "author": "Ripalda",
-            "checksum": "a9be9680c91a324eb6f417be7c9ffc4c334138936270af1f98a295b629f8b29e",
+            "checksum": "e972a974de62c133ff2e9818d067e0bfec34b52b8bc5d4c79b77a61bc2a39ced",
             "source": "https://github.com/elripalda/RecompStore"
         },
         {
@@ -2776,15 +2776,15 @@
         {
             "name": "PSSwanStation",
             "filename": "PPSA99248.zip",
-            "url": "https://github.com/Press5elect/PSSwanStation/releases/download/build32/PSSwanStation-PS5-PPSA99248-build32.zip",
-            "local_path": "downloads/apps/homebrew_page/app/PPSA99248/build32/PPSA99248.zip",
+            "url": "https://github.com/Press5elect/PSSwanStation/releases/download/build33/PSSwanStation-PS5-PPSA99248-build33.zip",
+            "local_path": "downloads/apps/homebrew_page/app/PPSA99248/build33/PPSA99248.zip",
             "description": "A PlayStation (PS1) emulator built on SwanStation, with a controller-first library, ES-DE themes and game videos, network shares, USB disc drives, CRT shaders and RetroAchievements.",
-            "version": "build32",
+            "version": "build33",
             "category": "Apps",
             "kind": "app",
             "titleid": "PPSA99248",
             "author": "Press5elect",
-            "checksum": "6ef563f64c47202886316ae0283cf61099a9522c5b669062387a7b6353c13d33",
+            "checksum": "1f7fa07ca78808962f6c92f7d419f2c9bb85f5d96dd99785b26c0f3821706305",
             "source": "https://github.com/Press5elect/PSSwanStation"
         },
         {
@@ -3784,15 +3784,15 @@
         {
             "name": "Homebrew Mania",
             "filename": "PPSA99707.zip",
-            "url": "https://github.com/ryonsagain/Homebrew-Mania-PS5/releases/download/v1.0.1/Homebrew-Mania-PS5-v1.0.1.zip",
-            "local_path": "downloads/apps/homebrew_page/game/PPSA99707/1.0.1/PPSA99707.zip",
+            "url": "https://github.com/ryonsagain/Homebrew-Mania-PS5/releases/download/v1.0.2/Homebrew-Mania-PS5-v1.0.2.zip",
+            "local_path": "downloads/apps/homebrew_page/game/PPSA99707/1.0.2/PPSA99707.zip",
             "description": "Native PS5 four-panel rhythm game with SM/SSC charts, multiplayer, doubles, L-TEK pad support, workout mode, and optional GrooveStats.",
-            "version": "1.0.1",
+            "version": "1.0.2",
             "category": "Games",
             "kind": "game",
             "titleid": "PPSA99707",
             "author": "ryonsagain",
-            "checksum": "40cd5081a5dbfdd9efd42d4470353b985106a23f96e06584b44975238d66a665",
+            "checksum": "5047e4123bc4e3780ed8b1ff1b67c941b86bc9785a59df002bb02b2c0ad55f1b",
             "source": "https://github.com/ryonsagain/Homebrew-Mania-PS5"
         },
         {
@@ -3826,15 +3826,15 @@
         {
             "name": "Porpoise",
             "filename": "PPSA99764.zip",
-            "url": "https://github.com/elripalda/Porpoise-Dolphin-Emulator-for-PS5/releases/download/v5.0/Porpoise-5.0.zip",
-            "local_path": "downloads/apps/homebrew_page/app/PPSA99764/5.0/PPSA99764.zip",
+            "url": "https://github.com/elripalda/Porpoise-Dolphin-Emulator-for-PS5/releases/download/v5.1/Porpoise-5.1.zip",
+            "local_path": "downloads/apps/homebrew_page/app/PPSA99764/5.1/PPSA99764.zip",
             "description": "A native GameCube and Wii emulator for jailbroken PS5, powered by Dolphin. Cover-flow library, box art, memory cards, original music.",
-            "version": "5.0",
+            "version": "5.1",
             "category": "Apps",
             "kind": "app",
             "titleid": "PPSA99764",
             "author": "Ruben Ripalda",
-            "checksum": "e373d6f7e83d4a892141928b9f1c25ab7918cd320db262c9fdcd1767345d5b3a",
+            "checksum": "ecf63bc341286e43438ff0e2bd18fa12548da15b1c6959f0cd4dd734d8c0895f",
             "source": "https://github.com/elripalda/Porpoise-Dolphin-Emulator-for-PS5"
         },
         {
@@ -3896,15 +3896,15 @@
         {
             "name": "PSBox Cloud Gaming",
             "filename": "PPSA99810.zip",
-            "url": "https://github.com/RafaelNGP/psbox-cloud-gaming/releases/download/v1.9.8/PPSA99810.zip",
-            "local_path": "downloads/apps/homebrew_page/app/PPSA99810/1.9.8/PPSA99810.zip",
+            "url": "https://github.com/RafaelNGP/psbox-cloud-gaming/releases/download/v1.9.9/PPSA99810.zip",
+            "local_path": "downloads/apps/homebrew_page/app/PPSA99810/1.9.9/PPSA99810.zip",
             "description": "Unofficial Xbox Cloud Gaming client: stream the cloud catalog, your own games and your own Xbox (Remote Play) at 1080p60 with sound, using the DualSense as an Xbox controller.",
-            "version": "1.9.8",
+            "version": "1.9.9",
             "category": "Apps",
             "kind": "app",
             "titleid": "PPSA99810",
             "author": "RafaelNGP",
-            "checksum": "5ec93cd801a1c6b7e3a17d328ed2f136ca6d9d141058ba1fb571a65b1291b32f",
+            "checksum": "1f74e85fa6471dd3fb63284a2283c6a12ab38e91545ac7c4243c1c7e4e1b3d0e",
             "source": "https://github.com/RafaelNGP/psbox-cloud-gaming"
         },
         {

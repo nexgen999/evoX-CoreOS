@@ -1,4 +1,4 @@
-### 🚀 Synthèse de la mise à jour (v2026.12.23-0516)
+### 🚀 Synthèse de la mise à jour (v2026.12.23-1331)
 
 Le store PlayStation 5 a été mis à jour avec succès.
 
@@ -245,8 +245,8 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `PS5X360-source-1.0.2-changes.zip`
   * `PPSA97358-EvoX.zip`
   * `PPSA97358.zip`
-  * `Porpoise-5.0.zip`
-  * `Source-Code-Porpoise-5.0.zip`
+  * `Porpoise-5.1.zip`
+  * `Source-Code-Porpoise-5.1.zip`
   * `PPSA19111.zip`
   * `PPSA99666.zip`
   * `PPSA99808.zip`
