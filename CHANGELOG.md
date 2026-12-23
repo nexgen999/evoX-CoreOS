@@ -1,5 +1,16 @@
 # 📜 Journal des Mises à Jour (Changelog)
 
+## Build du 23/12/2026 à 05:16
+* **HOMEBREW_PAGE**
+  * `Playden` (0.14.0-beta.8) - *Mise à jour (Précédent: 0.14.0-beta.7)*
+  * `PS5Upload Play` (13.1.56) - *Mise à jour (Précédent: 13.1.55)*
+  * `FL 27 & PES 21` (1.3.2) - *Mise à jour (Précédent: 1.3.1)*
+  * `Mediathek` (01.000.131) - *Mise à jour (Précédent: 01.000.130)*
+  * `MCVR` (0.9.3-quest.1) - *Mise à jour (Précédent: 0.9.2)*
+  * `ApazPlayer` (1.0.32) - *Mise à jour (Précédent: 1.0.29)*
+  * `ChihiroStation` (1.0.0) - *Nouveau*
+  * `Mariachii` (01.000.004) - *Mise à jour (Précédent: 01.000.003)*
+
 ## Build du 22/12/2026 à 19:20
 * **PAYLOADS**
   * `Web-File-Mgr-V1.18` (v1.18) - *Nouveau*

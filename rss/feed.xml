@@ -1178,7 +1178,7 @@
       <title>[ProsperoStore] Playden</title>
       <link>https://github.com/leolobato/playden-ps5</link>
       <description>Plays your Steam games on the PS5: sign in to Steam, download your Windows games and run each one through Wine as its own title.</description>
-      <pubDate>0.14.0-beta.7</pubDate>
+      <pubDate>0.14.0-beta.8</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] Playmuth</title>
@@ -1196,7 +1196,7 @@
       <title>[ProsperoStore] PS5Upload Play</title>
       <link>https://github.com/phantomptr/ps5upload</link>
       <description>Play a friend's PS5 game on your own PS5 with your controller. Open or join Play Rooms, chat and talk with the room, and set up Remote Play from the couch.</description>
-      <pubDate>13.1.55</pubDate>
+      <pubDate>13.1.56</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] Zork I-II-III</title>
@@ -1340,7 +1340,7 @@
       <title>[ProsperoStore] FL 27 &amp; PES 21</title>
       <link>https://github.com/youss17x/SP-FL-27-PS5</link>
       <description>Runs SP Football Life 2027 &amp; eFootball PES 2021 on PS5 with L1/R1 switcher, built-in Voice Chat (DualSense &amp; Headsets), Sider 7 (L3+R3), NOBK &amp; PESBUL Online, FPS/Ping HUD, PS5 Keyboard, Patch...</description>
-      <pubDate>1.3.1</pubDate>
+      <pubDate>1.3.2</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] PS5NAS</title>
@@ -1460,7 +1460,7 @@
       <title>[ProsperoStore] Mediathek</title>
       <link>https://github.com/M0S4YSH3LL0/mediathek-ps5</link>
       <description>A Netflix-style movie and series library for your PS5.</description>
-      <pubDate>01.000.130</pubDate>
+      <pubDate>01.000.131</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] PayLoader</title>
@@ -1532,7 +1532,7 @@
       <title>[ProsperoStore] MCVR</title>
       <link>https://github.com/Shadow1363/MCVR</link>
       <description>Minecraft Java on PS5 with up to four players in local or online split screen, native PS VR2 and Sense controllers, up to 120 fps and shaders. Requires Java Edition.</description>
-      <pubDate>0.9.2</pubDate>
+      <pubDate>0.9.3-quest.1</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] Stremio Plus</title>
@@ -1669,8 +1669,8 @@
     <item>
       <title>[ProsperoStore] ApazPlayer</title>
       <link>https://github.com/apazplayertv/apazplayer-ps5</link>
-      <description>Fast native 4K 60fps IPTV player (M3U/Xtream) for PS5 up to FW 14.00/14.10 — 11 languages, 1-Year Free License, EPG, VOD &amp; 1-scan QR setup.</description>
-      <pubDate>1.0.29</pubDate>
+      <description>Fast native 4K 60fps IPTV player (M3U/Xtream) for PS5 up to FW 14.00/14.10 — 11 languages, EPG, VOD &amp; 1-scan QR setup.</description>
+      <pubDate>1.0.32</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] ProsperoBlox</title>
@@ -2021,6 +2021,12 @@
       <pubDate>1.0.0</pubDate>
     </item>
     <item>
+      <title>[ProsperoStore] ChihiroStation</title>
+      <link>https://github.com/JJBurtenshaw/ChihiroStation-PS5</link>
+      <description>Sega Chihiro arcade games on a jailbroken PS5, with xbased</description>
+      <pubDate>1.0.0</pubDate>
+    </item>
+    <item>
       <title>[ProsperoStore] Breath of the Wild VR</title>
       <link>https://github.com/Papyszoo/botw-bettervr-ps5</link>
       <description>Plays your Breath of the Wild dump in VR on PS VR2 with the Sense controllers: Crementif's BetterVR 1.0.3 running in Cemu on the console itself, no PC (firmware 5.50, 7.61, 8.40, 9.00, 10.00...</description>
@@ -2120,7 +2126,7 @@
       <title>[ProsperoStore] Mariachii</title>
       <link>https://github.com/mihawk-99/PS5_Mariachii</link>
       <description>Mariachii is an independent Switch 2 emulator for PS5 and PS5 Pro with a purpose-built core that uses high-level emulation (HLE) without guest firmware or game decryption keys.</description>
-      <pubDate>01.000.003</pubDate>
+      <pubDate>01.000.004</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] reSOT (Prince of Persia: The Sands of Time)</title>

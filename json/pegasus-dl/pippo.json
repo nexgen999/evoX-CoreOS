@@ -3,6 +3,98 @@
   "version": 1,
   "packages": [
     {
+      "titleId": "PPSA33917",
+      "title": "Gear Club Unlimited 3",
+      "createdAt": "2026-12-22T19:21:55.801Z",
+      "version": "v01.001",
+      "category": "game",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/8f735532f740e36070180a27196668914aaa1008159a879b3bd28ef96db6d731",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/f4597f4aa9985f527ad58cb858d10e02025edc4c9f4c12030baeb9f68659ee9b",
+      "description": "Builds: Dump, Fpkg\nTags: PPSA33917, v01.001, EUR, 4.xx BackPort\nSize: 48GB\nCredits: Files: High-Speed007; Backport: DecKerr97 GUI\nHow to play: FPKG atm is only working up to 13.60, use Dump if you are above. About Dump: SDK is 13.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated Pro Fix &amp; Original Files PKG included, optional.",
+      "downloadSource": "https://pippo26442999.github.io/.exFAT/exFAT.json?v=1780302680008",
+      "downloadLinks": [
+        {
+          "name": "Dump - AkiraBox",
+          "url": "https://link-vault.org/c/sBndvoIz#AkiraBox"
+        },
+        {
+          "name": "Dump - VikingFile",
+          "url": "https://link-vault.org/c/sBndvoIz#VikingFile"
+        },
+        {
+          "name": "Dump - DataNodes",
+          "url": "https://link-vault.org/c/sBndvoIz#DataNodes"
+        },
+        {
+          "name": "Dump - FileKeeper",
+          "url": "https://link-vault.org/c/sBndvoIz#FileKeeper"
+        },
+        {
+          "name": "Fpkg - AkiraBox",
+          "url": "https://link-vault.org/c/p6sCnSGi#AkiraBox"
+        },
+        {
+          "name": "Fpkg - VikingFile",
+          "url": "https://link-vault.org/c/p6sCnSGi#VikingFile"
+        },
+        {
+          "name": "Fpkg - DataNodes",
+          "url": "https://link-vault.org/c/p6sCnSGi#DataNodes"
+        },
+        {
+          "name": "Fpkg - FileKeeper",
+          "url": "https://link-vault.org/c/p6sCnSGi#FileKeeper"
+        }
+      ],
+      "sizeBytes": 51539607552
+    },
+    {
+      "titleId": "PPSA28053",
+      "title": "Cricket 26",
+      "createdAt": "2026-12-22T19:21:55.801Z",
+      "version": "v01.070",
+      "category": "game",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/ca23df762c70189c2679933dfa4ca403450ba6b79784704e05abd1a819013565",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/d324f9e01d480a4f991699c597694bca07aa4a7e39cdcd849741a29913917e8a",
+      "description": "Builds: Dump, Fpkg\nTags: PPSA28053, v01.070, EUR, 4.xx BackPort\nSize: 174GB\nCredits: Files: iumerarmaghan; Backport: DecKerr97 GUI\nHow to play: FPKG atm is only working up to 13.60, use Dump if you are above. About Dump: SDK is 4.xx, BackPort already included. About FPKG: BackPort already included on Base.",
+      "downloadSource": "https://pippo26442999.github.io/.exFAT/exFAT.json?v=1780302680008",
+      "downloadLinks": [
+        {
+          "name": "Dump - AkiraBox",
+          "url": "https://link-vault.org/c/S8tagd2b#AkiraBox"
+        },
+        {
+          "name": "Dump - VikingFile",
+          "url": "https://link-vault.org/c/S8tagd2b#VikingFile"
+        },
+        {
+          "name": "Dump - DataNodes",
+          "url": "https://link-vault.org/c/S8tagd2b#DataNodes"
+        },
+        {
+          "name": "Dump - FileKeeper",
+          "url": "https://link-vault.org/c/S8tagd2b#FileKeeper"
+        },
+        {
+          "name": "Fpkg - AkiraBox",
+          "url": "https://link-vault.org/c/9Jco4C6N#AkiraBox"
+        },
+        {
+          "name": "Fpkg - VikingFile",
+          "url": "https://link-vault.org/c/9Jco4C6N#VikingFile"
+        },
+        {
+          "name": "Fpkg - DataNodes",
+          "url": "https://link-vault.org/c/9Jco4C6N#DataNodes"
+        },
+        {
+          "name": "Fpkg - FileKeeper",
+          "url": "https://link-vault.org/c/9Jco4C6N#FileKeeper"
+        }
+      ],
+      "sizeBytes": 186831077376
+    },
+    {
       "titleId": "PPSA34175",
       "title": "Portrait of a Torn",
       "createdAt": "2026-12-21T09:48:53.864Z",
