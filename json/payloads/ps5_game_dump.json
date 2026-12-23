@@ -24,6 +24,17 @@
       "source": "https://github.com/EchoStretch/ps5-app-dumper/releases"
     },
     {
+      "name": "Shadowmountplus",
+      "filename": "shadowmountplus.elf",
+      "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_game_dump/ShadowMountPlus/1.17beta13b/shadowmountplus.elf",
+      "local_path": "payloads/ps5_game_dump/ShadowMountPlus/1.17beta13b/shadowmountplus.elf",
+      "description": "ShadowMountPlus payload for game mounting.",
+      "version": "1.17beta13b",
+      "category": "PS5 Game Dump",
+      "checksum": "ae28a25402ffa3d11edf0de835aab052d2514ac7b1a4b0a50c38ddb853b5986e",
+      "source": "https://github.com/drakmor/ShadowMountPlus/releases"
+    },
+    {
       "name": "Backpork V0.1",
       "filename": "BackPork_v0.1.elf",
       "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_game_dump/BackPork/0.1/BackPork_v0.1.elf",

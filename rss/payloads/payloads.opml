@@ -15,6 +15,7 @@
     <outline text="Overlay Payload" title="Overlay Payload" type="rss" xmlUrl="https://nexgen999.github.io/evoX-CoreOS/payloads/PS5_Overlay/ps5-new-overlay/v1.0.19/overlay_payload.elf" description="A lightweight, standalone hardware monitoring overlay for jailbroken PlayStation 5 consoles (FW 1.xx - 10.xx+)."/>
     <outline text="Ps5-Game-Compressor V1.0.4" title="Ps5-Game-Compressor V1.0.4" type="rss" xmlUrl="https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_game_dump/PS5-Game-Compressor/v1.0.4/PS5-Game-Compressor_v1.0.4.elf" description="Tool to compress PS5 games."/>
     <outline text="Ps5-App-Dumper V2.10" title="Ps5-App-Dumper V2.10" type="rss" xmlUrl="https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_game_dump/ps5-app-dumper/v2.10/ps5-app-dumper_v2.10.elf" description="PS5 App Dumper payload."/>
+    <outline text="Shadowmountplus" title="Shadowmountplus" type="rss" xmlUrl="https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_game_dump/ShadowMountPlus/1.17beta13b/shadowmountplus.elf" description="ShadowMountPlus payload for game mounting."/>
     <outline text="Backpork V0.1" title="Backpork V0.1" type="rss" xmlUrl="https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_game_dump/BackPork/0.1/BackPork_v0.1.elf" description="BackPork PS5 tool."/>
     <outline text="Apr Emu Updater V2.0.6" title="Apr Emu Updater V2.0.6" type="rss" xmlUrl="https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_game_dump/apr-emu-updater/v2.0.6/apr_emu_updater_v2.0.6.elf" description="APR Emu Updater must always be loaded."/>
     <outline text="Ps5-Game-Compressor Fork V1.1.1" title="Ps5-Game-Compressor Fork V1.1.1" type="rss" xmlUrl="https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_game_dump/PS5-Game-Compressor_fork/v1.1.1/PS5-Game-Compressor_fork_v1.1.1.elf" description="Fork Tool to compress PS5 games."/>
@@ -138,7 +139,6 @@
     <outline text="Ps5X360 V0.5.7" title="Ps5X360 V0.5.7" type="rss" xmlUrl="" description="Récupéré depuis le stockage local (Interne / Fallback)"/>
     <outline text="Ps5 Overlay Shellui" title="Ps5 Overlay Shellui" type="rss" xmlUrl="" description="Récupéré depuis le stockage local (Interne / Fallback)"/>
     <outline text="Ps5 Overlay" title="Ps5 Overlay" type="rss" xmlUrl="" description="Récupéré depuis le stockage local (Interne / Fallback)"/>
-    <outline text="Shadowmountplus" title="Shadowmountplus" type="rss" xmlUrl="" description="Récupéré depuis le stockage local (Interne / Fallback)"/>
     <outline text="Kylin-Core V2.0.0-Community-Lite" title="Kylin-Core V2.0.0-Community-Lite" type="rss" xmlUrl="" description="Récupéré depuis le stockage local (Interne / Fallback)"/>
     <outline text="Pegasus-Dl V1.11.0" title="Pegasus-Dl V1.11.0" type="rss" xmlUrl="" description="Récupéré depuis le stockage local (Interne / Fallback)"/>
     <outline text="Ps5Library-Agent-0.2.70" title="Ps5Library-Agent-0.2.70" type="rss" xmlUrl="" description="Récupéré depuis le stockage local (Interne / Fallback)"/>

@@ -1,4 +1,4 @@
-### 🚀 Synthèse de la mise à jour (v2026.12.23-1331)
+### 🚀 Synthèse de la mise à jour (v2026.12.23-2311)
 
 Le store PlayStation 5 a été mis à jour avec succès.
 
@@ -62,6 +62,7 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `overlay_payload.elf`
   * `PS5-Game-Compressor_v1.0.4.elf`
   * `ps5-app-dumper_v2.10.elf`
+  * `shadowmountplus.elf`
   * `BackPork_v0.1.elf`
   * `apr_emu_updater_v2.0.6.elf`
   * `PS5-Game-Compressor_fork_v1.1.1.elf`
@@ -185,7 +186,6 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `PS5X360_v0.5.7.elf`
   * `ps5_overlay_shellui.elf`
   * `ps5_overlay.elf`
-  * `shadowmountplus.elf`
   * `kylin-core_v2.0.0-community-lite.elf`
   * `pegasus-dl_v1.11.0.elf`
   * `ps5library-agent-0.2.70.elf`

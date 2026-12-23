@@ -1,5 +1,17 @@
 # 📜 Journal des Mises à Jour (Changelog)
 
+## Build du 23/12/2026 à 23:11
+* **PAYLOADS**
+  * `Shadowmountplus` (1.17beta13b) - *Mise à jour (Précédent: ShadowMountPlus)*
+* **HOMEBREW_PAGE**
+  * `PS5Term` (00.001.007) - *Mise à jour (Précédent: 00.001.005)*
+  * `PS5Upload Play` (13.1.57) - *Mise à jour (Précédent: 13.1.56)*
+  * `Pulsar` (0.9.0) - *Mise à jour (Précédent: 0.8.1)*
+  * `ApazPlayer` (1.0.33) - *Mise à jour (Précédent: 1.0.32)*
+  * `Fable II` (v1.007.005) - *Mise à jour (Précédent: v1.005.004)*
+  * `PS5 PC Game Launcher` (1.4.8) - *Mise à jour (Précédent: 1.4.7)*
+  * `PS5 Cleanup` (1.9) - *Mise à jour (Précédent: 1.8)*
+
 ## Build du 23/12/2026 à 13:31
 * **APPS**
   * `Porpoise-5.1` (v5.1) - *Nouveau*

@@ -71,6 +71,12 @@
       <pubDate>v2.10</pubDate>
     </item>
     <item>
+      <title>Shadowmountplus</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_game_dump/ShadowMountPlus/1.17beta13b/shadowmountplus.elf</link>
+      <description>ShadowMountPlus payload for game mounting.</description>
+      <pubDate>1.17beta13b</pubDate>
+    </item>
+    <item>
       <title>Backpork V0.1</title>
       <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_game_dump/BackPork/0.1/BackPork_v0.1.elf</link>
       <description>BackPork PS5 tool.</description>
@@ -807,12 +813,6 @@
       <link/>
       <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
       <pubDate>ps5-new-overlay</pubDate>
-    </item>
-    <item>
-      <title>Shadowmountplus</title>
-      <link/>
-      <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
-      <pubDate>ShadowMountPlus</pubDate>
     </item>
     <item>
       <title>Kylin-Core V2.0.0-Community-Lite</title>

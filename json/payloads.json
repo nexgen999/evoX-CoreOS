@@ -119,6 +119,17 @@
       "source": "https://github.com/EchoStretch/ps5-app-dumper/releases"
     },
     {
+      "name": "Shadowmountplus",
+      "filename": "shadowmountplus.elf",
+      "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_game_dump/ShadowMountPlus/1.17beta13b/shadowmountplus.elf",
+      "local_path": "payloads/ps5_game_dump/ShadowMountPlus/1.17beta13b/shadowmountplus.elf",
+      "description": "ShadowMountPlus payload for game mounting.",
+      "version": "1.17beta13b",
+      "category": "PS5 Game Dump",
+      "checksum": "ae28a25402ffa3d11edf0de835aab052d2514ac7b1a4b0a50c38ddb853b5986e",
+      "source": "https://github.com/drakmor/ShadowMountPlus/releases"
+    },
+    {
       "name": "Backpork V0.1",
       "filename": "BackPork_v0.1.elf",
       "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_game_dump/BackPork/0.1/BackPork_v0.1.elf",
@@ -773,7 +784,7 @@
       "description": "Connect your Bluetooth controllers to your PS5 console.",
       "version": "Source-Fixe",
       "category": "PS5 Pad Utility",
-      "checksum": "f397eaa21d1d4579049686193beaebc0be651d8bce15ed20c92f7577542bb4ef",
+      "checksum": "5065ffce98c6c690dd5d102fe33a31f8ccd0e939bdd369a49355b32528c17b0b",
       "source": "https://github.com/nexgen999/evoX-CoreOS/blob/main/internal/payloads/ps5_pad_utility/AnyPad-PS5/v0.6.0/AnyPad-PS5_v0.6.0.elf"
     },
     {
@@ -1416,15 +1427,6 @@
       "description": "Récupéré depuis le stockage local (Interne / Fallback)",
       "version": "ps5-new-overlay",
       "checksum": "5e843b4b20b5954802a88722e5f9436d71d29bc3c82c22d7aa828b83b9960ff9"
-    },
-    {
-      "name": "Shadowmountplus",
-      "filename": "shadowmountplus.elf",
-      "url": "",
-      "local_path": "payloads/ps5_game_dump/ShadowMountPlus/1.7beta9/shadowmountplus.elf",
-      "description": "Récupéré depuis le stockage local (Interne / Fallback)",
-      "version": "ShadowMountPlus",
-      "checksum": "928a5a7e33d2801c1c14a5ed8ad83fcab07957ba3a5daccd382dba67d408b3e2"
     },
     {
       "name": "Kylin-Core V2.0.0-Community-Lite",

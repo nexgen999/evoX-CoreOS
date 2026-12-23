@@ -71,6 +71,12 @@
       <pubDate>v2.10</pubDate>
     </item>
     <item>
+      <title>[Payloads] Shadowmountplus</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_game_dump/ShadowMountPlus/1.17beta13b/shadowmountplus.elf</link>
+      <description>ShadowMountPlus payload for game mounting.</description>
+      <pubDate>1.17beta13b</pubDate>
+    </item>
+    <item>
       <title>[Payloads] Backpork V0.1</title>
       <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_game_dump/BackPork/0.1/BackPork_v0.1.elf</link>
       <description>BackPork PS5 tool.</description>
@@ -809,12 +815,6 @@
       <pubDate>ps5-new-overlay</pubDate>
     </item>
     <item>
-      <title>[Payloads] Shadowmountplus</title>
-      <link/>
-      <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
-      <pubDate>ShadowMountPlus</pubDate>
-    </item>
-    <item>
       <title>[Payloads] Kylin-Core V2.0.0-Community-Lite</title>
       <link/>
       <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
@@ -1190,13 +1190,13 @@
       <title>[ProsperoStore] PS5Term</title>
       <link>https://github.com/phantomptr/ps5term</link>
       <description>Terminal for jailbroken PS5: a built-in shell, SSH and SFTP, optional Alpine or Ubuntu Linux, and PS5 programs. Controller, keyboard or mouse.</description>
-      <pubDate>00.001.005</pubDate>
+      <pubDate>00.001.007</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] PS5Upload Play</title>
       <link>https://github.com/phantomptr/ps5upload</link>
       <description>Play a friend's PS5 game on your own PS5 with your controller. Open or join Play Rooms, chat and talk with the room, and set up Remote Play from the couch.</description>
-      <pubDate>13.1.56</pubDate>
+      <pubDate>13.1.57</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] Zork I-II-III</title>
@@ -1616,7 +1616,7 @@
       <title>[ProsperoStore] Pulsar</title>
       <link>https://github.com/PulsarDesk/pulsar-embedded</link>
       <description>Remote desktop and game streaming: play your PC or another PS5 on this console, or stream this PS5 to a PC, phone or TV, with HDR, DualSense haptics and up to four players.</description>
-      <pubDate>0.8.1</pubDate>
+      <pubDate>0.9.0</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] multiMAN</title>
@@ -1670,7 +1670,7 @@
       <title>[ProsperoStore] ApazPlayer</title>
       <link>https://github.com/apazplayertv/apazplayer-ps5</link>
       <description>Fast native 4K 60fps IPTV player (M3U/Xtream) for PS5 up to FW 14.00/14.10 — 11 languages, EPG, VOD &amp; 1-scan QR setup.</description>
-      <pubDate>1.0.32</pubDate>
+      <pubDate>1.0.33</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] ProsperoBlox</title>
@@ -2330,7 +2330,7 @@
       <title>[ProsperoStore] Fable II</title>
       <link>https://github.com/dragonscales123/Fable-2-RecompPS5</link>
       <description>Experimental PS5 port for Fable 2</description>
-      <pubDate>v1.005.004</pubDate>
+      <pubDate>v1.007.005</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] PSFlyCast</title>
@@ -2654,7 +2654,7 @@
       <title>[ProsperoStore] PS5 PC Game Launcher</title>
       <link>https://github.com/sysophelper-droid/ps5pcgl</link>
       <description>Launches your Steam, Epic, GOG and local Windows PC games natively on a jailbroken PS5, with QR sign-in, a private library and DualSense controls.</description>
-      <pubDate>1.4.7</pubDate>
+      <pubDate>1.4.8</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] Alembic</title>
@@ -2978,7 +2978,7 @@
       <title>[ProsperoStore] PS5 Cleanup</title>
       <link>https://github.com/xXBneutzerNameXx/PS5-Cleanup</link>
       <description>Cleans up a jailbroken PS5 like new without a reinstall: finds leftovers of games, homebrew and payloads and deletes only what you confirm.</description>
-      <pubDate>1.8</pubDate>
+      <pubDate>1.9</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] PS Play 3.0</title>

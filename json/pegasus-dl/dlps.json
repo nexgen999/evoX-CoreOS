@@ -1291,7 +1291,7 @@
       "category": "game",
       "posterUrl": "https://pegasus-dl.dev/api/posters/c91e33b42938992afded520d1d6d3aefc3c2c09d24a1e237811365ecfa9f390f",
       "originalPosterUrl": "https://pegasus-dl.dev/api/posters/bc1e29b836b336cafee4a88701aa131c0f6e031f99300ca7e5d2626e0cbc032a",
-      "description": "Region: USA\nRelease note: by High-Speed007 Works on 11.xx and higher",
+      "description": "Variant: USA 11.xx\nRegion: USA\nRelease note: by High-Speed007 Works on 11.xx and higher\n\nVariant: EUR exFAT 01.001\nRegion: EUR\nRelease note: exFAT format — FW 01.001 — 4.xx BackPort\nContributor: pippo",
       "downloadSource": "https://dlpsgame.com/aliens-fireteam-elite-2/",
       "downloadLinks": [
         {
@@ -1321,6 +1321,22 @@
         {
           "name": "USA 11.xx Base - Vikingfile part 2",
           "url": "https://vikingfile.com/f/syfJ7SQ1nY"
+        },
+        {
+          "name": "EUR exFAT 01.001 Base - AKIA (exFAT)",
+          "url": "https://link-vault.org/c/D29De8QT#AkiraBox"
+        },
+        {
+          "name": "EUR exFAT 01.001 Base - VIKI (exFAT)",
+          "url": "https://link-vault.org/c/D29De8QT#VikingFile"
+        },
+        {
+          "name": "EUR exFAT 01.001 Base - DATA (exFAT)",
+          "url": "https://link-vault.org/c/D29De8QT#DataNodes"
+        },
+        {
+          "name": "EUR exFAT 01.001 Base - Vault (exFAT)",
+          "url": "https://link-vault.org/c/D29De8QT#DataVaults"
         }
       ]
     },
@@ -154455,6 +154471,35 @@
       ]
     },
     {
+      "titleId": "PPSA14002",
+      "title": "[exFAT] Baldurs Gate 3 Deluxe Edition",
+      "createdAt": "2026-10-16T21:48:35.923Z",
+      "version": "01.800.905",
+      "category": "game",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/ef5d1b7261a2be22346a4b66131dd9b9292c5b0e4f7f2119a67fe766741a04a0",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/57c308e7bcfe91e9bbf8e3f9f4d870adbae52aa26634c021bb0c3b69d69bfffd",
+      "description": "Region: EUR\nRelease note: exFAT format — FW 01.800.905 — 4.xx BackPort\nContributor: pippo",
+      "downloadSource": "https://b2-cdn.unleashedteam.workers.dev/ps5/games_ps5_cache.json",
+      "downloadLinks": [
+        {
+          "name": "EUR exFAT 01.800.905 Base - AKIA (exFAT)",
+          "url": "https://link-vault.org/c/OToQTfaT#AkiraBox"
+        },
+        {
+          "name": "EUR exFAT 01.800.905 Base - VIKI (exFAT)",
+          "url": "https://link-vault.org/c/OToQTfaT#VikingFile"
+        },
+        {
+          "name": "EUR exFAT 01.800.905 Base - DATA (exFAT)",
+          "url": "https://link-vault.org/c/OToQTfaT#DataNodes"
+        },
+        {
+          "name": "EUR exFAT 01.800.905 Base - Vault (exFAT)",
+          "url": "https://link-vault.org/c/OToQTfaT#DataVaults"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA28053",
       "title": "[exFAT] Cricket 26",
       "createdAt": "2026-12-22T21:10:48.711Z",
@@ -159003,39 +159048,6 @@
         {
           "name": "EUR exFAT 01.007 Base - Vault (exFAT)",
           "url": "https://datavaults.co/iuqjvwmhgnep"
-        }
-      ]
-    },
-    {
-      "titleId": "PPSA14002",
-      "title": "[exFAT] Baldurs Gate 3 Deluxe Edition",
-      "createdAt": "2026-10-16T21:48:35.923Z",
-      "version": "01.800.700",
-      "category": "game",
-      "posterUrl": "https://pegasus-dl.dev/api/posters/ef5d1b7261a2be22346a4b66131dd9b9292c5b0e4f7f2119a67fe766741a04a0",
-      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/57c308e7bcfe91e9bbf8e3f9f4d870adbae52aa26634c021bb0c3b69d69bfffd",
-      "description": "Region: EUR\nRelease note: exFAT format — FW 01.800.700 — 4.xx BackPort\nContributor: pippo",
-      "downloadSource": "https://b2-cdn.unleashedteam.workers.dev/ps5/games_ps5_cache.json",
-      "downloadLinks": [
-        {
-          "name": "EUR exFAT 01.800.700 Base - AKIA (exFAT)",
-          "url": "https://akirabox.com/dZxG5oWaP3Vj/file"
-        },
-        {
-          "name": "EUR exFAT 01.800.700 Base - VIKI (exFAT)",
-          "url": "https://vikingfile.com/f/b5KSPDA5wR"
-        },
-        {
-          "name": "EUR exFAT 01.800.700 Base - DATA (exFAT)",
-          "url": "https://datanodes.to/g6djozemfhh6"
-        },
-        {
-          "name": "EUR exFAT 01.800.700 Base - FileK (exFAT)",
-          "url": "https://filekeeper.net/8ffotpxjsbpr"
-        },
-        {
-          "name": "EUR exFAT 01.800.700 Base - Vault (exFAT)",
-          "url": "https://datavaults.co/j2ydyt8knr2o"
         }
       ]
     },

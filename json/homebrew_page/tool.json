@@ -32,15 +32,15 @@
     {
       "name": "PS5Term",
       "filename": "FAKE99260.zip",
-      "url": "https://github.com/phantomptr/ps5term/releases/download/00.001.005/PS5Term-00.001.005.zip",
-      "local_path": "downloads/apps/homebrew_page/tool/FAKE99260/00.001.005/FAKE99260.zip",
+      "url": "https://github.com/phantomptr/ps5term/releases/download/00.001.007/PS5Term-00.001.007.zip",
+      "local_path": "downloads/apps/homebrew_page/tool/FAKE99260/00.001.007/FAKE99260.zip",
       "description": "Terminal for jailbroken PS5: a built-in shell, SSH and SFTP, optional Alpine or Ubuntu Linux, and PS5 programs. Controller, keyboard or mouse.",
-      "version": "00.001.005",
+      "version": "00.001.007",
       "category": "Tools",
       "kind": "tool",
       "titleid": "FAKE99260",
       "author": "phantomptr",
-      "checksum": "148c7327d84a742c3da6596eb5f0b35932b42f8a90e1ecc6fea1b4acc464e96a",
+      "checksum": "8ed2fbab6fc019b5f0b27f7eb3ebbdd2c204fadc7c9d0f53985c6275368b7d24",
       "source": "https://github.com/phantomptr/ps5term"
     },
     {
@@ -746,15 +746,15 @@
     {
       "name": "PS5 PC Game Launcher",
       "filename": "PPSA99587.zip",
-      "url": "https://github.com/sysophelper-droid/ps5pcgl/releases/download/v1.4.7/PPSA99587-1.4.7-test.zip",
-      "local_path": "downloads/apps/homebrew_page/tool/PPSA99587/1.4.7/PPSA99587.zip",
+      "url": "https://github.com/sysophelper-droid/ps5pcgl/releases/download/v1.4.8/PPSA99587-1.4.8.zip",
+      "local_path": "downloads/apps/homebrew_page/tool/PPSA99587/1.4.8/PPSA99587.zip",
       "description": "Launches your Steam, Epic, GOG and local Windows PC games natively on a jailbroken PS5, with QR sign-in, a private library and DualSense controls.",
-      "version": "1.4.7",
+      "version": "1.4.8",
       "category": "Tools",
       "kind": "tool",
       "titleid": "PPSA99587",
       "author": "sysophelper",
-      "checksum": "b165702cc238bf5a96ec2b57ba18d1f835cf11ad8cf07ab3c5c7a8f860207a93",
+      "checksum": "7857cbe356ab30452843148ca5880e8988969551a6b058800aa2955c81fe95c8",
       "source": "https://github.com/sysophelper-droid/ps5pcgl"
     },
     {
@@ -956,15 +956,15 @@
     {
       "name": "PS5 Cleanup",
       "filename": "PSCL00001.zip",
-      "url": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.8/PS5Cleanup_App_1.8.zip",
-      "local_path": "downloads/apps/homebrew_page/tool/PSCL00001/1.8/PSCL00001.zip",
+      "url": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.9/PS5Cleanup_App_1.9.zip",
+      "local_path": "downloads/apps/homebrew_page/tool/PSCL00001/1.9/PSCL00001.zip",
       "description": "Cleans up a jailbroken PS5 like new without a reinstall: finds leftovers of games, homebrew and payloads and deletes only what you confirm.",
-      "version": "1.8",
+      "version": "1.9",
       "category": "Tools",
       "kind": "tool",
       "titleid": "PSCL00001",
       "author": "da_Chris86",
-      "checksum": "e90670918c22984f862e5da96fc77991fef1c51f060514fe24c71fcadf85f6d1",
+      "checksum": "e32da4697b2565e6411afbd3f8f1df86aad09d16f516633408c55cbd3452cbc9",
       "source": "https://github.com/xXBneutzerNameXx/PS5-Cleanup"
     },
     {
