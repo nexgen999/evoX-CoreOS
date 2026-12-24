@@ -50,13 +50,13 @@
       <title>PS5Term</title>
       <link>https://github.com/phantomptr/ps5term</link>
       <description>Terminal for jailbroken PS5: a built-in shell, SSH and SFTP, optional Alpine or Ubuntu Linux, and PS5 programs. Controller, keyboard or mouse.</description>
-      <pubDate>00.001.008</pubDate>
+      <pubDate>00.001.009</pubDate>
     </item>
     <item>
       <title>PS5Upload Play</title>
       <link>https://github.com/phantomptr/ps5upload</link>
       <description>Play a friend's PS5 game on your own PS5 with your controller. Open or join Play Rooms, chat and talk with the room, and set up Remote Play from the couch.</description>
-      <pubDate>14.0.0</pubDate>
+      <pubDate>14.0.2</pubDate>
     </item>
     <item>
       <title>Zork I-II-III</title>
@@ -392,7 +392,7 @@
       <title>MCVR</title>
       <link>https://github.com/Shadow1363/MCVR</link>
       <description>Minecraft Java on PS5 with up to four players in local or online split screen, native PS VR2 and Sense controllers, up to 120 fps and shaders. Requires Java Edition.</description>
-      <pubDate>1.0</pubDate>
+      <pubDate>1.1</pubDate>
     </item>
     <item>
       <title>Stremio Plus</title>
@@ -529,8 +529,8 @@
     <item>
       <title>ApazPlayer</title>
       <link>https://github.com/apazplayertv/apazplayer-ps5</link>
-      <description>Fast native 4K 60fps IPTV player (M3U/Xtream) for PS5 up to FW 14.00/14.10/14.23 — 11 languages, EPG, VOD &amp; 1-scan QR setup.</description>
-      <pubDate>1.0.35</pubDate>
+      <description>Fast native 4K 60fps IPTV player (M3U/Xtream) for PS5 (FW 4.xx–14.42) — 11 languages, EPG, VOD &amp; 1-scan QR setup.</description>
+      <pubDate>1.0.37</pubDate>
     </item>
     <item>
       <title>ProsperoBlox</title>
@@ -596,7 +596,7 @@
       <title>Pokémon Prosperous Platinum</title>
       <link>https://github.com/cybervisi0n/pokeplatinum</link>
       <description>Pokémon Platinum decomp port for the PS5</description>
-      <pubDate>0.3.0</pubDate>
+      <pubDate>0.3.1</pubDate>
     </item>
     <item>
       <title>Dungeon Crawl Stone Soup</title>
@@ -721,8 +721,8 @@
     <item>
       <title>GridClash</title>
       <link>https://github.com/comatron/GridClash-PS5</link>
-      <description>Party car game for up to 8 players: ram rivals off a shrinking platform. Up to 4 controllers, bots, online rooms and crossplay with PC, Android and browser. Online: EU server only.</description>
-      <pubDate>1.1.0</pubDate>
+      <description>Party car game for up to 8 players: ram rivals off a shrinking platform. Up to 4 controllers, bots, online rooms and crossplay with PC, Android and browser. Online: EU server only. The first launch...</description>
+      <pubDate>1.2.1</pubDate>
     </item>
     <item>
       <title>PS5VR</title>
@@ -1088,7 +1088,7 @@
       <title>OpenNOW PS5</title>
       <link>https://github.com/OpenCloudGaming/OpenNOW-PS5</link>
       <description>Native PS5 GeForce NOW client with hardware video decoding, GPU presentation and keyboard/mouse forwarding.</description>
-      <pubDate>0.4.9</pubDate>
+      <pubDate>0.4.10-test</pubDate>
     </item>
     <item>
       <title>wiliwili</title>
@@ -1257,6 +1257,12 @@
       <link>https://github.com/KongaTime/PS5_EdgeOfTimeTitle</link>
       <description>Unofficial native PS5 port of Spider-Man: Edge of Time. Requires game files from your own copy.</description>
       <pubDate>V.1.1.1</pubDate>
+    </item>
+    <item>
+      <title>PS5SX3</title>
+      <link>https://github.com/Swordpdf/PS5SX3</link>
+      <description>Unofficial port of the RPCS3 PS3 emulator to a jailbroken PS5 (work in progress). Not affiliated with RPCS3 or Sony.</description>
+      <pubDate>1.0</pubDate>
     </item>
     <item>
       <title>Dusklight</title>

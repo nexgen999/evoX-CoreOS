@@ -1,4 +1,4 @@
-### 🚀 Synthèse de la mise à jour (v2026.12.24-1347)
+### 🚀 Synthèse de la mise à jour (v2026.12.24-2306)
 
 Le store PlayStation 5 a été mis à jour avec succès.
 
@@ -88,19 +88,19 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `Host-PSM-pooP2JB-v1.2.0-instala-onionhen-en_v1.2.0.elf`
   * `Host-PSM-pooP2JB-v1.2.0-instala-pldmgr_v1.2.0.elf`
   * `Host-PSM-pooP2JB-v1.2.0-instala-pldmgr-en_v1.2.0.elf`
-  * `zftpd-ps5-v1.7.1.elf`
-  * `zftpd-ps5-zhttp-v1.7.1.elf`
+  * `zftpd-ps5-v1.7.2.elf`
+  * `zftpd-ps5-zhttp-v1.7.2.elf`
   * `elfldr_v0.28.elf`
   * `ftpsrv_ps5-payload_v0.23.elf`
   * `websrv_v0.34.elf`
   * `gdbsrv_v0.9.elf`
   * `klogsrv_v0.9.elf`
-  * `ftpsrv_drakmor_v1.16-ng-stable.elf`
+  * `ftpsrv_drakmor_v1.16.1-ng.elf`
   * `ps5-ezremote-client_v2.25.elf`
   * `ps5-ezremote-server_v1.13.elf`
   * `ps5upload_v9.5.1.elf`
   * `airpsx_v0.19.elf`
-  * `nanoDNS_v0.4.elf`
+  * `nanoDNS_v0.4a.elf`
   * `Chukei_DNS_v0.9.0.elf`
   * `ps5debug-NG_v1.3.3.elf`
   * `ps5-fw-spoof.elf`
@@ -163,6 +163,8 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `ps5-date-time-sync_v1.0.0.elf`
   * `FGG-Unpack_v0.1.elf`
   * `ps5-linux-loader_v2.5.elf`
+  * `zftpd-ps5-v1.7.1.elf`
+  * `zftpd-ps5-zhttp-v1.7.1.elf`
   * `zftpd-ps5-v1.7.0.elf`
   * `zftpd-ps5-zhttp-v1.7.0.elf`
   * `zftpd-ps5-zhttp-v1.6.0.elf`
@@ -478,6 +480,7 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `PPSA99287.zip`
   * `PPSA99288.zip`
   * `PPSA99300.zip`
+  * `PPSA99303.zip`
   * `PPSA99305.zip`
   * `PPSA99308.zip`
   * `PPSA99309.zip`

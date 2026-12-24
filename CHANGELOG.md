@@ -1,5 +1,23 @@
 # 📜 Journal des Mises à Jour (Changelog)
 
+## Build du 24/12/2026 à 23:06
+* **PAYLOADS**
+  * `Zftpd-Ps5-V1.7.2` (1.7.2) - *Nouveau*
+  * `Zftpd-Ps5-Zhttp-V1.7.2` (1.7.2) - *Nouveau*
+  * `Ftpsrv Drakmor V1.16.1-Ng` (1.16.1-ng) - *Nouveau*
+  * `Nanodns V0.4A` (0.4a) - *Nouveau*
+  * `Zftpd-Ps5-V1.7.1` (zftpd) - *Mise à jour (Précédent: v1.7.1)*
+  * `Zftpd-Ps5-Zhttp-V1.7.1` (zftpd) - *Mise à jour (Précédent: v1.7.1)*
+* **HOMEBREW_PAGE**
+  * `PS5Term` (00.001.009) - *Mise à jour (Précédent: 00.001.008)*
+  * `PS5Upload Play` (14.0.2) - *Mise à jour (Précédent: 14.0.0)*
+  * `MCVR` (1.1) - *Mise à jour (Précédent: 1.0)*
+  * `ApazPlayer` (1.0.37) - *Mise à jour (Précédent: 1.0.35)*
+  * `Pokémon Prosperous Platinum` (0.3.1) - *Mise à jour (Précédent: 0.3.0)*
+  * `GridClash` (1.2.1) - *Mise à jour (Précédent: 1.1.0)*
+  * `OpenNOW PS5` (0.4.10-test) - *Mise à jour (Précédent: 0.4.9)*
+  * `PS5SX3` (1.0) - *Nouveau*
+
 ## Build du 24/12/2026 à 13:47
 * **HOMEBREW_PAGE**
   * `PS5Upload Play` (14.0.0) - *Mise à jour (Précédent: 13.1.57)*
