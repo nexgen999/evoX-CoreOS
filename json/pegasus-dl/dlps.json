@@ -3,6 +3,35 @@
   "version": 1,
   "packages": [
     {
+      "titleId": "PPSA28053",
+      "title": "Cricket 26",
+      "createdAt": "2026-12-24T08:45:49.234Z",
+      "version": "01.070",
+      "category": "game",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/ca23df762c70189c2679933dfa4ca403450ba6b79784704e05abd1a819013565",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/d324f9e01d480a4f991699c597694bca07aa4a7e39cdcd849741a29913917e8a",
+      "description": "Region: EUR\nRelease note: exFAT format — FW 01.070 — 4.xx BackPort\nContributor: pippo",
+      "downloadSource": "https://dlpsgame.com/cricket-26-ps5/",
+      "downloadLinks": [
+        {
+          "name": "EUR exFAT 01.070 Base - AKIA (exFAT)",
+          "url": "https://link-vault.org/c/S8tagd2b#AkiraBox"
+        },
+        {
+          "name": "EUR exFAT 01.070 Base - VIKI (exFAT)",
+          "url": "https://link-vault.org/c/S8tagd2b#VikingFile"
+        },
+        {
+          "name": "EUR exFAT 01.070 Base - DATA (exFAT)",
+          "url": "https://link-vault.org/c/S8tagd2b#DataNodes"
+        },
+        {
+          "name": "EUR exFAT 01.070 Base - FileK (exFAT)",
+          "url": "https://link-vault.org/c/S8tagd2b#FileKeeper"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA23677",
       "title": "Planet of Lana 2",
       "createdAt": "2026-12-22T20:10:36.323Z",
@@ -19406,6 +19435,14 @@
           "url": "https://rootz.so/d/1WarA0"
         },
         {
+          "name": "USA Base - Akirabox part 3",
+          "url": "https://akirabox.to/rk9zKdXZ5G0l/file"
+        },
+        {
+          "name": "USA Base - Vikingfile part 3",
+          "url": "https://vikingfile.com/f/h4WGcKgMmI"
+        },
+        {
           "name": "v01.000.001 Base - Akirabox",
           "url": "https://akirabox.com/qPez44aKqzOY/file"
         },
@@ -32351,6 +32388,18 @@
           "url": "https://www.mediafire.com/file/glmdqhkan6ci88s/[DLPSGAME.COM]-FW+4xx+PPSA27366+AI+LIMIT+(01.000.025)+backport+files.zip/file"
         },
         {
+          "name": "ASIA 9.xx Game (v01.000.033) (DLC) - Akirabox",
+          "url": "https://akirabox.to/dZxG5v4xBmVj/file"
+        },
+        {
+          "name": "ASIA 9.xx Game (v01.000.033) (DLC) - Rootz",
+          "url": "https://www.rootz.so/d/1ceAFs"
+        },
+        {
+          "name": "ASIA 9.xx Game (v01.000.033) (DLC) - Vikingfile",
+          "url": "https://vikingfile.com/f/Lqoa6EMWWt"
+        },
+        {
           "name": "exFAT v01.025 Base - Vikingfile",
           "url": "https://vikingfile.com/f/xmAQvgAToZ"
         },
@@ -32941,6 +32990,30 @@
         {
           "name": "HK 10.xx Base - 1fichier",
           "url": "https://1fichier.com/?4bfhzfxvq6s4whf2q2on"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA21906",
+      "title": "Once Upon A Katamari",
+      "createdAt": "2026-12-24T08:45:49.234Z",
+      "category": "game",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/3285bb5d13d79539cd88151c59e7c8d1252947ccea59072809d5b45661687eb4",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/39bd4e67995165b7eff61c0d3825e8256aa0710a3cfb302770054301a32e6757",
+      "description": "Region: USA\nRelease note: Works on 10.xx and higher\nContributor: you, DespairOfHarmony!",
+      "downloadSource": "https://dlpsgame.com/once-upon-a-katamari-ps5/",
+      "downloadLinks": [
+        {
+          "name": "USA 10.xx Base - Akirabox",
+          "url": "https://akirabox.to/gXeGOqgQJ3Aa/file"
+        },
+        {
+          "name": "USA 10.xx Base - Rootz",
+          "url": "https://www.rootz.so/d/165jc"
+        },
+        {
+          "name": "USA 10.xx Base - Vikingfile",
+          "url": "https://vikingfile.com/f/kTWTQt3iCx"
         }
       ]
     },
@@ -34961,6 +35034,42 @@
       ]
     },
     {
+      "titleId": "PPSA29344",
+      "title": "Beast of Reincarnation Digital Deluxe Edition (DLC)",
+      "createdAt": "2026-12-24T08:45:49.234Z",
+      "category": "dlc",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/2553efba2df43e671227772588794f3b16684191c9ea8b5e68cd5a5f84cff3ea",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/aacc00cddb3c9df5a58797417fb09dc091753391f44dfb667e0e1282cf82868a",
+      "description": "Region: USA\nRelease note: Works on 4.xx and higher\nContributor: @Kevs",
+      "downloadSource": "https://dlpsgame.com/beast-of-reincarnation-digital-deluxe-edition-ps5/",
+      "downloadLinks": [
+        {
+          "name": "USA 4.xx Game (v01.010.000) (DLC Deluxe Edition & Pre-Order) - Akirabox part 1",
+          "url": "https://akirabox.to/jar3XbBwgG2d/file"
+        },
+        {
+          "name": "USA 4.xx Game (v01.010.000) (DLC Deluxe Edition & Pre-Order) - Akirabox part 2",
+          "url": "https://akirabox.to/E1x3AZvlWzyk/file"
+        },
+        {
+          "name": "USA 4.xx Game (v01.010.000) (DLC Deluxe Edition & Pre-Order) - Rootz part 1",
+          "url": "https://www.rootz.so/d/22YmA4"
+        },
+        {
+          "name": "USA 4.xx Game (v01.010.000) (DLC Deluxe Edition & Pre-Order) - Rootz part 2",
+          "url": "https://www.rootz.so/d/xwF7o"
+        },
+        {
+          "name": "USA 4.xx Game (v01.010.000) (DLC Deluxe Edition & Pre-Order) - Vikingfile part 1",
+          "url": "https://vikingfile.com/f/TqGmW36yq1"
+        },
+        {
+          "name": "USA 4.xx Game (v01.010.000) (DLC Deluxe Edition & Pre-Order) - Vikingfile part 2",
+          "url": "https://vikingfile.com/f/QXU1H5YAnU"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA26354",
       "title": "TRIANGLE STRATEGY",
       "createdAt": "2026-10-16T21:48:35.923Z",
@@ -35421,6 +35530,54 @@
         {
           "name": "exFAT v01.004.002 Base - Akirabox",
           "url": "https://akirabox.com/1RgzR96083bp/file"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA08586",
+      "title": "Dragon Ball Xenoverse 2",
+      "createdAt": "2026-12-24T08:45:49.234Z",
+      "category": "game",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/0241ee6321ca9ca281a08424cb3df768db2874be959f88dd4268ba9a670f5d12",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/4318f6e266c616a653537ff6b2e965a2bdf6ab5f7f44c81b53acad378d91d465",
+      "description": "Region: EUR\nRelease note: By god_d_usopp8126 &amp; DecKerr97 &amp; scbae80 Works on 4.xx and higher (with backport)\nContributor: Thanks to god_d_usopp8126 for the Files, DecKerr97 &amp; scbae80 for DLCs with BackPort and drakmor for ampr-emu.",
+      "downloadSource": "https://dlpsgame.com/dragon-ball-xenoverse-2-ps5/",
+      "downloadLinks": [
+        {
+          "name": "EUR 4.xx Base - Akirabox part 1",
+          "url": "https://akirabox.to/l5YzMlOpp3yO/file"
+        },
+        {
+          "name": "EUR 4.xx Base - Akirabox part 2",
+          "url": "https://akirabox.to/dZxG5RdW9mVj/file"
+        },
+        {
+          "name": "EUR 4.xx Base - Akirabox part 3",
+          "url": "https://akirabox.to/k0emb9edJGVb/file"
+        },
+        {
+          "name": "EUR 4.xx Base - Rootz part 1",
+          "url": "https://www.rootz.so/d/nD5DU"
+        },
+        {
+          "name": "EUR 4.xx Base - Rootz part 2",
+          "url": "https://www.rootz.so/d/jBELw"
+        },
+        {
+          "name": "EUR 4.xx Base - Rootz part 3",
+          "url": "https://www.rootz.so/d/11RX9s"
+        },
+        {
+          "name": "EUR 4.xx Base - Vikingfile part 1",
+          "url": "https://vikingfile.com/f/gMGu876OXn"
+        },
+        {
+          "name": "EUR 4.xx Base - Vikingfile part 2",
+          "url": "https://vikingfile.com/f/xOJixb5Uah"
+        },
+        {
+          "name": "EUR 4.xx Base - Vikingfile part 3",
+          "url": "https://vikingfile.com/f/BWHr3ARiru"
         }
       ]
     },
@@ -154496,35 +154653,6 @@
         {
           "name": "EUR exFAT 01.800.905 Base - Vault (exFAT)",
           "url": "https://link-vault.org/c/OToQTfaT#DataVaults"
-        }
-      ]
-    },
-    {
-      "titleId": "PPSA28053",
-      "title": "[exFAT] Cricket 26",
-      "createdAt": "2026-12-22T21:10:48.711Z",
-      "version": "01.070",
-      "category": "game",
-      "posterUrl": "https://pegasus-dl.dev/api/posters/ca23df762c70189c2679933dfa4ca403450ba6b79784704e05abd1a819013565",
-      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/d324f9e01d480a4f991699c597694bca07aa4a7e39cdcd849741a29913917e8a",
-      "description": "Region: EUR\nRelease note: exFAT format — FW 01.070 — 4.xx BackPort\nContributor: pippo",
-      "downloadSource": "https://b2-cdn.unleashedteam.workers.dev/ps5/games_ps5_cache.json",
-      "downloadLinks": [
-        {
-          "name": "EUR exFAT 01.070 Base - AKIA (exFAT)",
-          "url": "https://link-vault.org/c/S8tagd2b#AkiraBox"
-        },
-        {
-          "name": "EUR exFAT 01.070 Base - VIKI (exFAT)",
-          "url": "https://link-vault.org/c/S8tagd2b#VikingFile"
-        },
-        {
-          "name": "EUR exFAT 01.070 Base - DATA (exFAT)",
-          "url": "https://link-vault.org/c/S8tagd2b#DataNodes"
-        },
-        {
-          "name": "EUR exFAT 01.070 Base - FileK (exFAT)",
-          "url": "https://link-vault.org/c/S8tagd2b#FileKeeper"
         }
       ]
     },

@@ -1,5 +1,18 @@
 # 📜 Journal des Mises à Jour (Changelog)
 
+## Build du 24/12/2026 à 13:47
+* **HOMEBREW_PAGE**
+  * `PS5Upload Play` (14.0.0) - *Mise à jour (Précédent: 13.1.57)*
+  * `GuZic` (0.9.3) - *Mise à jour (Précédent: 0.9.2)*
+  * `GridClash` (1.1.0) - *Nouveau*
+  * `Home Screen Manager` (2.5) - *Mise à jour (Précédent: 2.4)*
+  * `FDLPSTeam` (1.0.3) - *Nouveau*
+  * `PS5SXP` (sxp-0-3) - *Nouveau*
+  * `Ghost VR` (1.4.11) - *Mise à jour (Précédent: 1.4.10)*
+  * `PS5LM` (0.13.0) - *Mise à jour (Précédent: 0.12.0)*
+  * `PS5 PC Game Launcher` (1.4.9) - *Mise à jour (Précédent: 1.4.8)*
+  * `Hand in Hand` (01.000.000) - *Nouveau*
+
 ## Build du 24/12/2026 à 05:16
 * **PAYLOADS**
   * `Ps5-Ezremote-Client V2.25` (2.25) - *Nouveau*

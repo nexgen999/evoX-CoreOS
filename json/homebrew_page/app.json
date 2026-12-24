@@ -18,15 +18,15 @@
     {
       "name": "PS5Upload Play",
       "filename": "FAKE99261.zip",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.57/PS5Upload-Play-FAKE99261-13.1.57.zip",
-      "local_path": "downloads/apps/homebrew_page/app/FAKE99261/13.1.57/FAKE99261.zip",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.0/PS5Upload-Play-FAKE99261-14.0.0.zip",
+      "local_path": "downloads/apps/homebrew_page/app/FAKE99261/14.0.0/FAKE99261.zip",
       "description": "Play a friend's PS5 game on your own PS5 with your controller. Open or join Play Rooms, chat and talk with the room, and set up Remote Play from the couch.",
-      "version": "13.1.57",
+      "version": "14.0.0",
       "category": "Apps",
       "kind": "app",
       "titleid": "FAKE99261",
       "author": "phantomptr",
-      "checksum": "d3f748443c3b5c92970fb58e713b0ff5801160666e90400cdddd9bdfc2c3b552",
+      "checksum": "a590e2b5dbae6046daaa3fec31f52b2a89bb89d9c3c82c3faeb4b593c3f70523",
       "source": "https://github.com/phantomptr/ps5upload"
     },
     {
@@ -368,15 +368,15 @@
     {
       "name": "GuZic",
       "filename": "PPSA84851.zip",
-      "url": "https://github.com/MrRobotto512/GUZIC/releases/download/v0.9.2/PPSA84851.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA84851/0.9.2/PPSA84851.zip",
+      "url": "https://github.com/MrRobotto512/GUZIC/releases/download/v0.9.3/PPSA84851.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA84851/0.9.3/PPSA84851.zip",
       "description": "A Zune-style music player for MP3 and FLAC files on the console or a USB drive, with search, lyrics and eleven visualizers, including a MilkDrop preset player.",
-      "version": "0.9.2",
+      "version": "0.9.3",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA84851",
       "author": "MrRobotto512",
-      "checksum": "cb0c488b4d40f46d70fec2dc64a1af5309f37b2789c7889c16c0aeb819371a2b",
+      "checksum": "79c4f83aa7d4aafb2221f6518666dcd1d05027144cf7a2bda9ebb4737cb52cd9",
       "source": "https://github.com/MrRobotto512/GUZIC"
     },
     {
@@ -562,18 +562,18 @@
       "source": "https://github.com/heydemoura/EglantinePS5"
     },
     {
-      "name": "FuckDLPSTeam",
+      "name": "FDLPSTeam",
       "filename": "PPSA98520.zip",
-      "url": "https://github.com/ProsperoApps/FuckDLPSTeam/releases/download/v1.0.3/PPSA98520.zip",
+      "url": "https://github.com/ProsperoApps/FDLPSTeam/releases/download/v1.0.3/PPSA98520.zip",
       "local_path": "downloads/apps/homebrew_page/app/PPSA98520/1.0.3/PPSA98520.zip",
-      "description": "FuckDLPSTeam is a scraper for DLPSGame.",
+      "description": "FDLPSTeam is a scraper for DLPSGame.",
       "version": "1.0.3",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA98520",
       "author": "AngelXex",
       "checksum": "5e9db81369a98e346e7f683a6de0dde8b5e95ea6356412fe6b21cf293eae0a9b",
-      "source": "https://github.com/ProsperoApps/FuckDLPSTeam"
+      "source": "https://github.com/ProsperoApps/FDLPSTeam"
     },
     {
       "name": "YmirPS5",
@@ -1136,6 +1136,20 @@
       "source": "https://github.com/premohq/PlayTendoh"
     },
     {
+      "name": "PS5SXP",
+      "filename": "PPSA99403.zip",
+      "url": "https://github.com/Swordpdf/PS5SXP/releases/download/sxp-0-3/PS5SXP-sxp-0-3.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA99403/sxp-0-3/PPSA99403.zip",
+      "description": "PS5SXP: PSP games on a PS5",
+      "version": "sxp-0-3",
+      "category": "Apps",
+      "kind": "app",
+      "titleid": "PPSA99403",
+      "author": "Swordpdf",
+      "checksum": "185f3d1443c9e32168d788e26c53d71138bbf895668e39a6cfbeea0f3838573b",
+      "source": "https://github.com/Swordpdf/PS5SXP"
+    },
+    {
       "name": "PS5MC (Kodi)",
       "filename": "PPSA99420.zip",
       "url": "https://github.com/Notedop/xbmc-ps5/releases/download/22.000.004/PPSA99420.zip",
@@ -1222,15 +1236,15 @@
     {
       "name": "Ghost VR",
       "filename": "PPSA99480.zip",
-      "url": "https://github.com/theghostonline1/Ghost-VR/releases/download/v1.4.10/Ghost-VR-PPSA99480.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA99480/1.4.10/PPSA99480.zip",
+      "url": "https://github.com/theghostonline1/Ghost-VR/releases/download/v1.4.11/Ghost-VR-PPSA99480.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA99480/1.4.11/PPSA99480.zip",
       "description": "PS4 PS VR, PC VR, flat PC and Quest games on PS VR2, from one app on the PS5.",
-      "version": "1.4.10",
+      "version": "1.4.11",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA99480",
       "author": "theghostonline",
-      "checksum": "f944d00b305340e256949479594ef03af2a797bfe8c4d4763ddf68f2f01b87c1",
+      "checksum": "cb75587d443b3b8717549bd92bca62d70c6ded32a1bd634ca37741dfc5a90061",
       "source": "https://github.com/theghostonline1/Ghost-VR"
     },
     {

@@ -56,7 +56,7 @@
       <title>PS5Upload Play</title>
       <link>https://github.com/phantomptr/ps5upload</link>
       <description>Play a friend's PS5 game on your own PS5 with your controller. Open or join Play Rooms, chat and talk with the room, and set up Remote Play from the couch.</description>
-      <pubDate>13.1.57</pubDate>
+      <pubDate>14.0.0</pubDate>
     </item>
     <item>
       <title>Zork I-II-III</title>
@@ -512,7 +512,7 @@
       <title>GuZic</title>
       <link>https://github.com/MrRobotto512/GUZIC</link>
       <description>A Zune-style music player for MP3 and FLAC files on the console or a USB drive, with search, lyrics and eleven visualizers, including a MilkDrop preset player.</description>
-      <pubDate>0.9.2</pubDate>
+      <pubDate>0.9.3</pubDate>
     </item>
     <item>
       <title>VLC</title>
@@ -719,6 +719,12 @@
       <pubDate>1.0.4</pubDate>
     </item>
     <item>
+      <title>GridClash</title>
+      <link>https://github.com/comatron/GridClash-PS5</link>
+      <description>Party car game for up to 8 players: ram rivals off a shrinking platform. Up to 4 controllers, bots, online rooms and crossplay with PC, Android and browser. Online: EU server only.</description>
+      <pubDate>1.1.0</pubDate>
+    </item>
+    <item>
       <title>PS5VR</title>
       <link>https://github.com/theghostonline1/PS5VR</link>
       <description>A VR video player for PS VR2: 180, 360, 3D and up to 8K.</description>
@@ -752,7 +758,7 @@
       <title>Home Screen Manager</title>
       <link>https://github.com/lazyboy6791/PS5HomeScreenManager</link>
       <description>It only does everything on your PS5 home screen. Create Folders; Custom System Fonts, Music, Avatars, Tile Icons &amp; Wallpapers; Rearrange, Rename &amp; Hide any Tile and much more...</description>
-      <pubDate>2.4</pubDate>
+      <pubDate>2.5</pubDate>
     </item>
     <item>
       <title>PokeMMO Prospero</title>
@@ -815,9 +821,9 @@
       <pubDate>1.000.004</pubDate>
     </item>
     <item>
-      <title>FuckDLPSTeam</title>
-      <link>https://github.com/ProsperoApps/FuckDLPSTeam</link>
-      <description>FuckDLPSTeam is a scraper for DLPSGame.</description>
+      <title>FDLPSTeam</title>
+      <link>https://github.com/ProsperoApps/FDLPSTeam</link>
+      <description>FDLPSTeam is a scraper for DLPSGame.</description>
       <pubDate>1.0.3</pubDate>
     </item>
     <item>
@@ -1361,6 +1367,12 @@
       <pubDate>01.000.010</pubDate>
     </item>
     <item>
+      <title>PS5SXP</title>
+      <link>https://github.com/Swordpdf/PS5SXP</link>
+      <description>PS5SXP: PSP games on a PS5</description>
+      <pubDate>sxp-0-3</pubDate>
+    </item>
+    <item>
       <title>Sahin</title>
       <link>https://github.com/7tg/sahin</link>
       <description>Your own PC copy of Blur as a homebrew app on a jailbroken PS5, through prospero-win, with split screen and Amax online play (bring your own copy).</description>
@@ -1418,7 +1430,7 @@
       <title>Ghost VR</title>
       <link>https://github.com/theghostonline1/Ghost-VR</link>
       <description>PS4 PS VR, PC VR, flat PC and Quest games on PS VR2, from one app on the PS5.</description>
-      <pubDate>1.4.10</pubDate>
+      <pubDate>1.4.11</pubDate>
     </item>
     <item>
       <title>Ghost Launcher</title>
@@ -1490,7 +1502,7 @@
       <title>PS5LM</title>
       <link>https://github.com/cobanov/PS5LM</link>
       <description>Runs language and decision models on the PS5's GPU with llama.cpp and serves them to your network over OpenAI and Anthropic APIs. Decision models powered by Ollaya.</description>
-      <pubDate>0.12.0</pubDate>
+      <pubDate>0.13.0</pubDate>
     </item>
     <item>
       <title>PS5SD</title>
@@ -1514,7 +1526,7 @@
       <title>PS5 PC Game Launcher</title>
       <link>https://github.com/sysophelper-droid/ps5pcgl</link>
       <description>Launches your Steam, Epic, GOG and local Windows PC games natively on a jailbroken PS5, with QR sign-in, a private library and DualSense controls.</description>
-      <pubDate>1.4.8</pubDate>
+      <pubDate>1.4.9</pubDate>
     </item>
     <item>
       <title>Alembic</title>
@@ -1791,6 +1803,12 @@
       <link>https://github.com/blitzrecomp/newblitz</link>
       <description>Native PS5 port of New Blitz 2027, a recompilation of NFL Blitz 2000 (N64). Needs your own USA v1.1 ROM; no game data included. 1.0.2 was tested on a PS5; newer builds aren't yet. Testers wanted!</description>
       <pubDate>v1.1.1</pubDate>
+    </item>
+    <item>
+      <title>Hand in Hand</title>
+      <link>https://github.com/shwan-ps5/hand-in-hand</link>
+      <description>A skating game for two people and one controller: draw glowing loops on the ice to light the lanterns. Idea, design, code and music entirely by Claude Opus 5.6, given free rein.</description>
+      <pubDate>01.000.000</pubDate>
     </item>
     <item>
       <title>Not Even a Mouse</title>

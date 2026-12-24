@@ -382,15 +382,15 @@
     {
       "name": "Home Screen Manager",
       "filename": "PPSA97979.zip",
-      "url": "https://github.com/lazyboy6791/PS5HomeScreenManager/releases/download/v2.4/PPSA97979.zip",
-      "local_path": "downloads/apps/homebrew_page/tool/PPSA97979/2.4/PPSA97979.zip",
+      "url": "https://github.com/lazyboy6791/PS5HomeScreenManager/releases/download/v2.5/PPSA97979.zip",
+      "local_path": "downloads/apps/homebrew_page/tool/PPSA97979/2.5/PPSA97979.zip",
       "description": "It only does everything on your PS5 home screen. Create Folders; Custom System Fonts, Music, Avatars, Tile Icons & Wallpapers; Rearrange, Rename & Hide any Tile and much more...",
-      "version": "2.4",
+      "version": "2.5",
       "category": "Tools",
       "kind": "tool",
       "titleid": "PPSA97979",
       "author": "lazyboy6791",
-      "checksum": "e8080148536346ecd6ec3d015fae77efc183a29b92becf5e4de76fcf05fffadd",
+      "checksum": "cb333f3cc752b7de8f8d4d24285bba70cd8f53374ac9fd6ac22986c9d6410d51",
       "source": "https://github.com/lazyboy6791/PS5HomeScreenManager"
     },
     {
@@ -690,15 +690,15 @@
     {
       "name": "PS5LM",
       "filename": "PPSA99575.zip",
-      "url": "https://github.com/cobanov/PS5LM/releases/download/v0.12.0/ps5lm-app-v0.12.0.zip",
-      "local_path": "downloads/apps/homebrew_page/tool/PPSA99575/0.12.0/PPSA99575.zip",
+      "url": "https://github.com/cobanov/PS5LM/releases/download/v0.13.0/ps5lm-app-v0.13.0.zip",
+      "local_path": "downloads/apps/homebrew_page/tool/PPSA99575/0.13.0/PPSA99575.zip",
       "description": "Runs language and decision models on the PS5's GPU with llama.cpp and serves them to your network over OpenAI and Anthropic APIs. Decision models powered by Ollaya.",
-      "version": "0.12.0",
+      "version": "0.13.0",
       "category": "Tools",
       "kind": "tool",
       "titleid": "PPSA99575",
       "author": "Mert Cobanov",
-      "checksum": "c6e512fed9ae8a00dc89bef0e922d456f0f2b48a376720676890d155a12dd64b",
+      "checksum": "5006b7185124a267aa961a2dcb8547595d6235401669687a6be29699394f3760",
       "source": "https://github.com/cobanov/PS5LM"
     },
     {
@@ -746,15 +746,15 @@
     {
       "name": "PS5 PC Game Launcher",
       "filename": "PPSA99587.zip",
-      "url": "https://github.com/sysophelper-droid/ps5pcgl/releases/download/v1.4.8/PPSA99587-1.4.8.zip",
-      "local_path": "downloads/apps/homebrew_page/tool/PPSA99587/1.4.8/PPSA99587.zip",
+      "url": "https://github.com/sysophelper-droid/ps5pcgl/releases/download/v1.4.9/PPSA99587-1.4.9.zip",
+      "local_path": "downloads/apps/homebrew_page/tool/PPSA99587/1.4.9/PPSA99587.zip",
       "description": "Launches your Steam, Epic, GOG and local Windows PC games natively on a jailbroken PS5, with QR sign-in, a private library and DualSense controls.",
-      "version": "1.4.8",
+      "version": "1.4.9",
       "category": "Tools",
       "kind": "tool",
       "titleid": "PPSA99587",
       "author": "sysophelper",
-      "checksum": "7857cbe356ab30452843148ca5880e8988969551a6b058800aa2955c81fe95c8",
+      "checksum": "fe80ee88606e3247f0475312fcd8ab26bd6e24dfeda8496ca6efdb5e4c14b918",
       "source": "https://github.com/sysophelper-droid/ps5pcgl"
     },
     {

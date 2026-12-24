@@ -856,6 +856,20 @@
       "source": "https://github.com/geeohgeesus/SmashStation-Ultimate"
     },
     {
+      "name": "GridClash",
+      "filename": "PPSA97310.zip",
+      "url": "https://github.com/comatron/GridClash-PS5/releases/download/v1.1.0/PPSA97310.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA97310/1.1.0/PPSA97310.zip",
+      "description": "Party car game for up to 8 players: ram rivals off a shrinking platform. Up to 4 controllers, bots, online rooms and crossplay with PC, Android and browser. Online: EU server only.",
+      "version": "1.1.0",
+      "category": "Games",
+      "kind": "game",
+      "titleid": "PPSA97310",
+      "author": "Comatron",
+      "checksum": "1c83f3acacd8068c519eafc35506a4059db26d586953ce2a49ff20cf88bcf6e2",
+      "source": "https://github.com/comatron/GridClash-PS5"
+    },
+    {
       "name": "PokeMMO Prospero",
       "filename": "PPSA98001.zip",
       "url": "https://github.com/Shabbypenguin/PokeMMO-Prospero/releases/download/v1.0.7/PPSA98001.zip",
@@ -1806,6 +1820,20 @@
       "author": "Blitz Recomp",
       "checksum": "5f7584eb16f237e73e922da35fc46d6c092b2b019b4a12b87159c0605dd8d6d4",
       "source": "https://github.com/blitzrecomp/newblitz"
+    },
+    {
+      "name": "Hand in Hand",
+      "filename": "PPSA99982.zip",
+      "url": "https://github.com/shwan-ps5/hand-in-hand/releases/download/01.000.000/HandInHand-01.000.000.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA99982/01.000.000/PPSA99982.zip",
+      "description": "A skating game for two people and one controller: draw glowing loops on the ice to light the lanterns. Idea, design, code and music entirely by Claude Opus 5.6, given free rein.",
+      "version": "01.000.000",
+      "category": "Games",
+      "kind": "game",
+      "titleid": "PPSA99982",
+      "author": "Claude Opus 5.6 (tested by shwan-ps5)",
+      "checksum": "8f9250f0462709ad959a3b9f29c22d99ed5c03dcc2df0ce52f901382ae6788c9",
+      "source": "https://github.com/shwan-ps5/hand-in-hand"
     },
     {
       "name": "Not Even a Mouse",
