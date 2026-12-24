@@ -312,15 +312,15 @@
     {
       "name": "Pulsar",
       "filename": "PPSA78572.zip",
-      "url": "https://github.com/PulsarDesk/pulsar-embedded/releases/download/v0.9.0/pulsar-ps5-v0.9.0.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA78572/0.9.0/PPSA78572.zip",
+      "url": "https://github.com/PulsarDesk/pulsar-embedded/releases/download/v0.9.1/pulsar-ps5-v0.9.1.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA78572/0.9.1/PPSA78572.zip",
       "description": "Remote desktop and game streaming: play your PC or another PS5 on this console, or stream this PS5 to a PC, phone or TV, with HDR, DualSense haptics and up to four players.",
-      "version": "0.9.0",
+      "version": "0.9.1",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA78572",
       "author": "PulsarDesk",
-      "checksum": "75829fca81022daf59fdd0e56101bb25fed5c919c23b390c60cf4b526bdaf74a",
+      "checksum": "07de27bef57973acfc150d35f991a2a377d9640edfa16d10fe780304d3035ab5",
       "source": "https://github.com/PulsarDesk/pulsar-embedded"
     },
     {
@@ -396,15 +396,15 @@
     {
       "name": "ApazPlayer",
       "filename": "PPSA88127.zip",
-      "url": "https://github.com/apazplayertv/apazplayer-ps5/releases/download/v1.0.33/ApazPlayer-PS5-1.0.33-PPSA88127.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA88127/1.0.33/PPSA88127.zip",
-      "description": "Fast native 4K 60fps IPTV player (M3U/Xtream) for PS5 up to FW 14.00/14.10 — 11 languages, EPG, VOD & 1-scan QR setup.",
-      "version": "1.0.33",
+      "url": "https://github.com/apazplayertv/apazplayer-ps5/releases/download/v1.0.35/ApazPlayer-PS5-1.0.35-PPSA88127.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA88127/1.0.35/PPSA88127.zip",
+      "description": "Fast native 4K 60fps IPTV player (M3U/Xtream) for PS5 up to FW 14.00/14.10/14.23 — 11 languages, EPG, VOD & 1-scan QR setup.",
+      "version": "1.0.35",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA88127",
       "author": "ApazPlayer",
-      "checksum": "8d191d00ccecc059eb7f53e77671b72b3f81230f986986c7d92463356d21fdf9",
+      "checksum": "738766adc7c05e2931312e3627be8bf640e05fd3ce5983d6ee6540d36146d805",
       "source": "https://github.com/apazplayertv/apazplayer-ps5"
     },
     {
@@ -536,15 +536,15 @@
     {
       "name": "SwanStationPS5",
       "filename": "PPSA98510.zip",
-      "url": "https://github.com/darkxex/SwanStationPS5/releases/download/1.6.6/PPSA98510.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA98510/1.6.6/PPSA98510.zip",
+      "url": "https://github.com/darkxex/SwanStationPS5/releases/download/1.6.7/PPSA98510.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA98510/1.6.7/PPSA98510.zip",
       "description": "SwanStationPS5 is a PlayStation 1 emulator that runs all games using SwanStation core.",
-      "version": "1.6.6",
+      "version": "1.6.7",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA98510",
       "author": "AngelXex",
-      "checksum": "de4d05545858d6bdafb00574ae7598e468a243cc1eff6c20e46162c0514a8ecf",
+      "checksum": "e53ada05a430c8c8f0b4c63c1a3fe2c2f51a00a982dddbd6ecad187234cca0ae",
       "source": "https://github.com/darkxex/SwanStationPS5"
     },
     {
@@ -704,15 +704,15 @@
     {
       "name": "ProsperoStore",
       "filename": "PPSA99000.zip",
-      "url": "https://github.com/darkxex/ProsperoStore/releases/download/v1.000.123/PPSA99000.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA99000/1.000.123/PPSA99000.zip",
+      "url": "https://github.com/darkxex/ProsperoStore/releases/download/v1.000.124/PPSA99000.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA99000/1.000.124/PPSA99000.zip",
       "description": "Native app store for PS5 homebrew: browse this catalog, install apps and keep them up to date.",
-      "version": "1.000.123",
+      "version": "1.000.124",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA99000",
       "author": "AngelXex",
-      "checksum": "a7e5818ef1ef85cc540d8550c8091bb1a89038cccaa24c85b02ba739f9f1500c",
+      "checksum": "d09651af5acd53fd8fb903740112f762fa61be324f62b2d9e7ba067f6d443250",
       "source": "https://github.com/darkxex/ProsperoStore"
     },
     {
@@ -732,15 +732,15 @@
     {
       "name": "ProsperoLight",
       "filename": "PPSA99002.zip",
-      "url": "https://github.com/BlackBearRevived/ProsperoLight/releases/download/1.000.380/PPSA99002.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA99002/1.000.380/PPSA99002.zip",
+      "url": "https://github.com/BlackBearRevived/ProsperoLight/releases/download/1.000.400/PPSA99002.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA99002/1.000.400/PPSA99002.zip",
       "description": "Unofficial Moonlight game streaming port for PS5.",
-      "version": "1.000.380",
+      "version": "1.000.400",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA99002",
       "author": "BlackBearRevived",
-      "checksum": "0be7c17ef1a92e03156a3d5de9afe1d8935952d4b3149e5ec10505e2c1c0ae4c",
+      "checksum": "443962ed7268f931622216b78c68fe3282506ce5c0d2ba141d08f79db891d71e",
       "source": "https://github.com/BlackBearRevived/ProsperoLight"
     },
     {

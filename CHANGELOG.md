@@ -1,5 +1,29 @@
 # 📜 Journal des Mises à Jour (Changelog)
 
+## Build du 24/12/2026 à 05:16
+* **PAYLOADS**
+  * `Ps5-Ezremote-Client V2.25` (2.25) - *Nouveau*
+* **APPS**
+  * `Ppsa99000` (v1.000.124) - *Mise à jour (Précédent: v1.000.123)*
+* **HOMEBREW_PAGE**
+  * `Clan Bomber 3:D` (18) - *Nouveau*
+  * `PS5Term` (00.001.008) - *Mise à jour (Précédent: 00.001.007)*
+  * `MCVR` (1.0) - *Mise à jour (Précédent: 0.9.3-quest.1)*
+  * `Parasite Eve 2 PS5` (v0.4.0-ps5-beta) - *Mise à jour (Précédent: v0.3.9.8-ps5-beta)*
+  * `Pulsar` (0.9.1) - *Mise à jour (Précédent: 0.9.0)*
+  * `ApazPlayer` (1.0.35) - *Mise à jour (Précédent: 1.0.33)*
+  * `Pokémon Prosperous Platinum` (0.3.0) - *Mise à jour (Précédent: 0.2.9)*
+  * `Conker's Bad Fur Day Recompiled` (00.001.004) - *Mise à jour (Précédent: 00.001.003)*
+  * `Drakengard 3 Recompiled` (0.8.12-alpha) - *Mise à jour (Précédent: 0.8.11-alpha)*
+  * `SwanStationPS5` (1.6.7) - *Mise à jour (Précédent: 1.6.6)*
+  * `ProsperoStore` (1.000.124) - *Mise à jour (Précédent: 1.000.123)*
+  * `ProsperoLight` (1.000.400) - *Mise à jour (Précédent: 1.000.380)*
+  * `ORION Media Center` (01.300.000) - *Mise à jour (Précédent: 01.202.000)*
+  * `Soul Calibur 2 (RO)` (1.1.0-beta) - *Nouveau*
+  * `Not Even a Mouse` (01.000.000) - *Nouveau*
+  * `Perihelion` (01.000.000) - *Nouveau*
+  * `Pulse` (01.000.003) - *Mise à jour (Précédent: 01.000.001)*
+
 ## Build du 23/12/2026 à 23:11
 * **PAYLOADS**
   * `Shadowmountplus` (1.17beta13b) - *Mise à jour (Précédent: ShadowMountPlus)*

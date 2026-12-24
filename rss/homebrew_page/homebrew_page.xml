@@ -17,6 +17,12 @@
       <pubDate>1.0.0</pubDate>
     </item>
     <item>
+      <title>Clan Bomber 3:D</title>
+      <link>https://github.com/GUMMIBRI/ClanBomber-3D-PS5</link>
+      <description>A 3D arena battle with 18 mascots, 33 built-in arenas and a map editor. Plant bombs, dodge chain reactions and race the shrinking floor in overtime.</description>
+      <pubDate>18</pubDate>
+    </item>
+    <item>
       <title>Chromium PS5</title>
       <link>https://github.com/MounirHero/Chromium-PS5</link>
       <description>Real Chromium (Debian's x86-64 build) running natively on the PS5: tabs, WebGL and WebGPU on the console GPU, Google sign-in, extensions, translate, downloads and file uploads.</description>
@@ -44,7 +50,7 @@
       <title>PS5Term</title>
       <link>https://github.com/phantomptr/ps5term</link>
       <description>Terminal for jailbroken PS5: a built-in shell, SSH and SFTP, optional Alpine or Ubuntu Linux, and PS5 programs. Controller, keyboard or mouse.</description>
-      <pubDate>00.001.007</pubDate>
+      <pubDate>00.001.008</pubDate>
     </item>
     <item>
       <title>PS5Upload Play</title>
@@ -386,7 +392,7 @@
       <title>MCVR</title>
       <link>https://github.com/Shadow1363/MCVR</link>
       <description>Minecraft Java on PS5 with up to four players in local or online split screen, native PS VR2 and Sense controllers, up to 120 fps and shaders. Requires Java Edition.</description>
-      <pubDate>0.9.3-quest.1</pubDate>
+      <pubDate>1.0</pubDate>
     </item>
     <item>
       <title>Stremio Plus</title>
@@ -433,8 +439,8 @@
     <item>
       <title>Parasite Eve 2 PS5</title>
       <link>https://github.com/GUMMIBRI/parasite-eve-ii-pc</link>
-      <description>Discord: https://discord.gg/Yg88tHYXK. PS5 beta: Modern screen-relative stick/D-pad movement, Classic selectable, optional HD rooms and app-local saves. Requires own USA discs.</description>
-      <pubDate>v0.3.9.8-ps5-beta</pubDate>
+      <description>Discord: https://discord.gg/Yg88tHYXK. Modern or Classic controls and wardrobe options. Requires your own US discs. Copy PC HD packs manually. In-game downloads and verification failed in testing.</description>
+      <pubDate>v0.4.0-ps5-beta</pubDate>
     </item>
     <item>
       <title>The 3rd Birthday</title>
@@ -470,7 +476,7 @@
       <title>Pulsar</title>
       <link>https://github.com/PulsarDesk/pulsar-embedded</link>
       <description>Remote desktop and game streaming: play your PC or another PS5 on this console, or stream this PS5 to a PC, phone or TV, with HDR, DualSense haptics and up to four players.</description>
-      <pubDate>0.9.0</pubDate>
+      <pubDate>0.9.1</pubDate>
     </item>
     <item>
       <title>multiMAN</title>
@@ -523,8 +529,8 @@
     <item>
       <title>ApazPlayer</title>
       <link>https://github.com/apazplayertv/apazplayer-ps5</link>
-      <description>Fast native 4K 60fps IPTV player (M3U/Xtream) for PS5 up to FW 14.00/14.10 — 11 languages, EPG, VOD &amp; 1-scan QR setup.</description>
-      <pubDate>1.0.33</pubDate>
+      <description>Fast native 4K 60fps IPTV player (M3U/Xtream) for PS5 up to FW 14.00/14.10/14.23 — 11 languages, EPG, VOD &amp; 1-scan QR setup.</description>
+      <pubDate>1.0.35</pubDate>
     </item>
     <item>
       <title>ProsperoBlox</title>
@@ -590,7 +596,7 @@
       <title>Pokémon Prosperous Platinum</title>
       <link>https://github.com/cybervisi0n/pokeplatinum</link>
       <description>Pokémon Platinum decomp port for the PS5</description>
-      <pubDate>0.2.9</pubDate>
+      <pubDate>0.3.0</pubDate>
     </item>
     <item>
       <title>Dungeon Crawl Stone Soup</title>
@@ -626,7 +632,7 @@
       <title>Conker's Bad Fur Day Recompiled</title>
       <link>https://github.com/DevOldSchool/conkers-bfd-recomp-ps</link>
       <description>Native recompilation of Conker’s Bad Fur Day for PS5, with widescreen, online multiplayer, and more. Requires your own ROM.</description>
-      <pubDate>00.001.003</pubDate>
+      <pubDate>00.001.004</pubDate>
     </item>
     <item>
       <title>Capy Mobile</title>
@@ -644,7 +650,7 @@
       <title>Drakengard 3 Recompiled</title>
       <link>https://github.com/soyjxck/dod3-recomp</link>
       <description>Drakengard 3 (PS3) static recompilation using ps3recomp</description>
-      <pubDate>0.8.11-alpha</pubDate>
+      <pubDate>0.8.12-alpha</pubDate>
     </item>
     <item>
       <title>Shining Force III</title>
@@ -776,7 +782,7 @@
       <title>SwanStationPS5</title>
       <link>https://github.com/darkxex/SwanStationPS5</link>
       <description>SwanStationPS5 is a PlayStation 1 emulator that runs all games using SwanStation core.</description>
-      <pubDate>1.6.6</pubDate>
+      <pubDate>1.6.7</pubDate>
     </item>
     <item>
       <title>ReKHCoM</title>
@@ -896,7 +902,7 @@
       <title>ProsperoStore</title>
       <link>https://github.com/darkxex/ProsperoStore</link>
       <description>Native app store for PS5 homebrew: browse this catalog, install apps and keep them up to date.</description>
-      <pubDate>1.000.123</pubDate>
+      <pubDate>1.000.124</pubDate>
     </item>
     <item>
       <title>ProsperoRadio</title>
@@ -908,7 +914,7 @@
       <title>ProsperoLight</title>
       <link>https://github.com/BlackBearRevived/ProsperoLight</link>
       <description>Unofficial Moonlight game streaming port for PS5.</description>
-      <pubDate>1.000.380</pubDate>
+      <pubDate>1.000.400</pubDate>
     </item>
     <item>
       <title>ProsperoTV</title>
@@ -1064,7 +1070,7 @@
       <title>ORION Media Center</title>
       <link>https://github.com/XeN-Made/Orion-Media-Center</link>
       <description>A launcher that shows your PS5 and PS4 games, homebrew, media apps and emulated games in one library, with box art, tabs, themes and autoboot.</description>
-      <pubDate>01.202.000</pubDate>
+      <pubDate>01.300.000</pubDate>
     </item>
     <item>
       <title>Mupen64Plus PS5</title>
@@ -1715,10 +1721,10 @@
       <pubDate>01.000.330</pubDate>
     </item>
     <item>
-      <title>RingOut</title>
+      <title>Soul Calibur 2 (RO)</title>
       <link>https://github.com/GUMMIBRI/RingOut-PS5</link>
-      <description>Play Link, Spawn and Heihachi on one PS5 roster in 1.0 Beta. Link comes from your US GameCube disc. Use the Windows Setup Kit to import Spawn from Xbox and Heihachi from US PS2.</description>
-      <pubDate>1.0.0-beta</pubDate>
+      <description>RingOut 1.1 Beta updates combat audio and Vulkan. Prepare your US GameCube disc on Windows for Link. Add Xbox and US PS2 discs during setup for Spawn and Heihachi. Existing players can keep their...</description>
+      <pubDate>1.1.0-beta</pubDate>
     </item>
     <item>
       <title>MHGURecomp PS5</title>
@@ -1787,10 +1793,22 @@
       <pubDate>v1.1.1</pubDate>
     </item>
     <item>
+      <title>Not Even a Mouse</title>
+      <link>https://github.com/shwan-ps5/not-even-a-mouse</link>
+      <description>A 2D game about being quiet: a dark house you see only by sound, where the sleepers hear you too. Idea, design and code entirely by Claude Opus 5.6, given free rein.</description>
+      <pubDate>01.000.000</pubDate>
+    </item>
+    <item>
       <title>Arcade Gallery</title>
       <link>https://github.com/zomavich-netizen/Arcade-PS5</link>
       <description>Native PS5 arcade emulator with per-game save states, controller navigation, detailed game information, and automatic screen orientation. No games or BIOS files are included.</description>
       <pubDate>0.2.1</pubDate>
+    </item>
+    <item>
+      <title>Perihelion</title>
+      <link>https://github.com/shwan-ps5/perihelion</link>
+      <description>A gravity puzzle for PS VR2: sling comets past suns, pulsars and black holes to wake the stars. Idea, design and code entirely by Claude Opus 5.6, given free rein.</description>
+      <pubDate>01.000.000</pubDate>
     </item>
     <item>
       <title>YouTube Max’d</title>
@@ -1802,7 +1820,7 @@
       <title>Pulse</title>
       <link>https://github.com/shwan-ps5/pulse</link>
       <description>A Beat Saber-style rhythm game for PS VR2 and Sense controllers that turns any MP3 into note maps on the console.</description>
-      <pubDate>01.000.001</pubDate>
+      <pubDate>01.000.003</pubDate>
     </item>
     <item>
       <title>Prospero Win</title>

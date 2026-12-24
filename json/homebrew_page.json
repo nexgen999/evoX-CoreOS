@@ -30,6 +30,20 @@
       "source": "https://github.com/youss17x/Bounce-Tales-PS5"
     },
     {
+      "name": "Clan Bomber 3:D",
+      "filename": "CBTP00016.zip",
+      "url": "https://github.com/GUMMIBRI/ClanBomber-3D-PS5/releases/download/v18/ClanBomber-3D-PS5-v18.zip",
+      "local_path": "downloads/apps/homebrew_page/game/CBTP00016/18/CBTP00016.zip",
+      "description": "A 3D arena battle with 18 mascots, 33 built-in arenas and a map editor. Plant bombs, dodge chain reactions and race the shrinking floor in overtime.",
+      "version": "18",
+      "category": "Games",
+      "kind": "game",
+      "titleid": "CBTP00016",
+      "author": "GUMMIBRI",
+      "checksum": "c58727440aa200f27e81984a3059664ef04b9f0f5041c207f5a2aab0f6b3c3f3",
+      "source": "https://github.com/GUMMIBRI/ClanBomber-3D-PS5"
+    },
+    {
       "name": "Chromium PS5",
       "filename": "CHRM00000.zip",
       "url": "https://github.com/MounirHero/Chromium-PS5/releases/download/v1.0-b70/CHRM00000.zip",
@@ -88,15 +102,15 @@
     {
       "name": "PS5Term",
       "filename": "FAKE99260.zip",
-      "url": "https://github.com/phantomptr/ps5term/releases/download/00.001.007/PS5Term-00.001.007.zip",
-      "local_path": "downloads/apps/homebrew_page/tool/FAKE99260/00.001.007/FAKE99260.zip",
+      "url": "https://github.com/phantomptr/ps5term/releases/download/00.001.008/PS5Term-00.001.008.zip",
+      "local_path": "downloads/apps/homebrew_page/tool/FAKE99260/00.001.008/FAKE99260.zip",
       "description": "Terminal for jailbroken PS5: a built-in shell, SSH and SFTP, optional Alpine or Ubuntu Linux, and PS5 programs. Controller, keyboard or mouse.",
-      "version": "00.001.007",
+      "version": "00.001.008",
       "category": "Tools",
       "kind": "tool",
       "titleid": "FAKE99260",
       "author": "phantomptr",
-      "checksum": "8ed2fbab6fc019b5f0b27f7eb3ebbdd2c204fadc7c9d0f53985c6275368b7d24",
+      "checksum": "cedbcd8fe91ca43949f53f947b06e97a7a176667c67f1835e7ea7de3bcbf118a",
       "source": "https://github.com/phantomptr/ps5term"
     },
     {
@@ -886,15 +900,15 @@
     {
       "name": "MCVR",
       "filename": "PPSA73642.zip",
-      "url": "https://github.com/Shadow1363/MCVR/releases/download/v0.9.3-quest.1/PPSA73642.zip",
-      "local_path": "downloads/apps/homebrew_page/game/PPSA73642/0.9.3-quest.1/PPSA73642.zip",
+      "url": "https://github.com/Shadow1363/MCVR/releases/download/v1.0/PPSA73642.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA73642/1.0/PPSA73642.zip",
       "description": "Minecraft Java on PS5 with up to four players in local or online split screen, native PS VR2 and Sense controllers, up to 120 fps and shaders. Requires Java Edition.",
-      "version": "0.9.3-quest.1",
+      "version": "1.0",
       "category": "Games",
       "kind": "game",
       "titleid": "PPSA73642",
       "author": "Tom",
-      "checksum": "cf8c3c069b3cd68748f4f3b8bb293939fa87f31bc073b6fc81161fa029366f4d",
+      "checksum": "cf5a24dbfe7c1f91e55be7e3c17508216a8ed31d48331f06f5acdd8ff751189a",
       "source": "https://github.com/Shadow1363/MCVR"
     },
     {
@@ -998,15 +1012,15 @@
     {
       "name": "Parasite Eve 2 PS5",
       "filename": "PPSA77023.zip",
-      "url": "https://github.com/GUMMIBRI/parasite-eve-ii-pc/releases/download/v0.3.9.8-ps5-beta/Parasite-Eve-2-PS5-0.3.9.8-beta.zip",
-      "local_path": "downloads/apps/homebrew_page/game/PPSA77023/v0.3.9.8-ps5-beta/PPSA77023.zip",
-      "description": "Discord: https://discord.gg/Yg88tHYXK. PS5 beta: Modern screen-relative stick/D-pad movement, Classic selectable, optional HD rooms and app-local saves. Requires own USA discs.",
-      "version": "v0.3.9.8-ps5-beta",
+      "url": "https://github.com/GUMMIBRI/parasite-eve-ii-pc/releases/download/v0.4.0-ps5-beta/Parasite-Eve-2-PS5-0.4.0-beta.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA77023/v0.4.0-ps5-beta/PPSA77023.zip",
+      "description": "Discord: https://discord.gg/Yg88tHYXK. Modern or Classic controls and wardrobe options. Requires your own US discs. Copy PC HD packs manually. In-game downloads and verification failed in testing.",
+      "version": "v0.4.0-ps5-beta",
       "category": "Games",
       "kind": "game",
       "titleid": "PPSA77023",
       "author": "GUMMIBRI",
-      "checksum": "50cf9a9588932750a674a65f9ea34b9c81948f4ffd621f379ff17e9f8cde7eef",
+      "checksum": "33acdabb80ec89674930a926bc46959bd09588c33e293661b71d1b367f412290",
       "source": "https://github.com/GUMMIBRI/parasite-eve-ii-pc"
     },
     {
@@ -1082,15 +1096,15 @@
     {
       "name": "Pulsar",
       "filename": "PPSA78572.zip",
-      "url": "https://github.com/PulsarDesk/pulsar-embedded/releases/download/v0.9.0/pulsar-ps5-v0.9.0.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA78572/0.9.0/PPSA78572.zip",
+      "url": "https://github.com/PulsarDesk/pulsar-embedded/releases/download/v0.9.1/pulsar-ps5-v0.9.1.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA78572/0.9.1/PPSA78572.zip",
       "description": "Remote desktop and game streaming: play your PC or another PS5 on this console, or stream this PS5 to a PC, phone or TV, with HDR, DualSense haptics and up to four players.",
-      "version": "0.9.0",
+      "version": "0.9.1",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA78572",
       "author": "PulsarDesk",
-      "checksum": "75829fca81022daf59fdd0e56101bb25fed5c919c23b390c60cf4b526bdaf74a",
+      "checksum": "07de27bef57973acfc150d35f991a2a377d9640edfa16d10fe780304d3035ab5",
       "source": "https://github.com/PulsarDesk/pulsar-embedded"
     },
     {
@@ -1208,15 +1222,15 @@
     {
       "name": "ApazPlayer",
       "filename": "PPSA88127.zip",
-      "url": "https://github.com/apazplayertv/apazplayer-ps5/releases/download/v1.0.33/ApazPlayer-PS5-1.0.33-PPSA88127.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA88127/1.0.33/PPSA88127.zip",
-      "description": "Fast native 4K 60fps IPTV player (M3U/Xtream) for PS5 up to FW 14.00/14.10 — 11 languages, EPG, VOD & 1-scan QR setup.",
-      "version": "1.0.33",
+      "url": "https://github.com/apazplayertv/apazplayer-ps5/releases/download/v1.0.35/ApazPlayer-PS5-1.0.35-PPSA88127.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA88127/1.0.35/PPSA88127.zip",
+      "description": "Fast native 4K 60fps IPTV player (M3U/Xtream) for PS5 up to FW 14.00/14.10/14.23 — 11 languages, EPG, VOD & 1-scan QR setup.",
+      "version": "1.0.35",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA88127",
       "author": "ApazPlayer",
-      "checksum": "8d191d00ccecc059eb7f53e77671b72b3f81230f986986c7d92463356d21fdf9",
+      "checksum": "738766adc7c05e2931312e3627be8bf640e05fd3ce5983d6ee6540d36146d805",
       "source": "https://github.com/apazplayertv/apazplayer-ps5"
     },
     {
@@ -1362,15 +1376,15 @@
     {
       "name": "Pokémon Prosperous Platinum",
       "filename": "PPSA92008.zip",
-      "url": "https://github.com/cybervisi0n/pokeplatinum/releases/download/v0.2.9/release_ps5.zip",
-      "local_path": "downloads/apps/homebrew_page/game/PPSA92008/0.2.9/PPSA92008.zip",
+      "url": "https://github.com/cybervisi0n/pokeplatinum/releases/download/v0.3.0/release_ps5.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA92008/0.3.0/PPSA92008.zip",
       "description": "Pokémon Platinum decomp port for the PS5",
-      "version": "0.2.9",
+      "version": "0.3.0",
       "category": "Games",
       "kind": "game",
       "titleid": "PPSA92008",
       "author": "cybervisi0n",
-      "checksum": "f773fee901543a4c863a3fa530f1c1f95f5366537c5c77fb3ee48171489527fb",
+      "checksum": "f3a8e3b4ff0cc2f02989b16be5130f6455923d7efc6dde88c3aff0db24031f42",
       "source": "https://github.com/cybervisi0n/pokeplatinum"
     },
     {
@@ -1446,15 +1460,15 @@
     {
       "name": "Conker's Bad Fur Day Recompiled",
       "filename": "PPSA92064.zip",
-      "url": "https://github.com/DevOldSchool/conkers-bfd-recomp-ps/releases/download/00.001.003/PPSA92064.zip",
-      "local_path": "downloads/apps/homebrew_page/game/PPSA92064/00.001.003/PPSA92064.zip",
+      "url": "https://github.com/DevOldSchool/conkers-bfd-recomp-ps/releases/download/00.001.004/PPSA92064.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA92064/00.001.004/PPSA92064.zip",
       "description": "Native recompilation of Conker’s Bad Fur Day for PS5, with widescreen, online multiplayer, and more. Requires your own ROM.",
-      "version": "00.001.003",
+      "version": "00.001.004",
       "category": "Games",
       "kind": "game",
       "titleid": "PPSA92064",
       "author": "DevOldSchool",
-      "checksum": "d7edc29e37066ceae0c421dbba2f15fd083c4bc6760b28c3be188e63925d65db",
+      "checksum": "ba325a9d5195331d00e16f07ba6d13f65546e75ad14eba1982206dcde75f3e10",
       "source": "https://github.com/DevOldSchool/conkers-bfd-recomp-ps"
     },
     {
@@ -1488,15 +1502,15 @@
     {
       "name": "Drakengard 3 Recompiled",
       "filename": "PPSA93100.zip",
-      "url": "https://github.com/soyjxck/dod3-recomp/releases/download/v0.8.11-alpha/dod3-recomp-v0.8.11-alpha-ps5.zip",
-      "local_path": "downloads/apps/homebrew_page/game/PPSA93100/0.8.11-alpha/PPSA93100.zip",
+      "url": "https://github.com/soyjxck/dod3-recomp/releases/download/v0.8.12-alpha/dod3-recomp-v0.8.12-alpha-ps5.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA93100/0.8.12-alpha/PPSA93100.zip",
       "description": "Drakengard 3 (PS3) static recompilation using ps3recomp",
-      "version": "0.8.11-alpha",
+      "version": "0.8.12-alpha",
       "category": "Games",
       "kind": "game",
       "titleid": "PPSA93100",
       "author": "SoyJack",
-      "checksum": "257e1755b2cc01ed651c0fcfad4f2de5014bbf33e64cd4926ad32688e511fa38",
+      "checksum": "8795b38a8778e77d2c08eb4ce646be841eb5585875dc21434f2f2b5b423b4eaa",
       "source": "https://github.com/soyjxck/dod3-recomp"
     },
     {
@@ -1796,15 +1810,15 @@
     {
       "name": "SwanStationPS5",
       "filename": "PPSA98510.zip",
-      "url": "https://github.com/darkxex/SwanStationPS5/releases/download/1.6.6/PPSA98510.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA98510/1.6.6/PPSA98510.zip",
+      "url": "https://github.com/darkxex/SwanStationPS5/releases/download/1.6.7/PPSA98510.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA98510/1.6.7/PPSA98510.zip",
       "description": "SwanStationPS5 is a PlayStation 1 emulator that runs all games using SwanStation core.",
-      "version": "1.6.6",
+      "version": "1.6.7",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA98510",
       "author": "AngelXex",
-      "checksum": "de4d05545858d6bdafb00574ae7598e468a243cc1eff6c20e46162c0514a8ecf",
+      "checksum": "e53ada05a430c8c8f0b4c63c1a3fe2c2f51a00a982dddbd6ecad187234cca0ae",
       "source": "https://github.com/darkxex/SwanStationPS5"
     },
     {
@@ -2076,15 +2090,15 @@
     {
       "name": "ProsperoStore",
       "filename": "PPSA99000.zip",
-      "url": "https://github.com/darkxex/ProsperoStore/releases/download/v1.000.123/PPSA99000.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA99000/1.000.123/PPSA99000.zip",
+      "url": "https://github.com/darkxex/ProsperoStore/releases/download/v1.000.124/PPSA99000.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA99000/1.000.124/PPSA99000.zip",
       "description": "Native app store for PS5 homebrew: browse this catalog, install apps and keep them up to date.",
-      "version": "1.000.123",
+      "version": "1.000.124",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA99000",
       "author": "AngelXex",
-      "checksum": "a7e5818ef1ef85cc540d8550c8091bb1a89038cccaa24c85b02ba739f9f1500c",
+      "checksum": "d09651af5acd53fd8fb903740112f762fa61be324f62b2d9e7ba067f6d443250",
       "source": "https://github.com/darkxex/ProsperoStore"
     },
     {
@@ -2104,15 +2118,15 @@
     {
       "name": "ProsperoLight",
       "filename": "PPSA99002.zip",
-      "url": "https://github.com/BlackBearRevived/ProsperoLight/releases/download/1.000.380/PPSA99002.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA99002/1.000.380/PPSA99002.zip",
+      "url": "https://github.com/BlackBearRevived/ProsperoLight/releases/download/1.000.400/PPSA99002.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA99002/1.000.400/PPSA99002.zip",
       "description": "Unofficial Moonlight game streaming port for PS5.",
-      "version": "1.000.380",
+      "version": "1.000.400",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA99002",
       "author": "BlackBearRevived",
-      "checksum": "0be7c17ef1a92e03156a3d5de9afe1d8935952d4b3149e5ec10505e2c1c0ae4c",
+      "checksum": "443962ed7268f931622216b78c68fe3282506ce5c0d2ba141d08f79db891d71e",
       "source": "https://github.com/BlackBearRevived/ProsperoLight"
     },
     {
@@ -2468,15 +2482,15 @@
     {
       "name": "ORION Media Center",
       "filename": "PPSA99062.zip",
-      "url": "https://github.com/XeN-Made/Orion-Media-Center/releases/download/01.202.000/PPSA99062.zip",
-      "local_path": "downloads/apps/homebrew_page/tool/PPSA99062/01.202.000/PPSA99062.zip",
+      "url": "https://github.com/XeN-Made/Orion-Media-Center/releases/download/01.300.000/PPSA99062.zip",
+      "local_path": "downloads/apps/homebrew_page/tool/PPSA99062/01.300.000/PPSA99062.zip",
       "description": "A launcher that shows your PS5 and PS4 games, homebrew, media apps and emulated games in one library, with box art, tabs, themes and autoboot.",
-      "version": "01.202.000",
+      "version": "01.300.000",
       "category": "Tools",
       "kind": "tool",
       "titleid": "PPSA99062",
       "author": "XeN-Made",
-      "checksum": "e039606cce6f16f80def0e60129ed5683e5cfe7e14e492cadad4084c6a89465b",
+      "checksum": "c5df8f74ceeac6f3c8ed79778b532b935f9e86aae9333ef9c85a42a8e160b7c8",
       "source": "https://github.com/XeN-Made/Orion-Media-Center"
     },
     {
@@ -3992,17 +4006,17 @@
       "source": "https://github.com/mateo-cogeanu/ProsperoCraft"
     },
     {
-      "name": "RingOut",
+      "name": "Soul Calibur 2 (RO)",
       "filename": "PPSA99875.zip",
-      "url": "https://github.com/GUMMIBRI/RingOut-PS5/releases/download/v1.0.0-beta/RingOut-1.0-Beta-PS5-v1.zip",
-      "local_path": "downloads/apps/homebrew_page/game/PPSA99875/1.0.0-beta/PPSA99875.zip",
-      "description": "Play Link, Spawn and Heihachi on one PS5 roster in 1.0 Beta. Link comes from your US GameCube disc. Use the Windows Setup Kit to import Spawn from Xbox and Heihachi from US PS2.",
-      "version": "1.0.0-beta",
+      "url": "https://github.com/GUMMIBRI/RingOut-PS5/releases/download/v1.1.0-beta/RingOut-1.1-Beta-PS5-v2.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA99875/1.1.0-beta/PPSA99875.zip",
+      "description": "RingOut 1.1 Beta updates combat audio and Vulkan. Prepare your US GameCube disc on Windows for Link. Add Xbox and US PS2 discs during setup for Spawn and Heihachi. Existing players can keep their...",
+      "version": "1.1.0-beta",
       "category": "Games",
       "kind": "game",
       "titleid": "PPSA99875",
       "author": "GUMMIBRI",
-      "checksum": "6b56e0f8c874aa98aea86fa434ca3eef11546daa76d9140ef2e3c57fb9f3ef0e",
+      "checksum": "0fd24c1240768904455506dbc2c1bea3dfa0f18a47016d784b0e7d46f0cfeb88",
       "source": "https://github.com/GUMMIBRI/RingOut-PS5"
     },
     {
@@ -4160,6 +4174,20 @@
       "source": "https://github.com/blitzrecomp/newblitz"
     },
     {
+      "name": "Not Even a Mouse",
+      "filename": "PPSA99983.zip",
+      "url": "https://github.com/shwan-ps5/not-even-a-mouse/releases/download/01.000.000/NotEvenAMouse-01.000.000.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA99983/01.000.000/PPSA99983.zip",
+      "description": "A 2D game about being quiet: a dark house you see only by sound, where the sleepers hear you too. Idea, design and code entirely by Claude Opus 5.6, given free rein.",
+      "version": "01.000.000",
+      "category": "Games",
+      "kind": "game",
+      "titleid": "PPSA99983",
+      "author": "Claude Opus 5.6 (tested by shwan-ps5)",
+      "checksum": "5b664c4608ff034d96036c59345bc11f7df76b2a8e9826b8bc0bd62b6a62c8ad",
+      "source": "https://github.com/shwan-ps5/not-even-a-mouse"
+    },
+    {
       "name": "Arcade Gallery",
       "filename": "PPSA99984.zip",
       "url": "https://github.com/zomavich-netizen/Arcade-PS5/releases/download/v0.2.1/Arcade-v0.2.1-PS5.zip",
@@ -4172,6 +4200,20 @@
       "author": "zomavich",
       "checksum": "81cf6cd98d294806822bb9aa4a69aa6a15929c023b322504e03fb7233db951e2",
       "source": "https://github.com/zomavich-netizen/Arcade-PS5"
+    },
+    {
+      "name": "Perihelion",
+      "filename": "PPSA99985.zip",
+      "url": "https://github.com/shwan-ps5/perihelion/releases/download/01.000.000/Perihelion-01.000.000.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA99985/01.000.000/PPSA99985.zip",
+      "description": "A gravity puzzle for PS VR2: sling comets past suns, pulsars and black holes to wake the stars. Idea, design and code entirely by Claude Opus 5.6, given free rein.",
+      "version": "01.000.000",
+      "category": "Games",
+      "kind": "game",
+      "titleid": "PPSA99985",
+      "author": "Claude Opus 5.6 (tested by shwan-ps5)",
+      "checksum": "635883c00ef9343a2d0eb1658ebd02f9da6b0030438b6897edfd7d94fce05cab",
+      "source": "https://github.com/shwan-ps5/perihelion"
     },
     {
       "name": "YouTube Max’d",
@@ -4190,15 +4232,15 @@
     {
       "name": "Pulse",
       "filename": "PPSA99993.zip",
-      "url": "https://github.com/shwan-ps5/pulse/releases/download/01.000.001/Pulse-01.000.001.zip",
-      "local_path": "downloads/apps/homebrew_page/game/PPSA99993/01.000.001/PPSA99993.zip",
+      "url": "https://github.com/shwan-ps5/pulse/releases/download/01.000.003/Pulse-01.000.003.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA99993/01.000.003/PPSA99993.zip",
       "description": "A Beat Saber-style rhythm game for PS VR2 and Sense controllers that turns any MP3 into note maps on the console.",
-      "version": "01.000.001",
+      "version": "01.000.003",
       "category": "Games",
       "kind": "game",
       "titleid": "PPSA99993",
       "author": "shwan-ps5",
-      "checksum": "243fddf6375a961e3049ea636e66b39db6844c493a805fe15d339f7fb539b0e9",
+      "checksum": "e7ee597c1bd37b690f8710c219af1799b6007b6b4b6b10b29e665fe6ea1961f2",
       "source": "https://github.com/shwan-ps5/pulse"
     },
     {

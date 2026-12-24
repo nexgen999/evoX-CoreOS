@@ -32,15 +32,15 @@
     {
       "name": "PS5Term",
       "filename": "FAKE99260.zip",
-      "url": "https://github.com/phantomptr/ps5term/releases/download/00.001.007/PS5Term-00.001.007.zip",
-      "local_path": "downloads/apps/homebrew_page/tool/FAKE99260/00.001.007/FAKE99260.zip",
+      "url": "https://github.com/phantomptr/ps5term/releases/download/00.001.008/PS5Term-00.001.008.zip",
+      "local_path": "downloads/apps/homebrew_page/tool/FAKE99260/00.001.008/FAKE99260.zip",
       "description": "Terminal for jailbroken PS5: a built-in shell, SSH and SFTP, optional Alpine or Ubuntu Linux, and PS5 programs. Controller, keyboard or mouse.",
-      "version": "00.001.007",
+      "version": "00.001.008",
       "category": "Tools",
       "kind": "tool",
       "titleid": "FAKE99260",
       "author": "phantomptr",
-      "checksum": "8ed2fbab6fc019b5f0b27f7eb3ebbdd2c204fadc7c9d0f53985c6275368b7d24",
+      "checksum": "cedbcd8fe91ca43949f53f947b06e97a7a176667c67f1835e7ea7de3bcbf118a",
       "source": "https://github.com/phantomptr/ps5term"
     },
     {
@@ -522,15 +522,15 @@
     {
       "name": "ORION Media Center",
       "filename": "PPSA99062.zip",
-      "url": "https://github.com/XeN-Made/Orion-Media-Center/releases/download/01.202.000/PPSA99062.zip",
-      "local_path": "downloads/apps/homebrew_page/tool/PPSA99062/01.202.000/PPSA99062.zip",
+      "url": "https://github.com/XeN-Made/Orion-Media-Center/releases/download/01.300.000/PPSA99062.zip",
+      "local_path": "downloads/apps/homebrew_page/tool/PPSA99062/01.300.000/PPSA99062.zip",
       "description": "A launcher that shows your PS5 and PS4 games, homebrew, media apps and emulated games in one library, with box art, tabs, themes and autoboot.",
-      "version": "01.202.000",
+      "version": "01.300.000",
       "category": "Tools",
       "kind": "tool",
       "titleid": "PPSA99062",
       "author": "XeN-Made",
-      "checksum": "e039606cce6f16f80def0e60129ed5683e5cfe7e14e492cadad4084c6a89465b",
+      "checksum": "c5df8f74ceeac6f3c8ed79778b532b935f9e86aae9333ef9c85a42a8e160b7c8",
       "source": "https://github.com/XeN-Made/Orion-Media-Center"
     },
     {
