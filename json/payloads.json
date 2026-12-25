@@ -405,25 +405,25 @@
       "source": "https://github.com/ps4macedo/instalador-host-psm-poop2jb/releases"
     },
     {
-      "name": "Zftpd-Ps5-V1.7.2",
-      "filename": "zftpd-ps5-v1.7.2.elf",
-      "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_server/zftpd/1.7.2/zftpd-ps5-v1.7.2.elf",
-      "local_path": "payloads/ps5_server/zftpd/1.7.2/zftpd-ps5-v1.7.2.elf",
+      "name": "Zftpd-Ps5-Zhttp-V1.7.3",
+      "filename": "zftpd-ps5-zhttp-v1.7.3.elf",
+      "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_server/zftpd/v1.7.3/zftpd-ps5-zhttp-v1.7.3.elf",
+      "local_path": "payloads/ps5_server/zftpd/v1.7.3/zftpd-ps5-zhttp-v1.7.3.elf",
       "description": "FTP server payload for PS5. Port: 21",
-      "version": "1.7.2",
+      "version": "v1.7.3",
       "category": "PS5 Server",
-      "checksum": "5a7d51e6a0d4b825321db577787762c4f8835e84d4ee5c2931566356f77de39b",
+      "checksum": "11e12fe75e072d0d9d4b4bd81e5e07b6b7c613ffda4d4e5bae708e15113a3be4",
       "source": "https://github.com/seregonwar/zftpd/releases"
     },
     {
-      "name": "Zftpd-Ps5-Zhttp-V1.7.2",
-      "filename": "zftpd-ps5-zhttp-v1.7.2.elf",
-      "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_server/zftpd/1.7.2/zftpd-ps5-zhttp-v1.7.2.elf",
-      "local_path": "payloads/ps5_server/zftpd/1.7.2/zftpd-ps5-zhttp-v1.7.2.elf",
+      "name": "Zftpd-Ps5-V1.7.3",
+      "filename": "zftpd-ps5-v1.7.3.elf",
+      "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_server/zftpd/v1.7.3/zftpd-ps5-v1.7.3.elf",
+      "local_path": "payloads/ps5_server/zftpd/v1.7.3/zftpd-ps5-v1.7.3.elf",
       "description": "FTP server payload for PS5. Port: 21",
-      "version": "1.7.2",
+      "version": "v1.7.3",
       "category": "PS5 Server",
-      "checksum": "caf533bcb114d9ac6f9f8e80704d1574fc47b1860ba4c9be2febce7b13531bfb",
+      "checksum": "f3fd65bbe433406a0d6414df1db199115756a64d64bf873515607df185e6a2ba",
       "source": "https://github.com/seregonwar/zftpd/releases"
     },
     {
@@ -557,14 +557,14 @@
       "source": "https://github.com/Al-Azif/chukei-dns/releases"
     },
     {
-      "name": "Ps5Debug-Ng V1.3.3",
-      "filename": "ps5debug-NG_v1.3.3.elf",
-      "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_sdk_debug/ps5debug-NG/1.3.3/ps5debug-NG_v1.3.3.elf",
-      "local_path": "payloads/ps5_sdk_debug/ps5debug-NG/1.3.3/ps5debug-NG_v1.3.3.elf",
+      "name": "Ps5Debug-Ng V1.3.4",
+      "filename": "ps5debug-NG_v1.3.4.elf",
+      "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_sdk_debug/ps5debug-NG/1.3.4/ps5debug-NG_v1.3.4.elf",
+      "local_path": "payloads/ps5_sdk_debug/ps5debug-NG/1.3.4/ps5debug-NG_v1.3.4.elf",
       "description": "Next generation debugger payload for PS5.",
-      "version": "1.3.3",
+      "version": "1.3.4",
       "category": "PS5 Sdk Debug",
-      "checksum": "f1e78d611ac432a495815a7ef7cd88f5dd9bcb60e229974acbf1d6eb4531fb4c",
+      "checksum": "befc55b6209ebb3b51b820fe251a6ac6f7fb60f93ec20b3bda9c63a2b37cdc9d",
       "source": "https://github.com/OpenSourcereR-dev/ps5debug-NG/releases"
     },
     {
@@ -784,7 +784,7 @@
       "description": "Connect your Bluetooth controllers to your PS5 console.",
       "version": "Source-Fixe",
       "category": "PS5 Pad Utility",
-      "checksum": "5d204c9dc7b712969f96be9418969593834fe3f0386c44826762dcf6eba255b1",
+      "checksum": "a431f2109be6848b33b0ad5921c65490ec20d74ca37979207275b04aca570333",
       "source": "https://github.com/nexgen999/evoX-CoreOS/blob/main/internal/payloads/ps5_pad_utility/AnyPad-PS5/v0.6.0/AnyPad-PS5_v0.6.0.elf"
     },
     {
@@ -808,14 +808,14 @@
       "source": "https://github.com/MisterTemaki/genplusgxPS5/releases"
     },
     {
-      "name": "Ps5-Romm V1.4.5",
-      "filename": "ps5-romm_v1.4.5.elf",
-      "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_emulator/ps5-romm/v1.4.5/ps5-romm_v1.4.5.elf",
-      "local_path": "payloads/ps5_emulator/ps5-romm/v1.4.5/ps5-romm_v1.4.5.elf",
+      "name": "Ps5-Romm V1.5.1",
+      "filename": "ps5-romm_v1.5.1.elf",
+      "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_emulator/ps5-romm/v1.5.1/ps5-romm_v1.5.1.elf",
+      "local_path": "payloads/ps5_emulator/ps5-romm/v1.5.1/ps5-romm_v1.5.1.elf",
       "description": "ps5-romm for ps5",
-      "version": "v1.4.5",
+      "version": "v1.5.1",
       "category": "PS5 Emulator",
-      "checksum": "18b1683ec408a5541380b7ee203959969f8c3d45dfbfc93887fddf422cc99cb7",
+      "checksum": "8d5fe51fbe5b039ba6d34025af42ff875adcf74d09d397f813dbe003603c3996",
       "source": "https://github.com/s0liton/ps5-romm/releases"
     },
     {
@@ -1274,6 +1274,24 @@
       "description": "Récupéré depuis le stockage local (Interne / Fallback)",
       "version": "zftpd",
       "checksum": "39ed57bef579282418f822da2e58ea5d56acfa5aa4cd38816744b1f610bfa14d"
+    },
+    {
+      "name": "Zftpd-Ps5-V1.7.2",
+      "filename": "zftpd-ps5-v1.7.2.elf",
+      "url": "",
+      "local_path": "payloads/ps5_server/zftpd/1.7.2/zftpd-ps5-v1.7.2.elf",
+      "description": "Récupéré depuis le stockage local (Interne / Fallback)",
+      "version": "zftpd",
+      "checksum": "5a7d51e6a0d4b825321db577787762c4f8835e84d4ee5c2931566356f77de39b"
+    },
+    {
+      "name": "Zftpd-Ps5-Zhttp-V1.7.2",
+      "filename": "zftpd-ps5-zhttp-v1.7.2.elf",
+      "url": "",
+      "local_path": "payloads/ps5_server/zftpd/1.7.2/zftpd-ps5-zhttp-v1.7.2.elf",
+      "description": "Récupéré depuis le stockage local (Interne / Fallback)",
+      "version": "zftpd",
+      "checksum": "caf533bcb114d9ac6f9f8e80704d1574fc47b1860ba4c9be2febce7b13531bfb"
     },
     {
       "name": "Nuvio-Ps5 V1.8.0",

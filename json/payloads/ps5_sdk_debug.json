@@ -2,14 +2,14 @@
   "name": "PS5 Sdk Debug",
   "payloads": [
     {
-      "name": "Ps5Debug-Ng V1.3.3",
-      "filename": "ps5debug-NG_v1.3.3.elf",
-      "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_sdk_debug/ps5debug-NG/1.3.3/ps5debug-NG_v1.3.3.elf",
-      "local_path": "payloads/ps5_sdk_debug/ps5debug-NG/1.3.3/ps5debug-NG_v1.3.3.elf",
+      "name": "Ps5Debug-Ng V1.3.4",
+      "filename": "ps5debug-NG_v1.3.4.elf",
+      "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_sdk_debug/ps5debug-NG/1.3.4/ps5debug-NG_v1.3.4.elf",
+      "local_path": "payloads/ps5_sdk_debug/ps5debug-NG/1.3.4/ps5debug-NG_v1.3.4.elf",
       "description": "Next generation debugger payload for PS5.",
-      "version": "1.3.3",
+      "version": "1.3.4",
       "category": "PS5 Sdk Debug",
-      "checksum": "f1e78d611ac432a495815a7ef7cd88f5dd9bcb60e229974acbf1d6eb4531fb4c",
+      "checksum": "befc55b6209ebb3b51b820fe251a6ac6f7fb60f93ec20b3bda9c63a2b37cdc9d",
       "source": "https://github.com/OpenSourcereR-dev/ps5debug-NG/releases"
     },
     {

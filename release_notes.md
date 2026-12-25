@@ -1,4 +1,4 @@
-### 🚀 Synthèse de la mise à jour (v2026.12.25-1330)
+### 🚀 Synthèse de la mise à jour (v2026.12.25-2255)
 
 Le store PlayStation 5 a été mis à jour avec succès.
 
@@ -88,8 +88,8 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `Host-PSM-pooP2JB-v1.2.0-instala-onionhen-en_v1.2.0.elf`
   * `Host-PSM-pooP2JB-v1.2.0-instala-pldmgr_v1.2.0.elf`
   * `Host-PSM-pooP2JB-v1.2.0-instala-pldmgr-en_v1.2.0.elf`
-  * `zftpd-ps5-v1.7.2.elf`
-  * `zftpd-ps5-zhttp-v1.7.2.elf`
+  * `zftpd-ps5-zhttp-v1.7.3.elf`
+  * `zftpd-ps5-v1.7.3.elf`
   * `elfldr_v0.28.elf`
   * `ftpsrv_ps5-payload_v0.23.elf`
   * `websrv_v0.34.elf`
@@ -102,7 +102,7 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `airpsx_v0.19.elf`
   * `nanoDNS_v0.4a.elf`
   * `Chukei_DNS_v0.9.0.elf`
-  * `ps5debug-NG_v1.3.3.elf`
+  * `ps5debug-NG_v1.3.4.elf`
   * `ps5-fw-spoof.elf`
   * `ps5-self-pager-game.elf`
   * `ps5-self-pager-system-common-lib.elf`
@@ -125,7 +125,7 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `AnyPad-PS5_v0.6.0.elf`
   * `snes9xPS5_v2.9.elf`
   * `genplusgxPS5_v2.4.0.elf`
-  * `ps5-romm_v1.4.5.elf`
+  * `ps5-romm_v1.5.1.elf`
   * `fbneo-ps5_v2.6.elf`
   * `PHU-Sandbox.Exit_v1.0.elf`
   * `pkg-manager_v1.5.1.elf`
@@ -169,6 +169,8 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `zftpd-ps5-zhttp-v1.7.0.elf`
   * `zftpd-ps5-zhttp-v1.6.0.elf`
   * `zftpd-ps5-v1.6.0.elf`
+  * `zftpd-ps5-v1.7.2.elf`
+  * `zftpd-ps5-zhttp-v1.7.2.elf`
   * `Nuvio-PS5_v1.8.0.elf`
   * `web-file-mgr-v1.15.elf`
   * `web-file-mgr-v1.14.elf`

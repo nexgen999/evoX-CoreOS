@@ -2,25 +2,25 @@
   "name": "PS5 Server",
   "payloads": [
     {
-      "name": "Zftpd-Ps5-V1.7.2",
-      "filename": "zftpd-ps5-v1.7.2.elf",
-      "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_server/zftpd/1.7.2/zftpd-ps5-v1.7.2.elf",
-      "local_path": "payloads/ps5_server/zftpd/1.7.2/zftpd-ps5-v1.7.2.elf",
+      "name": "Zftpd-Ps5-Zhttp-V1.7.3",
+      "filename": "zftpd-ps5-zhttp-v1.7.3.elf",
+      "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_server/zftpd/v1.7.3/zftpd-ps5-zhttp-v1.7.3.elf",
+      "local_path": "payloads/ps5_server/zftpd/v1.7.3/zftpd-ps5-zhttp-v1.7.3.elf",
       "description": "FTP server payload for PS5. Port: 21",
-      "version": "1.7.2",
+      "version": "v1.7.3",
       "category": "PS5 Server",
-      "checksum": "5a7d51e6a0d4b825321db577787762c4f8835e84d4ee5c2931566356f77de39b",
+      "checksum": "11e12fe75e072d0d9d4b4bd81e5e07b6b7c613ffda4d4e5bae708e15113a3be4",
       "source": "https://github.com/seregonwar/zftpd/releases"
     },
     {
-      "name": "Zftpd-Ps5-Zhttp-V1.7.2",
-      "filename": "zftpd-ps5-zhttp-v1.7.2.elf",
-      "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_server/zftpd/1.7.2/zftpd-ps5-zhttp-v1.7.2.elf",
-      "local_path": "payloads/ps5_server/zftpd/1.7.2/zftpd-ps5-zhttp-v1.7.2.elf",
+      "name": "Zftpd-Ps5-V1.7.3",
+      "filename": "zftpd-ps5-v1.7.3.elf",
+      "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_server/zftpd/v1.7.3/zftpd-ps5-v1.7.3.elf",
+      "local_path": "payloads/ps5_server/zftpd/v1.7.3/zftpd-ps5-v1.7.3.elf",
       "description": "FTP server payload for PS5. Port: 21",
-      "version": "1.7.2",
+      "version": "v1.7.3",
       "category": "PS5 Server",
-      "checksum": "caf533bcb114d9ac6f9f8e80704d1574fc47b1860ba4c9be2febce7b13531bfb",
+      "checksum": "f3fd65bbe433406a0d6414df1db199115756a64d64bf873515607df185e6a2ba",
       "source": "https://github.com/seregonwar/zftpd/releases"
     },
     {
@@ -112,14 +112,14 @@
       "source": "https://github.com/cy33hc/ps5-ezremote-server/releases"
     },
     {
-      "name": "Ps5Upload V14.0.3",
-      "filename": "ps5upload_v14.0.3.elf",
-      "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_server/ps5upload/v14.0.3/ps5upload_v14.0.3.elf",
-      "local_path": "payloads/ps5_server/ps5upload/v14.0.3/ps5upload_v14.0.3.elf",
+      "name": "Ps5Upload V14.0.4",
+      "filename": "ps5upload_v14.0.4.elf",
+      "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_server/ps5upload/v14.0.4/ps5upload_v14.0.4.elf",
+      "local_path": "payloads/ps5_server/ps5upload/v14.0.4/ps5upload_v14.0.4.elf",
       "description": "PS5 Upload server / tool. Port: 9025",
-      "version": "v14.0.3",
+      "version": "v14.0.4",
       "category": "PS5 Server",
-      "checksum": "1f6d1dfd397e630b9cd92cd0bccad23bac290b509482651b93f513bf435871ee",
+      "checksum": "33ee581e70d5c66420b87cdd4cd9a20df0e2a7106e25e5201e390e0bd0047c27",
       "source": "https://github.com/phantomptr/ps5upload/releases"
     },
     {

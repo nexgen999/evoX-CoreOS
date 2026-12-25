@@ -1,5 +1,23 @@
 # 📜 Journal des Mises à Jour (Changelog)
 
+## Build du 25/12/2026 à 22:55
+* **PAYLOADS**
+  * `Zftpd-Ps5-Zhttp-V1.7.3` (v1.7.3) - *Nouveau*
+  * `Zftpd-Ps5-V1.7.3` (v1.7.3) - *Nouveau*
+  * `Ps5Debug-Ng V1.3.4` (1.3.4) - *Nouveau*
+  * `Ps5-Romm V1.5.1` (v1.5.1) - *Nouveau*
+  * `Zftpd-Ps5-V1.7.2` (zftpd) - *Mise à jour (Précédent: 1.7.2)*
+  * `Zftpd-Ps5-Zhttp-V1.7.2` (zftpd) - *Mise à jour (Précédent: 1.7.2)*
+* **HOMEBREW_PAGE**
+  * `Cyberworld Endless` (0.30.0) - *Mise à jour (Précédent: 0.29.2)*
+  * `Playden` (0.14.0-beta.9) - *Mise à jour (Précédent: 0.14.0-beta.8)*
+  * `PS5Upload Play` (14.0.4) - *Mise à jour (Précédent: 14.0.3)*
+  * `RommPS` (1.5.1) - *Mise à jour (Précédent: 1.4.5)*
+  * `ApazPlayer` (1.0.41) - *Mise à jour (Précédent: 1.0.39)*
+  * `Prospero Themes` (01.000.044) - *Mise à jour (Précédent: 01.000.043)*
+  * `Breeze` (1.9.2) - *Mise à jour (Précédent: 1.9.1)*
+  * `Punktfunk` (0.3.0) - *Mise à jour (Précédent: 0.2.0)*
+
 ## Build du 25/12/2026 à 13:30
 * **HOMEBREW_PAGE**
   * `PS5Upload Play` (14.0.3) - *Mise à jour (Précédent: 14.0.2)*

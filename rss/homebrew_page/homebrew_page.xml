@@ -32,13 +32,13 @@
       <title>Cyberworld Endless</title>
       <link>https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless</link>
       <description>A Battle Network roguelike: a new net every run, with viruses, Navis and chips from BN4, BN5 and BN6, and the Net Square online. It plays the original games from your own ROMs.</description>
-      <pubDate>0.29.2</pubDate>
+      <pubDate>0.30.0</pubDate>
     </item>
     <item>
       <title>Playden</title>
       <link>https://github.com/leolobato/playden-ps5</link>
       <description>Plays your Steam games on the PS5: sign in to Steam, download your Windows games and run each one through Wine as its own title.</description>
-      <pubDate>0.14.0-beta.8</pubDate>
+      <pubDate>0.14.0-beta.9</pubDate>
     </item>
     <item>
       <title>Playmuth</title>
@@ -56,7 +56,7 @@
       <title>PS5Upload Play</title>
       <link>https://github.com/phantomptr/ps5upload</link>
       <description>Play a friend's PS5 game on your own PS5 with your controller. Open or join Play Rooms, chat and talk with the room, and set up Remote Play from the couch.</description>
-      <pubDate>14.0.3</pubDate>
+      <pubDate>14.0.4</pubDate>
     </item>
     <item>
       <title>Zork I-II-III</title>
@@ -422,7 +422,7 @@
       <title>RommPS</title>
       <link>https://github.com/s0liton/RommPS</link>
       <description>Syncs your emulator saves and states with a RomM server and downloads games from your RomM library.</description>
-      <pubDate>1.4.5</pubDate>
+      <pubDate>1.5.1</pubDate>
     </item>
     <item>
       <title>RipperPS</title>
@@ -529,8 +529,8 @@
     <item>
       <title>ApazPlayer</title>
       <link>https://github.com/apazplayertv/apazplayer-ps5</link>
-      <description>Fast native 4K 60fps IPTV player (M3U/Xtream) for PS5 (FW 4.xx–14.42) — 11 languages, EPG, VOD &amp; cross-device cloud sync.</description>
-      <pubDate>1.0.39</pubDate>
+      <description>Fast native 4K 60fps IPTV player (M3U/Xtream) for PS5 (FW 4.xx–14.42) — 11 languages, EPG, VOD &amp; 1-scan QR setup.</description>
+      <pubDate>1.0.41</pubDate>
     </item>
     <item>
       <title>ProsperoBlox</title>
@@ -548,7 +548,7 @@
       <title>Prospero Themes</title>
       <link>https://github.com/Darkatek7/ProsperoThemes</link>
       <description>Theme manager for the PS5 home screen: download community themes, preview and apply .p5theme packs, import them from USB and restore the originals.</description>
-      <pubDate>01.000.043</pubDate>
+      <pubDate>01.000.044</pubDate>
     </item>
     <item>
       <title>Breath of the Wild</title>
@@ -644,7 +644,7 @@
       <title>Breeze</title>
       <link>https://github.com/MiladRTX/Breeze</link>
       <description>Custom fan curve for the PS5: choose how fast the fan runs at each temperature, with live readings, 24-hour history and presets.</description>
-      <pubDate>1.9.1</pubDate>
+      <pubDate>1.9.2</pubDate>
     </item>
     <item>
       <title>Drakengard 3 Recompiled</title>
@@ -1664,7 +1664,7 @@
       <title>Punktfunk</title>
       <link>https://github.com/punktfunk/client-ps5</link>
       <description>Low-latency game and desktop streaming from a Punktfunk host, up to 4K at 120 Hz with HDR10 and DualSense rumble and adaptive triggers.</description>
-      <pubDate>0.2.0</pubDate>
+      <pubDate>0.3.0</pubDate>
     </item>
     <item>
       <title>OpenRCT2 Native Port</title>

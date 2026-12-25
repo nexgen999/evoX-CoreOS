@@ -227,16 +227,16 @@
       <pubDate>v1.2.0</pubDate>
     </item>
     <item>
-      <title>Zftpd-Ps5-V1.7.2</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_server/zftpd/1.7.2/zftpd-ps5-v1.7.2.elf</link>
+      <title>Zftpd-Ps5-Zhttp-V1.7.3</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_server/zftpd/v1.7.3/zftpd-ps5-zhttp-v1.7.3.elf</link>
       <description>FTP server payload for PS5. Port: 21</description>
-      <pubDate>1.7.2</pubDate>
+      <pubDate>v1.7.3</pubDate>
     </item>
     <item>
-      <title>Zftpd-Ps5-Zhttp-V1.7.2</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_server/zftpd/1.7.2/zftpd-ps5-zhttp-v1.7.2.elf</link>
+      <title>Zftpd-Ps5-V1.7.3</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_server/zftpd/v1.7.3/zftpd-ps5-v1.7.3.elf</link>
       <description>FTP server payload for PS5. Port: 21</description>
-      <pubDate>1.7.2</pubDate>
+      <pubDate>v1.7.3</pubDate>
     </item>
     <item>
       <title>Elfldr V0.28</title>
@@ -311,10 +311,10 @@
       <pubDate>0.9.0</pubDate>
     </item>
     <item>
-      <title>Ps5Debug-Ng V1.3.3</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_sdk_debug/ps5debug-NG/1.3.3/ps5debug-NG_v1.3.3.elf</link>
+      <title>Ps5Debug-Ng V1.3.4</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_sdk_debug/ps5debug-NG/1.3.4/ps5debug-NG_v1.3.4.elf</link>
       <description>Next generation debugger payload for PS5.</description>
-      <pubDate>1.3.3</pubDate>
+      <pubDate>1.3.4</pubDate>
     </item>
     <item>
       <title>Ps5-Fw-Spoof</title>
@@ -449,10 +449,10 @@
       <pubDate>v2.4.0</pubDate>
     </item>
     <item>
-      <title>Ps5-Romm V1.4.5</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_emulator/ps5-romm/v1.4.5/ps5-romm_v1.4.5.elf</link>
+      <title>Ps5-Romm V1.5.1</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_emulator/ps5-romm/v1.5.1/ps5-romm_v1.5.1.elf</link>
       <description>ps5-romm for ps5</description>
-      <pubDate>v1.4.5</pubDate>
+      <pubDate>v1.5.1</pubDate>
     </item>
     <item>
       <title>Fbneo-Ps5 V2.6</title>
@@ -708,6 +708,18 @@
     </item>
     <item>
       <title>Zftpd-Ps5-V1.6.0</title>
+      <link/>
+      <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
+      <pubDate>zftpd</pubDate>
+    </item>
+    <item>
+      <title>Zftpd-Ps5-V1.7.2</title>
+      <link/>
+      <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
+      <pubDate>zftpd</pubDate>
+    </item>
+    <item>
+      <title>Zftpd-Ps5-Zhttp-V1.7.2</title>
       <link/>
       <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
       <pubDate>zftpd</pubDate>

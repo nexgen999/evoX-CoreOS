@@ -186,15 +186,15 @@
     {
       "name": "RommPS",
       "filename": "PPSA76677.zip",
-      "url": "https://github.com/s0liton/RommPS/releases/download/v1.4.5/PPSA76677.zip",
-      "local_path": "downloads/apps/homebrew_page/tool/PPSA76677/1.4.5/PPSA76677.zip",
+      "url": "https://github.com/s0liton/RommPS/releases/download/v1.5.1/PPSA76677.zip",
+      "local_path": "downloads/apps/homebrew_page/tool/PPSA76677/1.5.1/PPSA76677.zip",
       "description": "Syncs your emulator saves and states with a RomM server and downloads games from your RomM library.",
-      "version": "1.4.5",
+      "version": "1.5.1",
       "category": "Tools",
       "kind": "tool",
       "titleid": "PPSA76677",
       "author": "s0liton",
-      "checksum": "73e6209b7f115506c890d28a669cd046d1657720beeda4503cf0d0a4959e8578",
+      "checksum": "85eb23d88873cddf241b3eda089b3bb92ccc0cb081ad7583a5c70fd1ea816251",
       "source": "https://github.com/s0liton/RommPS"
     },
     {
@@ -270,15 +270,15 @@
     {
       "name": "Prospero Themes",
       "filename": "PPSA90210.zip",
-      "url": "https://github.com/Darkatek7/ProsperoThemes/releases/download/01.000.043/PPSA90210.zip",
-      "local_path": "downloads/apps/homebrew_page/tool/PPSA90210/01.000.043/PPSA90210.zip",
+      "url": "https://github.com/Darkatek7/ProsperoThemes/releases/download/01.000.044/PPSA90210.zip",
+      "local_path": "downloads/apps/homebrew_page/tool/PPSA90210/01.000.044/PPSA90210.zip",
       "description": "Theme manager for the PS5 home screen: download community themes, preview and apply .p5theme packs, import them from USB and restore the originals.",
-      "version": "01.000.043",
+      "version": "01.000.044",
       "category": "Tools",
       "kind": "tool",
       "titleid": "PPSA90210",
       "author": "Darkatek7",
-      "checksum": "72411848fec3bc22fce4e0958b4083a447fd21da0af7ee1842129967966945fe",
+      "checksum": "cc2e2439da6c29215800d6e41240fdc2c3766210e66c355d9ff75dcce3c7101d",
       "source": "https://github.com/Darkatek7/ProsperoThemes"
     },
     {
@@ -312,15 +312,15 @@
     {
       "name": "Breeze",
       "filename": "PPSA92878.zip",
-      "url": "https://github.com/MiladRTX/Breeze/releases/download/v1.9.1/PPSA92878.zip",
-      "local_path": "downloads/apps/homebrew_page/tool/PPSA92878/1.9.1/PPSA92878.zip",
+      "url": "https://github.com/MiladRTX/Breeze/releases/download/v1.9.2/PPSA92878.zip",
+      "local_path": "downloads/apps/homebrew_page/tool/PPSA92878/1.9.2/PPSA92878.zip",
       "description": "Custom fan curve for the PS5: choose how fast the fan runs at each temperature, with live readings, 24-hour history and presets.",
-      "version": "1.9.1",
+      "version": "1.9.2",
       "category": "Tools",
       "kind": "tool",
       "titleid": "PPSA92878",
       "author": "Milad",
-      "checksum": "1feb0321a4b79c965b86e8ebd3b7b6a7294a19ef311df5ba831a642dd4dd527e",
+      "checksum": "2826b4a846609f8dcb5f2589f8a7a4a7de7d99a23e971ddedfe8b27274a8b634",
       "source": "https://github.com/MiladRTX/Breeze"
     },
     {
