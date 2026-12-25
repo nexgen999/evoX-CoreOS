@@ -1,5 +1,18 @@
 # 📜 Journal des Mises à Jour (Changelog)
 
+## Build du 25/12/2026 à 05:08
+* **HOMEBREW_PAGE**
+  * `ProsperoSunshine` (1.0.0-rc.4) - *Mise à jour (Précédent: 1.0.0-rc.3)*
+  * `ApazPlayer` (1.0.39) - *Mise à jour (Précédent: 1.0.37)*
+  * `TurboStation` (1.3.0) - *Mise à jour (Précédent: 1.2.0)*
+  * `MegaStation` (1.3.0) - *Mise à jour (Précédent: 1.2.0)*
+  * `CycleStation` (1.3.0) - *Mise à jour (Précédent: 1.2.0)*
+  * `RedStation` (1.2.0) - *Mise à jour (Précédent: 1.1.0)*
+  * `OdinStation` (1.1.0) - *Mise à jour (Précédent: 1.0.0)*
+  * `Supermodel` (1.2.0) - *Mise à jour (Précédent: 1.1.0)*
+  * `Ghost VR` (1.4.12) - *Mise à jour (Précédent: 1.4.11)*
+  * `New Blitz 2027` (v1.1.5) - *Mise à jour (Précédent: v1.1.1)*
+
 ## Build du 24/12/2026 à 23:06
 * **PAYLOADS**
   * `Zftpd-Ps5-V1.7.2` (1.7.2) - *Nouveau*
