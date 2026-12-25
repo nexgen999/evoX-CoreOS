@@ -116,15 +116,15 @@
     {
       "name": "PS5Upload Play",
       "filename": "FAKE99261.zip",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.2/PS5Upload-Play-FAKE99261-14.0.2.zip",
-      "local_path": "downloads/apps/homebrew_page/app/FAKE99261/14.0.2/FAKE99261.zip",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.3/PS5Upload-Play-FAKE99261-14.0.3.zip",
+      "local_path": "downloads/apps/homebrew_page/app/FAKE99261/14.0.3/FAKE99261.zip",
       "description": "Play a friend's PS5 game on your own PS5 with your controller. Open or join Play Rooms, chat and talk with the room, and set up Remote Play from the couch.",
-      "version": "14.0.2",
+      "version": "14.0.3",
       "category": "Apps",
       "kind": "app",
       "titleid": "FAKE99261",
       "author": "phantomptr",
-      "checksum": "729bca9453a3f29606ced630675b57afcd6c7980151a9cea1941c2f5e653c03b",
+      "checksum": "baaebf78d63a836a400284fb67efa3a9a3b975fd272ce793c3cc1470184ef068",
       "source": "https://github.com/phantomptr/ps5upload"
     },
     {
@@ -312,15 +312,15 @@
     {
       "name": "BlackBox",
       "filename": "PPSA11453.zip",
-      "url": "https://github.com/D3ATHLY/blackbox/releases/download/2.1.7/PPSA11453.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA11453/2.1.7/PPSA11453.zip",
+      "url": "https://github.com/D3ATHLY/blackbox/releases/download/2.1.8/PPSA11453.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA11453/2.1.8/PPSA11453.zip",
       "description": "BlackBox is a homebrew storefront and download manager developed for PS5 consoles.",
-      "version": "2.1.7",
+      "version": "2.1.8",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA11453",
       "author": "D3ATHLY",
-      "checksum": "a699cab5a934f46edceb8eee4bb228977941325e230609550cc5bde0c4d52007",
+      "checksum": "adba07d97c3690bf3ce1aa7a9b2da2aa7c67ebe14108d5cbf3f2c8c4047a4306",
       "source": "https://github.com/D3ATHLY/blackbox"
     },
     {
@@ -2832,15 +2832,15 @@
     {
       "name": "OGBox",
       "filename": "PPSA99251.zip",
-      "url": "https://github.com/Press5elect/OGBox/releases/download/v1.1.4/OGBox-v1.1.4.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA99251/1.1.4/PPSA99251.zip",
+      "url": "https://github.com/Press5elect/OGBox/releases/download/v1.1.5/OGBox-v1.1.5.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA99251/1.1.5/PPSA99251.zip",
       "description": "XBOX emulator for PS5",
-      "version": "1.1.4",
+      "version": "1.1.5",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA99251",
       "author": "Press5elect",
-      "checksum": "64b5898766118ad7545221f773efc630e17a2f8f33a5da9b1371e9d3a421dddf",
+      "checksum": "e58661819dd69c59fcc9b7379b07858b1b0ab5ec83a3932a160a3ebe0ed9ea70",
       "source": "https://github.com/Press5elect/OGBox"
     },
     {
@@ -3178,6 +3178,20 @@
       "author": "premohq",
       "checksum": "c89af0df51ffbd1b665de962e506dcd3e18b5fb23fee06cd3e2669105d39c796",
       "source": "https://github.com/premohq/PlayTendoh"
+    },
+    {
+      "name": "GoldenNote",
+      "filename": "PPSA99361.zip",
+      "url": "https://github.com/exploitizm/GoldenNote/releases/download/01.000.000/PPSA99361-folder.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA99361/01.000.000/PPSA99361.zip",
+      "description": "Karaoke game for up to four singers that plays a song's YouTube video with scrolling lyrics, scores everyone on pitch, and lets you use phones as microphones or sing online.",
+      "version": "01.000.000",
+      "category": "Games",
+      "kind": "game",
+      "titleid": "PPSA99361",
+      "author": "exploitizm",
+      "checksum": "a390545be8469a43a0261314905ed3960deae6add46c643c074e9ae9b95c9054",
+      "source": "https://github.com/exploitizm/GoldenNote"
     },
     {
       "name": "NFS Black Box",
@@ -4260,15 +4274,15 @@
     {
       "name": "Perihelion",
       "filename": "PPSA99985.zip",
-      "url": "https://github.com/shwan-ps5/perihelion/releases/download/01.000.000/Perihelion-01.000.000.zip",
-      "local_path": "downloads/apps/homebrew_page/game/PPSA99985/01.000.000/PPSA99985.zip",
+      "url": "https://github.com/shwan-ps5/perihelion/releases/download/01.000.001/Perihelion-01.000.001.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA99985/01.000.001/PPSA99985.zip",
       "description": "A gravity puzzle for PS VR2: sling comets past suns, pulsars and black holes to wake the stars. Idea, design and code entirely by Claude Opus 5.6, given free rein.",
-      "version": "01.000.000",
+      "version": "01.000.001",
       "category": "Games",
       "kind": "game",
       "titleid": "PPSA99985",
       "author": "Claude Opus 5.6 (tested by shwan-ps5)",
-      "checksum": "635883c00ef9343a2d0eb1658ebd02f9da6b0030438b6897edfd7d94fce05cab",
+      "checksum": "ef42e5a1228a8b288bcdde6dbab3beb6fb4c7fdc9f4ae4cf88b4639676ca13dd",
       "source": "https://github.com/shwan-ps5/perihelion"
     },
     {
@@ -4288,15 +4302,15 @@
     {
       "name": "Pulse",
       "filename": "PPSA99993.zip",
-      "url": "https://github.com/shwan-ps5/pulse/releases/download/01.000.003/Pulse-01.000.003.zip",
-      "local_path": "downloads/apps/homebrew_page/game/PPSA99993/01.000.003/PPSA99993.zip",
+      "url": "https://github.com/shwan-ps5/pulse/releases/download/01.000.004/Pulse-01.000.004.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA99993/01.000.004/PPSA99993.zip",
       "description": "A Beat Saber-style rhythm game for PS VR2 and Sense controllers that turns any MP3 into note maps on the console.",
-      "version": "01.000.003",
+      "version": "01.000.004",
       "category": "Games",
       "kind": "game",
       "titleid": "PPSA99993",
       "author": "shwan-ps5",
-      "checksum": "e7ee597c1bd37b690f8710c219af1799b6007b6b4b6b10b29e665fe6ea1961f2",
+      "checksum": "dc109a81b38c3daf7cda82b3951584a13b9b8106649cb4316b3b8f2f5247e162",
       "source": "https://github.com/shwan-ps5/pulse"
     },
     {

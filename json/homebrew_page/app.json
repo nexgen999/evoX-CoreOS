@@ -18,15 +18,15 @@
     {
       "name": "PS5Upload Play",
       "filename": "FAKE99261.zip",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.2/PS5Upload-Play-FAKE99261-14.0.2.zip",
-      "local_path": "downloads/apps/homebrew_page/app/FAKE99261/14.0.2/FAKE99261.zip",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.3/PS5Upload-Play-FAKE99261-14.0.3.zip",
+      "local_path": "downloads/apps/homebrew_page/app/FAKE99261/14.0.3/FAKE99261.zip",
       "description": "Play a friend's PS5 game on your own PS5 with your controller. Open or join Play Rooms, chat and talk with the room, and set up Remote Play from the couch.",
-      "version": "14.0.2",
+      "version": "14.0.3",
       "category": "Apps",
       "kind": "app",
       "titleid": "FAKE99261",
       "author": "phantomptr",
-      "checksum": "729bca9453a3f29606ced630675b57afcd6c7980151a9cea1941c2f5e653c03b",
+      "checksum": "baaebf78d63a836a400284fb67efa3a9a3b975fd272ce793c3cc1470184ef068",
       "source": "https://github.com/phantomptr/ps5upload"
     },
     {
@@ -102,15 +102,15 @@
     {
       "name": "BlackBox",
       "filename": "PPSA11453.zip",
-      "url": "https://github.com/D3ATHLY/blackbox/releases/download/2.1.7/PPSA11453.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA11453/2.1.7/PPSA11453.zip",
+      "url": "https://github.com/D3ATHLY/blackbox/releases/download/2.1.8/PPSA11453.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA11453/2.1.8/PPSA11453.zip",
       "description": "BlackBox is a homebrew storefront and download manager developed for PS5 consoles.",
-      "version": "2.1.7",
+      "version": "2.1.8",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA11453",
       "author": "D3ATHLY",
-      "checksum": "a699cab5a934f46edceb8eee4bb228977941325e230609550cc5bde0c4d52007",
+      "checksum": "adba07d97c3690bf3ce1aa7a9b2da2aa7c67ebe14108d5cbf3f2c8c4047a4306",
       "source": "https://github.com/D3ATHLY/blackbox"
     },
     {
@@ -1054,15 +1054,15 @@
     {
       "name": "OGBox",
       "filename": "PPSA99251.zip",
-      "url": "https://github.com/Press5elect/OGBox/releases/download/v1.1.4/OGBox-v1.1.4.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA99251/1.1.4/PPSA99251.zip",
+      "url": "https://github.com/Press5elect/OGBox/releases/download/v1.1.5/OGBox-v1.1.5.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA99251/1.1.5/PPSA99251.zip",
       "description": "XBOX emulator for PS5",
-      "version": "1.1.4",
+      "version": "1.1.5",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA99251",
       "author": "Press5elect",
-      "checksum": "64b5898766118ad7545221f773efc630e17a2f8f33a5da9b1371e9d3a421dddf",
+      "checksum": "e58661819dd69c59fcc9b7379b07858b1b0ab5ec83a3932a160a3ebe0ed9ea70",
       "source": "https://github.com/Press5elect/OGBox"
     },
     {

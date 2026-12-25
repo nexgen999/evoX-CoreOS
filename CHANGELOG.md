@@ -1,5 +1,14 @@
 # 📜 Journal des Mises à Jour (Changelog)
 
+## Build du 25/12/2026 à 13:30
+* **HOMEBREW_PAGE**
+  * `PS5Upload Play` (14.0.3) - *Mise à jour (Précédent: 14.0.2)*
+  * `BlackBox` (2.1.8) - *Mise à jour (Précédent: 2.1.7)*
+  * `OGBox` (1.1.5) - *Mise à jour (Précédent: 1.1.4)*
+  * `GoldenNote` (01.000.000) - *Nouveau*
+  * `Perihelion` (01.000.001) - *Mise à jour (Précédent: 01.000.000)*
+  * `Pulse` (01.000.004) - *Mise à jour (Précédent: 01.000.003)*
+
 ## Build du 25/12/2026 à 05:08
 * **HOMEBREW_PAGE**
   * `ProsperoSunshine` (1.0.0-rc.4) - *Mise à jour (Précédent: 1.0.0-rc.3)*

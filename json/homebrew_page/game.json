@@ -1402,6 +1402,20 @@
       "source": "https://github.com/KongaTime/Dantes-Inferno-PS5-Port"
     },
     {
+      "name": "GoldenNote",
+      "filename": "PPSA99361.zip",
+      "url": "https://github.com/exploitizm/GoldenNote/releases/download/01.000.000/PPSA99361-folder.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA99361/01.000.000/PPSA99361.zip",
+      "description": "Karaoke game for up to four singers that plays a song's YouTube video with scrolling lyrics, scores everyone on pitch, and lets you use phones as microphones or sing online.",
+      "version": "01.000.000",
+      "category": "Games",
+      "kind": "game",
+      "titleid": "PPSA99361",
+      "author": "exploitizm",
+      "checksum": "a390545be8469a43a0261314905ed3960deae6add46c643c074e9ae9b95c9054",
+      "source": "https://github.com/exploitizm/GoldenNote"
+    },
+    {
       "name": "NFS Black Box",
       "filename": "PPSA99403.zip",
       "url": "https://github.com/lavavex/nfs-blackbox-ps5/releases/download/01.000.010/PPSA99403.zip",
@@ -1852,29 +1866,29 @@
     {
       "name": "Perihelion",
       "filename": "PPSA99985.zip",
-      "url": "https://github.com/shwan-ps5/perihelion/releases/download/01.000.000/Perihelion-01.000.000.zip",
-      "local_path": "downloads/apps/homebrew_page/game/PPSA99985/01.000.000/PPSA99985.zip",
+      "url": "https://github.com/shwan-ps5/perihelion/releases/download/01.000.001/Perihelion-01.000.001.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA99985/01.000.001/PPSA99985.zip",
       "description": "A gravity puzzle for PS VR2: sling comets past suns, pulsars and black holes to wake the stars. Idea, design and code entirely by Claude Opus 5.6, given free rein.",
-      "version": "01.000.000",
+      "version": "01.000.001",
       "category": "Games",
       "kind": "game",
       "titleid": "PPSA99985",
       "author": "Claude Opus 5.6 (tested by shwan-ps5)",
-      "checksum": "635883c00ef9343a2d0eb1658ebd02f9da6b0030438b6897edfd7d94fce05cab",
+      "checksum": "ef42e5a1228a8b288bcdde6dbab3beb6fb4c7fdc9f4ae4cf88b4639676ca13dd",
       "source": "https://github.com/shwan-ps5/perihelion"
     },
     {
       "name": "Pulse",
       "filename": "PPSA99993.zip",
-      "url": "https://github.com/shwan-ps5/pulse/releases/download/01.000.003/Pulse-01.000.003.zip",
-      "local_path": "downloads/apps/homebrew_page/game/PPSA99993/01.000.003/PPSA99993.zip",
+      "url": "https://github.com/shwan-ps5/pulse/releases/download/01.000.004/Pulse-01.000.004.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA99993/01.000.004/PPSA99993.zip",
       "description": "A Beat Saber-style rhythm game for PS VR2 and Sense controllers that turns any MP3 into note maps on the console.",
-      "version": "01.000.003",
+      "version": "01.000.004",
       "category": "Games",
       "kind": "game",
       "titleid": "PPSA99993",
       "author": "shwan-ps5",
-      "checksum": "e7ee597c1bd37b690f8710c219af1799b6007b6b4b6b10b29e665fe6ea1961f2",
+      "checksum": "dc109a81b38c3daf7cda82b3951584a13b9b8106649cb4316b3b8f2f5247e162",
       "source": "https://github.com/shwan-ps5/pulse"
     }
   ]
