@@ -32,15 +32,15 @@
     {
       "name": "Cyberworld Endless",
       "filename": "CWEN00001.zip",
-      "url": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.30.0/cyberworld-endless-ps5.zip",
-      "local_path": "downloads/apps/homebrew_page/game/CWEN00001/0.30.0/CWEN00001.zip",
+      "url": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.30.1/cyberworld-endless-ps5.zip",
+      "local_path": "downloads/apps/homebrew_page/game/CWEN00001/0.30.1/CWEN00001.zip",
       "description": "A Battle Network roguelike: a new net every run, with viruses, Navis and chips from BN4, BN5 and BN6, and the Net Square online. It plays the original games from your own ROMs.",
-      "version": "0.30.0",
+      "version": "0.30.1",
       "category": "Games",
       "kind": "game",
       "titleid": "CWEN00001",
       "author": "Saschb2b",
-      "checksum": "9cb6cf9e2921a737527c59c1c01c229c0281a1e2b794892f30a1d81ace96bfe8",
+      "checksum": "872f6759654f8e514f86a71fa9fa5c3330c72353fad782aece6a6b62b1516ef1",
       "source": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless"
     },
     {
@@ -1206,6 +1206,20 @@
       "source": "https://github.com/KongaTime/PS5_EdgeOfTimeTitle"
     },
     {
+      "name": "Squid2Recomp",
+      "filename": "PPSA99302.zip",
+      "url": "https://github.com/MochiKernel/Squid2Recomp/releases/download/v0.1.1-beta/PPSA99302.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA99302/0.1.1-beta/PPSA99302.zip",
+      "description": "Unofficial PS5 port of Splatoon Raiders for Nintendo Switch 2. The store installs a guide; you build the game on a computer from your own dump (1.1.1).",
+      "version": "0.1.1-beta",
+      "category": "Games",
+      "kind": "game",
+      "titleid": "PPSA99302",
+      "author": "MochiKernel",
+      "checksum": "ec6b8470ff46f67238af6c9b6fea8c644d955abbe7c28685f3aeacbeca73e474",
+      "source": "https://github.com/MochiKernel/Squid2Recomp"
+    },
+    {
       "name": "Dusklight",
       "filename": "PPSA99305.zip",
       "url": "https://github.com/griches/PS5_Dusklight/releases/download/v1.0.0/Dusklight-PS5-v1.0.0.zip",
@@ -1386,6 +1400,20 @@
       "author": "Gary Riches",
       "checksum": "261c1bba95c87d07f9aec187af4e676cbb9db5774676d7f9b9ee62f33bb0608a",
       "source": "https://github.com/griches/JamesPond2RobocodRecomp"
+    },
+    {
+      "name": "Wild2Recomp",
+      "filename": "PPSA99330.zip",
+      "url": "https://github.com/MochiKernel/Wild2Recomp/releases/download/v0.1.2-beta/PPSA99330.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA99330/0.1.2-beta/PPSA99330.zip",
+      "description": "Unofficial PS5 port of Breath of the Wild, Nintendo Switch 2 Edition. The store installs a guide; you build the game on a computer from your own dump (1.9.0).",
+      "version": "0.1.2-beta",
+      "category": "Games",
+      "kind": "game",
+      "titleid": "PPSA99330",
+      "author": "MochiKernel",
+      "checksum": "59d252f5dfe578f7fb0d6f5b8fdc056d8ac83ca97534364daee9c027d2692cc8",
+      "source": "https://github.com/MochiKernel/Wild2Recomp"
     },
     {
       "name": "Hell's Gate (PS5 Development)",

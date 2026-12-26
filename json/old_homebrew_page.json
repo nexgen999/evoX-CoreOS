@@ -60,15 +60,15 @@
         {
             "name": "Cyberworld Endless",
             "filename": "CWEN00001.zip",
-            "url": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.30.0/cyberworld-endless-ps5.zip",
-            "local_path": "downloads/apps/homebrew_page/game/CWEN00001/0.30.0/CWEN00001.zip",
+            "url": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.30.1/cyberworld-endless-ps5.zip",
+            "local_path": "downloads/apps/homebrew_page/game/CWEN00001/0.30.1/CWEN00001.zip",
             "description": "A Battle Network roguelike: a new net every run, with viruses, Navis and chips from BN4, BN5 and BN6, and the Net Square online. It plays the original games from your own ROMs.",
-            "version": "0.30.0",
+            "version": "0.30.1",
             "category": "Games",
             "kind": "game",
             "titleid": "CWEN00001",
             "author": "Saschb2b",
-            "checksum": "9cb6cf9e2921a737527c59c1c01c229c0281a1e2b794892f30a1d81ace96bfe8",
+            "checksum": "872f6759654f8e514f86a71fa9fa5c3330c72353fad782aece6a6b62b1516ef1",
             "source": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless"
         },
         {
@@ -116,15 +116,15 @@
         {
             "name": "PS5Upload Play",
             "filename": "FAKE99261.zip",
-            "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.4/PS5Upload-Play-FAKE99261-14.0.4.zip",
-            "local_path": "downloads/apps/homebrew_page/app/FAKE99261/14.0.4/FAKE99261.zip",
+            "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.6/PS5Upload-Play-FAKE99261-14.0.6.zip",
+            "local_path": "downloads/apps/homebrew_page/app/FAKE99261/14.0.6/FAKE99261.zip",
             "description": "Play a friend's PS5 game on your own PS5 with your controller. Open or join Play Rooms, chat and talk with the room, and set up Remote Play from the couch.",
-            "version": "14.0.4",
+            "version": "14.0.6",
             "category": "Apps",
             "kind": "app",
             "titleid": "FAKE99261",
             "author": "phantomptr",
-            "checksum": "85165184cc33af935e53b218b6a3c8d64647d76f1d4c581c4c4c01bd2a3aeb43",
+            "checksum": "f7c91d3cf8cb6794fac7f99ef3f4d8129e48ef3692b3f43eb7d338b4ed6e39de",
             "source": "https://github.com/phantomptr/ps5upload"
         },
         {
@@ -550,15 +550,15 @@
         {
             "name": "ProsperoSunshine",
             "filename": "PPSA47989.zip",
-            "url": "https://github.com/Darkatek7/ProsperoSunshine/releases/download/v1.0.0-rc.4/PPSA47989.zip",
-            "local_path": "downloads/apps/homebrew_page/app/PPSA47989/1.0.0-rc.4/PPSA47989.zip",
+            "url": "https://github.com/Darkatek7/ProsperoSunshine/releases/download/v1.0.0-rc.5/PPSA47989.zip",
+            "local_path": "downloads/apps/homebrew_page/app/PPSA47989/1.0.0-rc.5/PPSA47989.zip",
             "description": "Sunshine-compatible game-stream host: play your PS5 on any Moonlight client in your LAN, with picture, game audio, controller, keyboard and mouse input, and a friend can join as a second player.",
-            "version": "1.0.0-rc.4",
+            "version": "1.0.0-rc.5",
             "category": "Apps",
             "kind": "app",
             "titleid": "PPSA47989",
             "author": "Darkatek7",
-            "checksum": "3f6815f587c2318d887ff82b553e4ddcfa782f7c929c6f8c58ccd6fa63857c68",
+            "checksum": "7120e455ad3ee40551c9ee2049cbe27168355270d6cfd8bc4f1908c45f97e644",
             "source": "https://github.com/Darkatek7/ProsperoSunshine"
         },
         {
@@ -1264,15 +1264,15 @@
         {
             "name": "Prospero Themes",
             "filename": "PPSA90210.zip",
-            "url": "https://github.com/Darkatek7/ProsperoThemes/releases/download/01.000.044/PPSA90210.zip",
-            "local_path": "downloads/apps/homebrew_page/tool/PPSA90210/01.000.044/PPSA90210.zip",
+            "url": "https://github.com/Darkatek7/ProsperoThemes/releases/download/01.000.046/PPSA90210.zip",
+            "local_path": "downloads/apps/homebrew_page/tool/PPSA90210/01.000.046/PPSA90210.zip",
             "description": "Theme manager for the PS5 home screen: download community themes, preview and apply .p5theme packs, import them from USB and restore the originals.",
-            "version": "01.000.044",
+            "version": "01.000.046",
             "category": "Tools",
             "kind": "tool",
             "titleid": "PPSA90210",
             "author": "Darkatek7",
-            "checksum": "cc2e2439da6c29215800d6e41240fdc2c3766210e66c355d9ff75dcce3c7101d",
+            "checksum": "92991dc40d3054b967e49fc7e67758474d864a0ce8ad2dd1e832d9cb04cb5e06",
             "source": "https://github.com/Darkatek7/ProsperoThemes"
         },
         {
@@ -1782,15 +1782,15 @@
         {
             "name": "TubeBlock",
             "filename": "PPSA98260.zip",
-            "url": "https://github.com/animatian112/ytps5-sponsorblock/releases/download/01.000.220/SmartTube-PPSA98260.zip",
-            "local_path": "downloads/apps/homebrew_page/app/PPSA98260/01.000.220/PPSA98260.zip",
+            "url": "https://github.com/animatian112/ytps5-sponsorblock/releases/download/01.000.221/SmartTube-PPSA98260.zip",
+            "local_path": "downloads/apps/homebrew_page/app/PPSA98260/01.000.221/PPSA98260.zip",
             "description": "YouTube client in the style of SmartTube, built on ytps5, with SponsorBlock, channel pages, multiple accounts, shuffle and casting from the YouTube phone app.",
-            "version": "01.000.220",
+            "version": "01.000.221",
             "category": "Apps",
             "kind": "app",
             "titleid": "PPSA98260",
             "author": "animatian112",
-            "checksum": "589b3a93af657f73047974b0aff1fbf63bedc440c3b210646350dea1760c0fc1",
+            "checksum": "e66db9dc695d9e027b0261565c51f7545376a5ba9ad1fb861e87d45c7c23878e",
             "source": "https://github.com/animatian112/ytps5-sponsorblock"
         },
         {
@@ -2132,15 +2132,15 @@
         {
             "name": "ProsperoLight",
             "filename": "PPSA99002.zip",
-            "url": "https://github.com/BlackBearRevived/ProsperoLight/releases/download/1.000.400/PPSA99002.zip",
-            "local_path": "downloads/apps/homebrew_page/app/PPSA99002/1.000.400/PPSA99002.zip",
+            "url": "https://github.com/BlackBearRevived/ProsperoLight/releases/download/1.000.420/PPSA99002.zip",
+            "local_path": "downloads/apps/homebrew_page/app/PPSA99002/1.000.420/PPSA99002.zip",
             "description": "Unofficial Moonlight game streaming port for PS5.",
-            "version": "1.000.400",
+            "version": "1.000.420",
             "category": "Apps",
             "kind": "app",
             "titleid": "PPSA99002",
             "author": "BlackBearRevived",
-            "checksum": "443962ed7268f931622216b78c68fe3282506ce5c0d2ba141d08f79db891d71e",
+            "checksum": "90b5f51909cdec3a898acba2055a30a0474eb011c0f5c64878bbc4b629bb0bfe",
             "source": "https://github.com/BlackBearRevived/ProsperoLight"
         },
         {
@@ -2790,15 +2790,15 @@
         {
             "name": "PSFlyCast",
             "filename": "PPSA99247.zip",
-            "url": "https://github.com/Press5elect/PSFlycast/releases/download/v1.4.5/PSFlyCast-v1.4.5.zip",
-            "local_path": "downloads/apps/homebrew_page/app/PPSA99247/1.4.5/PPSA99247.zip",
+            "url": "https://github.com/Press5elect/PSFlycast/releases/download/v1.4.6/PSFlyCast-v1.4.6.zip",
+            "local_path": "downloads/apps/homebrew_page/app/PPSA99247/1.4.6/PPSA99247.zip",
             "description": "Flycast (Dreamcast, NAOMI and Atomiswave) as a standalone PS5 title on RADV, with a controller-only interface.",
-            "version": "1.4.5",
+            "version": "1.4.6",
             "category": "Apps",
             "kind": "app",
             "titleid": "PPSA99247",
             "author": "Press5elect",
-            "checksum": "4f05d6535e110646fd947c7b4ecb9416543cff44f768f66bc9c5198a3602ebac",
+            "checksum": "c5c6e5304c05d2ad093760c5ecd08bcd39211270bc12d34986cb665213cbf351",
             "source": "https://github.com/Press5elect/PSFlycast"
         },
         {
@@ -2818,29 +2818,29 @@
         {
             "name": "Crux2",
             "filename": "PPSA99249.zip",
-            "url": "https://github.com/Press5elect/Crux2/releases/download/v1.0.28/Crux2-v1.0.28.zip",
-            "local_path": "downloads/apps/homebrew_page/app/PPSA99249/v1.0.28/PPSA99249.zip",
+            "url": "https://github.com/Press5elect/Crux2/releases/download/v1.0.29/Crux2-v1.0.29.zip",
+            "local_path": "downloads/apps/homebrew_page/app/PPSA99249/v1.0.29/PPSA99249.zip",
             "description": "PCSX2 (PlayStation 2) as a standalone PS5 title on RADV, with a controller-first Big Picture library, network shares, USB disc drives and RetroAchievements.",
-            "version": "v1.0.28",
+            "version": "v1.0.29",
             "category": "Apps",
             "kind": "app",
             "titleid": "PPSA99249",
             "author": "Press5elect",
-            "checksum": "f12f4d246470b4d35ac3399dac3416fc5486a7d09813d196060ce8e71baa5f36",
+            "checksum": "6d947390ced435607feb96689a40974f25deb004247b9ee50566e7af4b954522",
             "source": "https://github.com/Press5elect/Crux2"
         },
         {
             "name": "OGBox",
             "filename": "PPSA99251.zip",
-            "url": "https://github.com/Press5elect/OGBox/releases/download/v1.1.5/OGBox-v1.1.5.zip",
-            "local_path": "downloads/apps/homebrew_page/app/PPSA99251/1.1.5/PPSA99251.zip",
+            "url": "https://github.com/Press5elect/OGBox/releases/download/v1.1.6/OGBox-v1.1.6.zip",
+            "local_path": "downloads/apps/homebrew_page/app/PPSA99251/1.1.6/PPSA99251.zip",
             "description": "XBOX emulator for PS5",
-            "version": "1.1.5",
+            "version": "1.1.6",
             "category": "Apps",
             "kind": "app",
             "titleid": "PPSA99251",
             "author": "Press5elect",
-            "checksum": "e58661819dd69c59fcc9b7379b07858b1b0ab5ec83a3932a160a3ebe0ed9ea70",
+            "checksum": "3778c98232a76d03ba2235de9170d7a0ebdcc48bf306048c920bcb862213f079",
             "source": "https://github.com/Press5elect/OGBox"
         },
         {
@@ -2926,6 +2926,20 @@
             "author": "KongaTime",
             "checksum": "efed4c5f81c9ae9160e3830bd7385e96f89e499b0135d7655c762f80399b37ba",
             "source": "https://github.com/KongaTime/PS5_EdgeOfTimeTitle"
+        },
+        {
+            "name": "Squid2Recomp",
+            "filename": "PPSA99302.zip",
+            "url": "https://github.com/MochiKernel/Squid2Recomp/releases/download/v0.1.1-beta/PPSA99302.zip",
+            "local_path": "downloads/apps/homebrew_page/game/PPSA99302/0.1.1-beta/PPSA99302.zip",
+            "description": "Unofficial PS5 port of Splatoon Raiders for Nintendo Switch 2. The store installs a guide; you build the game on a computer from your own dump (1.1.1).",
+            "version": "0.1.1-beta",
+            "category": "Games",
+            "kind": "game",
+            "titleid": "PPSA99302",
+            "author": "MochiKernel",
+            "checksum": "ec6b8470ff46f67238af6c9b6fea8c644d955abbe7c28685f3aeacbeca73e474",
+            "source": "https://github.com/MochiKernel/Squid2Recomp"
         },
         {
             "name": "PS5SX3",
@@ -3136,6 +3150,20 @@
             "author": "Gary Riches",
             "checksum": "261c1bba95c87d07f9aec187af4e676cbb9db5774676d7f9b9ee62f33bb0608a",
             "source": "https://github.com/griches/JamesPond2RobocodRecomp"
+        },
+        {
+            "name": "Wild2Recomp",
+            "filename": "PPSA99330.zip",
+            "url": "https://github.com/MochiKernel/Wild2Recomp/releases/download/v0.1.2-beta/PPSA99330.zip",
+            "local_path": "downloads/apps/homebrew_page/game/PPSA99330/0.1.2-beta/PPSA99330.zip",
+            "description": "Unofficial PS5 port of Breath of the Wild, Nintendo Switch 2 Edition. The store installs a guide; you build the game on a computer from your own dump (1.9.0).",
+            "version": "0.1.2-beta",
+            "category": "Games",
+            "kind": "game",
+            "titleid": "PPSA99330",
+            "author": "MochiKernel",
+            "checksum": "59d252f5dfe578f7fb0d6f5b8fdc056d8ac83ca97534364daee9c027d2692cc8",
+            "source": "https://github.com/MochiKernel/Wild2Recomp"
         },
         {
             "name": "Hell's Gate (PS5 Development)",
@@ -3868,15 +3896,15 @@
         {
             "name": "Punktfunk",
             "filename": "PPSA99724.zip",
-            "url": "https://github.com/punktfunk/client-ps5/releases/download/v0.3.0/PPSA99724.zip",
-            "local_path": "downloads/apps/homebrew_page/app/PPSA99724/0.3.0/PPSA99724.zip",
+            "url": "https://github.com/punktfunk/client-ps5/releases/download/v0.3.1/PPSA99724.zip",
+            "local_path": "downloads/apps/homebrew_page/app/PPSA99724/0.3.1/PPSA99724.zip",
             "description": "Low-latency game and desktop streaming from a Punktfunk host, up to 4K at 120 Hz with HDR10 and DualSense rumble and adaptive triggers.",
-            "version": "0.3.0",
+            "version": "0.3.1",
             "category": "Apps",
             "kind": "app",
             "titleid": "PPSA99724",
             "author": "Punktfunk",
-            "checksum": "f80ed4796161f06b94aaa6fa4d92ef5175924553f0e3511d0e977901f12d3414",
+            "checksum": "2605b0a89a4849679beb0e551af8f4ec5f88f73667f4942b5373959806d61a28",
             "source": "https://github.com/punktfunk/client-ps5"
         },
         {
@@ -4120,15 +4148,15 @@
         {
             "name": "FileDen",
             "filename": "PPSA99923.zip",
-            "url": "https://github.com/realLesiedd/FileDen/releases/download/v0.0.1/FileDen-PPSA99923.zip",
-            "local_path": "downloads/apps/homebrew_page/tool/PPSA99923/0.0.1/PPSA99923.zip",
+            "url": "https://github.com/realLesiedd/FileDen/releases/download/v0.0.2/FileDen-PPSA99923.zip",
+            "local_path": "downloads/apps/homebrew_page/tool/PPSA99923/0.0.2/PPSA99923.zip",
             "description": "File manager for jailbroken PS5: browse, copy, move, ZIP / 7z / RAR, game icons and a web UI, with PS5 system files protected.",
-            "version": "0.0.1",
+            "version": "0.0.2",
             "category": "Tools",
             "kind": "tool",
             "titleid": "PPSA99923",
             "author": "realLesiedd",
-            "checksum": "f127dfe5426e537151a7d722aea29a22ac068b592025f7cc5af424f1e9d94d75",
+            "checksum": "4d4a3cc3145c9f0b8f0532da5d82bba26d63482180c2af20fcfb820625da7465",
             "source": "https://github.com/realLesiedd/FileDen"
         },
         {

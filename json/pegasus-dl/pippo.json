@@ -3,6 +3,52 @@
   "version": 1,
   "packages": [
     {
+      "titleId": "PPSA01649",
+      "title": "Call of Duty Modern Warfare 4",
+      "createdAt": "2026-12-20T23:38:53.516Z",
+      "version": "v01.113",
+      "category": "game",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/e677dd6f28a08ccdab03cfa4d213cd2fe22dd1928b13ba1c3fe5014ed0079109",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/b2081da46e51d322432d4e1b18e5a5e53249e28b9f5f41aa00090f454872ce2e",
+      "description": "Builds: Dump, Fpkg\nTags: PPSA01649, v01.113, USA, 4.xx BackPort\nSize: 141GB\nCredits: Files: High-Speed007 &amp; PSVIETHOA &amp; scbae80; Backport: DecKerr97; DLC: High-Speed007 &amp; PSVIETHOA\nHow to play: Note: Campaign Only. All Langs added. FPKG atm is only working up to 14.42, use Dump if you are above. About Dump: SDK is 13.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated Pro Fix &amp; Original Files PKG included, optional.",
+      "downloadSource": "https://pippo26442999.github.io/.exFAT/exFAT.json?v=1780302680008",
+      "downloadLinks": [
+        {
+          "name": "Dump - AkiraBox",
+          "url": "https://link-vault.org/c/IkbM9G1E#AkiraBox"
+        },
+        {
+          "name": "Dump - VikingFile",
+          "url": "https://link-vault.org/c/IkbM9G1E#VikingFile"
+        },
+        {
+          "name": "Dump - DataNodes",
+          "url": "https://link-vault.org/c/IkbM9G1E#DataNodes"
+        },
+        {
+          "name": "Dump - FileKeeper",
+          "url": "https://link-vault.org/c/IkbM9G1E#FileKeeper"
+        },
+        {
+          "name": "Fpkg - AkiraBox",
+          "url": "https://link-vault.org/c/VAVASg6S#AkiraBox"
+        },
+        {
+          "name": "Fpkg - VikingFile",
+          "url": "https://link-vault.org/c/VAVASg6S#VikingFile"
+        },
+        {
+          "name": "Fpkg - DataNodes",
+          "url": "https://link-vault.org/c/VAVASg6S#DataNodes"
+        },
+        {
+          "name": "Fpkg - FileKeeper",
+          "url": "https://link-vault.org/c/VAVASg6S#FileKeeper"
+        }
+      ],
+      "sizeBytes": 151397597184
+    },
+    {
       "titleId": "PPSA15185",
       "title": "Vampire The Masquerade Bloodlines 2 Premium Edition",
       "createdAt": "2026-12-25T12:25:49.370Z",
@@ -10,7 +56,7 @@
       "category": "game",
       "posterUrl": "https://pegasus-dl.dev/api/posters/1781ef892d65b83c157155141b3b7fab9541467ab292c8f2f1af7b547457ee00",
       "originalPosterUrl": "https://pegasus-dl.dev/api/posters/fce539c17eb9799969ac1efe88a8e4734b191d594907a47d2952e0500e5a9fd1",
-      "description": "Builds: Dump, Fpkg\nTags: PPSA15185, v01.000.016, EUR, DLCs Merged, 4.xx BackPort\nSize: 20GB\nCredits: Files: Drakull_real; Backport: DecKerr97 GUI; DLC: Pippo\nHow to play: FPKG atm is only working up to 14.42, use Dump if you are above. About Dump: SDK is 10.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated Original Files PKG included, optional.",
+      "description": "Builds: Dump, Fpkg\nTags: PPSA15185, v01.000.016, EUR, DLCs Merged, 4.xx BackPort\nSize: 20GB\nCredits: Files: Drakull_real; Backport: DecKerr97 GUI; DLC: Pippo\nHow to play: Note: Italian Mod added. FPKG atm is only working up to 14.42, use Dump if you are above. About Dump: SDK is 10.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated Original Files PKG included, optional.",
       "downloadSource": "https://pippo26442999.github.io/.exFAT/exFAT.json?v=1780302680008",
       "downloadLinks": [
         {
@@ -549,52 +595,6 @@
         }
       ],
       "sizeBytes": 1073741824
-    },
-    {
-      "titleId": "PPSA01649",
-      "title": "Call of Duty Modern Warfare 4",
-      "createdAt": "2026-12-20T23:38:53.516Z",
-      "version": "v01.113",
-      "category": "game",
-      "posterUrl": "https://pegasus-dl.dev/api/posters/e677dd6f28a08ccdab03cfa4d213cd2fe22dd1928b13ba1c3fe5014ed0079109",
-      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/b2081da46e51d322432d4e1b18e5a5e53249e28b9f5f41aa00090f454872ce2e",
-      "description": "Builds: Dump, Fpkg\nTags: PPSA01649, v01.113, USA, 4.xx BackPort\nSize: 127GB\nCredits: Files: High-Speed007 &amp; PSVIETHOA; Backport: DecKerr97; DLC: High-Speed007 &amp; PSVIETHOA\nHow to play: Note: Campaign Only. FPKG atm is only working up to 14.42, use Dump if you are above. About Dump: SDK is 13.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated Pro Fix &amp; Original Files PKG included, optional.",
-      "downloadSource": "https://pippo26442999.github.io/.exFAT/exFAT.json?v=1780302680008",
-      "downloadLinks": [
-        {
-          "name": "Dump - AkiraBox",
-          "url": "https://link-vault.org/c/5ciXnF3g#AkiraBox"
-        },
-        {
-          "name": "Dump - VikingFile",
-          "url": "https://link-vault.org/c/5ciXnF3g#VikingFile"
-        },
-        {
-          "name": "Dump - DataNodes",
-          "url": "https://link-vault.org/c/5ciXnF3g#DataNodes"
-        },
-        {
-          "name": "Dump - FileKeeper",
-          "url": "https://link-vault.org/c/5ciXnF3g#FileKeeper"
-        },
-        {
-          "name": "Fpkg - AkiraBox",
-          "url": "https://link-vault.org/c/O96nITsn#AkiraBox"
-        },
-        {
-          "name": "Fpkg - VikingFile",
-          "url": "https://link-vault.org/c/O96nITsn#VikingFile"
-        },
-        {
-          "name": "Fpkg - DataNodes",
-          "url": "https://link-vault.org/c/O96nITsn#DataNodes"
-        },
-        {
-          "name": "Fpkg - FileKeeper",
-          "url": "https://link-vault.org/c/O96nITsn#FileKeeper"
-        }
-      ],
-      "sizeBytes": 136365211648
     },
     {
       "titleId": "PPSA36136",

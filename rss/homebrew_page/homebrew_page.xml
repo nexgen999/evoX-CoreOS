@@ -32,7 +32,7 @@
       <title>Cyberworld Endless</title>
       <link>https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless</link>
       <description>A Battle Network roguelike: a new net every run, with viruses, Navis and chips from BN4, BN5 and BN6, and the Net Square online. It plays the original games from your own ROMs.</description>
-      <pubDate>0.30.0</pubDate>
+      <pubDate>0.30.1</pubDate>
     </item>
     <item>
       <title>Playden</title>
@@ -56,7 +56,7 @@
       <title>PS5Upload Play</title>
       <link>https://github.com/phantomptr/ps5upload</link>
       <description>Play a friend's PS5 game on your own PS5 with your controller. Open or join Play Rooms, chat and talk with the room, and set up Remote Play from the couch.</description>
-      <pubDate>14.0.4</pubDate>
+      <pubDate>14.0.6</pubDate>
     </item>
     <item>
       <title>Zork I-II-III</title>
@@ -242,7 +242,7 @@
       <title>ProsperoSunshine</title>
       <link>https://github.com/Darkatek7/ProsperoSunshine</link>
       <description>Sunshine-compatible game-stream host: play your PS5 on any Moonlight client in your LAN, with picture, game audio, controller, keyboard and mouse input, and a friend can join as a second player.</description>
-      <pubDate>1.0.0-rc.4</pubDate>
+      <pubDate>1.0.0-rc.5</pubDate>
     </item>
     <item>
       <title>SudokuZen</title>
@@ -548,7 +548,7 @@
       <title>Prospero Themes</title>
       <link>https://github.com/Darkatek7/ProsperoThemes</link>
       <description>Theme manager for the PS5 home screen: download community themes, preview and apply .p5theme packs, import them from USB and restore the originals.</description>
-      <pubDate>01.000.044</pubDate>
+      <pubDate>01.000.046</pubDate>
     </item>
     <item>
       <title>Breath of the Wild</title>
@@ -770,7 +770,7 @@
       <title>TubeBlock</title>
       <link>https://github.com/animatian112/ytps5-sponsorblock</link>
       <description>YouTube client in the style of SmartTube, built on ytps5, with SponsorBlock, channel pages, multiple accounts, shuffle and casting from the YouTube phone app.</description>
-      <pubDate>01.000.220</pubDate>
+      <pubDate>01.000.221</pubDate>
     </item>
     <item>
       <title>Engstrom</title>
@@ -920,7 +920,7 @@
       <title>ProsperoLight</title>
       <link>https://github.com/BlackBearRevived/ProsperoLight</link>
       <description>Unofficial Moonlight game streaming port for PS5.</description>
-      <pubDate>1.000.400</pubDate>
+      <pubDate>1.000.420</pubDate>
     </item>
     <item>
       <title>ProsperoTV</title>
@@ -1202,7 +1202,7 @@
       <title>PSFlyCast</title>
       <link>https://github.com/Press5elect/PSFlycast</link>
       <description>Flycast (Dreamcast, NAOMI and Atomiswave) as a standalone PS5 title on RADV, with a controller-only interface.</description>
-      <pubDate>1.4.5</pubDate>
+      <pubDate>1.4.6</pubDate>
     </item>
     <item>
       <title>PSSwanStation</title>
@@ -1214,13 +1214,13 @@
       <title>Crux2</title>
       <link>https://github.com/Press5elect/Crux2</link>
       <description>PCSX2 (PlayStation 2) as a standalone PS5 title on RADV, with a controller-first Big Picture library, network shares, USB disc drives and RetroAchievements.</description>
-      <pubDate>v1.0.28</pubDate>
+      <pubDate>v1.0.29</pubDate>
     </item>
     <item>
       <title>OGBox</title>
       <link>https://github.com/Press5elect/OGBox</link>
       <description>XBOX emulator for PS5</description>
-      <pubDate>1.1.5</pubDate>
+      <pubDate>1.1.6</pubDate>
     </item>
     <item>
       <title>PS5 Browser</title>
@@ -1257,6 +1257,12 @@
       <link>https://github.com/KongaTime/PS5_EdgeOfTimeTitle</link>
       <description>Unofficial native PS5 port of Spider-Man: Edge of Time. Requires game files from your own copy.</description>
       <pubDate>V.1.1.1</pubDate>
+    </item>
+    <item>
+      <title>Squid2Recomp</title>
+      <link>https://github.com/MochiKernel/Squid2Recomp</link>
+      <description>Unofficial PS5 port of Splatoon Raiders for Nintendo Switch 2. The store installs a guide; you build the game on a computer from your own dump (1.1.1).</description>
+      <pubDate>0.1.1-beta</pubDate>
     </item>
     <item>
       <title>PS5SX3</title>
@@ -1347,6 +1353,12 @@
       <link>https://github.com/griches/JamesPond2RobocodRecomp</link>
       <description>James Pond 2: Codename RoboCod (Amiga) for PlayStation 5: a static recompilation to C++ with SDL3, in widescreen with smooth motion and Amiga 500 sound. Bring your own disk image.</description>
       <pubDate>1.0.2</pubDate>
+    </item>
+    <item>
+      <title>Wild2Recomp</title>
+      <link>https://github.com/MochiKernel/Wild2Recomp</link>
+      <description>Unofficial PS5 port of Breath of the Wild, Nintendo Switch 2 Edition. The store installs a guide; you build the game on a computer from your own dump (1.9.0).</description>
+      <pubDate>0.1.2-beta</pubDate>
     </item>
     <item>
       <title>Hell's Gate (PS5 Development)</title>
@@ -1664,7 +1676,7 @@
       <title>Punktfunk</title>
       <link>https://github.com/punktfunk/client-ps5</link>
       <description>Low-latency game and desktop streaming from a Punktfunk host, up to 4K at 120 Hz with HDR10 and DualSense rumble and adaptive triggers.</description>
-      <pubDate>0.3.0</pubDate>
+      <pubDate>0.3.1</pubDate>
     </item>
     <item>
       <title>OpenRCT2 Native Port</title>
@@ -1772,7 +1784,7 @@
       <title>FileDen</title>
       <link>https://github.com/realLesiedd/FileDen</link>
       <description>File manager for jailbroken PS5: browse, copy, move, ZIP / 7z / RAR, game icons and a web UI, with PS5 system files protected.</description>
-      <pubDate>0.0.1</pubDate>
+      <pubDate>0.0.2</pubDate>
     </item>
     <item>
       <title>FBNeo PS5</title>

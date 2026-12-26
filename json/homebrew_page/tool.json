@@ -270,15 +270,15 @@
     {
       "name": "Prospero Themes",
       "filename": "PPSA90210.zip",
-      "url": "https://github.com/Darkatek7/ProsperoThemes/releases/download/01.000.044/PPSA90210.zip",
-      "local_path": "downloads/apps/homebrew_page/tool/PPSA90210/01.000.044/PPSA90210.zip",
+      "url": "https://github.com/Darkatek7/ProsperoThemes/releases/download/01.000.046/PPSA90210.zip",
+      "local_path": "downloads/apps/homebrew_page/tool/PPSA90210/01.000.046/PPSA90210.zip",
       "description": "Theme manager for the PS5 home screen: download community themes, preview and apply .p5theme packs, import them from USB and restore the originals.",
-      "version": "01.000.044",
+      "version": "01.000.046",
       "category": "Tools",
       "kind": "tool",
       "titleid": "PPSA90210",
       "author": "Darkatek7",
-      "checksum": "cc2e2439da6c29215800d6e41240fdc2c3766210e66c355d9ff75dcce3c7101d",
+      "checksum": "92991dc40d3054b967e49fc7e67758474d864a0ce8ad2dd1e832d9cb04cb5e06",
       "source": "https://github.com/Darkatek7/ProsperoThemes"
     },
     {
@@ -872,15 +872,15 @@
     {
       "name": "FileDen",
       "filename": "PPSA99923.zip",
-      "url": "https://github.com/realLesiedd/FileDen/releases/download/v0.0.1/FileDen-PPSA99923.zip",
-      "local_path": "downloads/apps/homebrew_page/tool/PPSA99923/0.0.1/PPSA99923.zip",
+      "url": "https://github.com/realLesiedd/FileDen/releases/download/v0.0.2/FileDen-PPSA99923.zip",
+      "local_path": "downloads/apps/homebrew_page/tool/PPSA99923/0.0.2/PPSA99923.zip",
       "description": "File manager for jailbroken PS5: browse, copy, move, ZIP / 7z / RAR, game icons and a web UI, with PS5 system files protected.",
-      "version": "0.0.1",
+      "version": "0.0.2",
       "category": "Tools",
       "kind": "tool",
       "titleid": "PPSA99923",
       "author": "realLesiedd",
-      "checksum": "f127dfe5426e537151a7d722aea29a22ac068b592025f7cc5af424f1e9d94d75",
+      "checksum": "4d4a3cc3145c9f0b8f0532da5d82bba26d63482180c2af20fcfb820625da7465",
       "source": "https://github.com/realLesiedd/FileDen"
     },
     {

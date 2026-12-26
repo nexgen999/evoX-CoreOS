@@ -1,5 +1,26 @@
 # 📜 Journal des Mises à Jour (Changelog)
 
+## Build du 26/12/2026 à 04:56
+* **PAYLOADS**
+  * `Zftpd-Ps5-Zhttp-V1.8.0` (v1.8.0) - *Nouveau*
+  * `Zftpd-Ps5-V1.8.0` (v1.8.0) - *Nouveau*
+  * `Zftpd-Ps5-V1.7.3` (zftpd) - *Mise à jour (Précédent: v1.7.3)*
+  * `Zftpd-Ps5-Zhttp-V1.7.3` (zftpd) - *Mise à jour (Précédent: v1.7.3)*
+* **HOMEBREW_PAGE**
+  * `Cyberworld Endless` (0.30.1) - *Mise à jour (Précédent: 0.30.0)*
+  * `PS5Upload Play` (14.0.6) - *Mise à jour (Précédent: 14.0.4)*
+  * `ProsperoSunshine` (1.0.0-rc.5) - *Mise à jour (Précédent: 1.0.0-rc.4)*
+  * `Prospero Themes` (01.000.046) - *Mise à jour (Précédent: 01.000.044)*
+  * `TubeBlock` (01.000.221) - *Mise à jour (Précédent: 01.000.220)*
+  * `ProsperoLight` (1.000.420) - *Mise à jour (Précédent: 1.000.400)*
+  * `PSFlyCast` (1.4.6) - *Mise à jour (Précédent: 1.4.5)*
+  * `Crux2` (v1.0.29) - *Mise à jour (Précédent: v1.0.28)*
+  * `OGBox` (1.1.6) - *Mise à jour (Précédent: 1.1.5)*
+  * `Squid2Recomp` (0.1.1-beta) - *Nouveau*
+  * `Wild2Recomp` (0.1.2-beta) - *Nouveau*
+  * `Punktfunk` (0.3.1) - *Mise à jour (Précédent: 0.3.0)*
+  * `FileDen` (0.0.2) - *Mise à jour (Précédent: 0.0.1)*
+
 ## Build du 25/12/2026 à 22:55
 * **PAYLOADS**
   * `Zftpd-Ps5-Zhttp-V1.7.3` (v1.7.3) - *Nouveau*
