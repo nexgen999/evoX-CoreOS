@@ -215,16 +215,16 @@
       <pubDate>v1.2.0</pubDate>
     </item>
     <item>
-      <title>[Payloads] Zftpd-Ps5-Zhttp-V1.8.1</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_server/zftpd/v1.8.1/zftpd-ps5-zhttp-v1.8.1.elf</link>
+      <title>[Payloads] Zftpd-Ps5-Zhttp-V1.9.0-Beta</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_server/zftpd/v1.9.0-beta/zftpd-ps5-zhttp-v1.9.0-beta.elf</link>
       <description>FTP server payload for PS5. Port: 21</description>
-      <pubDate>v1.8.1</pubDate>
+      <pubDate>v1.9.0-beta</pubDate>
     </item>
     <item>
-      <title>[Payloads] Zftpd-Ps5-V1.8.1</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_server/zftpd/v1.8.1/zftpd-ps5-v1.8.1.elf</link>
+      <title>[Payloads] Zftpd-Ps5-V1.9.0-Beta</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_server/zftpd/v1.9.0-beta/zftpd-ps5-v1.9.0-beta.elf</link>
       <description>FTP server payload for PS5. Port: 21</description>
-      <pubDate>v1.8.1</pubDate>
+      <pubDate>v1.9.0-beta</pubDate>
     </item>
     <item>
       <title>[Payloads] Elfldr V0.28</title>
@@ -533,10 +533,10 @@
       <pubDate>kstuff+backport</pubDate>
     </item>
     <item>
-      <title>[Payloads] Bfpilot V0.5.1</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_file_explorer/BFpilot/v0.5.1/BFpilot_v0.5.1.elf</link>
+      <title>[Payloads] Bfpilot V0.5.2</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_file_explorer/BFpilot/v0.5.2/BFpilot_v0.5.2.elf</link>
       <description>BFpilot is a lightweight PS5 payload that serves a browser-based file manager.</description>
-      <pubDate>v0.5.1</pubDate>
+      <pubDate>v0.5.2</pubDate>
     </item>
     <item>
       <title>[Payloads] Lapy Jb Daemon</title>
@@ -651,6 +651,18 @@
       <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_linux/ps5-linux-loader/v2.5/ps5-linux-loader_v2.5.elf</link>
       <description>Linux loader payload for the PS5.</description>
       <pubDate>v2.5</pubDate>
+    </item>
+    <item>
+      <title>[Payloads] Zftpd-Ps5-Zhttp-V1.8.1</title>
+      <link/>
+      <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
+      <pubDate>zftpd</pubDate>
+    </item>
+    <item>
+      <title>[Payloads] Zftpd-Ps5-V1.8.1</title>
+      <link/>
+      <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
+      <pubDate>zftpd</pubDate>
     </item>
     <item>
       <title>[Payloads] Zftpd-Ps5-Zhttp-V1.8.0</title>
@@ -1250,7 +1262,7 @@
       <title>[ProsperoStore] PS5Upload Play</title>
       <link>https://github.com/phantomptr/ps5upload</link>
       <description>Play a friend's PS5 game on your own PS5 with your controller. Open or join Play Rooms, chat and talk with the room, and set up Remote Play from the couch.</description>
-      <pubDate>14.0.8</pubDate>
+      <pubDate>14.0.10</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] Zork I-II-III</title>
@@ -1334,13 +1346,13 @@
       <title>[ProsperoStore] BlackBox</title>
       <link>https://github.com/D3ATHLY/blackbox</link>
       <description>BlackBox is a homebrew storefront and download manager developed for PS5 consoles.</description>
-      <pubDate>2.1.8</pubDate>
+      <pubDate>2.1.9</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] NextPort Store</title>
       <link>https://github.com/youss17x/nextport-store</link>
       <description>NextPort Store is a native PS5 homebrew storefront and download manager.</description>
-      <pubDate>1.0.0</pubDate>
+      <pubDate>1.0.3</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] SymphonyStation5</title>
@@ -1730,7 +1742,7 @@
       <title>[ProsperoStore] ApazPlayer</title>
       <link>https://github.com/apazplayertv/apazplayer-ps5</link>
       <description>Fast native 4K 60fps IPTV player (M3U/Xtream) for PS5 (FW 4.xx–14.42) — 11 languages, EPG, VOD &amp; 1-scan QR setup.</description>
-      <pubDate>1.0.41</pubDate>
+      <pubDate>1.0.42</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] ProsperoBlox</title>
@@ -1748,7 +1760,7 @@
       <title>[ProsperoStore] Prospero Themes</title>
       <link>https://github.com/Darkatek7/ProsperoThemes</link>
       <description>Theme manager for the PS5 home screen: download community themes, preview and apply .p5theme packs, import them from USB and restore the originals.</description>
-      <pubDate>01.000.046</pubDate>
+      <pubDate>01.000.048</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] Breath of the Wild</title>
@@ -1781,10 +1793,16 @@
       <pubDate>3.0.0</pubDate>
     </item>
     <item>
+      <title>[ProsperoStore] RDR2 PS5 Port</title>
+      <link>https://github.com/theghostonline1/RDR2-PS5-PORT</link>
+      <description>Red Dead Redemption 2 built for PS5: 60 fps, adaptive triggers and a story mode menu. Free, unofficial mod for your own copy of Red Dead Redemption 2 (PS4)</description>
+      <pubDate>1.0.0</pubDate>
+    </item>
+    <item>
       <title>[ProsperoStore] RecompStore</title>
       <link>https://github.com/elripalda/RecompStore</link>
       <description>RecompStore: the free homebrew app store for jailbroken PS5. Installs and updates recompiled game ports, emulators, apps and tools from the console. Bring your own disc.</description>
-      <pubDate>4.0.0</pubDate>
+      <pubDate>4.0.1</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] Xerenge (Burnout Revenge)</title>
@@ -2048,7 +2066,7 @@
       <title>[ProsperoStore] Daytona USA</title>
       <link>https://github.com/JJBurtenshaw/DaytonaUSA-PS5</link>
       <description>Native PlayStation 5 recompilation of the classic Daytona USA arcade racing experience.</description>
-      <pubDate>1.1.0</pubDate>
+      <pubDate>1.2.0</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] YmirStation</title>
@@ -2288,7 +2306,7 @@
       <title>[ProsperoStore] OpenNOW PS5</title>
       <link>https://github.com/OpenCloudGaming/OpenNOW-PS5</link>
       <description>Native PS5 GeForce NOW client with hardware video decoding, GPU presentation and keyboard/mouse forwarding.</description>
-      <pubDate>0.4.10-test</pubDate>
+      <pubDate>0.4.11-test</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] wiliwili</title>
@@ -2318,7 +2336,7 @@
       <title>[ProsperoStore] Mortalfin</title>
       <link>https://github.com/mortaljinx/mortalfin</link>
       <description>A native Jellyfin client for the PS5 with a cover-wheel interface, HDR and surround sound passthrough. Beta.</description>
-      <pubDate>1.0.0-beta.5</pubDate>
+      <pubDate>1.0.1</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] Seedee5</title>
@@ -2432,7 +2450,7 @@
       <title>[ProsperoStore] BattleShip Remix</title>
       <link>https://github.com/lucasliet/BattleShip-remix</link>
       <description>Native PS5 port of Smash Remix, the Super Smash Bros. 64 mod, built on the SSB64 decompilation and libultraship. Bring your own Smash Remix ROM.</description>
-      <pubDate>v2.0.1-port.17</pubDate>
+      <pubDate>v2.0.1-port.18</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] PSGopher</title>
@@ -2720,7 +2738,7 @@
       <title>[ProsperoStore] Patch Radar</title>
       <link>https://github.com/Anostraca/patch-radar-ps5</link>
       <description>Shows whether newer versions of your installed games exist, with official dates, sizes and firmware needs; it reads version data only and never downloads anything.</description>
-      <pubDate>01.000.004</pubDate>
+      <pubDate>01.000.007</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] PS5LM</title>

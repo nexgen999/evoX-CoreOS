@@ -984,15 +984,15 @@
     {
       "name": "Daytona USA",
       "filename": "PPSA98638.zip",
-      "url": "https://github.com/JJBurtenshaw/DaytonaUSA-PS5/releases/download/v1.1.0/daytona-installer-1.1.0.zip",
-      "local_path": "downloads/apps/homebrew_page/game/PPSA98638/1.1.0/PPSA98638.zip",
+      "url": "https://github.com/JJBurtenshaw/DaytonaUSA-PS5/releases/download/v1.2.0/daytona-installer-1.2.0.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA98638/1.2.0/PPSA98638.zip",
       "description": "Native PlayStation 5 recompilation of the classic Daytona USA arcade racing experience.",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "category": "Games",
       "kind": "game",
       "titleid": "PPSA98638",
       "author": "Jonathan Burtenshaw",
-      "checksum": "0921c88abfae65229c823742e5e637dbde295524cc51a705741be0e8b1cf0fde",
+      "checksum": "e2c376c28f7bbfd44e52e71e8cabfb52b32e1a55f0cf468f528e87de9b21f6fa",
       "source": "https://github.com/JJBurtenshaw/DaytonaUSA-PS5"
     },
     {
@@ -1180,15 +1180,15 @@
     {
       "name": "BattleShip Remix",
       "filename": "PPSA99264.zip",
-      "url": "https://github.com/lucasliet/BattleShip-remix/releases/download/v2.0.1-port.17/BattleShip-Remix-ps5-PPSA99264.zip",
-      "local_path": "downloads/apps/homebrew_page/game/PPSA99264/v2.0.1-port.17/PPSA99264.zip",
+      "url": "https://github.com/lucasliet/BattleShip-remix/releases/download/v2.0.1-port.18/BattleShip-Remix-ps5-PPSA99264.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA99264/v2.0.1-port.18/PPSA99264.zip",
       "description": "Native PS5 port of Smash Remix, the Super Smash Bros. 64 mod, built on the SSB64 decompilation and libultraship. Bring your own Smash Remix ROM.",
-      "version": "v2.0.1-port.17",
+      "version": "v2.0.1-port.18",
       "category": "Games",
       "kind": "game",
       "titleid": "PPSA99264",
       "author": "Lucas Oliveira",
-      "checksum": "49ec0b25e6ecf3f29fcacfa33ad31ae7c48e2700e27576afc566d83fea58d12f",
+      "checksum": "7fcbe01a2189554d32572b6cf8df6da040193b0f0ec91694b0dd05c50058f143",
       "source": "https://github.com/lucasliet/BattleShip-remix"
     },
     {

@@ -385,25 +385,25 @@
       "source": "https://github.com/ps4macedo/instalador-host-psm-poop2jb/releases"
     },
     {
-      "name": "Zftpd-Ps5-Zhttp-V1.8.1",
-      "filename": "zftpd-ps5-zhttp-v1.8.1.elf",
-      "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_server/zftpd/v1.8.1/zftpd-ps5-zhttp-v1.8.1.elf",
-      "local_path": "payloads/ps5_server/zftpd/v1.8.1/zftpd-ps5-zhttp-v1.8.1.elf",
+      "name": "Zftpd-Ps5-Zhttp-V1.9.0-Beta",
+      "filename": "zftpd-ps5-zhttp-v1.9.0-beta.elf",
+      "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_server/zftpd/v1.9.0-beta/zftpd-ps5-zhttp-v1.9.0-beta.elf",
+      "local_path": "payloads/ps5_server/zftpd/v1.9.0-beta/zftpd-ps5-zhttp-v1.9.0-beta.elf",
       "description": "FTP server payload for PS5. Port: 21",
-      "version": "v1.8.1",
+      "version": "v1.9.0-beta",
       "category": "PS5 Server",
-      "checksum": "8e3dcf4aa3b18325d5f6ced2eaa2ae90f3d076406d56f201c31479648338a269",
+      "checksum": "902f46a9593dcd3ed3b2531ef192dc03b1d2aef8d810b68f424ba43104742382",
       "source": "https://github.com/seregonwar/zftpd/releases"
     },
     {
-      "name": "Zftpd-Ps5-V1.8.1",
-      "filename": "zftpd-ps5-v1.8.1.elf",
-      "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_server/zftpd/v1.8.1/zftpd-ps5-v1.8.1.elf",
-      "local_path": "payloads/ps5_server/zftpd/v1.8.1/zftpd-ps5-v1.8.1.elf",
+      "name": "Zftpd-Ps5-V1.9.0-Beta",
+      "filename": "zftpd-ps5-v1.9.0-beta.elf",
+      "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_server/zftpd/v1.9.0-beta/zftpd-ps5-v1.9.0-beta.elf",
+      "local_path": "payloads/ps5_server/zftpd/v1.9.0-beta/zftpd-ps5-v1.9.0-beta.elf",
       "description": "FTP server payload for PS5. Port: 21",
-      "version": "v1.8.1",
+      "version": "v1.9.0-beta",
       "category": "PS5 Server",
-      "checksum": "9765b248051c3a4a73f895cf651f8e71032b9ed1514ba3b1415e4b8b9b2d6418",
+      "checksum": "66ef0c05698533e80e0bff4e747d616c55ae6495d5324361431f9a9b27e570d9",
       "source": "https://github.com/seregonwar/zftpd/releases"
     },
     {
@@ -764,7 +764,7 @@
       "description": "Connect your Bluetooth controllers to your PS5 console.",
       "version": "Source-Fixe",
       "category": "PS5 Pad Utility",
-      "checksum": "82ddf13aa3d1c7826311301d3baaa1483a988ce8f636c7386682bd11f31f31c4",
+      "checksum": "67570850e8770b9734140c3435aa6928ae00c25c840694dd40ea3c2e54962798",
       "source": "https://github.com/nexgen999/evoX-CoreOS/blob/main/internal/payloads/ps5_pad_utility/AnyPad-PS5/v0.6.0/AnyPad-PS5_v0.6.0.elf"
     },
     {
@@ -962,14 +962,14 @@
       "source": "https://github.com/Soonniicc/kstuff-a53/releases"
     },
     {
-      "name": "Bfpilot V0.5.1",
-      "filename": "BFpilot_v0.5.1.elf",
-      "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_file_explorer/BFpilot/v0.5.1/BFpilot_v0.5.1.elf",
-      "local_path": "payloads/ps5_file_explorer/BFpilot/v0.5.1/BFpilot_v0.5.1.elf",
+      "name": "Bfpilot V0.5.2",
+      "filename": "BFpilot_v0.5.2.elf",
+      "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_file_explorer/BFpilot/v0.5.2/BFpilot_v0.5.2.elf",
+      "local_path": "payloads/ps5_file_explorer/BFpilot/v0.5.2/BFpilot_v0.5.2.elf",
       "description": "BFpilot is a lightweight PS5 payload that serves a browser-based file manager.",
-      "version": "v0.5.1",
+      "version": "v0.5.2",
       "category": "PS5 File Explorer",
-      "checksum": "5056adf7ee1a1d3b8d46aefec8ba660e63616b2ce6d9cae8fb5dceaca40a3b56",
+      "checksum": "de742a41ce2ead97e3648345e77fcffe9860aeb9b28e6cd1102eabd5513058cf",
       "source": "https://github.com/ItsBlurf/BFpilot/releases"
     },
     {
@@ -1178,6 +1178,24 @@
       "category": "PS5 Linux",
       "checksum": "9fc48733077145d1d204a4c9cdb879baaab1e711a604dd73af0dd4a807d6bc49",
       "source": "https://github.com/ps5-linux/ps5-linux-loader/releases"
+    },
+    {
+      "name": "Zftpd-Ps5-Zhttp-V1.8.1",
+      "filename": "zftpd-ps5-zhttp-v1.8.1.elf",
+      "url": "",
+      "local_path": "payloads/ps5_server/zftpd/v1.8.1/zftpd-ps5-zhttp-v1.8.1.elf",
+      "description": "Récupéré depuis le stockage local (Interne / Fallback)",
+      "version": "zftpd",
+      "checksum": "8e3dcf4aa3b18325d5f6ced2eaa2ae90f3d076406d56f201c31479648338a269"
+    },
+    {
+      "name": "Zftpd-Ps5-V1.8.1",
+      "filename": "zftpd-ps5-v1.8.1.elf",
+      "url": "",
+      "local_path": "payloads/ps5_server/zftpd/v1.8.1/zftpd-ps5-v1.8.1.elf",
+      "description": "Récupéré depuis le stockage local (Interne / Fallback)",
+      "version": "zftpd",
+      "checksum": "9765b248051c3a4a73f895cf651f8e71032b9ed1514ba3b1415e4b8b9b2d6418"
     },
     {
       "name": "Zftpd-Ps5-Zhttp-V1.8.0",

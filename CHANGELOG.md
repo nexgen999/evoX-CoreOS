@@ -1,5 +1,26 @@
 # 📜 Journal des Mises à Jour (Changelog)
 
+## Build du 26/12/2026 à 21:44
+* **PAYLOADS**
+  * `Zftpd-Ps5-Zhttp-V1.9.0-Beta` (v1.9.0-beta) - *Nouveau*
+  * `Zftpd-Ps5-V1.9.0-Beta` (v1.9.0-beta) - *Nouveau*
+  * `Bfpilot V0.5.2` (v0.5.2) - *Nouveau*
+  * `Zftpd-Ps5-Zhttp-V1.8.1` (zftpd) - *Mise à jour (Précédent: v1.8.1)*
+  * `Zftpd-Ps5-V1.8.1` (zftpd) - *Mise à jour (Précédent: v1.8.1)*
+* **HOMEBREW_PAGE**
+  * `PS5Upload Play` (14.0.10) - *Mise à jour (Précédent: 14.0.8)*
+  * `BlackBox` (2.1.9) - *Mise à jour (Précédent: 2.1.8)*
+  * `NextPort Store` (1.0.3) - *Mise à jour (Précédent: 1.0.0)*
+  * `ApazPlayer` (1.0.42) - *Mise à jour (Précédent: 1.0.41)*
+  * `Prospero Themes` (01.000.048) - *Mise à jour (Précédent: 01.000.046)*
+  * `RDR2 PS5 Port` (1.0.0) - *Nouveau*
+  * `RecompStore` (4.0.1) - *Mise à jour (Précédent: 4.0.0)*
+  * `Daytona USA` (1.2.0) - *Mise à jour (Précédent: 1.1.0)*
+  * `OpenNOW PS5` (0.4.11-test) - *Mise à jour (Précédent: 0.4.10-test)*
+  * `Mortalfin` (1.0.1) - *Mise à jour (Précédent: 1.0.0-beta.5)*
+  * `BattleShip Remix` (v2.0.1-port.18) - *Mise à jour (Précédent: v2.0.1-port.17)*
+  * `Patch Radar` (01.000.007) - *Mise à jour (Précédent: 01.000.004)*
+
 ## Build du 26/12/2026 à 12:43
 * **PAYLOADS**
   * `Zftpd-Ps5-Zhttp-V1.8.1` (v1.8.1) - *Nouveau*

@@ -215,16 +215,16 @@
       <pubDate>v1.2.0</pubDate>
     </item>
     <item>
-      <title>Zftpd-Ps5-Zhttp-V1.8.1</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_server/zftpd/v1.8.1/zftpd-ps5-zhttp-v1.8.1.elf</link>
+      <title>Zftpd-Ps5-Zhttp-V1.9.0-Beta</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_server/zftpd/v1.9.0-beta/zftpd-ps5-zhttp-v1.9.0-beta.elf</link>
       <description>FTP server payload for PS5. Port: 21</description>
-      <pubDate>v1.8.1</pubDate>
+      <pubDate>v1.9.0-beta</pubDate>
     </item>
     <item>
-      <title>Zftpd-Ps5-V1.8.1</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_server/zftpd/v1.8.1/zftpd-ps5-v1.8.1.elf</link>
+      <title>Zftpd-Ps5-V1.9.0-Beta</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_server/zftpd/v1.9.0-beta/zftpd-ps5-v1.9.0-beta.elf</link>
       <description>FTP server payload for PS5. Port: 21</description>
-      <pubDate>v1.8.1</pubDate>
+      <pubDate>v1.9.0-beta</pubDate>
     </item>
     <item>
       <title>Elfldr V0.28</title>
@@ -533,10 +533,10 @@
       <pubDate>kstuff+backport</pubDate>
     </item>
     <item>
-      <title>Bfpilot V0.5.1</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_file_explorer/BFpilot/v0.5.1/BFpilot_v0.5.1.elf</link>
+      <title>Bfpilot V0.5.2</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_file_explorer/BFpilot/v0.5.2/BFpilot_v0.5.2.elf</link>
       <description>BFpilot is a lightweight PS5 payload that serves a browser-based file manager.</description>
-      <pubDate>v0.5.1</pubDate>
+      <pubDate>v0.5.2</pubDate>
     </item>
     <item>
       <title>Lapy Jb Daemon</title>
@@ -651,6 +651,18 @@
       <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_linux/ps5-linux-loader/v2.5/ps5-linux-loader_v2.5.elf</link>
       <description>Linux loader payload for the PS5.</description>
       <pubDate>v2.5</pubDate>
+    </item>
+    <item>
+      <title>Zftpd-Ps5-Zhttp-V1.8.1</title>
+      <link/>
+      <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
+      <pubDate>zftpd</pubDate>
+    </item>
+    <item>
+      <title>Zftpd-Ps5-V1.8.1</title>
+      <link/>
+      <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
+      <pubDate>zftpd</pubDate>
     </item>
     <item>
       <title>Zftpd-Ps5-Zhttp-V1.8.0</title>
