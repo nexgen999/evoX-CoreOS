@@ -3,6 +3,98 @@
   "version": 1,
   "packages": [
     {
+      "titleId": "PPSA33221",
+      "title": "Ereban Shadow Legacy",
+      "createdAt": "2026-12-26T10:47:50.431Z",
+      "version": "v01.000",
+      "category": "game",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/ccd4807f48ce45007386c0bd207cd0a0f0112b8d93fc5132e834355c1e865ff4",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/0d427c47f92ef0c9c9f9eb209508095d6539c5fa504e0a1b52c72b8d407b1d82",
+      "description": "Builds: Dump, Fpkg\nTags: PPSA33221, v01.000, EUR, 4.xx BackPort\nSize: 14GB\nCredits: Files: Rapunzel; Backport: DecKerr97 GUI\nHow to play: FPKG atm is only working up to 14.42, use Dump if you are above. About Dump: SDK is 11.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated Original Files PKG included, optional.",
+      "downloadSource": "https://pippo26442999.github.io/.exFAT/exFAT.json?v=1780302680008",
+      "downloadLinks": [
+        {
+          "name": "Dump - VikingFile",
+          "url": "https://link-vault.org/c/W3XU6Kyl#VikingFile"
+        },
+        {
+          "name": "Dump - DataNodes",
+          "url": "https://link-vault.org/c/W3XU6Kyl#DataNodes"
+        },
+        {
+          "name": "Dump - FileKeeper",
+          "url": "https://link-vault.org/c/W3XU6Kyl#FileKeeper"
+        },
+        {
+          "name": "Dump - DataVaults",
+          "url": "https://link-vault.org/c/W3XU6Kyl#DataVaults"
+        },
+        {
+          "name": "Fpkg - VikingFile",
+          "url": "https://link-vault.org/c/RRGdwadA#VikingFile"
+        },
+        {
+          "name": "Fpkg - DataNodes",
+          "url": "https://link-vault.org/c/RRGdwadA#DataNodes"
+        },
+        {
+          "name": "Fpkg - FileKeeper",
+          "url": "https://link-vault.org/c/RRGdwadA#FileKeeper"
+        },
+        {
+          "name": "Fpkg - DataVaults",
+          "url": "https://link-vault.org/c/RRGdwadA#DataVaults"
+        }
+      ],
+      "sizeBytes": 15032385536
+    },
+    {
+      "titleId": "PPSA05834",
+      "title": "Harry Potter Quidditch Champions",
+      "createdAt": "2026-12-26T10:47:50.431Z",
+      "version": "v01.000.010",
+      "category": "game",
+      "posterUrl": "https://pegasus-dl.dev/api/posters/323cb3e2115822ae369c563f1f9485fb6efaa87b699cf18b1bd98077451e8598",
+      "originalPosterUrl": "https://pegasus-dl.dev/api/posters/250bb94dbb13479e8880eaa410451be27ccbd1d1ee5e923bf35f96c290d60517",
+      "description": "Builds: Dump, Fpkg\nTags: PPSA05834, v01.000.010, USA, 4.xx BackPort\nSize: 30GB\nCredits: Files: Modded Lonewolf; Backport: DecKerr97 GUI\nHow to play: FPKG atm is only working up to 14.42, use Dump if you are above. About Dump: SDK is 9.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated Original Files PKG included, optional.",
+      "downloadSource": "https://pippo26442999.github.io/.exFAT/exFAT.json?v=1780302680008",
+      "downloadLinks": [
+        {
+          "name": "Dump - VikingFile",
+          "url": "https://link-vault.org/c/g13FhKYs#VikingFile"
+        },
+        {
+          "name": "Dump - DataNodes",
+          "url": "https://link-vault.org/c/g13FhKYs#DataNodes"
+        },
+        {
+          "name": "Dump - FileKeeper",
+          "url": "https://link-vault.org/c/g13FhKYs#FileKeeper"
+        },
+        {
+          "name": "Dump - DataVaults",
+          "url": "https://link-vault.org/c/g13FhKYs#DataVaults"
+        },
+        {
+          "name": "Fpkg - VikingFile",
+          "url": "https://link-vault.org/c/f4tPkTxX#VikingFile"
+        },
+        {
+          "name": "Fpkg - DataNodes",
+          "url": "https://link-vault.org/c/f4tPkTxX#DataNodes"
+        },
+        {
+          "name": "Fpkg - FileKeeper",
+          "url": "https://link-vault.org/c/f4tPkTxX#FileKeeper"
+        },
+        {
+          "name": "Fpkg - DataVaults",
+          "url": "https://link-vault.org/c/f4tPkTxX#DataVaults"
+        }
+      ],
+      "sizeBytes": 32212254720
+    },
+    {
       "titleId": "PPSA01649",
       "title": "Call of Duty Modern Warfare 4",
       "createdAt": "2026-12-20T23:38:53.516Z",

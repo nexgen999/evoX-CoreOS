@@ -116,15 +116,15 @@
     {
       "name": "PS5Upload Play",
       "filename": "FAKE99261.zip",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.6/PS5Upload-Play-FAKE99261-14.0.6.zip",
-      "local_path": "downloads/apps/homebrew_page/app/FAKE99261/14.0.6/FAKE99261.zip",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.8/PS5Upload-Play-FAKE99261-14.0.8.zip",
+      "local_path": "downloads/apps/homebrew_page/app/FAKE99261/14.0.8/FAKE99261.zip",
       "description": "Play a friend's PS5 game on your own PS5 with your controller. Open or join Play Rooms, chat and talk with the room, and set up Remote Play from the couch.",
-      "version": "14.0.6",
+      "version": "14.0.8",
       "category": "Apps",
       "kind": "app",
       "titleid": "FAKE99261",
       "author": "phantomptr",
-      "checksum": "f7c91d3cf8cb6794fac7f99ef3f4d8129e48ef3692b3f43eb7d338b4ed6e39de",
+      "checksum": "963ecd6c17ade57454fe5554bad2849b101d2087018ed475d7a0bb57b041fcee",
       "source": "https://github.com/phantomptr/ps5upload"
     },
     {
@@ -322,6 +322,20 @@
       "author": "D3ATHLY",
       "checksum": "adba07d97c3690bf3ce1aa7a9b2da2aa7c67ebe14108d5cbf3f2c8c4047a4306",
       "source": "https://github.com/D3ATHLY/blackbox"
+    },
+    {
+      "name": "NextPort Store",
+      "filename": "PPSA13099.zip",
+      "url": "https://github.com/youss17x/nextport-store/releases/download/v1.0.0/PPSA13099-NextPort-Store-PS5-v1.0.0.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA13099/1.0.0/PPSA13099.zip",
+      "description": "NextPort Store is a native PS5 homebrew storefront and download manager.",
+      "version": "1.0.0",
+      "category": "Apps",
+      "kind": "app",
+      "titleid": "PPSA13099",
+      "author": "youss17x",
+      "checksum": "d1a8a32ce7ab89afc388a46eea4476de03d1061978f61314a969038f7cf842ea",
+      "source": "https://github.com/youss17x/nextport-store"
     },
     {
       "name": "SymphonyStation5",

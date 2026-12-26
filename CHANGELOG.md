@@ -1,5 +1,18 @@
 # 📜 Journal des Mises à Jour (Changelog)
 
+## Build du 26/12/2026 à 12:43
+* **PAYLOADS**
+  * `Zftpd-Ps5-Zhttp-V1.8.1` (v1.8.1) - *Nouveau*
+  * `Zftpd-Ps5-V1.8.1` (v1.8.1) - *Nouveau*
+  * `Zftpd-Ps5-Zhttp-V1.8.0` (zftpd) - *Mise à jour (Précédent: v1.8.0)*
+  * `Zftpd-Ps5-V1.8.0` (zftpd) - *Mise à jour (Précédent: v1.8.0)*
+  * `Np-Fake-Signin-Ps5` (np-fake-signin) - *Mise à jour (Précédent: v1.4)*
+  * `Elf Arsenal V1.6.23` (ELF_Arsenal) - *Mise à jour (Précédent: v1.6.23)*
+  * `Garlic-Worker V1.6.6` (garlic-worker) - *Mise à jour (Précédent: v1.6.6)*
+* **HOMEBREW_PAGE**
+  * `PS5Upload Play` (14.0.8) - *Mise à jour (Précédent: 14.0.6)*
+  * `NextPort Store` (1.0.0) - *Nouveau*
+
 ## Build du 26/12/2026 à 04:56
 * **PAYLOADS**
   * `Zftpd-Ps5-Zhttp-V1.8.0` (v1.8.0) - *Nouveau*
