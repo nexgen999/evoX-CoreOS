@@ -1,5 +1,19 @@
 # 📜 Journal des Mises à Jour (Changelog)
 
+## Build du 27/12/2026 à 12:58
+* **PAYLOADS**
+  * `Ps5-Ezremote-Client V2.26` (2.26) - *Nouveau*
+* **HOMEBREW_PAGE**
+  * `Cyberworld Endless` (0.30.2) - *Mise à jour (Précédent: 0.30.1)*
+  * `NextPort Store` (1.0.7) - *Mise à jour (Précédent: 1.0.4)*
+  * `Stremio` (1.3.1) - *Mise à jour (Précédent: 1.2)*
+  * `ApazPlayer` (1.0.48) - *Mise à jour (Précédent: 1.0.46)*
+  * `Padrino Store` (1.83) - *Mise à jour (Précédent: 1.80)*
+  * `Dcord` (0.9.1) - *Nouveau*
+  * `OpenNOW PS5` (0.4.12-test) - *Mise à jour (Précédent: 0.4.11-test)*
+  * `Mochi Builder` (0.1.0-beta) - *Nouveau*
+  * `Twispero` (1.2.0) - *Mise à jour (Précédent: 1.2.0-beta.1)*
+
 ## Build du 27/12/2026 à 04:37
 * **PAYLOADS**
   * `Garlic-Worker V1.6.6` (v1.6.6) - *Mise à jour (Précédent: garlic-worker)*

@@ -116,15 +116,15 @@
     {
       "name": "NextPort Store",
       "filename": "PPSA13099.zip",
-      "url": "https://github.com/youss17x/nextport-store/releases/download/v1.0.4/PPSA13099-NextPort-Store-PS5-v1.0.4.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA13099/1.0.4/PPSA13099.zip",
+      "url": "https://github.com/youss17x/nextport-store/releases/download/v1.0.7/PPSA13099-NextPort-Store-PS5-v1.0.7.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA13099/1.0.7/PPSA13099.zip",
       "description": "NextPort Store is a native PS5 homebrew storefront and download manager.",
-      "version": "1.0.4",
+      "version": "1.0.7",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA13099",
       "author": "youss17x",
-      "checksum": "bdde67e154072e44feea952caaf4abc908c663b24770964a508f10e19f059abb",
+      "checksum": "d382a6b3adf253cdabb142a1c5a051b3d2f6f8cb0c82c9598d38ae1823983db4",
       "source": "https://github.com/youss17x/nextport-store"
     },
     {
@@ -312,15 +312,15 @@
     {
       "name": "Stremio",
       "filename": "PPSA77711.zip",
-      "url": "https://github.com/Sp9nky/unofficial-stremio-ps5-port/releases/download/v1.2/PPSA77711.ffpfsc",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA77711/1.2/PPSA77711.zip",
+      "url": "https://github.com/Sp9nky/unofficial-stremio-ps5-port/releases/download/v1.3.1/PPSA77711.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA77711/1.3.1/PPSA77711.zip",
       "description": "Unofficial Stremio client for the PS5",
-      "version": "1.2",
+      "version": "1.3.1",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA77711",
       "author": "Argyris Vazaios",
-      "checksum": "eec6ef7d9a173fce4e0fdca8521e57a9d789742cb1257262d23bc834c3ef4fa7",
+      "checksum": "dea6602c469fceca4c4a52bc08695312b70a21e73cd5f3bc908a12e4dbbc3a4c",
       "source": "https://github.com/Sp9nky/unofficial-stremio-ps5-port"
     },
     {
@@ -410,15 +410,15 @@
     {
       "name": "ApazPlayer",
       "filename": "PPSA88127.zip",
-      "url": "https://github.com/apazplayertv/apazplayer-ps5/releases/download/v1.0.46/ApazPlayer-PS5-1.0.46-PPSA88127.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA88127/1.0.46/PPSA88127.zip",
-      "description": "Fast native 4K 60fps IPTV player (M3U/Xtream) for PS5 (FW 4.xx–14.42) — 11 languages, EPG, VOD & 1-scan QR setup.",
-      "version": "1.0.46",
+      "url": "https://github.com/apazplayertv/apazplayer-ps5/releases/download/v1.0.48/ApazPlayer-PS5-1.0.48-PPSA88127.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA88127/1.0.48/PPSA88127.zip",
+      "description": "Native 4K 60fps HDR10/HLG/DV5 IPTV player (M3U/Xtream) for PS5 (FW 4.xx–14.42) — 5 full-app themes, EPG, catch-up, Multiview, 11 languages, QR setup & update pill.",
+      "version": "1.0.48",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA88127",
       "author": "ApazPlayer",
-      "checksum": "2cc5a8e667c698de7a6b12354d90caf9284f9439f18b644193abcb516e3ac5b0",
+      "checksum": "709c57f2f7c47c6cc1cd9ad269c60e18150c5dfe1bae68ce71305992ed969984",
       "source": "https://github.com/apazplayertv/apazplayer-ps5"
     },
     {
@@ -844,15 +844,15 @@
     {
       "name": "Padrino Store",
       "filename": "PPSA99059.zip",
-      "url": "https://github.com/B4ckd0orl/Padrino-Store/releases/download/v1.80/update-app.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA99059/1.80/PPSA99059.zip",
+      "url": "https://github.com/B4ckd0orl/Padrino-Store/releases/download/v1.83/update-app.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA99059/1.83/PPSA99059.zip",
       "description": "Padrino Store es una aplicación homebrew para PS5.",
-      "version": "1.80",
+      "version": "1.83",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA99059",
       "author": "Padrino",
-      "checksum": "3dd4dcbc32de30cdf3a4a330bc30fd8cece058967d8c49c192abc0673defbb9c",
+      "checksum": "84494448618d345aca9c12bbab2c04bad24016d13db9ec90be86fc7f20ca54d2",
       "source": "https://github.com/B4ckd0orl/Padrino-Store"
     },
     {
@@ -886,15 +886,15 @@
     {
       "name": "OpenNOW PS5",
       "filename": "PPSA99082.zip",
-      "url": "https://github.com/OpenCloudGaming/OpenNOW-PS5/releases/download/0.4.11-test/OpenNOW-PS5-0.4.11-test.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA99082/0.4.11-test/PPSA99082.zip",
+      "url": "https://github.com/OpenCloudGaming/OpenNOW-PS5/releases/download/0.4.12-test/OpenNOW-PS5-0.4.12-test.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA99082/0.4.12-test/PPSA99082.zip",
       "description": "Native PS5 GeForce NOW client with hardware video decoding, GPU presentation and keyboard/mouse forwarding.",
-      "version": "0.4.11-test",
+      "version": "0.4.12-test",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA99082",
       "author": "OpenCloudGaming",
-      "checksum": "31a1b1402f883e692a2e8432bd53b723648b5c81589ad40910f960366f6a7191",
+      "checksum": "ba634203f970cfa68dd099b39925aa3a9a543a1324ab5251c9af58f7a1e70c96",
       "source": "https://github.com/OpenCloudGaming/OpenNOW-PS5"
     },
     {
@@ -1222,15 +1222,15 @@
     {
       "name": "Twispero",
       "filename": "PPSA99474.zip",
-      "url": "https://github.com/unicxrn/twispero/releases/download/v1.2.0-beta.1/PPSA99474.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA99474/1.2.0-beta.1/PPSA99474.zip",
+      "url": "https://github.com/unicxrn/twispero/releases/download/v1.2.0/PPSA99474.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA99474/1.2.0/PPSA99474.zip",
       "description": "Twitch for jailbroken PS5: live streams with chat, past broadcasts and clips on the console's own video decoder.",
-      "version": "1.2.0-beta.1",
+      "version": "1.2.0",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA99474",
       "author": "unicxrn",
-      "checksum": "46b2b2942b92f949fb2e42d1b8d156530f048ddf4933acd469c35311933c1f92",
+      "checksum": "1c8393ddba25201e518034c974eab7489e69266cdb95f84d0209e2809ccd8be6",
       "source": "https://github.com/unicxrn/twispero"
     },
     {

@@ -548,6 +548,20 @@
       "source": "https://github.com/XeN-Made/Orion-Media-Center"
     },
     {
+      "name": "Dcord",
+      "filename": "PPSA99072.zip",
+      "url": "https://github.com/abhi245y/dcord/releases/download/v0.9.1/dcord-app-v0.9.1.zip",
+      "local_path": "downloads/apps/homebrew_page/tool/PPSA99072/0.9.1/PPSA99072.zip",
+      "description": "Unofficial Discord client, not affiliated with or endorsed by Discord or Sony: chat, voice calls, Go Live, in-game overlay and a Control Center menu.",
+      "version": "0.9.1",
+      "category": "Tools",
+      "kind": "tool",
+      "titleid": "PPSA99072",
+      "author": "abhi245y",
+      "checksum": "dc4a9f7e8b89c3f5bdeccf3193add88fdf42bb226f40f238bc4e09a9d3161d19",
+      "source": "https://github.com/abhi245y/dcord"
+    },
+    {
       "name": "Codex PS5 - Prototype",
       "filename": "PPSA99105.zip",
       "url": "https://github.com/Portablelle/Codex-PS5/releases/download/v0.0.5/codex-ps5-0.0.5-Folder.zip",
@@ -644,6 +658,20 @@
       "author": "Gary Riches",
       "checksum": "a0cc6ec20225c72d0171cdcd9b40ca9396ab17f18e872c7abf94c4a4774213a8",
       "source": "https://github.com/griches/PS5_ArtSwap"
+    },
+    {
+      "name": "Mochi Builder",
+      "filename": "PPSA99436.zip",
+      "url": "https://github.com/MochiKernel/MochiBuilder/releases/download/v0.1.0-beta/PPSA99436.zip",
+      "local_path": "downloads/apps/homebrew_page/tool/PPSA99436/0.1.0-beta/PPSA99436.zip",
+      "description": "Builds a supported game from your own dump on the PS5 itself, no computer needed. For now: Splatoon Raiders 1.1.1, with the Squid2Recomp app.",
+      "version": "0.1.0-beta",
+      "category": "Tools",
+      "kind": "tool",
+      "titleid": "PPSA99436",
+      "author": "MochiKernel",
+      "checksum": "5cdeb73cc087d174aed7f0942b8e34ce0ebcc531f0f05d60d1798c822bfd66cb",
+      "source": "https://github.com/MochiKernel/MochiBuilder"
     },
     {
       "name": "GyroAim",
