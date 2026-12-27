@@ -718,15 +718,15 @@
     {
       "name": "Conker's Bad Fur Day Recompiled",
       "filename": "PPSA92064.zip",
-      "url": "https://github.com/DevOldSchool/conkers-bfd-recomp-ps/releases/download/00.001.004/PPSA92064.zip",
-      "local_path": "downloads/apps/homebrew_page/game/PPSA92064/00.001.004/PPSA92064.zip",
+      "url": "https://github.com/DevOldSchool/conkers-bfd-recomp-ps/releases/download/00.001.005/PPSA92064.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA92064/00.001.005/PPSA92064.zip",
       "description": "Native recompilation of Conker’s Bad Fur Day for PS5, with widescreen, online multiplayer, and more. Requires your own ROM.",
-      "version": "00.001.004",
+      "version": "00.001.005",
       "category": "Games",
       "kind": "game",
       "titleid": "PPSA92064",
       "author": "DevOldSchool",
-      "checksum": "ba325a9d5195331d00e16f07ba6d13f65546e75ad14eba1982206dcde75f3e10",
+      "checksum": "e04fd29fe1c4907f80d1f60da4950823448df20205b7f822d53215c57f6d0010",
       "source": "https://github.com/DevOldSchool/conkers-bfd-recomp-ps"
     },
     {
@@ -1054,15 +1054,15 @@
     {
       "name": "Second Coat: London",
       "filename": "PPSA99020.zip",
-      "url": "https://github.com/SecondCoat/second-coat-london/releases/download/v0.6.3/getaway-ps5-PPSA99020.zip",
-      "local_path": "downloads/apps/homebrew_page/game/PPSA99020/0.6.3/PPSA99020.zip",
+      "url": "https://github.com/SecondCoat/second-coat-london/releases/download/v0.7.0/getaway-ps5-PPSA99020.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA99020/0.7.0/PPSA99020.zip",
       "description": "The Getaway (PS2) remastered with modern graphics, reworked controls and driving, mods and online free roam; you bring your own disc image.",
-      "version": "0.6.3",
+      "version": "0.7.0",
       "category": "Games",
       "kind": "game",
       "titleid": "PPSA99020",
       "author": "Second Coat",
-      "checksum": "a23072f726919a178142cb1924dc74afd61e26e4d8f1366f25fa934a9c6f845f",
+      "checksum": "e05dd621fe7aad0a9916ffe5369a005f4047315523b2fad70c64f9db37ba5372",
       "source": "https://github.com/SecondCoat/second-coat-london"
     },
     {
@@ -1852,15 +1852,15 @@
     {
       "name": "New Blitz 2027",
       "filename": "PPSA99961.zip",
-      "url": "https://github.com/blitzrecomp/newblitz/releases/download/v1.1.5/PPSA99961.zip",
-      "local_path": "downloads/apps/homebrew_page/game/PPSA99961/v1.1.5/PPSA99961.zip",
+      "url": "https://github.com/blitzrecomp/newblitz/releases/download/v1.1.6/PPSA99961.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA99961/v1.1.6/PPSA99961.zip",
       "description": "Native PS5 port of New Blitz 2027, a recompilation of NFL Blitz 2000 (N64). Needs your own USA v1.1 ROM; no game data included. 1.0.2 was tested on a PS5; newer builds aren't yet. Testers wanted!",
-      "version": "v1.1.5",
+      "version": "v1.1.6",
       "category": "Games",
       "kind": "game",
       "titleid": "PPSA99961",
       "author": "Blitz Recomp",
-      "checksum": "0eff48b0bb7af43cf679303819235e850217724418a57eba2350c023239dd3e8",
+      "checksum": "f522d70146ad4b1bf4ff68aaea08770ad84a07ed999194eaf0a2ae0bc8413ed8",
       "source": "https://github.com/blitzrecomp/newblitz"
     },
     {

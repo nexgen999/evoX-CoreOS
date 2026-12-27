@@ -1,4 +1,4 @@
-### 🚀 Synthèse de la mise à jour (v2026.12.26-2144)
+### 🚀 Synthèse de la mise à jour (v2026.12.27-0437)
 
 Le store PlayStation 5 a été mis à jour avec succès.
 
@@ -39,6 +39,7 @@ Le store PlayStation 5 a été mis à jour avec succès.
 - `prosperostore-game_aio_part4_latest.zip`
 - `prosperostore-game_aio_part5_latest.zip`
 - `prosperostore-game_aio_part6_latest.zip`
+- `prosperostore-game_aio_part7_latest.zip`
 - `prosperostore-tool_aio_part1_latest.zip`
 - `prosperostore-tool_aio_part2_latest.zip`
 - `prosperostore-tool_aio_part3_latest.zip`
@@ -53,6 +54,8 @@ Le store PlayStation 5 a été mis à jour avec succès.
 * **payloads**
   * `PS5-Custom-Tool-Manager-_vCustom.elf`
   * `ps5-wallpaper-modd_v1.0.elf`
+  * `garlic-savemgr_v2.0.elf`
+  * `garlic-worker_v1.6.6.elf`
   * `savemnt-offset-dumper_v1.0.0.elf`
   * `CheatRunner_v0.18.elf`
   * `Common_FPS_PS5_v1.2.6.elf`
@@ -86,8 +89,8 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `Host-PSM-pooP2JB-v1.2.0-instala-onionhen-en_v1.2.0.elf`
   * `Host-PSM-pooP2JB-v1.2.0-instala-pldmgr_v1.2.0.elf`
   * `Host-PSM-pooP2JB-v1.2.0-instala-pldmgr-en_v1.2.0.elf`
-  * `zftpd-ps5-zhttp-v1.9.0-beta.elf`
-  * `zftpd-ps5-v1.9.0-beta.elf`
+  * `zftpd-ps5-zhttp-v1.8.1.elf`
+  * `zftpd-ps5-v1.8.1.elf`
   * `elfldr_v0.28.elf`
   * `ftpsrv_ps5-payload_v0.23.elf`
   * `websrv_v0.34.elf`
@@ -128,6 +131,7 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `PHU-Sandbox.Exit_v1.0.elf`
   * `pkg-manager_v1.5.1.elf`
   * `pkg-receiver_v1.2.9.elf`
+  * `np-fake-signin-ps5.elf`
   * `ps5-fan-control_v0.3.elf`
   * `fan_target_75c_v0.1.elf`
   * `fan_target_85c_v0.1.elf`
@@ -147,6 +151,7 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `etaHEN_v2.5B.bin`
   * `PS5_Unified_Autoloader_v0.1.8-eb06156.elf`
   * `pldmgr_v0.6.6.elf`
+  * `ELF_Arsenal_v1.6.23.elf`
   * `PIZZA-HEN_v2.00.elf`
   * `onionHEN_v1.0.0-beta9.elf`
   * `etaHEN-2.6B.bin`
@@ -159,8 +164,6 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `ps5-date-time-sync_v1.0.0.elf`
   * `FGG-Unpack_v0.1.elf`
   * `ps5-linux-loader_v2.5.elf`
-  * `zftpd-ps5-zhttp-v1.8.1.elf`
-  * `zftpd-ps5-v1.8.1.elf`
   * `zftpd-ps5-zhttp-v1.8.0.elf`
   * `zftpd-ps5-v1.8.0.elf`
   * `zftpd-ps5-v1.7.1.elf`
@@ -173,8 +176,9 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `zftpd-ps5-v1.7.3.elf`
   * `zftpd-ps5-v1.7.2.elf`
   * `zftpd-ps5-zhttp-v1.7.2.elf`
+  * `zftpd-ps5-zhttp-v1.9.0-beta.elf`
+  * `zftpd-ps5-v1.9.0-beta.elf`
   * `Nuvio-PS5_v1.8.0.elf`
-  * `np-fake-signin-ps5.elf`
   * `web-file-mgr-v1.15.elf`
   * `web-file-mgr-v1.14.elf`
   * `web-file-mgr-v1.16.elf`
@@ -188,11 +192,8 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `web-file-mgr_v1.9.elf`
   * `web-file-mgr-v1.9.elf`
   * `web-file-mgr-v1.10.elf`
-  * `ELF_Arsenal_v1.6.23.elf`
   * `Kura_v1.6.60.elf`
   * `PoorDS4rc51_v0.1.0-rc51.elf`
-  * `garlic-worker_v1.6.6.elf`
-  * `garlic-savemgr_v2.0.elf`
   * `PS5X360_v0.5.7.elf`
   * `ps5_overlay_shellui.elf`
   * `ps5_overlay.elf`

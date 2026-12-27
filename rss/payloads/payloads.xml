@@ -17,6 +17,18 @@
       <pubDate>v1.0</pubDate>
     </item>
     <item>
+      <title>Garlic-Savemgr V2.0</title>
+      <link/>
+      <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
+      <pubDate>garlic-savemgr</pubDate>
+    </item>
+    <item>
+      <title>Garlic-Worker V1.6.6</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_saves/garlic-worker/v1.6.6/garlic-worker_v1.6.6.elf</link>
+      <description>Garlic worker payload component.</description>
+      <pubDate>v1.6.6</pubDate>
+    </item>
+    <item>
       <title>Savemnt-Offset-Dumper V1.0.0</title>
       <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_saves/savemnt-offset-dumper/1.0.0/savemnt-offset-dumper_v1.0.0.elf</link>
       <description>Offset dumper for save mounting utilities.</description>
@@ -215,16 +227,16 @@
       <pubDate>v1.2.0</pubDate>
     </item>
     <item>
-      <title>Zftpd-Ps5-Zhttp-V1.9.0-Beta</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_server/zftpd/v1.9.0-beta/zftpd-ps5-zhttp-v1.9.0-beta.elf</link>
+      <title>Zftpd-Ps5-Zhttp-V1.8.1</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_server/zftpd/v1.8.1/zftpd-ps5-zhttp-v1.8.1.elf</link>
       <description>FTP server payload for PS5. Port: 21</description>
-      <pubDate>v1.9.0-beta</pubDate>
+      <pubDate>v1.8.1</pubDate>
     </item>
     <item>
-      <title>Zftpd-Ps5-V1.9.0-Beta</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_server/zftpd/v1.9.0-beta/zftpd-ps5-v1.9.0-beta.elf</link>
+      <title>Zftpd-Ps5-V1.8.1</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_server/zftpd/v1.8.1/zftpd-ps5-v1.8.1.elf</link>
       <description>FTP server payload for PS5. Port: 21</description>
-      <pubDate>v1.9.0-beta</pubDate>
+      <pubDate>v1.8.1</pubDate>
     </item>
     <item>
       <title>Elfldr V0.28</title>
@@ -467,6 +479,12 @@
       <pubDate>v1.2.9</pubDate>
     </item>
     <item>
+      <title>Np-Fake-Signin-Ps5</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/PS5_Activation/np-fake-signin/v1.4/np-fake-signin-ps5.elf</link>
+      <description>Fake activate PS5 without PSN.</description>
+      <pubDate>v1.4</pubDate>
+    </item>
+    <item>
       <title>Ps5-Fan-Control V0.3</title>
       <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_fan/ps5-fan-control/v0.3/ps5-fan-control_v0.3.elf</link>
       <description>Small PS5 daemon payload ELF that sets the system fan temperature.</description>
@@ -581,6 +599,12 @@
       <pubDate>v0.6.6</pubDate>
     </item>
     <item>
+      <title>Elf Arsenal V1.6.23</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_hen_loader/ELF_Arsenal/v1.6.23/ELF_Arsenal_v1.6.23.elf</link>
+      <description>Boîte à outils regroupant une collection complète de payloads utilitaires pour les consoles jailbreakées.</description>
+      <pubDate>v1.6.23</pubDate>
+    </item>
+    <item>
       <title>Pizza-Hen V2.00</title>
       <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_hen_loader/PIZZA-HEN/v2.00/PIZZA-HEN_v2.00.elf</link>
       <description>PIZZA HEN is an experimental all-in-one PS5 homebrew environment.</description>
@@ -600,9 +624,9 @@
     </item>
     <item>
       <title>Prosperomgr</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_hen_loader/ProsperoMgr/v1.2.1/ProsperoMgr.elf</link>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_hen_loader/ProsperoMgr/v1.2.2/ProsperoMgr.elf</link>
       <description>A Web-Based All-In-One homebrew manager for your PlayStation 5</description>
-      <pubDate>v1.2.1</pubDate>
+      <pubDate>v1.2.2</pubDate>
     </item>
     <item>
       <title>Chronicloader-Ps5-Payload V0.1</title>
@@ -651,18 +675,6 @@
       <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_linux/ps5-linux-loader/v2.5/ps5-linux-loader_v2.5.elf</link>
       <description>Linux loader payload for the PS5.</description>
       <pubDate>v2.5</pubDate>
-    </item>
-    <item>
-      <title>Zftpd-Ps5-Zhttp-V1.8.1</title>
-      <link/>
-      <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
-      <pubDate>zftpd</pubDate>
-    </item>
-    <item>
-      <title>Zftpd-Ps5-V1.8.1</title>
-      <link/>
-      <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
-      <pubDate>zftpd</pubDate>
     </item>
     <item>
       <title>Zftpd-Ps5-Zhttp-V1.8.0</title>
@@ -737,16 +749,22 @@
       <pubDate>zftpd</pubDate>
     </item>
     <item>
+      <title>Zftpd-Ps5-Zhttp-V1.9.0-Beta</title>
+      <link/>
+      <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
+      <pubDate>zftpd</pubDate>
+    </item>
+    <item>
+      <title>Zftpd-Ps5-V1.9.0-Beta</title>
+      <link/>
+      <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
+      <pubDate>zftpd</pubDate>
+    </item>
+    <item>
       <title>Nuvio-Ps5 V1.8.0</title>
       <link/>
       <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
       <pubDate>Nuvio-PS5</pubDate>
-    </item>
-    <item>
-      <title>Np-Fake-Signin-Ps5</title>
-      <link/>
-      <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
-      <pubDate>np-fake-signin</pubDate>
     </item>
     <item>
       <title>Web-File-Mgr-V1.15</title>
@@ -827,12 +845,6 @@
       <pubDate>ps5-web-file-manager</pubDate>
     </item>
     <item>
-      <title>Elf Arsenal V1.6.23</title>
-      <link/>
-      <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
-      <pubDate>ELF_Arsenal</pubDate>
-    </item>
-    <item>
       <title>Kura V1.6.60</title>
       <link/>
       <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
@@ -843,18 +855,6 @@
       <link/>
       <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
       <pubDate>PoorDS4</pubDate>
-    </item>
-    <item>
-      <title>Garlic-Worker V1.6.6</title>
-      <link/>
-      <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
-      <pubDate>garlic-worker</pubDate>
-    </item>
-    <item>
-      <title>Garlic-Savemgr V2.0</title>
-      <link/>
-      <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
-      <pubDate>garlic-savemgr</pubDate>
     </item>
     <item>
       <title>Ps5X360 V0.5.7</title>

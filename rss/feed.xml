@@ -17,6 +17,18 @@
       <pubDate>v1.0</pubDate>
     </item>
     <item>
+      <title>[Payloads] Garlic-Savemgr V2.0</title>
+      <link/>
+      <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
+      <pubDate>garlic-savemgr</pubDate>
+    </item>
+    <item>
+      <title>[Payloads] Garlic-Worker V1.6.6</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_saves/garlic-worker/v1.6.6/garlic-worker_v1.6.6.elf</link>
+      <description>Garlic worker payload component.</description>
+      <pubDate>v1.6.6</pubDate>
+    </item>
+    <item>
       <title>[Payloads] Savemnt-Offset-Dumper V1.0.0</title>
       <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_saves/savemnt-offset-dumper/1.0.0/savemnt-offset-dumper_v1.0.0.elf</link>
       <description>Offset dumper for save mounting utilities.</description>
@@ -215,16 +227,16 @@
       <pubDate>v1.2.0</pubDate>
     </item>
     <item>
-      <title>[Payloads] Zftpd-Ps5-Zhttp-V1.9.0-Beta</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_server/zftpd/v1.9.0-beta/zftpd-ps5-zhttp-v1.9.0-beta.elf</link>
+      <title>[Payloads] Zftpd-Ps5-Zhttp-V1.8.1</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_server/zftpd/v1.8.1/zftpd-ps5-zhttp-v1.8.1.elf</link>
       <description>FTP server payload for PS5. Port: 21</description>
-      <pubDate>v1.9.0-beta</pubDate>
+      <pubDate>v1.8.1</pubDate>
     </item>
     <item>
-      <title>[Payloads] Zftpd-Ps5-V1.9.0-Beta</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_server/zftpd/v1.9.0-beta/zftpd-ps5-v1.9.0-beta.elf</link>
+      <title>[Payloads] Zftpd-Ps5-V1.8.1</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_server/zftpd/v1.8.1/zftpd-ps5-v1.8.1.elf</link>
       <description>FTP server payload for PS5. Port: 21</description>
-      <pubDate>v1.9.0-beta</pubDate>
+      <pubDate>v1.8.1</pubDate>
     </item>
     <item>
       <title>[Payloads] Elfldr V0.28</title>
@@ -467,6 +479,12 @@
       <pubDate>v1.2.9</pubDate>
     </item>
     <item>
+      <title>[Payloads] Np-Fake-Signin-Ps5</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/PS5_Activation/np-fake-signin/v1.4/np-fake-signin-ps5.elf</link>
+      <description>Fake activate PS5 without PSN.</description>
+      <pubDate>v1.4</pubDate>
+    </item>
+    <item>
       <title>[Payloads] Ps5-Fan-Control V0.3</title>
       <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_fan/ps5-fan-control/v0.3/ps5-fan-control_v0.3.elf</link>
       <description>Small PS5 daemon payload ELF that sets the system fan temperature.</description>
@@ -581,6 +599,12 @@
       <pubDate>v0.6.6</pubDate>
     </item>
     <item>
+      <title>[Payloads] Elf Arsenal V1.6.23</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_hen_loader/ELF_Arsenal/v1.6.23/ELF_Arsenal_v1.6.23.elf</link>
+      <description>Boîte à outils regroupant une collection complète de payloads utilitaires pour les consoles jailbreakées.</description>
+      <pubDate>v1.6.23</pubDate>
+    </item>
+    <item>
       <title>[Payloads] Pizza-Hen V2.00</title>
       <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_hen_loader/PIZZA-HEN/v2.00/PIZZA-HEN_v2.00.elf</link>
       <description>PIZZA HEN is an experimental all-in-one PS5 homebrew environment.</description>
@@ -600,9 +624,9 @@
     </item>
     <item>
       <title>[Payloads] Prosperomgr</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_hen_loader/ProsperoMgr/v1.2.1/ProsperoMgr.elf</link>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_hen_loader/ProsperoMgr/v1.2.2/ProsperoMgr.elf</link>
       <description>A Web-Based All-In-One homebrew manager for your PlayStation 5</description>
-      <pubDate>v1.2.1</pubDate>
+      <pubDate>v1.2.2</pubDate>
     </item>
     <item>
       <title>[Payloads] Chronicloader-Ps5-Payload V0.1</title>
@@ -651,18 +675,6 @@
       <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_linux/ps5-linux-loader/v2.5/ps5-linux-loader_v2.5.elf</link>
       <description>Linux loader payload for the PS5.</description>
       <pubDate>v2.5</pubDate>
-    </item>
-    <item>
-      <title>[Payloads] Zftpd-Ps5-Zhttp-V1.8.1</title>
-      <link/>
-      <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
-      <pubDate>zftpd</pubDate>
-    </item>
-    <item>
-      <title>[Payloads] Zftpd-Ps5-V1.8.1</title>
-      <link/>
-      <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
-      <pubDate>zftpd</pubDate>
     </item>
     <item>
       <title>[Payloads] Zftpd-Ps5-Zhttp-V1.8.0</title>
@@ -737,16 +749,22 @@
       <pubDate>zftpd</pubDate>
     </item>
     <item>
+      <title>[Payloads] Zftpd-Ps5-Zhttp-V1.9.0-Beta</title>
+      <link/>
+      <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
+      <pubDate>zftpd</pubDate>
+    </item>
+    <item>
+      <title>[Payloads] Zftpd-Ps5-V1.9.0-Beta</title>
+      <link/>
+      <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
+      <pubDate>zftpd</pubDate>
+    </item>
+    <item>
       <title>[Payloads] Nuvio-Ps5 V1.8.0</title>
       <link/>
       <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
       <pubDate>Nuvio-PS5</pubDate>
-    </item>
-    <item>
-      <title>[Payloads] Np-Fake-Signin-Ps5</title>
-      <link/>
-      <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
-      <pubDate>np-fake-signin</pubDate>
     </item>
     <item>
       <title>[Payloads] Web-File-Mgr-V1.15</title>
@@ -827,12 +845,6 @@
       <pubDate>ps5-web-file-manager</pubDate>
     </item>
     <item>
-      <title>[Payloads] Elf Arsenal V1.6.23</title>
-      <link/>
-      <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
-      <pubDate>ELF_Arsenal</pubDate>
-    </item>
-    <item>
       <title>[Payloads] Kura V1.6.60</title>
       <link/>
       <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
@@ -843,18 +855,6 @@
       <link/>
       <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
       <pubDate>PoorDS4</pubDate>
-    </item>
-    <item>
-      <title>[Payloads] Garlic-Worker V1.6.6</title>
-      <link/>
-      <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
-      <pubDate>garlic-worker</pubDate>
-    </item>
-    <item>
-      <title>[Payloads] Garlic-Savemgr V2.0</title>
-      <link/>
-      <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
-      <pubDate>garlic-savemgr</pubDate>
     </item>
     <item>
       <title>[Payloads] Ps5X360 V0.5.7</title>
@@ -1244,7 +1244,7 @@
       <title>[ProsperoStore] Playden</title>
       <link>https://github.com/leolobato/playden-ps5</link>
       <description>Plays your Steam games on the PS5: sign in to Steam, download your Windows games and run each one through Wine as its own title.</description>
-      <pubDate>0.14.0-beta.9</pubDate>
+      <pubDate>0.14.0</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] Playmuth</title>
@@ -1346,13 +1346,13 @@
       <title>[ProsperoStore] BlackBox</title>
       <link>https://github.com/D3ATHLY/blackbox</link>
       <description>BlackBox is a homebrew storefront and download manager developed for PS5 consoles.</description>
-      <pubDate>2.1.9</pubDate>
+      <pubDate>2.2.0</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] NextPort Store</title>
       <link>https://github.com/youss17x/nextport-store</link>
       <description>NextPort Store is a native PS5 homebrew storefront and download manager.</description>
-      <pubDate>1.0.3</pubDate>
+      <pubDate>1.0.4</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] SymphonyStation5</title>
@@ -1742,7 +1742,7 @@
       <title>[ProsperoStore] ApazPlayer</title>
       <link>https://github.com/apazplayertv/apazplayer-ps5</link>
       <description>Fast native 4K 60fps IPTV player (M3U/Xtream) for PS5 (FW 4.xx–14.42) — 11 languages, EPG, VOD &amp; 1-scan QR setup.</description>
-      <pubDate>1.0.42</pubDate>
+      <pubDate>1.0.46</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] ProsperoBlox</title>
@@ -1796,13 +1796,13 @@
       <title>[ProsperoStore] RDR2 PS5 Port</title>
       <link>https://github.com/theghostonline1/RDR2-PS5-PORT</link>
       <description>Red Dead Redemption 2 built for PS5: 60 fps, adaptive triggers and a story mode menu. Free, unofficial mod for your own copy of Red Dead Redemption 2 (PS4)</description>
-      <pubDate>1.0.0</pubDate>
+      <pubDate>1.1.0</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] RecompStore</title>
       <link>https://github.com/elripalda/RecompStore</link>
       <description>RecompStore: the free homebrew app store for jailbroken PS5. Installs and updates recompiled game ports, emulators, apps and tools from the console. Bring your own disc.</description>
-      <pubDate>4.0.1</pubDate>
+      <pubDate>4.0.2</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] Xerenge (Burnout Revenge)</title>
@@ -1850,7 +1850,7 @@
       <title>[ProsperoStore] Conker's Bad Fur Day Recompiled</title>
       <link>https://github.com/DevOldSchool/conkers-bfd-recomp-ps</link>
       <description>Native recompilation of Conker’s Bad Fur Day for PS5, with widescreen, online multiplayer, and more. Requires your own ROM.</description>
-      <pubDate>00.001.004</pubDate>
+      <pubDate>00.001.005</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] Capy Mobile</title>
@@ -2204,7 +2204,7 @@
       <title>[ProsperoStore] Second Coat: London</title>
       <link>https://github.com/SecondCoat/second-coat-london</link>
       <description>The Getaway (PS2) remastered with modern graphics, reworked controls and driving, mods and online free roam; you bring your own disc image.</description>
-      <pubDate>0.6.3</pubDate>
+      <pubDate>0.7.0</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] Mariachii</title>
@@ -2264,7 +2264,7 @@
       <title>[ProsperoStore] Homebrew UI Lab</title>
       <link>https://github.com/BlackBearRevived/ps5-homebrew-ui</link>
       <description>Explore themes and animated widgets for PS5 homebrew apps with your controller, from browsing the Cinema Library shelves to picking a country on the World Atlas.</description>
-      <pubDate>1.000.020</pubDate>
+      <pubDate>1.000.090</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] Surround Sound Studio</title>
@@ -2276,7 +2276,7 @@
       <title>[ProsperoStore] Padrino Store</title>
       <link>https://github.com/B4ckd0orl/Padrino-Store</link>
       <description>Padrino Store es una aplicación homebrew para PS5.</description>
-      <pubDate>1.73</pubDate>
+      <pubDate>1.80</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] EarthRitu</title>
@@ -2672,7 +2672,7 @@
       <title>[ProsperoStore] Ghost VR</title>
       <link>https://github.com/theghostonline1/Ghost-VR</link>
       <description>PS4 PS VR, PC VR, flat PC and Quest games on PS VR2, from one app on the PS5.</description>
-      <pubDate>1.4.12</pubDate>
+      <pubDate>1.4.13</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] Ghost Launcher</title>
@@ -3044,7 +3044,7 @@
       <title>[ProsperoStore] New Blitz 2027</title>
       <link>https://github.com/blitzrecomp/newblitz</link>
       <description>Native PS5 port of New Blitz 2027, a recompilation of NFL Blitz 2000 (N64). Needs your own USA v1.1 ROM; no game data included. 1.0.2 was tested on a PS5; newer builds aren't yet. Testers wanted!</description>
-      <pubDate>v1.1.5</pubDate>
+      <pubDate>v1.1.6</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] Hand in Hand</title>

@@ -1,5 +1,29 @@
 # 📜 Journal des Mises à Jour (Changelog)
 
+## Build du 27/12/2026 à 04:37
+* **PAYLOADS**
+  * `Garlic-Worker V1.6.6` (v1.6.6) - *Mise à jour (Précédent: garlic-worker)*
+  * `Zftpd-Ps5-Zhttp-V1.8.1` (v1.8.1) - *Mise à jour (Précédent: zftpd)*
+  * `Zftpd-Ps5-V1.8.1` (v1.8.1) - *Mise à jour (Précédent: zftpd)*
+  * `Np-Fake-Signin-Ps5` (v1.4) - *Mise à jour (Précédent: np-fake-signin)*
+  * `Elf Arsenal V1.6.23` (v1.6.23) - *Mise à jour (Précédent: ELF_Arsenal)*
+  * `Prosperomgr` (v1.2.2) - *Mise à jour (Précédent: v1.2.1)*
+  * `Zftpd-Ps5-Zhttp-V1.9.0-Beta` (zftpd) - *Mise à jour (Précédent: v1.9.0-beta)*
+  * `Zftpd-Ps5-V1.9.0-Beta` (zftpd) - *Mise à jour (Précédent: v1.9.0-beta)*
+* **HOMEBREW_PAGE**
+  * `Playden` (0.14.0) - *Mise à jour (Précédent: 0.14.0-beta.9)*
+  * `BlackBox` (2.2.0) - *Mise à jour (Précédent: 2.1.9)*
+  * `NextPort Store` (1.0.4) - *Mise à jour (Précédent: 1.0.3)*
+  * `ApazPlayer` (1.0.46) - *Mise à jour (Précédent: 1.0.42)*
+  * `RDR2 PS5 Port` (1.1.0) - *Mise à jour (Précédent: 1.0.0)*
+  * `RecompStore` (4.0.2) - *Mise à jour (Précédent: 4.0.1)*
+  * `Conker's Bad Fur Day Recompiled` (00.001.005) - *Mise à jour (Précédent: 00.001.004)*
+  * `Second Coat: London` (0.7.0) - *Mise à jour (Précédent: 0.6.3)*
+  * `Homebrew UI Lab` (1.000.090) - *Mise à jour (Précédent: 1.000.020)*
+  * `Padrino Store` (1.80) - *Mise à jour (Précédent: 1.73)*
+  * `Ghost VR` (1.4.13) - *Mise à jour (Précédent: 1.4.12)*
+  * `New Blitz 2027` (v1.1.6) - *Mise à jour (Précédent: v1.1.5)*
+
 ## Build du 26/12/2026 à 21:44
 * **PAYLOADS**
   * `Zftpd-Ps5-Zhttp-V1.9.0-Beta` (v1.9.0-beta) - *Nouveau*

@@ -24,6 +24,26 @@
       "source": "https://github.com/hgr9519/ps5-wallpaper-modd/releases"
     },
     {
+      "name": "Garlic-Savemgr V2.0",
+      "filename": "garlic-savemgr_v2.0.elf",
+      "url": "",
+      "local_path": "payloads/ps5_saves/garlic-savemgr/v2.0/garlic-savemgr_v2.0.elf",
+      "description": "Récupéré depuis le stockage local (Interne / Fallback)",
+      "version": "garlic-savemgr",
+      "checksum": "805902a1ef3d54854850518b11602e0ab973192e0338fc30b28a3a9e4aae5be6"
+    },
+    {
+      "name": "Garlic-Worker V1.6.6",
+      "filename": "garlic-worker_v1.6.6.elf",
+      "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_saves/garlic-worker/v1.6.6/garlic-worker_v1.6.6.elf",
+      "local_path": "payloads/ps5_saves/garlic-worker/v1.6.6/garlic-worker_v1.6.6.elf",
+      "description": "Garlic worker payload component.",
+      "version": "v1.6.6",
+      "category": "PS5 Saves",
+      "checksum": "4dc08204d76809500037bdecb4050c61bbdd210396cee5c4b08692e898253660",
+      "source": "https://git.etawen.dev/earthonion/garlic-worker/releases"
+    },
+    {
       "name": "Savemnt-Offset-Dumper V1.0.0",
       "filename": "savemnt-offset-dumper_v1.0.0.elf",
       "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_saves/savemnt-offset-dumper/1.0.0/savemnt-offset-dumper_v1.0.0.elf",
@@ -385,25 +405,25 @@
       "source": "https://github.com/ps4macedo/instalador-host-psm-poop2jb/releases"
     },
     {
-      "name": "Zftpd-Ps5-Zhttp-V1.9.0-Beta",
-      "filename": "zftpd-ps5-zhttp-v1.9.0-beta.elf",
-      "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_server/zftpd/v1.9.0-beta/zftpd-ps5-zhttp-v1.9.0-beta.elf",
-      "local_path": "payloads/ps5_server/zftpd/v1.9.0-beta/zftpd-ps5-zhttp-v1.9.0-beta.elf",
+      "name": "Zftpd-Ps5-Zhttp-V1.8.1",
+      "filename": "zftpd-ps5-zhttp-v1.8.1.elf",
+      "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_server/zftpd/v1.8.1/zftpd-ps5-zhttp-v1.8.1.elf",
+      "local_path": "payloads/ps5_server/zftpd/v1.8.1/zftpd-ps5-zhttp-v1.8.1.elf",
       "description": "FTP server payload for PS5. Port: 21",
-      "version": "v1.9.0-beta",
+      "version": "v1.8.1",
       "category": "PS5 Server",
-      "checksum": "902f46a9593dcd3ed3b2531ef192dc03b1d2aef8d810b68f424ba43104742382",
+      "checksum": "8e3dcf4aa3b18325d5f6ced2eaa2ae90f3d076406d56f201c31479648338a269",
       "source": "https://github.com/seregonwar/zftpd/releases"
     },
     {
-      "name": "Zftpd-Ps5-V1.9.0-Beta",
-      "filename": "zftpd-ps5-v1.9.0-beta.elf",
-      "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_server/zftpd/v1.9.0-beta/zftpd-ps5-v1.9.0-beta.elf",
-      "local_path": "payloads/ps5_server/zftpd/v1.9.0-beta/zftpd-ps5-v1.9.0-beta.elf",
+      "name": "Zftpd-Ps5-V1.8.1",
+      "filename": "zftpd-ps5-v1.8.1.elf",
+      "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_server/zftpd/v1.8.1/zftpd-ps5-v1.8.1.elf",
+      "local_path": "payloads/ps5_server/zftpd/v1.8.1/zftpd-ps5-v1.8.1.elf",
       "description": "FTP server payload for PS5. Port: 21",
-      "version": "v1.9.0-beta",
+      "version": "v1.8.1",
       "category": "PS5 Server",
-      "checksum": "66ef0c05698533e80e0bff4e747d616c55ae6495d5324361431f9a9b27e570d9",
+      "checksum": "9765b248051c3a4a73f895cf651f8e71032b9ed1514ba3b1415e4b8b9b2d6418",
       "source": "https://github.com/seregonwar/zftpd/releases"
     },
     {
@@ -764,7 +784,7 @@
       "description": "Connect your Bluetooth controllers to your PS5 console.",
       "version": "Source-Fixe",
       "category": "PS5 Pad Utility",
-      "checksum": "67570850e8770b9734140c3435aa6928ae00c25c840694dd40ea3c2e54962798",
+      "checksum": "72bbd172cb3ca83d3455f21444fe92d279ba22bbf58dbb286303ded3667531c1",
       "source": "https://github.com/nexgen999/evoX-CoreOS/blob/main/internal/payloads/ps5_pad_utility/AnyPad-PS5/v0.6.0/AnyPad-PS5_v0.6.0.elf"
     },
     {
@@ -841,6 +861,17 @@
       "category": "PS5 Pkg Tool",
       "checksum": "6946d52c6c04a3f43d3141a505394ba8e0c6923f17fe471054e11567c9a526c7",
       "source": "https://github.com/Loopayeh/pkg-sender/releases"
+    },
+    {
+      "name": "Np-Fake-Signin-Ps5",
+      "filename": "np-fake-signin-ps5.elf",
+      "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/PS5_Activation/np-fake-signin/v1.4/np-fake-signin-ps5.elf",
+      "local_path": "payloads/PS5_Activation/np-fake-signin/v1.4/np-fake-signin-ps5.elf",
+      "description": "Fake activate PS5 without PSN.",
+      "version": "v1.4",
+      "category": "PS5 Activation",
+      "checksum": "9ec8562b3e3f6508071e280037e225371d8a6c297e74b8ae4d240e357ee38eca",
+      "source": "https://git.etawen.dev/earthonion/np-fake-signin/releases"
     },
     {
       "name": "Ps5-Fan-Control V0.3",
@@ -1050,6 +1081,17 @@
       "source": "https://github.com/itsPLK/ps5-payload-manager/releases"
     },
     {
+      "name": "Elf Arsenal V1.6.23",
+      "filename": "ELF_Arsenal_v1.6.23.elf",
+      "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_hen_loader/ELF_Arsenal/v1.6.23/ELF_Arsenal_v1.6.23.elf",
+      "local_path": "payloads/ps5_hen_loader/ELF_Arsenal/v1.6.23/ELF_Arsenal_v1.6.23.elf",
+      "description": "Boîte à outils regroupant une collection complète de payloads utilitaires pour les consoles jailbreakées.",
+      "version": "v1.6.23",
+      "category": "PS5 HEN Loader",
+      "checksum": "20cdb0979ce627aff8e684a4506e18390a72492d5e3aa15ecef0bfe1bca08bb5",
+      "source": "https://git.etawen.dev/soniciso/elf-arsenal/releases"
+    },
+    {
       "name": "Pizza-Hen V2.00",
       "filename": "PIZZA-HEN_v2.00.elf",
       "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_hen_loader/PIZZA-HEN/v2.00/PIZZA-HEN_v2.00.elf",
@@ -1083,12 +1125,12 @@
     {
       "name": "Prosperomgr",
       "filename": "ProsperoMgr.elf",
-      "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_hen_loader/ProsperoMgr/v1.2.1/ProsperoMgr.elf",
-      "local_path": "payloads/ps5_hen_loader/ProsperoMgr/v1.2.1/ProsperoMgr.elf",
+      "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_hen_loader/ProsperoMgr/v1.2.2/ProsperoMgr.elf",
+      "local_path": "payloads/ps5_hen_loader/ProsperoMgr/v1.2.2/ProsperoMgr.elf",
       "description": "A Web-Based All-In-One homebrew manager for your PlayStation 5",
-      "version": "v1.2.1",
+      "version": "v1.2.2",
       "category": "PS5 HEN Loader",
-      "checksum": "f9240e53ac5f035b36fb6eca2845dd49827eddfb133d1bbb2810b1a025db9c5b",
+      "checksum": "642e132dbd4323a259a42278d32fd4f6ff8d3d74058b339ac689b5df998fb1b1",
       "source": "https://github.com/notmaj0r/ProsperoMgr/releases"
     },
     {
@@ -1178,24 +1220,6 @@
       "category": "PS5 Linux",
       "checksum": "9fc48733077145d1d204a4c9cdb879baaab1e711a604dd73af0dd4a807d6bc49",
       "source": "https://github.com/ps5-linux/ps5-linux-loader/releases"
-    },
-    {
-      "name": "Zftpd-Ps5-Zhttp-V1.8.1",
-      "filename": "zftpd-ps5-zhttp-v1.8.1.elf",
-      "url": "",
-      "local_path": "payloads/ps5_server/zftpd/v1.8.1/zftpd-ps5-zhttp-v1.8.1.elf",
-      "description": "Récupéré depuis le stockage local (Interne / Fallback)",
-      "version": "zftpd",
-      "checksum": "8e3dcf4aa3b18325d5f6ced2eaa2ae90f3d076406d56f201c31479648338a269"
-    },
-    {
-      "name": "Zftpd-Ps5-V1.8.1",
-      "filename": "zftpd-ps5-v1.8.1.elf",
-      "url": "",
-      "local_path": "payloads/ps5_server/zftpd/v1.8.1/zftpd-ps5-v1.8.1.elf",
-      "description": "Récupéré depuis le stockage local (Interne / Fallback)",
-      "version": "zftpd",
-      "checksum": "9765b248051c3a4a73f895cf651f8e71032b9ed1514ba3b1415e4b8b9b2d6418"
     },
     {
       "name": "Zftpd-Ps5-Zhttp-V1.8.0",
@@ -1306,6 +1330,24 @@
       "checksum": "caf533bcb114d9ac6f9f8e80704d1574fc47b1860ba4c9be2febce7b13531bfb"
     },
     {
+      "name": "Zftpd-Ps5-Zhttp-V1.9.0-Beta",
+      "filename": "zftpd-ps5-zhttp-v1.9.0-beta.elf",
+      "url": "",
+      "local_path": "payloads/ps5_server/zftpd/v1.9.0-beta/zftpd-ps5-zhttp-v1.9.0-beta.elf",
+      "description": "Récupéré depuis le stockage local (Interne / Fallback)",
+      "version": "zftpd",
+      "checksum": "902f46a9593dcd3ed3b2531ef192dc03b1d2aef8d810b68f424ba43104742382"
+    },
+    {
+      "name": "Zftpd-Ps5-V1.9.0-Beta",
+      "filename": "zftpd-ps5-v1.9.0-beta.elf",
+      "url": "",
+      "local_path": "payloads/ps5_server/zftpd/v1.9.0-beta/zftpd-ps5-v1.9.0-beta.elf",
+      "description": "Récupéré depuis le stockage local (Interne / Fallback)",
+      "version": "zftpd",
+      "checksum": "66ef0c05698533e80e0bff4e747d616c55ae6495d5324361431f9a9b27e570d9"
+    },
+    {
       "name": "Nuvio-Ps5 V1.8.0",
       "filename": "Nuvio-PS5_v1.8.0.elf",
       "url": "",
@@ -1313,15 +1355,6 @@
       "description": "Récupéré depuis le stockage local (Interne / Fallback)",
       "version": "Nuvio-PS5",
       "checksum": "2c4812fdf411116652db756a5bd563cb4934f9df76373f59bdba3ff25a79cc3b"
-    },
-    {
-      "name": "Np-Fake-Signin-Ps5",
-      "filename": "np-fake-signin-ps5.elf",
-      "url": "",
-      "local_path": "payloads/PS5_Activation/np-fake-signin/v1.4/np-fake-signin-ps5.elf",
-      "description": "Récupéré depuis le stockage local (Interne / Fallback)",
-      "version": "np-fake-signin",
-      "checksum": "9ec8562b3e3f6508071e280037e225371d8a6c297e74b8ae4d240e357ee38eca"
     },
     {
       "name": "Web-File-Mgr-V1.15",
@@ -1441,15 +1474,6 @@
       "checksum": "409145ec9a1c338ecb5f6f917c3b057c4ba48bfae2e86d621e19dda7ac129bd3"
     },
     {
-      "name": "Elf Arsenal V1.6.23",
-      "filename": "ELF_Arsenal_v1.6.23.elf",
-      "url": "",
-      "local_path": "payloads/ps5_hen_loader/ELF_Arsenal/v1.6.23/ELF_Arsenal_v1.6.23.elf",
-      "description": "Récupéré depuis le stockage local (Interne / Fallback)",
-      "version": "ELF_Arsenal",
-      "checksum": "20cdb0979ce627aff8e684a4506e18390a72492d5e3aa15ecef0bfe1bca08bb5"
-    },
-    {
       "name": "Kura V1.6.60",
       "filename": "Kura_v1.6.60.elf",
       "url": "",
@@ -1466,24 +1490,6 @@
       "description": "Récupéré depuis le stockage local (Interne / Fallback)",
       "version": "PoorDS4",
       "checksum": "e1b9f257f51678a977edaeafd4ca1f8a03e9df0afda7d5dd84435841fa20795d"
-    },
-    {
-      "name": "Garlic-Worker V1.6.6",
-      "filename": "garlic-worker_v1.6.6.elf",
-      "url": "",
-      "local_path": "payloads/ps5_saves/garlic-worker/v1.6.6/garlic-worker_v1.6.6.elf",
-      "description": "Récupéré depuis le stockage local (Interne / Fallback)",
-      "version": "garlic-worker",
-      "checksum": "1755571e888cd14a6ca2d9474671f2d3530ad4431da934f2441352eaeded9db5"
-    },
-    {
-      "name": "Garlic-Savemgr V2.0",
-      "filename": "garlic-savemgr_v2.0.elf",
-      "url": "",
-      "local_path": "payloads/ps5_saves/garlic-savemgr/v2.0/garlic-savemgr_v2.0.elf",
-      "description": "Récupéré depuis le stockage local (Interne / Fallback)",
-      "version": "garlic-savemgr",
-      "checksum": "805902a1ef3d54854850518b11602e0ab973192e0338fc30b28a3a9e4aae5be6"
     },
     {
       "name": "Ps5X360 V0.5.7",
