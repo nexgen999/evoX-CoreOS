@@ -50,13 +50,13 @@
       <title>PS5Term</title>
       <link>https://github.com/phantomptr/ps5term</link>
       <description>Terminal for jailbroken PS5: a built-in shell, SSH and SFTP, optional Alpine or Ubuntu Linux, and PS5 programs. Controller, keyboard or mouse.</description>
-      <pubDate>00.001.009</pubDate>
+      <pubDate>00.001.010</pubDate>
     </item>
     <item>
       <title>PS5Upload Play</title>
       <link>https://github.com/phantomptr/ps5upload</link>
       <description>Play a friend's PS5 game on your own PS5 with your controller. Open or join Play Rooms, chat and talk with the room, and set up Remote Play from the couch.</description>
-      <pubDate>14.0.10</pubDate>
+      <pubDate>14.0.12</pubDate>
     </item>
     <item>
       <title>Zork I-II-III</title>
@@ -146,7 +146,7 @@
       <title>NextPort Store</title>
       <link>https://github.com/youss17x/nextport-store</link>
       <description>NextPort Store is a native PS5 homebrew storefront and download manager.</description>
-      <pubDate>1.0.7</pubDate>
+      <pubDate>1.0.10</pubDate>
     </item>
     <item>
       <title>SymphonyStation5</title>
@@ -476,7 +476,7 @@
       <title>Stremio</title>
       <link>https://github.com/Sp9nky/unofficial-stremio-ps5-port</link>
       <description>Unofficial Stremio client for the PS5</description>
-      <pubDate>1.3.1</pubDate>
+      <pubDate>1.4</pubDate>
     </item>
     <item>
       <title>Pulsar</title>
@@ -535,8 +535,14 @@
     <item>
       <title>ApazPlayer</title>
       <link>https://github.com/apazplayertv/apazplayer-ps5</link>
-      <description>Native 4K 60fps HDR10/HLG/DV5 IPTV player (M3U/Xtream) for PS5 (FW 4.xx–14.42) — 5 full-app themes, EPG, catch-up, Multiview, 11 languages, QR setup &amp; update pill.</description>
-      <pubDate>1.0.48</pubDate>
+      <description>Fast native 4K 60fps IPTV player (M3U/Xtream) for PS5 (FW 4.xx–14.42) — 13 languages, 8 themes, EPG, VOD &amp; 1-scan QR setup.</description>
+      <pubDate>1.0.53</pubDate>
+    </item>
+    <item>
+      <title>GNU FreeDink</title>
+      <link>https://github.com/Aykoth/freedink-ps5</link>
+      <description>Native PS5 port of GNU FreeDink, the free engine for Dink Smallwood, with HD menus, add-on quests and separate saves. Requires your own copy of the game.</description>
+      <pubDate>v0.9.0</pubDate>
     </item>
     <item>
       <title>ProsperoBlox</title>
@@ -590,7 +596,7 @@
       <title>RDR2 PS5 Port</title>
       <link>https://github.com/theghostonline1/RDR2-PS5-PORT</link>
       <description>Red Dead Redemption 2 built for PS5: 60 fps, adaptive triggers and a story mode menu. Free, unofficial mod for your own copy of Red Dead Redemption 2 (PS4)</description>
-      <pubDate>1.1.0</pubDate>
+      <pubDate>1.1.2</pubDate>
     </item>
     <item>
       <title>RecompStore</title>
@@ -905,6 +911,12 @@
       <pubDate>1.0.0</pubDate>
     </item>
     <item>
+      <title>Ultimate IPTV</title>
+      <link>https://github.com/larsoss/ultimateiptv-ps5</link>
+      <description>IPTV player for your own M3U or Xtream playlist, with TV guide, catch-up and Trakt sync across devices. Contains no channels. Free for 3 days, then a paid licence.</description>
+      <pubDate>0.6.6</pubDate>
+    </item>
+    <item>
       <title>Breath of the Wild VR</title>
       <link>https://github.com/Papyszoo/botw-bettervr-ps5</link>
       <description>Plays your Breath of the Wild dump in VR on PS VR2 with the Sense controllers: Crementif's BetterVR 1.0.3 running in Cemu on the console itself, no PC (firmware 5.50, 7.61, 8.40, 9.00, 10.00...</description>
@@ -915,6 +927,12 @@
       <link>https://github.com/felipemelchior/driftcheck5</link>
       <description>Controller tester: live sticks with circularity, a rest test that measures stick drift and suggests a deadzone, triggers, buttons, touchpad and motion sensors.</description>
       <pubDate>01.000.000</pubDate>
+    </item>
+    <item>
+      <title>Nuvio RS</title>
+      <link>https://github.com/mutexfs/nuvio-rs-ps5</link>
+      <description>Unofficial native port of Nuvio TV for jailbroken PS5, written in Rust and C, with its own interface instead of the PS5 browser, 4K HDR playback and USB files.</description>
+      <pubDate>0.14.5</pubDate>
     </item>
     <item>
       <title>ProsperoStore</title>
@@ -1136,7 +1154,7 @@
       <title>Mortalfin</title>
       <link>https://github.com/mortaljinx/mortalfin</link>
       <description>A native Jellyfin client for the PS5 with a cover-wheel interface, HDR and surround sound passthrough. Beta.</description>
-      <pubDate>1.0.1</pubDate>
+      <pubDate>1.0.2</pubDate>
     </item>
     <item>
       <title>Seedee5</title>
@@ -1238,7 +1256,7 @@
       <title>OGBox</title>
       <link>https://github.com/Press5elect/OGBox</link>
       <description>XBOX emulator for PS5</description>
-      <pubDate>1.1.6</pubDate>
+      <pubDate>1.1.7</pubDate>
     </item>
     <item>
       <title>PS5 Browser</title>
@@ -1279,8 +1297,8 @@
     <item>
       <title>Squid2Recomp</title>
       <link>https://github.com/MochiKernel/Squid2Recomp</link>
-      <description>Unofficial PS5 port of Splatoon Raiders for Nintendo Switch 2. The store installs a guide; you build the game on a computer from your own dump (1.1.1).</description>
-      <pubDate>0.1.1-beta</pubDate>
+      <description>Unofficial PS5 port of Splatoon Raiders for Nintendo Switch 2. Install Mochi Builder too: it builds the game's code on the PS5 from your own dump (1.1.1).</description>
+      <pubDate>0.2.0-beta</pubDate>
     </item>
     <item>
       <title>PS5SX3</title>
@@ -1403,6 +1421,12 @@
       <pubDate>01.000.000</pubDate>
     </item>
     <item>
+      <title>PRISM</title>
+      <link>https://github.com/m7md301/PRISM</link>
+      <description>PRISM: Stable Diffusion, SDXL and FLUX image generation on the PS5 GPU, with a web UI, A1111 and OpenAI compatible APIs and a built-in model downloader.</description>
+      <pubDate>2.2.3</pubDate>
+    </item>
+    <item>
       <title>NFS Black Box</title>
       <link>https://github.com/lavavex/nfs-blackbox-ps5</link>
       <description>Black Box's Need for Speed games as homebrew apps on a jailbroken PS5, through prospero-win (bring your own copy).</description>
@@ -1448,7 +1472,7 @@
       <title>Ghost Stream</title>
       <link>https://github.com/theghostonline1/Ghost-Stream</link>
       <description>Stream your PS5 to a PC, a Mac or OBS with the console's own encoder. Needs ps5stream-engine.elf from the GitHub release in Payload Manager. Tested on 13.60.</description>
-      <pubDate>1.0.1</pubDate>
+      <pubDate>1.0.2</pubDate>
     </item>
     <item>
       <title>Ghost Play</title>
@@ -1478,13 +1502,13 @@
       <title>Ghost VR</title>
       <link>https://github.com/theghostonline1/Ghost-VR</link>
       <description>PS4 PS VR, PC VR, flat PC and Quest games on PS VR2, from one app on the PS5.</description>
-      <pubDate>1.4.13</pubDate>
+      <pubDate>1.4.15</pubDate>
     </item>
     <item>
       <title>Ghost Launcher</title>
       <link>https://github.com/theghostonline1/Ghost-Launcher</link>
       <description>A homebrew store: every theghostonline app plus community homebrew, installed, updated, rolled back and opened from the console.</description>
-      <pubDate>2.0.2</pubDate>
+      <pubDate>2.0.3</pubDate>
     </item>
     <item>
       <title>Halo: Combat Evolved</title>
@@ -1580,7 +1604,7 @@
       <title>Alembic</title>
       <link>https://github.com/fthdgn-gh/Alembic</link>
       <description>Converts PS5 and PS4 packages and game dumps between FPKG, exFAT, FFPKG, FFPFS and FFPFSC images, on the console or with a PC, also on SMB, NFS, WebDAV and FTP servers.</description>
-      <pubDate>0.8.5</pubDate>
+      <pubDate>0.8.6</pubDate>
     </item>
     <item>
       <title>Cloud Play</title>
@@ -1778,7 +1802,7 @@
       <title>ProsperoCraft</title>
       <link>https://github.com/mateo-cogeanu/ProsperoCraft</link>
       <description>Minecraft Java runs natively on PS5 with a Native Java 25 Runtime. Java ownership required. GUI: mihawk-99/PS5_VKHomebrewUI; icons: MultiMC/Prism.</description>
-      <pubDate>01.000.330</pubDate>
+      <pubDate>01.000.339</pubDate>
     </item>
     <item>
       <title>Soul Calibur 2 (RO)</title>

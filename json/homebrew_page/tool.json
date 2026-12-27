@@ -32,15 +32,15 @@
     {
       "name": "PS5Term",
       "filename": "FAKE99260.zip",
-      "url": "https://github.com/phantomptr/ps5term/releases/download/00.001.009/PS5Term-00.001.009.zip",
-      "local_path": "downloads/apps/homebrew_page/tool/FAKE99260/00.001.009/FAKE99260.zip",
+      "url": "https://github.com/phantomptr/ps5term/releases/download/00.001.010/PS5Term-00.001.010.zip",
+      "local_path": "downloads/apps/homebrew_page/tool/FAKE99260/00.001.010/FAKE99260.zip",
       "description": "Terminal for jailbroken PS5: a built-in shell, SSH and SFTP, optional Alpine or Ubuntu Linux, and PS5 programs. Controller, keyboard or mouse.",
-      "version": "00.001.009",
+      "version": "00.001.010",
       "category": "Tools",
       "kind": "tool",
       "titleid": "FAKE99260",
       "author": "phantomptr",
-      "checksum": "df32d9e57b163c11a22f37262ab71aaf8ba8b2aa0e2badbf1b7671f69c37f872",
+      "checksum": "1888ace1b207b08f40e5c96071aff52f533d1a13f5a10bc5ccb729e3826d256e",
       "source": "https://github.com/phantomptr/ps5term"
     },
     {
@@ -312,15 +312,15 @@
     {
       "name": "RDR2 PS5 Port",
       "filename": "PPSA91899.zip",
-      "url": "https://github.com/theghostonline1/RDR2-PS5-PORT/releases/download/v1.1.0/RDR2-PS5-PORT-PPSA91899.zip",
-      "local_path": "downloads/apps/homebrew_page/tool/PPSA91899/1.1.0/PPSA91899.zip",
+      "url": "https://github.com/theghostonline1/RDR2-PS5-PORT/releases/download/v1.1.2/RDR2-PS5-PORT-PPSA91899.zip",
+      "local_path": "downloads/apps/homebrew_page/tool/PPSA91899/1.1.2/PPSA91899.zip",
       "description": "Red Dead Redemption 2 built for PS5: 60 fps, adaptive triggers and a story mode menu. Free, unofficial mod for your own copy of Red Dead Redemption 2 (PS4)",
-      "version": "1.1.0",
+      "version": "1.1.2",
       "category": "Tools",
       "kind": "tool",
       "titleid": "PPSA91899",
       "author": "theghostonline",
-      "checksum": "6d4f2e33d976cee031873a0b54b311e51e3524e1d54033abd9de6ceb38766348",
+      "checksum": "e37b89e2739edf3e8c246bb98d1c0ec1532764d0b1b06972089cc6361063721a",
       "source": "https://github.com/theghostonline1/RDR2-PS5-PORT"
     },
     {
@@ -660,6 +660,20 @@
       "source": "https://github.com/griches/PS5_ArtSwap"
     },
     {
+      "name": "PRISM",
+      "filename": "PPSA99377.zip",
+      "url": "https://github.com/m7md301/PRISM/releases/download/v2.2.3/PPSA99377.zip",
+      "local_path": "downloads/apps/homebrew_page/tool/PPSA99377/2.2.3/PPSA99377.zip",
+      "description": "PRISM: Stable Diffusion, SDXL and FLUX image generation on the PS5 GPU, with a web UI, A1111 and OpenAI compatible APIs and a built-in model downloader.",
+      "version": "2.2.3",
+      "category": "Tools",
+      "kind": "tool",
+      "titleid": "PPSA99377",
+      "author": "m7md301",
+      "checksum": "3142c0ad4755e1dae55f050541d7f42a7ea387825ce225766844285ac1ac2085",
+      "source": "https://github.com/m7md301/PRISM"
+    },
+    {
       "name": "Mochi Builder",
       "filename": "PPSA99436.zip",
       "url": "https://github.com/MochiKernel/MochiBuilder/releases/download/v0.1.0-beta/PPSA99436.zip",
@@ -802,15 +816,15 @@
     {
       "name": "Alembic",
       "filename": "PPSA99594.zip",
-      "url": "https://github.com/fthdgn-gh/Alembic/releases/download/v0.8.5/alembic-app-v0.8.5.zip",
-      "local_path": "downloads/apps/homebrew_page/tool/PPSA99594/0.8.5/PPSA99594.zip",
+      "url": "https://github.com/fthdgn-gh/Alembic/releases/download/v0.8.6/alembic-app-v0.8.6.zip",
+      "local_path": "downloads/apps/homebrew_page/tool/PPSA99594/0.8.6/PPSA99594.zip",
       "description": "Converts PS5 and PS4 packages and game dumps between FPKG, exFAT, FFPKG, FFPFS and FFPFSC images, on the console or with a PC, also on SMB, NFS, WebDAV and FTP servers.",
-      "version": "0.8.5",
+      "version": "0.8.6",
       "category": "Tools",
       "kind": "tool",
       "titleid": "PPSA99594",
       "author": "Fatih Doğan",
-      "checksum": "4a1231e53b9b300962b9bb1b322db12b0ac392ff7f58717b6ea852cbb478eccb",
+      "checksum": "0f65deb3097ca6afe6d85d6f57603d8e1c3f791fa200ebbe31e390edf6ef4c0b",
       "source": "https://github.com/fthdgn-gh/Alembic"
     },
     {

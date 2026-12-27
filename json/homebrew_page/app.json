@@ -18,15 +18,15 @@
     {
       "name": "PS5Upload Play",
       "filename": "FAKE99261.zip",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.10/PS5Upload-Play-FAKE99261-14.0.10.zip",
-      "local_path": "downloads/apps/homebrew_page/app/FAKE99261/14.0.10/FAKE99261.zip",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.12/PS5Upload-Play-FAKE99261-14.0.12.zip",
+      "local_path": "downloads/apps/homebrew_page/app/FAKE99261/14.0.12/FAKE99261.zip",
       "description": "Play a friend's PS5 game on your own PS5 with your controller. Open or join Play Rooms, chat and talk with the room, and set up Remote Play from the couch.",
-      "version": "14.0.10",
+      "version": "14.0.12",
       "category": "Apps",
       "kind": "app",
       "titleid": "FAKE99261",
       "author": "phantomptr",
-      "checksum": "912db16c85a6afe89d84c7b55b039a3896ee277c8cf3ba155a440039e02f9bd1",
+      "checksum": "22a5b03c9d5ab82a31720bdb880065e37c1664a1cd1558f5bdfa43a7b1b08f91",
       "source": "https://github.com/phantomptr/ps5upload"
     },
     {
@@ -116,15 +116,15 @@
     {
       "name": "NextPort Store",
       "filename": "PPSA13099.zip",
-      "url": "https://github.com/youss17x/nextport-store/releases/download/v1.0.7/PPSA13099-NextPort-Store-PS5-v1.0.7.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA13099/1.0.7/PPSA13099.zip",
+      "url": "https://github.com/youss17x/nextport-store/releases/download/v1.0.10/PPSA13099-NextPort-Store-PS5-v1.0.10.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA13099/1.0.10/PPSA13099.zip",
       "description": "NextPort Store is a native PS5 homebrew storefront and download manager.",
-      "version": "1.0.7",
+      "version": "1.0.10",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA13099",
       "author": "youss17x",
-      "checksum": "d382a6b3adf253cdabb142a1c5a051b3d2f6f8cb0c82c9598d38ae1823983db4",
+      "checksum": "7b7417fd5f9e19c5d990e25af17c160eb1781abfb72617cf581453b78f8344b6",
       "source": "https://github.com/youss17x/nextport-store"
     },
     {
@@ -312,15 +312,15 @@
     {
       "name": "Stremio",
       "filename": "PPSA77711.zip",
-      "url": "https://github.com/Sp9nky/unofficial-stremio-ps5-port/releases/download/v1.3.1/PPSA77711.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA77711/1.3.1/PPSA77711.zip",
+      "url": "https://github.com/Sp9nky/unofficial-stremio-ps5-port/releases/download/v1.4/PPSA77711.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA77711/1.4/PPSA77711.zip",
       "description": "Unofficial Stremio client for the PS5",
-      "version": "1.3.1",
+      "version": "1.4",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA77711",
       "author": "Argyris Vazaios",
-      "checksum": "dea6602c469fceca4c4a52bc08695312b70a21e73cd5f3bc908a12e4dbbc3a4c",
+      "checksum": "a24c0c7869f9e4a41eaf1ea852611e2a581d9a72f91706e840213e9b14731368",
       "source": "https://github.com/Sp9nky/unofficial-stremio-ps5-port"
     },
     {
@@ -410,15 +410,15 @@
     {
       "name": "ApazPlayer",
       "filename": "PPSA88127.zip",
-      "url": "https://github.com/apazplayertv/apazplayer-ps5/releases/download/v1.0.48/ApazPlayer-PS5-1.0.48-PPSA88127.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA88127/1.0.48/PPSA88127.zip",
-      "description": "Native 4K 60fps HDR10/HLG/DV5 IPTV player (M3U/Xtream) for PS5 (FW 4.xx–14.42) — 5 full-app themes, EPG, catch-up, Multiview, 11 languages, QR setup & update pill.",
-      "version": "1.0.48",
+      "url": "https://github.com/apazplayertv/apazplayer-ps5/releases/download/v1.0.53/ApazPlayer-PS5-1.0.53-PPSA88127.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA88127/1.0.53/PPSA88127.zip",
+      "description": "Fast native 4K 60fps IPTV player (M3U/Xtream) for PS5 (FW 4.xx–14.42) — 13 languages, 8 themes, EPG, VOD & 1-scan QR setup.",
+      "version": "1.0.53",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA88127",
       "author": "ApazPlayer",
-      "checksum": "709c57f2f7c47c6cc1cd9ad269c60e18150c5dfe1bae68ce71305992ed969984",
+      "checksum": "afde9d10e49eee9e8f863fe2c4735540d7813e9bbf1da6bd6b833903ef091ace",
       "source": "https://github.com/apazplayertv/apazplayer-ps5"
     },
     {
@@ -702,6 +702,20 @@
       "source": "https://github.com/JJBurtenshaw/ChihiroStation-PS5"
     },
     {
+      "name": "Ultimate IPTV",
+      "filename": "PPSA98686.zip",
+      "url": "https://github.com/larsoss/ultimateiptv-ps5/releases/download/v0.6.6/PPSA98686.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA98686/0.6.6/PPSA98686.zip",
+      "description": "IPTV player for your own M3U or Xtream playlist, with TV guide, catch-up and Trakt sync across devices. Contains no channels. Free for 3 days, then a paid licence.",
+      "version": "0.6.6",
+      "category": "Apps",
+      "kind": "app",
+      "titleid": "PPSA98686",
+      "author": "larsoss",
+      "checksum": "209675dc1bee3e087a73b09d87b35e78dd08f746a4f91381895cc17c91741941",
+      "source": "https://github.com/larsoss/ultimateiptv-ps5"
+    },
+    {
       "name": "Breath of the Wild VR",
       "filename": "PPSA98720.zip",
       "url": "https://github.com/Papyszoo/botw-bettervr-ps5/releases/download/v1.0.0/BotW-VR-v1.0.0.zip",
@@ -714,6 +728,20 @@
       "author": "Papyszoo",
       "checksum": "c2aecd2dbfdc1b6651eea0435a6efadc38cf010cf32e1267c996b02ff471bc1e",
       "source": "https://github.com/Papyszoo/botw-bettervr-ps5"
+    },
+    {
+      "name": "Nuvio RS",
+      "filename": "PPSA98787.zip",
+      "url": "https://github.com/mutexfs/nuvio-rs-ps5/releases/download/v0.14.5/Nuvio-RS-PS5-v0.14.5.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA98787/0.14.5/PPSA98787.zip",
+      "description": "Unofficial native port of Nuvio TV for jailbroken PS5, written in Rust and C, with its own interface instead of the PS5 browser, 4K HDR playback and USB files.",
+      "version": "0.14.5",
+      "category": "Apps",
+      "kind": "app",
+      "titleid": "PPSA98787",
+      "author": "mutexfs",
+      "checksum": "0595dd81583fe07877cc996c4b5dc70fd149c331f3daf972d42155736f6af824",
+      "source": "https://github.com/mutexfs/nuvio-rs-ps5"
     },
     {
       "name": "ProsperoStore",
@@ -928,15 +956,15 @@
     {
       "name": "Mortalfin",
       "filename": "PPSA99141.zip",
-      "url": "https://github.com/mortaljinx/mortalfin/releases/download/1.0.1/Mortalfin-1.0.1.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA99141/1.0.1/PPSA99141.zip",
+      "url": "https://github.com/mortaljinx/mortalfin/releases/download/1.0.2/Mortalfin-1.0.2.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA99141/1.0.2/PPSA99141.zip",
       "description": "A native Jellyfin client for the PS5 with a cover-wheel interface, HDR and surround sound passthrough. Beta.",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA99141",
       "author": "mortaljinx",
-      "checksum": "e7e21553d01d8d3fdf256b506f157fdd43a2ea6efa4f0e5f9cc2b527a14ce226",
+      "checksum": "6d2ce572590da6640144d0ec4fb91f954c1e2e27d1cd8f96c56c1865173ff190",
       "source": "https://github.com/mortaljinx/mortalfin"
     },
     {
@@ -1068,15 +1096,15 @@
     {
       "name": "OGBox",
       "filename": "PPSA99251.zip",
-      "url": "https://github.com/Press5elect/OGBox/releases/download/v1.1.6/OGBox-v1.1.6.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA99251/1.1.6/PPSA99251.zip",
+      "url": "https://github.com/Press5elect/OGBox/releases/download/v1.1.7/OGBox-v1.1.7.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA99251/1.1.7/PPSA99251.zip",
       "description": "XBOX emulator for PS5",
-      "version": "1.1.6",
+      "version": "1.1.7",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA99251",
       "author": "Press5elect",
-      "checksum": "3778c98232a76d03ba2235de9170d7a0ebdcc48bf306048c920bcb862213f079",
+      "checksum": "e5921ed0e1fae4abc31443425bfa9f9daef387f8dd47f650a12249864133283f",
       "source": "https://github.com/Press5elect/OGBox"
     },
     {
@@ -1194,15 +1222,15 @@
     {
       "name": "Ghost Stream",
       "filename": "PPSA99460.zip",
-      "url": "https://github.com/theghostonline1/Ghost-Stream/releases/download/v1.0.1/Ghost-Stream-PPSA99460.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA99460/1.0.1/PPSA99460.zip",
+      "url": "https://github.com/theghostonline1/Ghost-Stream/releases/download/v1.0.2/Ghost-Stream-PPSA99460.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA99460/1.0.2/PPSA99460.zip",
       "description": "Stream your PS5 to a PC, a Mac or OBS with the console's own encoder. Needs ps5stream-engine.elf from the GitHub release in Payload Manager. Tested on 13.60.",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA99460",
       "author": "theghostonline",
-      "checksum": "1afc6d2ad10473a2b2dd7ccca8e28c61fac46533d5fce8a070b3e36ad87ab586",
+      "checksum": "ade3631eb01d590149b7956020575bacf3db902969b5703284932b863d2bbdbf",
       "source": "https://github.com/theghostonline1/Ghost-Stream"
     },
     {
@@ -1264,29 +1292,29 @@
     {
       "name": "Ghost VR",
       "filename": "PPSA99480.zip",
-      "url": "https://github.com/theghostonline1/Ghost-VR/releases/download/v1.4.13/Ghost-VR-PPSA99480.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA99480/1.4.13/PPSA99480.zip",
+      "url": "https://github.com/theghostonline1/Ghost-VR/releases/download/v1.4.15/Ghost-VR-PPSA99480.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA99480/1.4.15/PPSA99480.zip",
       "description": "PS4 PS VR, PC VR, flat PC and Quest games on PS VR2, from one app on the PS5.",
-      "version": "1.4.13",
+      "version": "1.4.15",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA99480",
       "author": "theghostonline",
-      "checksum": "5f57e4132728edfd7de1ab08c611a22e3fd01de2955c0376cca7480587d74377",
+      "checksum": "bff5be0ef439e7f69946fe76bd31e95e8ce1a4c46399f6d5c4d9f9aa977ac25c",
       "source": "https://github.com/theghostonline1/Ghost-VR"
     },
     {
       "name": "Ghost Launcher",
       "filename": "PPSA99490.zip",
-      "url": "https://github.com/theghostonline1/Ghost-Launcher/releases/download/v2.0.2/Ghost-Launcher-PPSA99490.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA99490/2.0.2/PPSA99490.zip",
+      "url": "https://github.com/theghostonline1/Ghost-Launcher/releases/download/v2.0.3/Ghost-Launcher-PPSA99490.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA99490/2.0.3/PPSA99490.zip",
       "description": "A homebrew store: every theghostonline app plus community homebrew, installed, updated, rolled back and opened from the console.",
-      "version": "2.0.2",
+      "version": "2.0.3",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA99490",
       "author": "theghostonline",
-      "checksum": "e5052390f9641f93c74f5b2b81f49e63716ac69ceda24185db61427fd3914525",
+      "checksum": "6547fef79152a5a8c326dcaafb24fbc5dfd8ab4214ca04344093c2443c640556",
       "source": "https://github.com/theghostonline1/Ghost-Launcher"
     },
     {

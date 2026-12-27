@@ -562,6 +562,20 @@
       "source": "https://github.com/futurepr0n/PSteroid5"
     },
     {
+      "name": "GNU FreeDink",
+      "filename": "PPSA89215.zip",
+      "url": "https://github.com/Aykoth/freedink-ps5/releases/download/v0.9.0/FreeDink-PS5-v0.9.0.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA89215/v0.9.0/PPSA89215.zip",
+      "description": "Native PS5 port of GNU FreeDink, the free engine for Dink Smallwood, with HD menus, add-on quests and separate saves. Requires your own copy of the game.",
+      "version": "v0.9.0",
+      "category": "Games",
+      "kind": "game",
+      "titleid": "PPSA89215",
+      "author": "Aykoth",
+      "checksum": "747e0b1bfc16d1366d1f01b6e015185a3eb60417e961b2956944f868f3e74c36",
+      "source": "https://github.com/Aykoth/freedink-ps5"
+    },
+    {
       "name": "Call of Duty 3",
       "filename": "PPSA90121.zip",
       "url": "https://github.com/KongaTime/Call-Of-Duty-3-PS5-Port/releases/download/v1.0/Call.Of.Duty.3.PS5.Port.V1.0.zip",
@@ -1208,15 +1222,15 @@
     {
       "name": "Squid2Recomp",
       "filename": "PPSA99302.zip",
-      "url": "https://github.com/MochiKernel/Squid2Recomp/releases/download/v0.1.1-beta/PPSA99302.zip",
-      "local_path": "downloads/apps/homebrew_page/game/PPSA99302/0.1.1-beta/PPSA99302.zip",
-      "description": "Unofficial PS5 port of Splatoon Raiders for Nintendo Switch 2. The store installs a guide; you build the game on a computer from your own dump (1.1.1).",
-      "version": "0.1.1-beta",
+      "url": "https://github.com/MochiKernel/Squid2Recomp/releases/download/v0.2.0-beta/PPSA99302.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA99302/0.2.0-beta/PPSA99302.zip",
+      "description": "Unofficial PS5 port of Splatoon Raiders for Nintendo Switch 2. Install Mochi Builder too: it builds the game's code on the PS5 from your own dump (1.1.1).",
+      "version": "0.2.0-beta",
       "category": "Games",
       "kind": "game",
       "titleid": "PPSA99302",
       "author": "MochiKernel",
-      "checksum": "ec6b8470ff46f67238af6c9b6fea8c644d955abbe7c28685f3aeacbeca73e474",
+      "checksum": "fe9d1fa46cac45d91fa1f09650b047c4ce9f37611038748b506d5eb41a878442",
       "source": "https://github.com/MochiKernel/Squid2Recomp"
     },
     {
@@ -1810,15 +1824,15 @@
     {
       "name": "ProsperoCraft",
       "filename": "PPSA99874.zip",
-      "url": "https://github.com/mateo-cogeanu/ProsperoCraft/releases/download/01.000.330/PPSA99874.zip",
-      "local_path": "downloads/apps/homebrew_page/game/PPSA99874/01.000.330/PPSA99874.zip",
+      "url": "https://github.com/mateo-cogeanu/ProsperoCraft/releases/download/01.000.339/PPSA99874.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA99874/01.000.339/PPSA99874.zip",
       "description": "Minecraft Java runs natively on PS5 with a Native Java 25 Runtime. Java ownership required. GUI: mihawk-99/PS5_VKHomebrewUI; icons: MultiMC/Prism.",
-      "version": "01.000.330",
+      "version": "01.000.339",
       "category": "Games",
       "kind": "game",
       "titleid": "PPSA99874",
       "author": "mateo-cogeanu",
-      "checksum": "3d075484a0f536e0f4eaf02574593202582c969cc4c29a122798335b8c390e4f",
+      "checksum": "c932312abc07fbb45e5b9e2369f6459dedcdfda4cacc6ae40a386f1fd3a64ec0",
       "source": "https://github.com/mateo-cogeanu/ProsperoCraft"
     },
     {

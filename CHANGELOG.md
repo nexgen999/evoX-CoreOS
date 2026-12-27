@@ -1,5 +1,32 @@
 # 📜 Journal des Mises à Jour (Changelog)
 
+## Build du 27/12/2026 à 22:29
+* **PAYLOADS**
+  * `Ps5Debug-Ng V1.3.5` (1.3.5) - *Nouveau*
+* **APPS**
+  * `Porpoise-5.5-Installer` (v5.5) - *Nouveau*
+  * `Porpoise-5.5` (v5.5) - *Nouveau*
+  * `Source-Code-Porpoise-5.5` (v5.5) - *Nouveau*
+* **HOMEBREW_PAGE**
+  * `PS5Term` (00.001.010) - *Mise à jour (Précédent: 00.001.009)*
+  * `PS5Upload Play` (14.0.12) - *Mise à jour (Précédent: 14.0.10)*
+  * `NextPort Store` (1.0.10) - *Mise à jour (Précédent: 1.0.7)*
+  * `Stremio` (1.4) - *Mise à jour (Précédent: 1.3.1)*
+  * `ApazPlayer` (1.0.53) - *Mise à jour (Précédent: 1.0.48)*
+  * `GNU FreeDink` (v0.9.0) - *Nouveau*
+  * `RDR2 PS5 Port` (1.1.2) - *Mise à jour (Précédent: 1.1.0)*
+  * `Ultimate IPTV` (0.6.6) - *Nouveau*
+  * `Nuvio RS` (0.14.5) - *Nouveau*
+  * `Mortalfin` (1.0.2) - *Mise à jour (Précédent: 1.0.1)*
+  * `OGBox` (1.1.7) - *Mise à jour (Précédent: 1.1.6)*
+  * `Squid2Recomp` (0.2.0-beta) - *Mise à jour (Précédent: 0.1.1-beta)*
+  * `PRISM` (2.2.3) - *Nouveau*
+  * `Ghost Stream` (1.0.2) - *Mise à jour (Précédent: 1.0.1)*
+  * `Ghost VR` (1.4.15) - *Mise à jour (Précédent: 1.4.13)*
+  * `Ghost Launcher` (2.0.3) - *Mise à jour (Précédent: 2.0.2)*
+  * `Alembic` (0.8.6) - *Mise à jour (Précédent: 0.8.5)*
+  * `ProsperoCraft` (01.000.339) - *Mise à jour (Précédent: 01.000.330)*
+
 ## Build du 27/12/2026 à 12:58
 * **PAYLOADS**
   * `Ps5-Ezremote-Client V2.26` (2.26) - *Nouveau*
