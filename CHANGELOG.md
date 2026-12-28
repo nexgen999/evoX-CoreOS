@@ -1,5 +1,25 @@
 # 📜 Journal des Mises à Jour (Changelog)
 
+## Build du 28/12/2026 à 15:59
+* **HOMEBREW_PAGE**
+  * `Cyberworld Endless` (0.30.3) - *Mise à jour (Précédent: 0.30.2)*
+  * `PS5Term` (00.001.011) - *Mise à jour (Précédent: 00.001.010)*
+  * `PS5Upload Play` (14.0.14) - *Mise à jour (Précédent: 14.0.13)*
+  * `ApazPlayer` (1.0.59) - *Mise à jour (Précédent: 1.0.56)*
+  * `SmashStation Ultimate` (1.0.5) - *Mise à jour (Précédent: 1.0.4)*
+  * `Ultimate IPTV` (0.6.7) - *Mise à jour (Précédent: 0.6.6)*
+  * `ProsperoTV` (01.000.140) - *Mise à jour (Précédent: 01.000.130)*
+  * `ORION Media Center` (01.400.000) - *Mise à jour (Précédent: 01.300.000)*
+  * `Fable II` (v1.007.006) - *Mise à jour (Précédent: v1.007.005)*
+  * `Wild2Recomp` (0.2.0-beta) - *Mise à jour (Précédent: 0.1.2-beta)*
+  * `PS5 Guard` (1.000.060) - *Mise à jour (Précédent: 1.000.058)*
+  * `PRISM` (2.2.6) - *Mise à jour (Précédent: 2.2.5)*
+  * `Sahin` (01.009.000) - *Mise à jour (Précédent: 01.008.000)*
+  * `Mochi Builder` (0.2.0-beta) - *Mise à jour (Précédent: 0.1.0-beta)*
+  * `Ghost VR` (1.5.0) - *Mise à jour (Précédent: 1.4.17)*
+  * `World of Padman` (1.7.0-ports-beta2) - *Mise à jour (Précédent: 1.7.0-ports-beta1)*
+  * `PSBox Cloud Gaming` (2.0.1) - *Mise à jour (Précédent: 1.9.9)*
+
 ## Build du 28/12/2026 à 05:07
 * **PAYLOADS**
   * `Ps5-Linux-Loader V2.6` (v2.6) - *Nouveau*

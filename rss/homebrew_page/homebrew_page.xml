@@ -32,7 +32,7 @@
       <title>Cyberworld Endless</title>
       <link>https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless</link>
       <description>A Battle Network roguelike: a new net every run, with viruses, Navis and chips from BN4, BN5 and BN6, and the Net Square online. It plays the original games from your own ROMs.</description>
-      <pubDate>0.30.2</pubDate>
+      <pubDate>0.30.3</pubDate>
     </item>
     <item>
       <title>Playden</title>
@@ -50,13 +50,13 @@
       <title>PS5Term</title>
       <link>https://github.com/phantomptr/ps5term</link>
       <description>Terminal for jailbroken PS5: a built-in shell, SSH and SFTP, optional Alpine or Ubuntu Linux, and PS5 programs. Controller, keyboard or mouse.</description>
-      <pubDate>00.001.010</pubDate>
+      <pubDate>00.001.011</pubDate>
     </item>
     <item>
       <title>PS5Upload Play</title>
       <link>https://github.com/phantomptr/ps5upload</link>
       <description>Play a friend's PS5 game on your own PS5 with your controller. Open or join Play Rooms, chat and talk with the room, and set up Remote Play from the couch.</description>
-      <pubDate>14.0.13</pubDate>
+      <pubDate>14.0.14</pubDate>
     </item>
     <item>
       <title>Zork I-II-III</title>
@@ -548,7 +548,7 @@
       <title>ApazPlayer</title>
       <link>https://github.com/apazplayertv/apazplayer-ps5</link>
       <description>Fast native 4K 60fps IPTV player (M3U/Xtream) for PS5 (FW 4.xx–14.42) — 13 languages, 8 themes, EPG, VOD &amp; 1-scan QR setup.</description>
-      <pubDate>1.0.56</pubDate>
+      <pubDate>1.0.59</pubDate>
     </item>
     <item>
       <title>GNU FreeDink</title>
@@ -746,7 +746,7 @@
       <title>SmashStation Ultimate</title>
       <link>https://github.com/geeohgeesus/SmashStation-Ultimate</link>
       <description>Build and play your own Super Smash Bros. Ultimate backup on PS5 with OpenSmash online play and a GameBanana mod browser.</description>
-      <pubDate>1.0.4</pubDate>
+      <pubDate>1.0.5</pubDate>
     </item>
     <item>
       <title>GridClash</title>
@@ -926,7 +926,7 @@
       <title>Ultimate IPTV</title>
       <link>https://github.com/larsoss/ultimateiptv-ps5</link>
       <description>IPTV player for your own M3U or Xtream playlist, with TV guide, catch-up and Trakt sync across devices. Contains no channels. Free for 3 days, then a paid licence.</description>
-      <pubDate>0.6.6</pubDate>
+      <pubDate>0.6.7</pubDate>
     </item>
     <item>
       <title>Breath of the Wild VR</title>
@@ -968,7 +968,7 @@
       <title>ProsperoTV</title>
       <link>https://github.com/ThatGuyKalvin/ProsperoTV</link>
       <description>Native IPTV client for PS5.</description>
-      <pubDate>01.000.130</pubDate>
+      <pubDate>01.000.140</pubDate>
     </item>
     <item>
       <title>ProsperoAI</title>
@@ -1118,7 +1118,7 @@
       <title>ORION Media Center</title>
       <link>https://github.com/XeN-Made/Orion-Media-Center</link>
       <description>A launcher that shows your PS5 and PS4 games, homebrew, media apps and emulated games in one library, with box art, tabs, themes and autoboot.</description>
-      <pubDate>01.300.000</pubDate>
+      <pubDate>01.400.000</pubDate>
     </item>
     <item>
       <title>Mupen64Plus PS5</title>
@@ -1244,7 +1244,7 @@
       <title>Fable II</title>
       <link>https://github.com/dragonscales123/Fable-2-RecompPS5</link>
       <description>Experimental PS5 port for Fable 2</description>
-      <pubDate>v1.007.005</pubDate>
+      <pubDate>v1.007.006</pubDate>
     </item>
     <item>
       <title>PSFlyCast</title>
@@ -1405,8 +1405,8 @@
     <item>
       <title>Wild2Recomp</title>
       <link>https://github.com/MochiKernel/Wild2Recomp</link>
-      <description>Unofficial PS5 port of Breath of the Wild, Nintendo Switch 2 Edition. The store installs a guide; you build the game on a computer from your own dump (1.9.0).</description>
-      <pubDate>0.1.2-beta</pubDate>
+      <description>Unofficial PS5 port of BOTW, Nintendo Switch 2 Edition. Install Mochi Builder too: it builds the game's code on the PS5 from your own dump (1.9.0).</description>
+      <pubDate>0.2.0-beta</pubDate>
     </item>
     <item>
       <title>Hell's Gate (PS5 Development)</title>
@@ -1436,13 +1436,13 @@
       <title>PS5 Guard</title>
       <link>https://github.com/m7md301/PS5-Guard-App</link>
       <description>PS5 Guard: home-screen tile that starts the bundled payload itself, then opens its tamper-detection dashboard in the browser on port 8081 (needs the payload loader on 9021; no separate install).</description>
-      <pubDate>1.000.058</pubDate>
+      <pubDate>1.000.060</pubDate>
     </item>
     <item>
       <title>PRISM</title>
       <link>https://github.com/m7md301/PRISM</link>
       <description>PRISM: local AI image studio on the PS5 GPU — Stable Diffusion, SDXL, FLUX, NVIDIA Nemotron-Labs-Image 30B, Ideogram 4.6 and Qwen-Image 2.1; web UI, API, model downloader.</description>
-      <pubDate>2.2.5</pubDate>
+      <pubDate>2.2.6</pubDate>
     </item>
     <item>
       <title>NFS Black Box</title>
@@ -1460,7 +1460,7 @@
       <title>Sahin</title>
       <link>https://github.com/7tg/sahin</link>
       <description>Your own PC copy of Blur as a homebrew app on a jailbroken PS5, through prospero-win, with split screen and Amax online play (bring your own copy).</description>
-      <pubDate>01.008.000</pubDate>
+      <pubDate>01.009.000</pubDate>
     </item>
     <item>
       <title>FUTBOL13</title>
@@ -1489,8 +1489,8 @@
     <item>
       <title>Mochi Builder</title>
       <link>https://github.com/MochiKernel/MochiBuilder</link>
-      <description>Builds a supported game from your own dump on the PS5 itself, no computer needed. For now: Splatoon Raiders 1.1.1, with the Squid2Recomp app.</description>
-      <pubDate>0.1.0-beta</pubDate>
+      <description>Builds a supported game from your own dump on the PS5 itself, no computer needed. For now: Splatoon Raiders 1.1.1 with the Squid2Recomp app, and BOTW 1.9.0 with the Wild2Recomp app.</description>
+      <pubDate>0.2.0-beta</pubDate>
     </item>
     <item>
       <title>Ghost Stream</title>
@@ -1526,7 +1526,7 @@
       <title>Ghost VR</title>
       <link>https://github.com/theghostonline1/Ghost-VR</link>
       <description>PS4 PS VR, PC VR, flat PC and Quest games on PS VR2, from one app on the PS5.</description>
-      <pubDate>1.4.17</pubDate>
+      <pubDate>1.5.0</pubDate>
     </item>
     <item>
       <title>Ghost Launcher</title>
@@ -1562,7 +1562,7 @@
       <title>World of Padman</title>
       <link>https://github.com/chrhaeusler/worldofpadman</link>
       <description>World of Padman (WoP) is a free ioquake3-based first-person shooter where you battle as miniature action figures in giant everyday rooms. Play solo with bots or online in native 4K at 60 FPS.</description>
-      <pubDate>1.7.0-ports-beta1</pubDate>
+      <pubDate>1.7.0-ports-beta2</pubDate>
     </item>
     <item>
       <title>Régie5</title>
@@ -1789,8 +1789,8 @@
     <item>
       <title>PSBox Cloud Gaming</title>
       <link>https://github.com/RafaelNGP/psbox-cloud-gaming</link>
-      <description>Unofficial Xbox Cloud Gaming client: stream the cloud catalog, your own games and your own Xbox (Remote Play) at 1080p60 with sound, using the DualSense as an Xbox controller.</description>
-      <pubDate>1.9.9</pubDate>
+      <description>Unofficial Xbox Cloud Gaming &amp; GeForce NOW client: stream Xbox Cloud, GeForce NOW and Xbox Remote Play at 1080p60 with sound, DualSense support, and PSBox Loft.</description>
+      <pubDate>2.0.1</pubDate>
     </item>
     <item>
       <title>Prospero Chain</title>

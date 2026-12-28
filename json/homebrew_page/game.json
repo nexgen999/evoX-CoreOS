@@ -32,15 +32,15 @@
     {
       "name": "Cyberworld Endless",
       "filename": "CWEN00001.zip",
-      "url": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.30.2/cyberworld-endless-ps5.zip",
-      "local_path": "downloads/apps/homebrew_page/game/CWEN00001/0.30.2/CWEN00001.zip",
+      "url": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.30.3/cyberworld-endless-ps5.zip",
+      "local_path": "downloads/apps/homebrew_page/game/CWEN00001/0.30.3/CWEN00001.zip",
       "description": "A Battle Network roguelike: a new net every run, with viruses, Navis and chips from BN4, BN5 and BN6, and the Net Square online. It plays the original games from your own ROMs.",
-      "version": "0.30.2",
+      "version": "0.30.3",
       "category": "Games",
       "kind": "game",
       "titleid": "CWEN00001",
       "author": "Saschb2b",
-      "checksum": "faf7577b5ccd623c6c22d94cf98a7146f4f6c417a09e82ccf48c4469044ff69c",
+      "checksum": "5df22a1856295f23b83a76b7a2b59e7de1e13c91aa770b5f6db3e6405872f9bb",
       "source": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless"
     },
     {
@@ -886,15 +886,15 @@
     {
       "name": "SmashStation Ultimate",
       "filename": "PPSA96505.zip",
-      "url": "https://github.com/geeohgeesus/SmashStation-Ultimate/releases/download/v1.0.4/PPSA96505.zip",
-      "local_path": "downloads/apps/homebrew_page/game/PPSA96505/1.0.4/PPSA96505.zip",
+      "url": "https://github.com/geeohgeesus/SmashStation-Ultimate/releases/download/v1.0.5/PPSA96505.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA96505/1.0.5/PPSA96505.zip",
       "description": "Build and play your own Super Smash Bros. Ultimate backup on PS5 with OpenSmash online play and a GameBanana mod browser.",
-      "version": "1.0.4",
+      "version": "1.0.5",
       "category": "Games",
       "kind": "game",
       "titleid": "PPSA96505",
       "author": "geeohgeesus",
-      "checksum": "fd4b48e75674e5143ce6b78ce0d2091ddf72a96620c20f86c3a184edf487ed35",
+      "checksum": "902bcabdc2c1eaf346ee341eb83c4f7bc1517ac7e049010d79cd3681d3fe97c1",
       "source": "https://github.com/geeohgeesus/SmashStation-Ultimate"
     },
     {
@@ -1208,15 +1208,15 @@
     {
       "name": "Fable II",
       "filename": "PPSA99214.zip",
-      "url": "https://github.com/dragonscales123/Fable-2-RecompPS5/releases/download/v1.007.005/Fable2-PS5-PPSA99214-v1.007.005.zip",
-      "local_path": "downloads/apps/homebrew_page/game/PPSA99214/v1.007.005/PPSA99214.zip",
+      "url": "https://github.com/dragonscales123/Fable-2-RecompPS5/releases/download/v1.007.006/Fable2-PS5-PPSA99214-v1.007.006.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA99214/v1.007.006/PPSA99214.zip",
       "description": "Experimental PS5 port for Fable 2",
-      "version": "v1.007.005",
+      "version": "v1.007.006",
       "category": "Games",
       "kind": "game",
       "titleid": "PPSA99214",
       "author": "Dragonscales",
-      "checksum": "b0ebd7110a7482c9aad3e9ae63cc6897ec51ad40278682e20572bd29a253c11c",
+      "checksum": "b47acf49bb034966eb7e3f13ddbd4d3894b2814659d30a079158dd6471fc1358",
       "source": "https://github.com/dragonscales123/Fable-2-RecompPS5"
     },
     {
@@ -1446,15 +1446,15 @@
     {
       "name": "Wild2Recomp",
       "filename": "PPSA99330.zip",
-      "url": "https://github.com/MochiKernel/Wild2Recomp/releases/download/v0.1.2-beta/PPSA99330.zip",
-      "local_path": "downloads/apps/homebrew_page/game/PPSA99330/0.1.2-beta/PPSA99330.zip",
-      "description": "Unofficial PS5 port of Breath of the Wild, Nintendo Switch 2 Edition. The store installs a guide; you build the game on a computer from your own dump (1.9.0).",
-      "version": "0.1.2-beta",
+      "url": "https://github.com/MochiKernel/Wild2Recomp/releases/download/v0.2.0-beta/PPSA99330.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA99330/0.2.0-beta/PPSA99330.zip",
+      "description": "Unofficial PS5 port of BOTW, Nintendo Switch 2 Edition. Install Mochi Builder too: it builds the game's code on the PS5 from your own dump (1.9.0).",
+      "version": "0.2.0-beta",
       "category": "Games",
       "kind": "game",
       "titleid": "PPSA99330",
       "author": "MochiKernel",
-      "checksum": "59d252f5dfe578f7fb0d6f5b8fdc056d8ac83ca97534364daee9c027d2692cc8",
+      "checksum": "25494f64de3316ac8040e7164ed782b182e88137f0daffef707ae40fc150f260",
       "source": "https://github.com/MochiKernel/Wild2Recomp"
     },
     {
@@ -1502,15 +1502,15 @@
     {
       "name": "Sahin",
       "filename": "PPSA99404.zip",
-      "url": "https://github.com/7tg/sahin/releases/download/01.008.000/PPSA99404.zip",
-      "local_path": "downloads/apps/homebrew_page/game/PPSA99404/01.008.000/PPSA99404.zip",
+      "url": "https://github.com/7tg/sahin/releases/download/01.009.000/PPSA99404.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA99404/01.009.000/PPSA99404.zip",
       "description": "Your own PC copy of Blur as a homebrew app on a jailbroken PS5, through prospero-win, with split screen and Amax online play (bring your own copy).",
-      "version": "01.008.000",
+      "version": "01.009.000",
       "category": "Games",
       "kind": "game",
       "titleid": "PPSA99404",
       "author": "7tg",
-      "checksum": "6135bf8983f5d6138052f965632c5380f4a167a2898cb4256aba3ac909be4398",
+      "checksum": "f4f0c01d87d252c1690b0a22c8a073d69754ed90abf67611800277204329f2b7",
       "source": "https://github.com/7tg/sahin"
     },
     {
@@ -1558,15 +1558,15 @@
     {
       "name": "World of Padman",
       "filename": "PPSA99517.zip",
-      "url": "https://github.com/chrhaeusler/worldofpadman/releases/download/v1.7.0-ports-beta1/wop-1.7.0-beta1-ps5-PPSA99517.zip",
-      "local_path": "downloads/apps/homebrew_page/game/PPSA99517/1.7.0-ports-beta1/PPSA99517.zip",
+      "url": "https://github.com/chrhaeusler/worldofpadman/releases/download/v1.7.0-ports-beta2/wop-1.7.0-beta2-ps5-PPSA99517.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA99517/1.7.0-ports-beta2/PPSA99517.zip",
       "description": "World of Padman (WoP) is a free ioquake3-based first-person shooter where you battle as miniature action figures in giant everyday rooms. Play solo with bots or online in native 4K at 60 FPS.",
-      "version": "1.7.0-ports-beta1",
+      "version": "1.7.0-ports-beta2",
       "category": "Games",
       "kind": "game",
       "titleid": "PPSA99517",
       "author": "chrhaeusler",
-      "checksum": "fdac3e948b1d8f817bb5003a4a34d57b5d8a7f3e8702b6276af3988c23bc1776",
+      "checksum": "ed8f3b3f463cda9a2c58ee4bb319f06fc3dfd3ad4c8b53b8376e828f110d6677",
       "source": "https://github.com/chrhaeusler/worldofpadman"
     },
     {

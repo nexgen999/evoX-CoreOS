@@ -18,15 +18,15 @@
     {
       "name": "PS5Upload Play",
       "filename": "FAKE99261.zip",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.13/PS5Upload-Play-FAKE99261-14.0.13.zip",
-      "local_path": "downloads/apps/homebrew_page/app/FAKE99261/14.0.13/FAKE99261.zip",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.14/PS5Upload-Play-FAKE99261-14.0.14.zip",
+      "local_path": "downloads/apps/homebrew_page/app/FAKE99261/14.0.14/FAKE99261.zip",
       "description": "Play a friend's PS5 game on your own PS5 with your controller. Open or join Play Rooms, chat and talk with the room, and set up Remote Play from the couch.",
-      "version": "14.0.13",
+      "version": "14.0.14",
       "category": "Apps",
       "kind": "app",
       "titleid": "FAKE99261",
       "author": "phantomptr",
-      "checksum": "2dce1ea6ff6c2c85bb19739e503c466302a38d3e36a5af8b0907f2548e577da9",
+      "checksum": "af5bd9344a46129231e860bfd671ac3f173e6d237468b838e683629f623de987",
       "source": "https://github.com/phantomptr/ps5upload"
     },
     {
@@ -410,15 +410,15 @@
     {
       "name": "ApazPlayer",
       "filename": "PPSA88127.zip",
-      "url": "https://github.com/apazplayertv/apazplayer-ps5/releases/download/v1.0.56/ApazPlayer-PS5-1.0.56-PPSA88127.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA88127/1.0.56/PPSA88127.zip",
+      "url": "https://github.com/apazplayertv/apazplayer-ps5/releases/download/v1.0.59/ApazPlayer-PS5-1.0.59-PPSA88127.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA88127/1.0.59/PPSA88127.zip",
       "description": "Fast native 4K 60fps IPTV player (M3U/Xtream) for PS5 (FW 4.xx–14.42) — 13 languages, 8 themes, EPG, VOD & 1-scan QR setup.",
-      "version": "1.0.56",
+      "version": "1.0.59",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA88127",
       "author": "ApazPlayer",
-      "checksum": "d3db6cc9fab9b5897bfd5fdab27baf3d46277279f6ee33d40576e9027926b7de",
+      "checksum": "092ad1f37b9a1c170c54fc7a0f8341c8f8b407d8d52504ab0af67afdf9655ea9",
       "source": "https://github.com/apazplayertv/apazplayer-ps5"
     },
     {
@@ -704,15 +704,15 @@
     {
       "name": "Ultimate IPTV",
       "filename": "PPSA98686.zip",
-      "url": "https://github.com/larsoss/ultimateiptv-ps5/releases/download/v0.6.6/PPSA98686.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA98686/0.6.6/PPSA98686.zip",
+      "url": "https://github.com/larsoss/ultimateiptv-ps5/releases/download/v0.6.7/PPSA98686.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA98686/0.6.7/PPSA98686.zip",
       "description": "IPTV player for your own M3U or Xtream playlist, with TV guide, catch-up and Trakt sync across devices. Contains no channels. Free for 3 days, then a paid licence.",
-      "version": "0.6.6",
+      "version": "0.6.7",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA98686",
       "author": "larsoss",
-      "checksum": "209675dc1bee3e087a73b09d87b35e78dd08f746a4f91381895cc17c91741941",
+      "checksum": "ee96fa7da2220dcc5b279d2e214258fb12a2e566ec76fa94460867505ca4d1ec",
       "source": "https://github.com/larsoss/ultimateiptv-ps5"
     },
     {
@@ -788,15 +788,15 @@
     {
       "name": "ProsperoTV",
       "filename": "PPSA99003.zip",
-      "url": "https://github.com/ThatGuyKalvin/ProsperoTV/releases/download/01.000.130/PPSA99003.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA99003/01.000.130/PPSA99003.zip",
+      "url": "https://github.com/ThatGuyKalvin/ProsperoTV/releases/download/01.000.140/PPSA99003.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA99003/01.000.140/PPSA99003.zip",
       "description": "Native IPTV client for PS5.",
-      "version": "01.000.130",
+      "version": "01.000.140",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA99003",
       "author": "ThatGuyKalvin",
-      "checksum": "5d1e401f0f5f16a6959396b14f1155701a572f3d653f060a4e47fb0a1c895abf",
+      "checksum": "7207b4d86cbdd82ed06981116698bd3743563dd574c8c7a67de78e95a5503d60",
       "source": "https://github.com/ThatGuyKalvin/ProsperoTV"
     },
     {
@@ -1292,15 +1292,15 @@
     {
       "name": "Ghost VR",
       "filename": "PPSA99480.zip",
-      "url": "https://github.com/theghostonline1/Ghost-VR/releases/download/v1.4.17/Ghost-VR-PPSA99480.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA99480/1.4.17/PPSA99480.zip",
+      "url": "https://github.com/theghostonline1/Ghost-VR/releases/download/v1.5.0/Ghost-VR-PPSA99480.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA99480/1.5.0/PPSA99480.zip",
       "description": "PS4 PS VR, PC VR, flat PC and Quest games on PS VR2, from one app on the PS5.",
-      "version": "1.4.17",
+      "version": "1.5.0",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA99480",
       "author": "theghostonline",
-      "checksum": "a03bab36fd79db39e8e207814c9b9e7dd6d8d5d8704af00655f7ae01f6078029",
+      "checksum": "ede03629f131ce82551985cfdef81d2f30959d21366bb8838b25a109fffadba2",
       "source": "https://github.com/theghostonline1/Ghost-VR"
     },
     {
@@ -1432,15 +1432,15 @@
     {
       "name": "PSBox Cloud Gaming",
       "filename": "PPSA99810.zip",
-      "url": "https://github.com/RafaelNGP/psbox-cloud-gaming/releases/download/v1.9.9/PPSA99810.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA99810/1.9.9/PPSA99810.zip",
-      "description": "Unofficial Xbox Cloud Gaming client: stream the cloud catalog, your own games and your own Xbox (Remote Play) at 1080p60 with sound, using the DualSense as an Xbox controller.",
-      "version": "1.9.9",
+      "url": "https://github.com/RafaelNGP/psbox-cloud-gaming/releases/download/v2.0.1/PPSA99810.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA99810/2.0.1/PPSA99810.zip",
+      "description": "Unofficial Xbox Cloud Gaming & GeForce NOW client: stream Xbox Cloud, GeForce NOW and Xbox Remote Play at 1080p60 with sound, DualSense support, and PSBox Loft.",
+      "version": "2.0.1",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA99810",
       "author": "RafaelNGP",
-      "checksum": "1f74e85fa6471dd3fb63284a2283c6a12ab38e91545ac7c4243c1c7e4e1b3d0e",
+      "checksum": "10ee51cca5ecf968d1bf57cc35bdff669d840acca11d32c68349e9c023e9d77c",
       "source": "https://github.com/RafaelNGP/psbox-cloud-gaming"
     },
     {
