@@ -2,14 +2,14 @@
   "name": "PS5 Linux",
   "payloads": [
     {
-      "name": "Ps5-Linux-Loader V2.5",
-      "filename": "ps5-linux-loader_v2.5.elf",
-      "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_linux/ps5-linux-loader/v2.5/ps5-linux-loader_v2.5.elf",
-      "local_path": "payloads/ps5_linux/ps5-linux-loader/v2.5/ps5-linux-loader_v2.5.elf",
+      "name": "Ps5-Linux-Loader V2.6",
+      "filename": "ps5-linux-loader_v2.6.elf",
+      "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_linux/ps5-linux-loader/v2.6/ps5-linux-loader_v2.6.elf",
+      "local_path": "payloads/ps5_linux/ps5-linux-loader/v2.6/ps5-linux-loader_v2.6.elf",
       "description": "Linux loader payload for the PS5.",
-      "version": "v2.5",
+      "version": "v2.6",
       "category": "PS5 Linux",
-      "checksum": "9fc48733077145d1d204a4c9cdb879baaab1e711a604dd73af0dd4a807d6bc49",
+      "checksum": "914e5a52c95953eb760b468b4880bd58dfa81dbd3a619fdad16097ffc0cb4d36",
       "source": "https://github.com/ps5-linux/ps5-linux-loader/releases"
     }
   ]

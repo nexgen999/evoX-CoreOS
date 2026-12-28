@@ -228,15 +228,15 @@
     {
       "name": "FL 27 & PES 21",
       "filename": "PPSA27027.zip",
-      "url": "https://github.com/youss17x/SP-FL-27-PS5/releases/download/v1.3.2/PPSA27027-FL27-PES21-PS5-v1.3.2.zip",
-      "local_path": "downloads/apps/homebrew_page/game/PPSA27027/1.3.2/PPSA27027.zip",
+      "url": "https://github.com/youss17x/SP-FL-27-PS5/releases/download/v1.3.3/PPSA27027-FL27-PES21-PS5-v1.3.3.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA27027/1.3.3/PPSA27027.zip",
       "description": "Runs SP Football Life 2027 & eFootball PES 2021 on PS5 with L1/R1 switcher, built-in Voice Chat (DualSense & Headsets), Sider 7 (L3+R3), NOBK & PESBUL Online, FPS/Ping HUD, PS5 Keyboard, Patch...",
-      "version": "1.3.2",
+      "version": "1.3.3",
       "category": "Games",
       "kind": "game",
       "titleid": "PPSA27027",
       "author": "Youss Riaal",
-      "checksum": "02449dbfbff75f497b724eb3fdc339ab735c72f5b2cd51ca001f6789ed9024f4",
+      "checksum": "4853747b211d25f9feeb2e28302548101c49a5594f7189e97cbae4ecb3106df9",
       "source": "https://github.com/youss17x/SP-FL-27-PS5"
     },
     {
@@ -252,6 +252,34 @@
       "author": "STL1te",
       "checksum": "6426468091b42f6512a456004e47a0807ae83fc2af82a4408bef8a51103fbd48",
       "source": "https://github.com/STL1te/MedievalTennis"
+    },
+    {
+      "name": "MikuPan PS5",
+      "filename": "PPSA39390.zip",
+      "url": "https://github.com/Nikoru14/MikuPan-OTS-Prospero/releases/download/ps5-v0.1.0/MikuPanPS5-v0.1.0-US.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA39390/ps5-v0.1.0/PPSA39390.zip",
+      "description": "MikuPan is an in progress port of Fatal Frame 1 PS2 to PC running natively, no emulation. Still very early work.",
+      "version": "ps5-v0.1.0",
+      "category": "Games",
+      "kind": "game",
+      "titleid": "PPSA39390",
+      "author": "Nikoru14",
+      "checksum": "e979d09c24be9585411b20e8813e29733528596779def3b0d0757aeab64d90b3",
+      "source": "https://github.com/Nikoru14/MikuPan-OTS-Prospero"
+    },
+    {
+      "name": "ReiPan PS5",
+      "filename": "PPSA39393.zip",
+      "url": "https://github.com/Nikoru14/ReiPan-PZ/releases/download/v0.2.1-PZ/ReiPanPS5-v0.2.1-PZ.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA39393/0.2.1-PZ/PPSA39393.zip",
+      "description": "PC and PS5 Port Of Fatal Frame 3 Based On AI Code Recreation",
+      "version": "0.2.1-PZ",
+      "category": "Games",
+      "kind": "game",
+      "titleid": "PPSA39393",
+      "author": "Nikoru14",
+      "checksum": "b76d1e4c62745fc47f1dc5f0d5effdd580b3fe408c10628ff7b3f892d7c0ca3e",
+      "source": "https://github.com/Nikoru14/ReiPan-PZ"
     },
     {
       "name": "Syobon Action",
@@ -452,15 +480,15 @@
     {
       "name": "MCVR",
       "filename": "PPSA73642.zip",
-      "url": "https://github.com/Shadow1363/MCVR/releases/download/v1.1/PPSA73642.zip",
-      "local_path": "downloads/apps/homebrew_page/game/PPSA73642/1.1/PPSA73642.zip",
+      "url": "https://github.com/Shadow1363/MCVR/releases/download/v1.2/PPSA73642.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA73642/1.2/PPSA73642.zip",
       "description": "Minecraft Java on PS5 with up to four players in local or online split screen, native PS VR2 and Sense controllers, up to 120 fps and shaders. Requires Java Edition.",
-      "version": "1.1",
+      "version": "1.2",
       "category": "Games",
       "kind": "game",
       "titleid": "PPSA73642",
       "author": "Tom",
-      "checksum": "d82500bfab411c9d07de0bcf5b11c96516e72a99ddca5fce2992a1df0c4da24d",
+      "checksum": "c2445235a0a06ee86e4df028d7696640022d0f799d02ffe5151f2679a87e3710",
       "source": "https://github.com/Shadow1363/MCVR"
     },
     {
@@ -1068,15 +1096,15 @@
     {
       "name": "Second Coat: London",
       "filename": "PPSA99020.zip",
-      "url": "https://github.com/SecondCoat/second-coat-london/releases/download/v0.7.0/getaway-ps5-PPSA99020.zip",
-      "local_path": "downloads/apps/homebrew_page/game/PPSA99020/0.7.0/PPSA99020.zip",
+      "url": "https://github.com/SecondCoat/second-coat-london/releases/download/v0.7.1/getaway-ps5-PPSA99020.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA99020/0.7.1/PPSA99020.zip",
       "description": "The Getaway (PS2) remastered with modern graphics, reworked controls and driving, mods and online free roam; you bring your own disc image.",
-      "version": "0.7.0",
+      "version": "0.7.1",
       "category": "Games",
       "kind": "game",
       "titleid": "PPSA99020",
       "author": "Second Coat",
-      "checksum": "e05dd621fe7aad0a9916ffe5369a005f4047315523b2fad70c64f9db37ba5372",
+      "checksum": "69ce583bfdff7bb087beb712e9ffbddb81c1cb46f056814f509c35e6dba9034b",
       "source": "https://github.com/SecondCoat/second-coat-london"
     },
     {
@@ -1208,7 +1236,7 @@
     {
       "name": "Spider-Man: Edge of Time",
       "filename": "PPSA99300.zip",
-      "url": "https://github.com/KongaTime/PS5_EdgeOfTimeTitle/releases/download/V.1.1.1/Spider.Man.Edge.Of.Time.V.1.1.1.zip",
+      "url": "https://github.com/KongaTime/Spider-Man-Edge-Of-Time-PS5/releases/download/V.1.1.1/Spider.Man.Edge.Of.Time.V.1.1.1.zip",
       "local_path": "downloads/apps/homebrew_page/game/PPSA99300/V.1.1.1/PPSA99300.zip",
       "description": "Unofficial native PS5 port of Spider-Man: Edge of Time. Requires game files from your own copy.",
       "version": "V.1.1.1",
@@ -1217,7 +1245,7 @@
       "titleid": "PPSA99300",
       "author": "KongaTime",
       "checksum": "efed4c5f81c9ae9160e3830bd7385e96f89e499b0135d7655c762f80399b37ba",
-      "source": "https://github.com/KongaTime/PS5_EdgeOfTimeTitle"
+      "source": "https://github.com/KongaTime/Spider-Man-Edge-Of-Time-PS5"
     },
     {
       "name": "Squid2Recomp",

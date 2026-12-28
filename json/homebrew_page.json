@@ -116,15 +116,15 @@
     {
       "name": "PS5Upload Play",
       "filename": "FAKE99261.zip",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.12/PS5Upload-Play-FAKE99261-14.0.12.zip",
-      "local_path": "downloads/apps/homebrew_page/app/FAKE99261/14.0.12/FAKE99261.zip",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.13/PS5Upload-Play-FAKE99261-14.0.13.zip",
+      "local_path": "downloads/apps/homebrew_page/app/FAKE99261/14.0.13/FAKE99261.zip",
       "description": "Play a friend's PS5 game on your own PS5 with your controller. Open or join Play Rooms, chat and talk with the room, and set up Remote Play from the couch.",
-      "version": "14.0.12",
+      "version": "14.0.13",
       "category": "Apps",
       "kind": "app",
       "titleid": "FAKE99261",
       "author": "phantomptr",
-      "checksum": "22a5b03c9d5ab82a31720bdb880065e37c1664a1cd1558f5bdfa43a7b1b08f91",
+      "checksum": "2dce1ea6ff6c2c85bb19739e503c466302a38d3e36a5af8b0907f2548e577da9",
       "source": "https://github.com/phantomptr/ps5upload"
     },
     {
@@ -326,15 +326,15 @@
     {
       "name": "NextPort Store",
       "filename": "PPSA13099.zip",
-      "url": "https://github.com/youss17x/nextport-store/releases/download/v1.0.10/PPSA13099-NextPort-Store-PS5-v1.0.10.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA13099/1.0.10/PPSA13099.zip",
+      "url": "https://github.com/youss17x/nextport-store/releases/download/v1.1.1/PPSA13099-NextPort-Store-PS5-v1.1.1.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA13099/1.1.1/PPSA13099.zip",
       "description": "NextPort Store is a native PS5 homebrew storefront and download manager.",
-      "version": "1.0.10",
+      "version": "1.1.1",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA13099",
       "author": "youss17x",
-      "checksum": "7b7417fd5f9e19c5d990e25af17c160eb1781abfb72617cf581453b78f8344b6",
+      "checksum": "8dfb417fed9db104a7b395f17bae9bbf9ecb2b2e36fc2c4fefea953fdba9bb48",
       "source": "https://github.com/youss17x/nextport-store"
     },
     {
@@ -466,15 +466,15 @@
     {
       "name": "FL 27 & PES 21",
       "filename": "PPSA27027.zip",
-      "url": "https://github.com/youss17x/SP-FL-27-PS5/releases/download/v1.3.2/PPSA27027-FL27-PES21-PS5-v1.3.2.zip",
-      "local_path": "downloads/apps/homebrew_page/game/PPSA27027/1.3.2/PPSA27027.zip",
+      "url": "https://github.com/youss17x/SP-FL-27-PS5/releases/download/v1.3.3/PPSA27027-FL27-PES21-PS5-v1.3.3.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA27027/1.3.3/PPSA27027.zip",
       "description": "Runs SP Football Life 2027 & eFootball PES 2021 on PS5 with L1/R1 switcher, built-in Voice Chat (DualSense & Headsets), Sider 7 (L3+R3), NOBK & PESBUL Online, FPS/Ping HUD, PS5 Keyboard, Patch...",
-      "version": "1.3.2",
+      "version": "1.3.3",
       "category": "Games",
       "kind": "game",
       "titleid": "PPSA27027",
       "author": "Youss Riaal",
-      "checksum": "02449dbfbff75f497b724eb3fdc339ab735c72f5b2cd51ca001f6789ed9024f4",
+      "checksum": "4853747b211d25f9feeb2e28302548101c49a5594f7189e97cbae4ecb3106df9",
       "source": "https://github.com/youss17x/SP-FL-27-PS5"
     },
     {
@@ -518,6 +518,34 @@
       "author": "STL1te",
       "checksum": "6426468091b42f6512a456004e47a0807ae83fc2af82a4408bef8a51103fbd48",
       "source": "https://github.com/STL1te/MedievalTennis"
+    },
+    {
+      "name": "MikuPan PS5",
+      "filename": "PPSA39390.zip",
+      "url": "https://github.com/Nikoru14/MikuPan-OTS-Prospero/releases/download/ps5-v0.1.0/MikuPanPS5-v0.1.0-US.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA39390/ps5-v0.1.0/PPSA39390.zip",
+      "description": "MikuPan is an in progress port of Fatal Frame 1 PS2 to PC running natively, no emulation. Still very early work.",
+      "version": "ps5-v0.1.0",
+      "category": "Games",
+      "kind": "game",
+      "titleid": "PPSA39390",
+      "author": "Nikoru14",
+      "checksum": "e979d09c24be9585411b20e8813e29733528596779def3b0d0757aeab64d90b3",
+      "source": "https://github.com/Nikoru14/MikuPan-OTS-Prospero"
+    },
+    {
+      "name": "ReiPan PS5",
+      "filename": "PPSA39393.zip",
+      "url": "https://github.com/Nikoru14/ReiPan-PZ/releases/download/v0.2.1-PZ/ReiPanPS5-v0.2.1-PZ.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA39393/0.2.1-PZ/PPSA39393.zip",
+      "description": "PC and PS5 Port Of Fatal Frame 3 Based On AI Code Recreation",
+      "version": "0.2.1-PZ",
+      "category": "Games",
+      "kind": "game",
+      "titleid": "PPSA39393",
+      "author": "Nikoru14",
+      "checksum": "b76d1e4c62745fc47f1dc5f0d5effdd580b3fe408c10628ff7b3f892d7c0ca3e",
+      "source": "https://github.com/Nikoru14/ReiPan-PZ"
     },
     {
       "name": "VITA5",
@@ -914,15 +942,15 @@
     {
       "name": "MCVR",
       "filename": "PPSA73642.zip",
-      "url": "https://github.com/Shadow1363/MCVR/releases/download/v1.1/PPSA73642.zip",
-      "local_path": "downloads/apps/homebrew_page/game/PPSA73642/1.1/PPSA73642.zip",
+      "url": "https://github.com/Shadow1363/MCVR/releases/download/v1.2/PPSA73642.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA73642/1.2/PPSA73642.zip",
       "description": "Minecraft Java on PS5 with up to four players in local or online split screen, native PS VR2 and Sense controllers, up to 120 fps and shaders. Requires Java Edition.",
-      "version": "1.1",
+      "version": "1.2",
       "category": "Games",
       "kind": "game",
       "titleid": "PPSA73642",
       "author": "Tom",
-      "checksum": "d82500bfab411c9d07de0bcf5b11c96516e72a99ddca5fce2992a1df0c4da24d",
+      "checksum": "c2445235a0a06ee86e4df028d7696640022d0f799d02ffe5151f2679a87e3710",
       "source": "https://github.com/Shadow1363/MCVR"
     },
     {
@@ -1096,15 +1124,15 @@
     {
       "name": "Stremio",
       "filename": "PPSA77711.zip",
-      "url": "https://github.com/Sp9nky/unofficial-stremio-ps5-port/releases/download/v1.4/PPSA77711.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA77711/1.4/PPSA77711.zip",
+      "url": "https://github.com/Sp9nky/unofficial-stremio-ps5-port/releases/download/v1.5.2/PPSA77711.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA77711/1.5.2/PPSA77711.zip",
       "description": "Unofficial Stremio client for the PS5",
-      "version": "1.4",
+      "version": "1.5.2",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA77711",
       "author": "Argyris Vazaios",
-      "checksum": "a24c0c7869f9e4a41eaf1ea852611e2a581d9a72f91706e840213e9b14731368",
+      "checksum": "60c467e335bced073e060b4de20244b0ad638ba49036110076677a22e2c2c691",
       "source": "https://github.com/Sp9nky/unofficial-stremio-ps5-port"
     },
     {
@@ -1236,15 +1264,15 @@
     {
       "name": "ApazPlayer",
       "filename": "PPSA88127.zip",
-      "url": "https://github.com/apazplayertv/apazplayer-ps5/releases/download/v1.0.53/ApazPlayer-PS5-1.0.53-PPSA88127.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA88127/1.0.53/PPSA88127.zip",
+      "url": "https://github.com/apazplayertv/apazplayer-ps5/releases/download/v1.0.56/ApazPlayer-PS5-1.0.56-PPSA88127.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA88127/1.0.56/PPSA88127.zip",
       "description": "Fast native 4K 60fps IPTV player (M3U/Xtream) for PS5 (FW 4.xx–14.42) — 13 languages, 8 themes, EPG, VOD & 1-scan QR setup.",
-      "version": "1.0.53",
+      "version": "1.0.56",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA88127",
       "author": "ApazPlayer",
-      "checksum": "afde9d10e49eee9e8f863fe2c4735540d7813e9bbf1da6bd6b833903ef091ace",
+      "checksum": "d3db6cc9fab9b5897bfd5fdab27baf3d46277279f6ee33d40576e9027926b7de",
       "source": "https://github.com/apazplayertv/apazplayer-ps5"
     },
     {
@@ -1362,43 +1390,43 @@
     {
       "name": "WheelPad",
       "filename": "PPSA91290.zip",
-      "url": "https://github.com/Shadow1363/WheelSupport/releases/download/v3.0.0/PPSA91290.zip",
-      "local_path": "downloads/apps/homebrew_page/tool/PPSA91290/3.0.0/PPSA91290.zip",
+      "url": "https://github.com/Shadow1363/WheelSupport/releases/download/v3.0.1/PPSA91290.zip",
+      "local_path": "downloads/apps/homebrew_page/tool/PPSA91290/3.0.1/PPSA91290.zip",
       "description": "Logitech G29 as a virtual DualSense on a jailbroken PS5 (13.60)",
-      "version": "3.0.0",
+      "version": "3.0.1",
       "category": "Tools",
       "kind": "tool",
       "titleid": "PPSA91290",
       "author": "Tom",
-      "checksum": "d946ea0b46281e186a0d2fdebf2854e65d31221bc931ce0f00617c0692355a20",
+      "checksum": "b893ab812a337cb6c54e3d09d79353b6142e7d57ec9072b1efa397a31e63b22b",
       "source": "https://github.com/Shadow1363/WheelSupport"
     },
     {
       "name": "RDR2 PS5 Port",
       "filename": "PPSA91899.zip",
-      "url": "https://github.com/theghostonline1/RDR2-PS5-PORT/releases/download/v1.1.2/RDR2-PS5-PORT-PPSA91899.zip",
-      "local_path": "downloads/apps/homebrew_page/tool/PPSA91899/1.1.2/PPSA91899.zip",
+      "url": "https://github.com/theghostonline1/RDR2-PS5-PORT/releases/download/v1.1.3/RDR2-PS5-PORT-PPSA91899.zip",
+      "local_path": "downloads/apps/homebrew_page/tool/PPSA91899/1.1.3/PPSA91899.zip",
       "description": "Red Dead Redemption 2 built for PS5: 60 fps, adaptive triggers and a story mode menu. Free, unofficial mod for your own copy of Red Dead Redemption 2 (PS4)",
-      "version": "1.1.2",
+      "version": "1.1.3",
       "category": "Tools",
       "kind": "tool",
       "titleid": "PPSA91899",
       "author": "theghostonline",
-      "checksum": "e37b89e2739edf3e8c246bb98d1c0ec1532764d0b1b06972089cc6361063721a",
+      "checksum": "8b51743e92b66245c58af45b6b5b3838ebc06c8641c547f4676e3ef88af19c35",
       "source": "https://github.com/theghostonline1/RDR2-PS5-PORT"
     },
     {
       "name": "RecompStore",
       "filename": "PPSA92000.zip",
-      "url": "https://github.com/elripalda/RecompStore/releases/download/v4.0.2/PPSA92000.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA92000/4.0.2/PPSA92000.zip",
+      "url": "https://github.com/elripalda/RecompStore/releases/download/v4.0.3/PPSA92000.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA92000/4.0.3/PPSA92000.zip",
       "description": "RecompStore: the free homebrew app store for jailbroken PS5. Installs and updates recompiled game ports, emulators, apps and tools from the console. Bring your own disc.",
-      "version": "4.0.2",
+      "version": "4.0.3",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA92000",
       "author": "Ripalda",
-      "checksum": "47c63625fe99309889c78862287792ccd341666278cf7c3cbab053a2fe0902f2",
+      "checksum": "63d24c39def4e615ad69913fcf3de9f1de02028f6345e17f0b2dff90f5ed40c7",
       "source": "https://github.com/elripalda/RecompStore"
     },
     {
@@ -2160,15 +2188,15 @@
     {
       "name": "Nuvio RS",
       "filename": "PPSA98787.zip",
-      "url": "https://github.com/mutexfs/nuvio-rs-ps5/releases/download/v0.14.5/Nuvio-RS-PS5-v0.14.5.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA98787/0.14.5/PPSA98787.zip",
+      "url": "https://github.com/mutexfs/nuvio-rs-ps5/releases/download/v0.14.6/Nuvio-RS-PS5-v0.14.6.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA98787/0.14.6/PPSA98787.zip",
       "description": "Unofficial native port of Nuvio TV for jailbroken PS5, written in Rust and C, with its own interface instead of the PS5 browser, 4K HDR playback and USB files.",
-      "version": "0.14.5",
+      "version": "0.14.6",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA98787",
       "author": "mutexfs",
-      "checksum": "0595dd81583fe07877cc996c4b5dc70fd149c331f3daf972d42155736f6af824",
+      "checksum": "19576be96c7b35b3419ed2726746137ac49b457e5229ca08161c0b6b88c2270d",
       "source": "https://github.com/mutexfs/nuvio-rs-ps5"
     },
     {
@@ -2356,15 +2384,15 @@
     {
       "name": "Second Coat: London",
       "filename": "PPSA99020.zip",
-      "url": "https://github.com/SecondCoat/second-coat-london/releases/download/v0.7.0/getaway-ps5-PPSA99020.zip",
-      "local_path": "downloads/apps/homebrew_page/game/PPSA99020/0.7.0/PPSA99020.zip",
+      "url": "https://github.com/SecondCoat/second-coat-london/releases/download/v0.7.1/getaway-ps5-PPSA99020.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA99020/0.7.1/PPSA99020.zip",
       "description": "The Getaway (PS2) remastered with modern graphics, reworked controls and driving, mods and online free roam; you bring your own disc image.",
-      "version": "0.7.0",
+      "version": "0.7.1",
       "category": "Games",
       "kind": "game",
       "titleid": "PPSA99020",
       "author": "Second Coat",
-      "checksum": "e05dd621fe7aad0a9916ffe5369a005f4047315523b2fad70c64f9db37ba5372",
+      "checksum": "69ce583bfdff7bb087beb712e9ffbddb81c1cb46f056814f509c35e6dba9034b",
       "source": "https://github.com/SecondCoat/second-coat-london"
     },
     {
@@ -2482,15 +2510,15 @@
     {
       "name": "Noble Quran PS5",
       "filename": "PPSA99040.zip",
-      "url": "https://github.com/jet2230/ps5-al-quran/releases/download/01.000.014/PPSA99040.zip",
-      "local_path": "downloads/apps/homebrew_page/tool/PPSA99040/01.000.014/PPSA99040.zip",
+      "url": "https://github.com/jet2230/ps5-al-quran/releases/download/01.000.015/PPSA99040.zip",
+      "local_path": "downloads/apps/homebrew_page/tool/PPSA99040/01.000.015/PPSA99040.zip",
       "description": "Read and recite the complete Quran on your TV: 114 surahs in Arabic, 111 translations in 44 languages, word-by-word recitation highlighting, search, bookmarks and day/night themes.",
-      "version": "01.000.014",
+      "version": "01.000.015",
       "category": "Tools",
       "kind": "tool",
       "titleid": "PPSA99040",
       "author": "Zahir Ali",
-      "checksum": "b255fc5830745295e7b3f050a92ca75939659ae4606f9c65e2f56272e6477865",
+      "checksum": "7e87cbc0764983a7162d9e5477ba05673c8f61727c31243077b0a67c286ce57c",
       "source": "https://github.com/jet2230/ps5-al-quran"
     },
     {
@@ -2524,15 +2552,15 @@
     {
       "name": "Padrino Store",
       "filename": "PPSA99059.zip",
-      "url": "https://github.com/B4ckd0orl/Padrino-Store/releases/download/v1.83/update-app.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA99059/1.83/PPSA99059.zip",
+      "url": "https://github.com/B4ckd0orl/Padrino-Store/releases/download/v1.84/update-app.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA99059/1.84/PPSA99059.zip",
       "description": "Padrino Store es una aplicación homebrew para PS5.",
-      "version": "1.83",
+      "version": "1.84",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA99059",
       "author": "Padrino",
-      "checksum": "84494448618d345aca9c12bbab2c04bad24016d13db9ec90be86fc7f20ca54d2",
+      "checksum": "6ce1a1f4b7b7cd4069a34f5cc450b65d3119387db0b390bcaae375063cf7e218",
       "source": "https://github.com/B4ckd0orl/Padrino-Store"
     },
     {
@@ -3000,7 +3028,7 @@
     {
       "name": "Spider-Man: Edge of Time",
       "filename": "PPSA99300.zip",
-      "url": "https://github.com/KongaTime/PS5_EdgeOfTimeTitle/releases/download/V.1.1.1/Spider.Man.Edge.Of.Time.V.1.1.1.zip",
+      "url": "https://github.com/KongaTime/Spider-Man-Edge-Of-Time-PS5/releases/download/V.1.1.1/Spider.Man.Edge.Of.Time.V.1.1.1.zip",
       "local_path": "downloads/apps/homebrew_page/game/PPSA99300/V.1.1.1/PPSA99300.zip",
       "description": "Unofficial native PS5 port of Spider-Man: Edge of Time. Requires game files from your own copy.",
       "version": "V.1.1.1",
@@ -3009,7 +3037,7 @@
       "titleid": "PPSA99300",
       "author": "KongaTime",
       "checksum": "efed4c5f81c9ae9160e3830bd7385e96f89e499b0135d7655c762f80399b37ba",
-      "source": "https://github.com/KongaTime/PS5_EdgeOfTimeTitle"
+      "source": "https://github.com/KongaTime/Spider-Man-Edge-Of-Time-PS5"
     },
     {
       "name": "Squid2Recomp",
@@ -3306,17 +3334,31 @@
       "source": "https://github.com/exploitizm/GoldenNote"
     },
     {
+      "name": "PS5 Guard",
+      "filename": "PPSA99362.zip",
+      "url": "https://github.com/m7md301/PS5-Guard-App/releases/download/1.000.058/PPSA99362.zip",
+      "local_path": "downloads/apps/homebrew_page/tool/PPSA99362/1.000.058/PPSA99362.zip",
+      "description": "PS5 Guard: home-screen tile that starts the bundled payload itself, then opens its tamper-detection dashboard in the browser on port 8081 (needs the payload loader on 9021; no separate install).",
+      "version": "1.000.058",
+      "category": "Tools",
+      "kind": "tool",
+      "titleid": "PPSA99362",
+      "author": "m7md301",
+      "checksum": "0a07197ef267260854332819f2d3a87de6d434e2243e2daf0cdbe1630a33130c",
+      "source": "https://github.com/m7md301/PS5-Guard-App"
+    },
+    {
       "name": "PRISM",
       "filename": "PPSA99377.zip",
-      "url": "https://github.com/m7md301/PRISM/releases/download/v2.2.3/PPSA99377.zip",
-      "local_path": "downloads/apps/homebrew_page/tool/PPSA99377/2.2.3/PPSA99377.zip",
-      "description": "PRISM: Stable Diffusion, SDXL and FLUX image generation on the PS5 GPU, with a web UI, A1111 and OpenAI compatible APIs and a built-in model downloader.",
-      "version": "2.2.3",
+      "url": "https://github.com/m7md301/PRISM/releases/download/v2.2.5/PPSA99377.zip",
+      "local_path": "downloads/apps/homebrew_page/tool/PPSA99377/2.2.5/PPSA99377.zip",
+      "description": "PRISM: local AI image studio on the PS5 GPU — Stable Diffusion, SDXL, FLUX, NVIDIA Nemotron-Labs-Image 30B, Ideogram 4.6 and Qwen-Image 2.1; web UI, API, model downloader.",
+      "version": "2.2.5",
       "category": "Tools",
       "kind": "tool",
       "titleid": "PPSA99377",
       "author": "m7md301",
-      "checksum": "3142c0ad4755e1dae55f050541d7f42a7ea387825ce225766844285ac1ac2085",
+      "checksum": "90eeae88ad46181d5ee5b000f8568eb5c20a4bbd89b5cf1820811c994f340d30",
       "source": "https://github.com/m7md301/PRISM"
     },
     {
@@ -3402,6 +3444,20 @@
       "author": "KongaTime",
       "checksum": "0f00b7d2e0501dc2d69725175d87ffc2726c93511079bcef1b10e63c7bbf2955",
       "source": "https://github.com/KongaTime/Kid-Icarus-Uprising-PS5-Port"
+    },
+    {
+      "name": "Couchcord",
+      "filename": "PPSA99427.zip",
+      "url": "https://github.com/emr09-cmd/couchcord-ps5/releases/download/1.0.0/PPSA99427.zip",
+      "local_path": "downloads/apps/homebrew_page/tool/PPSA99427/1.0.0/PPSA99427.zip",
+      "description": "Early, unofficial Discord client, not affiliated with Discord or Sony. Using it can get your Discord account banned.",
+      "version": "1.0.0",
+      "category": "Tools",
+      "kind": "tool",
+      "titleid": "PPSA99427",
+      "author": "emr09-cmd",
+      "checksum": "c9f87d21f9b5f6b06dd8108d593ac4cf12a4ed3e672ca5b833ae8032702efb80",
+      "source": "https://github.com/emr09-cmd/couchcord-ps5"
     },
     {
       "name": "Mochi Builder",
@@ -3490,15 +3546,15 @@
     {
       "name": "Ghost VR",
       "filename": "PPSA99480.zip",
-      "url": "https://github.com/theghostonline1/Ghost-VR/releases/download/v1.4.15/Ghost-VR-PPSA99480.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA99480/1.4.15/PPSA99480.zip",
+      "url": "https://github.com/theghostonline1/Ghost-VR/releases/download/v1.4.17/Ghost-VR-PPSA99480.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA99480/1.4.17/PPSA99480.zip",
       "description": "PS4 PS VR, PC VR, flat PC and Quest games on PS VR2, from one app on the PS5.",
-      "version": "1.4.15",
+      "version": "1.4.17",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA99480",
       "author": "theghostonline",
-      "checksum": "bff5be0ef439e7f69946fe76bd31e95e8ce1a4c46399f6d5c4d9f9aa977ac25c",
+      "checksum": "a03bab36fd79db39e8e207814c9b9e7dd6d8d5d8704af00655f7ae01f6078029",
       "source": "https://github.com/theghostonline1/Ghost-VR"
     },
     {
@@ -3714,15 +3770,15 @@
     {
       "name": "PS5 PC Game Launcher",
       "filename": "PPSA99587.zip",
-      "url": "https://github.com/sysophelper-droid/ps5pcgl/releases/download/v1.4.9/PPSA99587-1.4.9.zip",
-      "local_path": "downloads/apps/homebrew_page/tool/PPSA99587/1.4.9/PPSA99587.zip",
+      "url": "https://github.com/sysophelper-droid/ps5pcgl/releases/download/v1.5.0/PPSA99587-1.5.0.zip",
+      "local_path": "downloads/apps/homebrew_page/tool/PPSA99587/1.5.0/PPSA99587.zip",
       "description": "Launches your Steam, Epic, GOG and local Windows PC games natively on a jailbroken PS5, with QR sign-in, a private library and DualSense controls.",
-      "version": "1.4.9",
+      "version": "1.5.0",
       "category": "Tools",
       "kind": "tool",
       "titleid": "PPSA99587",
       "author": "sysophelper",
-      "checksum": "fe80ee88606e3247f0475312fcd8ab26bd6e24dfeda8496ca6efdb5e4c14b918",
+      "checksum": "786cfb8b4d87afa34c685566e72ce7450ae8c07a39eea0a98b2e5ff0e4b5c58a",
       "source": "https://github.com/sysophelper-droid/ps5pcgl"
     },
     {
@@ -4036,16 +4092,16 @@
     {
       "name": "Porpoise",
       "filename": "PPSA99764.zip",
-      "url": "https://github.com/elripalda/Porpoise-Dolphin-Emulator-for-PS5/releases/download/v5.1/Porpoise-5.1.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA99764/5.1/PPSA99764.zip",
+      "url": "https://github.com/elripalda/Porpoise/releases/download/v5.5/Porpoise-5.5.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA99764/5.5/PPSA99764.zip",
       "description": "A native GameCube and Wii emulator for jailbroken PS5, powered by Dolphin. Cover-flow library, box art, memory cards, original music.",
-      "version": "5.1",
+      "version": "5.5",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA99764",
       "author": "Ruben Ripalda",
-      "checksum": "ecf63bc341286e43438ff0e2bd18fa12548da15b1c6959f0cd4dd734d8c0895f",
-      "source": "https://github.com/elripalda/Porpoise-Dolphin-Emulator-for-PS5"
+      "checksum": "ba99c6efeb410862c98984754df67a21326637354476d418dff96a72d5cf9a0b",
+      "source": "https://github.com/elripalda/Porpoise"
     },
     {
       "name": "Photo Splat VR",

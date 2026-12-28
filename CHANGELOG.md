@@ -1,5 +1,31 @@
 # 📜 Journal des Mises à Jour (Changelog)
 
+## Build du 28/12/2026 à 05:07
+* **PAYLOADS**
+  * `Ps5-Linux-Loader V2.6` (v2.6) - *Nouveau*
+* **HOMEBREW_PAGE**
+  * `PS5Upload Play` (14.0.13) - *Mise à jour (Précédent: 14.0.12)*
+  * `NextPort Store` (1.1.1) - *Mise à jour (Précédent: 1.0.10)*
+  * `FL 27 & PES 21` (1.3.3) - *Mise à jour (Précédent: 1.3.2)*
+  * `MikuPan PS5` (ps5-v0.1.0) - *Nouveau*
+  * `ReiPan PS5` (0.2.1-PZ) - *Nouveau*
+  * `MCVR` (1.2) - *Mise à jour (Précédent: 1.1)*
+  * `Stremio` (1.5.2) - *Mise à jour (Précédent: 1.4)*
+  * `ApazPlayer` (1.0.56) - *Mise à jour (Précédent: 1.0.53)*
+  * `WheelPad` (3.0.1) - *Mise à jour (Précédent: 3.0.0)*
+  * `RDR2 PS5 Port` (1.1.3) - *Mise à jour (Précédent: 1.1.2)*
+  * `RecompStore` (4.0.3) - *Mise à jour (Précédent: 4.0.2)*
+  * `Nuvio RS` (0.14.6) - *Mise à jour (Précédent: 0.14.5)*
+  * `Second Coat: London` (0.7.1) - *Mise à jour (Précédent: 0.7.0)*
+  * `Noble Quran PS5` (01.000.015) - *Mise à jour (Précédent: 01.000.014)*
+  * `Padrino Store` (1.84) - *Mise à jour (Précédent: 1.83)*
+  * `PS5 Guard` (1.000.058) - *Nouveau*
+  * `PRISM` (2.2.5) - *Mise à jour (Précédent: 2.2.3)*
+  * `Couchcord` (1.0.0) - *Nouveau*
+  * `Ghost VR` (1.4.17) - *Mise à jour (Précédent: 1.4.15)*
+  * `PS5 PC Game Launcher` (1.5.0) - *Mise à jour (Précédent: 1.4.9)*
+  * `Porpoise` (5.5) - *Mise à jour (Précédent: 5.1)*
+
 ## Build du 27/12/2026 à 22:29
 * **PAYLOADS**
   * `Ps5Debug-Ng V1.3.5` (1.3.5) - *Nouveau*

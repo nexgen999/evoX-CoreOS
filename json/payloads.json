@@ -784,7 +784,7 @@
       "description": "Connect your Bluetooth controllers to your PS5 console.",
       "version": "Source-Fixe",
       "category": "PS5 Pad Utility",
-      "checksum": "3f942889ea9ec3632172247f8ddb593da5e51bd1ea16196b1a8c3ddbd5f50f03",
+      "checksum": "6aea824e1844d364183789c64abbee96ca0837af3c09bd226bbee9c05bf66dbc",
       "source": "https://github.com/nexgen999/evoX-CoreOS/blob/main/internal/payloads/ps5_pad_utility/AnyPad-PS5/v0.6.0/AnyPad-PS5_v0.6.0.elf"
     },
     {
@@ -1211,14 +1211,14 @@
       "source": "https://github.com/FGGstore/FGG-Unpack/releases"
     },
     {
-      "name": "Ps5-Linux-Loader V2.5",
-      "filename": "ps5-linux-loader_v2.5.elf",
-      "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_linux/ps5-linux-loader/v2.5/ps5-linux-loader_v2.5.elf",
-      "local_path": "payloads/ps5_linux/ps5-linux-loader/v2.5/ps5-linux-loader_v2.5.elf",
+      "name": "Ps5-Linux-Loader V2.6",
+      "filename": "ps5-linux-loader_v2.6.elf",
+      "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_linux/ps5-linux-loader/v2.6/ps5-linux-loader_v2.6.elf",
+      "local_path": "payloads/ps5_linux/ps5-linux-loader/v2.6/ps5-linux-loader_v2.6.elf",
       "description": "Linux loader payload for the PS5.",
-      "version": "v2.5",
+      "version": "v2.6",
       "category": "PS5 Linux",
-      "checksum": "9fc48733077145d1d204a4c9cdb879baaab1e711a604dd73af0dd4a807d6bc49",
+      "checksum": "914e5a52c95953eb760b468b4880bd58dfa81dbd3a619fdad16097ffc0cb4d36",
       "source": "https://github.com/ps5-linux/ps5-linux-loader/releases"
     },
     {

@@ -1,4 +1,4 @@
-### 🚀 Synthèse de la mise à jour (v2026.12.27-2229)
+### 🚀 Synthèse de la mise à jour (v2026.12.28-0507)
 
 Le store PlayStation 5 a été mis à jour avec succès.
 
@@ -18,6 +18,7 @@ Le store PlayStation 5 a été mis à jour avec succès.
 - `PS5_ultimate_pack_part16_latest.zip`
 - `PS5_ultimate_pack_part17_latest.zip`
 - `PS5_ultimate_pack_part18_latest.zip`
+- `PS5_ultimate_pack_part19_latest.zip`
 - `PS5_ultimate_pack_part1_latest.zip`
 - `PS5_ultimate_pack_part2_latest.zip`
 - `PS5_ultimate_pack_part3_latest.zip`
@@ -164,7 +165,7 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `PS5-Power-Payloads-Project_v1.0.elf`
   * `ps5-date-time-sync_v1.0.0.elf`
   * `FGG-Unpack_v0.1.elf`
-  * `ps5-linux-loader_v2.5.elf`
+  * `ps5-linux-loader_v2.6.elf`
   * `zftpd-ps5-zhttp-v1.8.0.elf`
   * `zftpd-ps5-v1.8.0.elf`
   * `zftpd-ps5-v1.7.1.elf`
@@ -320,6 +321,8 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `PPSA27360.zip`
   * `PPSA28190.zip`
   * `PPSA28319.zip`
+  * `PPSA39390.zip`
+  * `PPSA39393.zip`
   * `PPSA39410.zip`
   * `PPSA47402.zip`
   * `PPSA47770.zip`
@@ -517,12 +520,14 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `PPSA99350.zip`
   * `PPSA99360.zip`
   * `PPSA99361.zip`
+  * `PPSA99362.zip`
   * `PPSA99377.zip`
   * `PPSA99403.zip`
   * `PPSA99404.zip`
   * `PPSA99405.zip`
   * `PPSA99420.zip`
   * `PPSA99423.zip`
+  * `PPSA99427.zip`
   * `PPSA99436.zip`
   * `PPSA99460.zip`
   * `PPSA99461.zip`

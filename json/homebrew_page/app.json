@@ -18,15 +18,15 @@
     {
       "name": "PS5Upload Play",
       "filename": "FAKE99261.zip",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.12/PS5Upload-Play-FAKE99261-14.0.12.zip",
-      "local_path": "downloads/apps/homebrew_page/app/FAKE99261/14.0.12/FAKE99261.zip",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.13/PS5Upload-Play-FAKE99261-14.0.13.zip",
+      "local_path": "downloads/apps/homebrew_page/app/FAKE99261/14.0.13/FAKE99261.zip",
       "description": "Play a friend's PS5 game on your own PS5 with your controller. Open or join Play Rooms, chat and talk with the room, and set up Remote Play from the couch.",
-      "version": "14.0.12",
+      "version": "14.0.13",
       "category": "Apps",
       "kind": "app",
       "titleid": "FAKE99261",
       "author": "phantomptr",
-      "checksum": "22a5b03c9d5ab82a31720bdb880065e37c1664a1cd1558f5bdfa43a7b1b08f91",
+      "checksum": "2dce1ea6ff6c2c85bb19739e503c466302a38d3e36a5af8b0907f2548e577da9",
       "source": "https://github.com/phantomptr/ps5upload"
     },
     {
@@ -116,15 +116,15 @@
     {
       "name": "NextPort Store",
       "filename": "PPSA13099.zip",
-      "url": "https://github.com/youss17x/nextport-store/releases/download/v1.0.10/PPSA13099-NextPort-Store-PS5-v1.0.10.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA13099/1.0.10/PPSA13099.zip",
+      "url": "https://github.com/youss17x/nextport-store/releases/download/v1.1.1/PPSA13099-NextPort-Store-PS5-v1.1.1.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA13099/1.1.1/PPSA13099.zip",
       "description": "NextPort Store is a native PS5 homebrew storefront and download manager.",
-      "version": "1.0.10",
+      "version": "1.1.1",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA13099",
       "author": "youss17x",
-      "checksum": "7b7417fd5f9e19c5d990e25af17c160eb1781abfb72617cf581453b78f8344b6",
+      "checksum": "8dfb417fed9db104a7b395f17bae9bbf9ecb2b2e36fc2c4fefea953fdba9bb48",
       "source": "https://github.com/youss17x/nextport-store"
     },
     {
@@ -312,15 +312,15 @@
     {
       "name": "Stremio",
       "filename": "PPSA77711.zip",
-      "url": "https://github.com/Sp9nky/unofficial-stremio-ps5-port/releases/download/v1.4/PPSA77711.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA77711/1.4/PPSA77711.zip",
+      "url": "https://github.com/Sp9nky/unofficial-stremio-ps5-port/releases/download/v1.5.2/PPSA77711.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA77711/1.5.2/PPSA77711.zip",
       "description": "Unofficial Stremio client for the PS5",
-      "version": "1.4",
+      "version": "1.5.2",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA77711",
       "author": "Argyris Vazaios",
-      "checksum": "a24c0c7869f9e4a41eaf1ea852611e2a581d9a72f91706e840213e9b14731368",
+      "checksum": "60c467e335bced073e060b4de20244b0ad638ba49036110076677a22e2c2c691",
       "source": "https://github.com/Sp9nky/unofficial-stremio-ps5-port"
     },
     {
@@ -410,15 +410,15 @@
     {
       "name": "ApazPlayer",
       "filename": "PPSA88127.zip",
-      "url": "https://github.com/apazplayertv/apazplayer-ps5/releases/download/v1.0.53/ApazPlayer-PS5-1.0.53-PPSA88127.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA88127/1.0.53/PPSA88127.zip",
+      "url": "https://github.com/apazplayertv/apazplayer-ps5/releases/download/v1.0.56/ApazPlayer-PS5-1.0.56-PPSA88127.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA88127/1.0.56/PPSA88127.zip",
       "description": "Fast native 4K 60fps IPTV player (M3U/Xtream) for PS5 (FW 4.xx–14.42) — 13 languages, 8 themes, EPG, VOD & 1-scan QR setup.",
-      "version": "1.0.53",
+      "version": "1.0.56",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA88127",
       "author": "ApazPlayer",
-      "checksum": "afde9d10e49eee9e8f863fe2c4735540d7813e9bbf1da6bd6b833903ef091ace",
+      "checksum": "d3db6cc9fab9b5897bfd5fdab27baf3d46277279f6ee33d40576e9027926b7de",
       "source": "https://github.com/apazplayertv/apazplayer-ps5"
     },
     {
@@ -438,15 +438,15 @@
     {
       "name": "RecompStore",
       "filename": "PPSA92000.zip",
-      "url": "https://github.com/elripalda/RecompStore/releases/download/v4.0.2/PPSA92000.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA92000/4.0.2/PPSA92000.zip",
+      "url": "https://github.com/elripalda/RecompStore/releases/download/v4.0.3/PPSA92000.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA92000/4.0.3/PPSA92000.zip",
       "description": "RecompStore: the free homebrew app store for jailbroken PS5. Installs and updates recompiled game ports, emulators, apps and tools from the console. Bring your own disc.",
-      "version": "4.0.2",
+      "version": "4.0.3",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA92000",
       "author": "Ripalda",
-      "checksum": "47c63625fe99309889c78862287792ccd341666278cf7c3cbab053a2fe0902f2",
+      "checksum": "63d24c39def4e615ad69913fcf3de9f1de02028f6345e17f0b2dff90f5ed40c7",
       "source": "https://github.com/elripalda/RecompStore"
     },
     {
@@ -732,15 +732,15 @@
     {
       "name": "Nuvio RS",
       "filename": "PPSA98787.zip",
-      "url": "https://github.com/mutexfs/nuvio-rs-ps5/releases/download/v0.14.5/Nuvio-RS-PS5-v0.14.5.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA98787/0.14.5/PPSA98787.zip",
+      "url": "https://github.com/mutexfs/nuvio-rs-ps5/releases/download/v0.14.6/Nuvio-RS-PS5-v0.14.6.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA98787/0.14.6/PPSA98787.zip",
       "description": "Unofficial native port of Nuvio TV for jailbroken PS5, written in Rust and C, with its own interface instead of the PS5 browser, 4K HDR playback and USB files.",
-      "version": "0.14.5",
+      "version": "0.14.6",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA98787",
       "author": "mutexfs",
-      "checksum": "0595dd81583fe07877cc996c4b5dc70fd149c331f3daf972d42155736f6af824",
+      "checksum": "19576be96c7b35b3419ed2726746137ac49b457e5229ca08161c0b6b88c2270d",
       "source": "https://github.com/mutexfs/nuvio-rs-ps5"
     },
     {
@@ -872,15 +872,15 @@
     {
       "name": "Padrino Store",
       "filename": "PPSA99059.zip",
-      "url": "https://github.com/B4ckd0orl/Padrino-Store/releases/download/v1.83/update-app.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA99059/1.83/PPSA99059.zip",
+      "url": "https://github.com/B4ckd0orl/Padrino-Store/releases/download/v1.84/update-app.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA99059/1.84/PPSA99059.zip",
       "description": "Padrino Store es una aplicación homebrew para PS5.",
-      "version": "1.83",
+      "version": "1.84",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA99059",
       "author": "Padrino",
-      "checksum": "84494448618d345aca9c12bbab2c04bad24016d13db9ec90be86fc7f20ca54d2",
+      "checksum": "6ce1a1f4b7b7cd4069a34f5cc450b65d3119387db0b390bcaae375063cf7e218",
       "source": "https://github.com/B4ckd0orl/Padrino-Store"
     },
     {
@@ -1292,15 +1292,15 @@
     {
       "name": "Ghost VR",
       "filename": "PPSA99480.zip",
-      "url": "https://github.com/theghostonline1/Ghost-VR/releases/download/v1.4.15/Ghost-VR-PPSA99480.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA99480/1.4.15/PPSA99480.zip",
+      "url": "https://github.com/theghostonline1/Ghost-VR/releases/download/v1.4.17/Ghost-VR-PPSA99480.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA99480/1.4.17/PPSA99480.zip",
       "description": "PS4 PS VR, PC VR, flat PC and Quest games on PS VR2, from one app on the PS5.",
-      "version": "1.4.15",
+      "version": "1.4.17",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA99480",
       "author": "theghostonline",
-      "checksum": "bff5be0ef439e7f69946fe76bd31e95e8ce1a4c46399f6d5c4d9f9aa977ac25c",
+      "checksum": "a03bab36fd79db39e8e207814c9b9e7dd6d8d5d8704af00655f7ae01f6078029",
       "source": "https://github.com/theghostonline1/Ghost-VR"
     },
     {
@@ -1390,16 +1390,16 @@
     {
       "name": "Porpoise",
       "filename": "PPSA99764.zip",
-      "url": "https://github.com/elripalda/Porpoise-Dolphin-Emulator-for-PS5/releases/download/v5.1/Porpoise-5.1.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA99764/5.1/PPSA99764.zip",
+      "url": "https://github.com/elripalda/Porpoise/releases/download/v5.5/Porpoise-5.5.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA99764/5.5/PPSA99764.zip",
       "description": "A native GameCube and Wii emulator for jailbroken PS5, powered by Dolphin. Cover-flow library, box art, memory cards, original music.",
-      "version": "5.1",
+      "version": "5.5",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA99764",
       "author": "Ruben Ripalda",
-      "checksum": "ecf63bc341286e43438ff0e2bd18fa12548da15b1c6959f0cd4dd734d8c0895f",
-      "source": "https://github.com/elripalda/Porpoise-Dolphin-Emulator-for-PS5"
+      "checksum": "ba99c6efeb410862c98984754df67a21326637354476d418dff96a72d5cf9a0b",
+      "source": "https://github.com/elripalda/Porpoise"
     },
     {
       "name": "PCC - Player Cloud Connect",

@@ -56,7 +56,7 @@
       <title>PS5Upload Play</title>
       <link>https://github.com/phantomptr/ps5upload</link>
       <description>Play a friend's PS5 game on your own PS5 with your controller. Open or join Play Rooms, chat and talk with the room, and set up Remote Play from the couch.</description>
-      <pubDate>14.0.12</pubDate>
+      <pubDate>14.0.13</pubDate>
     </item>
     <item>
       <title>Zork I-II-III</title>
@@ -146,7 +146,7 @@
       <title>NextPort Store</title>
       <link>https://github.com/youss17x/nextport-store</link>
       <description>NextPort Store is a native PS5 homebrew storefront and download manager.</description>
-      <pubDate>1.0.10</pubDate>
+      <pubDate>1.1.1</pubDate>
     </item>
     <item>
       <title>SymphonyStation5</title>
@@ -206,7 +206,7 @@
       <title>FL 27 &amp; PES 21</title>
       <link>https://github.com/youss17x/SP-FL-27-PS5</link>
       <description>Runs SP Football Life 2027 &amp; eFootball PES 2021 on PS5 with L1/R1 switcher, built-in Voice Chat (DualSense &amp; Headsets), Sider 7 (L3+R3), NOBK &amp; PESBUL Online, FPS/Ping HUD, PS5 Keyboard, Patch...</description>
-      <pubDate>1.3.2</pubDate>
+      <pubDate>1.3.3</pubDate>
     </item>
     <item>
       <title>PS5NAS</title>
@@ -225,6 +225,18 @@
       <link>https://github.com/STL1te/MedievalTennis</link>
       <description>Classic ping pong in a medieval setting: play against the computer or a friend on the same console.</description>
       <pubDate>01.000.000</pubDate>
+    </item>
+    <item>
+      <title>MikuPan PS5</title>
+      <link>https://github.com/Nikoru14/MikuPan-OTS-Prospero</link>
+      <description>MikuPan is an in progress port of Fatal Frame 1 PS2 to PC running natively, no emulation. Still very early work.</description>
+      <pubDate>ps5-v0.1.0</pubDate>
+    </item>
+    <item>
+      <title>ReiPan PS5</title>
+      <link>https://github.com/Nikoru14/ReiPan-PZ</link>
+      <description>PC and PS5 Port Of Fatal Frame 3 Based On AI Code Recreation</description>
+      <pubDate>0.2.1-PZ</pubDate>
     </item>
     <item>
       <title>VITA5</title>
@@ -398,7 +410,7 @@
       <title>MCVR</title>
       <link>https://github.com/Shadow1363/MCVR</link>
       <description>Minecraft Java on PS5 with up to four players in local or online split screen, native PS VR2 and Sense controllers, up to 120 fps and shaders. Requires Java Edition.</description>
-      <pubDate>1.1</pubDate>
+      <pubDate>1.2</pubDate>
     </item>
     <item>
       <title>Stremio Plus</title>
@@ -476,7 +488,7 @@
       <title>Stremio</title>
       <link>https://github.com/Sp9nky/unofficial-stremio-ps5-port</link>
       <description>Unofficial Stremio client for the PS5</description>
-      <pubDate>1.4</pubDate>
+      <pubDate>1.5.2</pubDate>
     </item>
     <item>
       <title>Pulsar</title>
@@ -536,7 +548,7 @@
       <title>ApazPlayer</title>
       <link>https://github.com/apazplayertv/apazplayer-ps5</link>
       <description>Fast native 4K 60fps IPTV player (M3U/Xtream) for PS5 (FW 4.xx–14.42) — 13 languages, 8 themes, EPG, VOD &amp; 1-scan QR setup.</description>
-      <pubDate>1.0.53</pubDate>
+      <pubDate>1.0.56</pubDate>
     </item>
     <item>
       <title>GNU FreeDink</title>
@@ -590,19 +602,19 @@
       <title>WheelPad</title>
       <link>https://github.com/Shadow1363/WheelSupport</link>
       <description>Logitech G29 as a virtual DualSense on a jailbroken PS5 (13.60)</description>
-      <pubDate>3.0.0</pubDate>
+      <pubDate>3.0.1</pubDate>
     </item>
     <item>
       <title>RDR2 PS5 Port</title>
       <link>https://github.com/theghostonline1/RDR2-PS5-PORT</link>
       <description>Red Dead Redemption 2 built for PS5: 60 fps, adaptive triggers and a story mode menu. Free, unofficial mod for your own copy of Red Dead Redemption 2 (PS4)</description>
-      <pubDate>1.1.2</pubDate>
+      <pubDate>1.1.3</pubDate>
     </item>
     <item>
       <title>RecompStore</title>
       <link>https://github.com/elripalda/RecompStore</link>
       <description>RecompStore: the free homebrew app store for jailbroken PS5. Installs and updates recompiled game ports, emulators, apps and tools from the console. Bring your own disc.</description>
-      <pubDate>4.0.2</pubDate>
+      <pubDate>4.0.3</pubDate>
     </item>
     <item>
       <title>Xerenge (Burnout Revenge)</title>
@@ -932,7 +944,7 @@
       <title>Nuvio RS</title>
       <link>https://github.com/mutexfs/nuvio-rs-ps5</link>
       <description>Unofficial native port of Nuvio TV for jailbroken PS5, written in Rust and C, with its own interface instead of the PS5 browser, 4K HDR playback and USB files.</description>
-      <pubDate>0.14.5</pubDate>
+      <pubDate>0.14.6</pubDate>
     </item>
     <item>
       <title>ProsperoStore</title>
@@ -1016,7 +1028,7 @@
       <title>Second Coat: London</title>
       <link>https://github.com/SecondCoat/second-coat-london</link>
       <description>The Getaway (PS2) remastered with modern graphics, reworked controls and driving, mods and online free roam; you bring your own disc image.</description>
-      <pubDate>0.7.0</pubDate>
+      <pubDate>0.7.1</pubDate>
     </item>
     <item>
       <title>Mariachii</title>
@@ -1070,7 +1082,7 @@
       <title>Noble Quran PS5</title>
       <link>https://github.com/jet2230/ps5-al-quran</link>
       <description>Read and recite the complete Quran on your TV: 114 surahs in Arabic, 111 translations in 44 languages, word-by-word recitation highlighting, search, bookmarks and day/night themes.</description>
-      <pubDate>01.000.014</pubDate>
+      <pubDate>01.000.015</pubDate>
     </item>
     <item>
       <title>Homebrew UI Lab</title>
@@ -1088,7 +1100,7 @@
       <title>Padrino Store</title>
       <link>https://github.com/B4ckd0orl/Padrino-Store</link>
       <description>Padrino Store es una aplicación homebrew para PS5.</description>
-      <pubDate>1.83</pubDate>
+      <pubDate>1.84</pubDate>
     </item>
     <item>
       <title>EarthRitu</title>
@@ -1290,7 +1302,7 @@
     </item>
     <item>
       <title>Spider-Man: Edge of Time</title>
-      <link>https://github.com/KongaTime/PS5_EdgeOfTimeTitle</link>
+      <link>https://github.com/KongaTime/Spider-Man-Edge-Of-Time-PS5</link>
       <description>Unofficial native PS5 port of Spider-Man: Edge of Time. Requires game files from your own copy.</description>
       <pubDate>V.1.1.1</pubDate>
     </item>
@@ -1421,10 +1433,16 @@
       <pubDate>01.000.000</pubDate>
     </item>
     <item>
+      <title>PS5 Guard</title>
+      <link>https://github.com/m7md301/PS5-Guard-App</link>
+      <description>PS5 Guard: home-screen tile that starts the bundled payload itself, then opens its tamper-detection dashboard in the browser on port 8081 (needs the payload loader on 9021; no separate install).</description>
+      <pubDate>1.000.058</pubDate>
+    </item>
+    <item>
       <title>PRISM</title>
       <link>https://github.com/m7md301/PRISM</link>
-      <description>PRISM: Stable Diffusion, SDXL and FLUX image generation on the PS5 GPU, with a web UI, A1111 and OpenAI compatible APIs and a built-in model downloader.</description>
-      <pubDate>2.2.3</pubDate>
+      <description>PRISM: local AI image studio on the PS5 GPU — Stable Diffusion, SDXL, FLUX, NVIDIA Nemotron-Labs-Image 30B, Ideogram 4.6 and Qwen-Image 2.1; web UI, API, model downloader.</description>
+      <pubDate>2.2.5</pubDate>
     </item>
     <item>
       <title>NFS Black Box</title>
@@ -1461,6 +1479,12 @@
       <link>https://github.com/KongaTime/Kid-Icarus-Uprising-PS5-Port</link>
       <description>Kid Icarus: Uprising on a homebrew-enabled PS5 at 4K and 60 FPS, from your own copy of the game. Unofficial fan port built on UprisingHack.</description>
       <pubDate>1.2</pubDate>
+    </item>
+    <item>
+      <title>Couchcord</title>
+      <link>https://github.com/emr09-cmd/couchcord-ps5</link>
+      <description>Early, unofficial Discord client, not affiliated with Discord or Sony. Using it can get your Discord account banned.</description>
+      <pubDate>1.0.0</pubDate>
     </item>
     <item>
       <title>Mochi Builder</title>
@@ -1502,7 +1526,7 @@
       <title>Ghost VR</title>
       <link>https://github.com/theghostonline1/Ghost-VR</link>
       <description>PS4 PS VR, PC VR, flat PC and Quest games on PS VR2, from one app on the PS5.</description>
-      <pubDate>1.4.15</pubDate>
+      <pubDate>1.4.17</pubDate>
     </item>
     <item>
       <title>Ghost Launcher</title>
@@ -1598,7 +1622,7 @@
       <title>PS5 PC Game Launcher</title>
       <link>https://github.com/sysophelper-droid/ps5pcgl</link>
       <description>Launches your Steam, Epic, GOG and local Windows PC games natively on a jailbroken PS5, with QR sign-in, a private library and DualSense controls.</description>
-      <pubDate>1.4.9</pubDate>
+      <pubDate>1.5.0</pubDate>
     </item>
     <item>
       <title>Alembic</title>
@@ -1734,9 +1758,9 @@
     </item>
     <item>
       <title>Porpoise</title>
-      <link>https://github.com/elripalda/Porpoise-Dolphin-Emulator-for-PS5</link>
+      <link>https://github.com/elripalda/Porpoise</link>
       <description>A native GameCube and Wii emulator for jailbroken PS5, powered by Dolphin. Cover-flow library, box art, memory cards, original music.</description>
-      <pubDate>5.1</pubDate>
+      <pubDate>5.5</pubDate>
     </item>
     <item>
       <title>Photo Splat VR</title>
