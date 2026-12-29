@@ -1,4 +1,4 @@
-### 🚀 Synthèse de la mise à jour (v2026.12.29-0205)
+### 🚀 Synthèse de la mise à jour (v2026.12.29-2340)
 
 Le store PlayStation 5 a été mis à jour avec succès.
 
@@ -56,8 +56,6 @@ Le store PlayStation 5 a été mis à jour avec succès.
 * **payloads**
   * `PS5-Custom-Tool-Manager-_vCustom.elf`
   * `ps5-wallpaper-modd_v1.0.elf`
-  * `garlic-savemgr_v2.0.elf`
-  * `garlic-worker_v1.6.6.elf`
   * `savemnt-offset-dumper_v1.0.0.elf`
   * `CheatRunner_v0.18.elf`
   * `Common_FPS_PS5_v1.2.6.elf`
@@ -127,7 +125,7 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `pad2c_v2.2.0.elf`
   * `AnyPad-PS5_v0.6.0.elf`
   * `snes9xPS5_v2.9.elf`
-  * `genplusgxPS5_v2.5.0.elf`
+  * `genplusgxPS5_v2.6.0.elf`
   * `ps5-romm_v1.5.1.elf`
   * `fbneo-ps5_v2.7.elf`
   * `PHU-Sandbox.Exit_v1.0.elf`
@@ -151,9 +149,8 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `etaHEN_v2.5B.bin`
   * `PS5_Unified_Autoloader_v0.1.9-e026df9.elf`
   * `pldmgr_v0.6.7.elf`
-  * `ELF_Arsenal_v1.6.23.elf`
   * `PIZZA-HEN_v2.00.elf`
-  * `onionHEN_v1.0.0-beta9.elf`
+  * `onionHEN_v1.1.0.elf`
   * `etaHEN-2.6B.bin`
   * `ProsperoMgr.elf`
   * `ChronicLoader-PS5-Payload_v0.1.elf`
@@ -161,8 +158,9 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `PS-DiscordPresence_v0.01.elf`
   * `unrar-ps5_v1.4.0.elf`
   * `PS5-Power-Payloads-Project_v1.0.elf`
-  * `ps5-date-time-sync_v1.0.0.elf`
+  * `ps5-date-time-sync_v1.1.0.elf`
   * `FGG-Unpack_v0.1.elf`
+  * `ytps5_v1.4.0.elf`
   * `ps5-linux-loader_v2.6.elf`
   * `pkg-receiver_v1.2.9.elf`
   * `zftpd-ps5-zhttp-v1.8.0.elf`
@@ -193,8 +191,11 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `web-file-mgr_v1.9.elf`
   * `web-file-mgr-v1.9.elf`
   * `web-file-mgr-v1.10.elf`
+  * `ELF_Arsenal_v1.6.23.elf`
   * `Kura_v1.6.60.elf`
   * `PoorDS4rc51_v0.1.0-rc51.elf`
+  * `garlic-worker_v1.6.6.elf`
+  * `garlic-savemgr_v2.0.elf`
   * `PS5X360_v0.5.7.elf`
   * `ps5_overlay_shellui.elf`
   * `ps5_overlay.elf`
@@ -471,7 +472,6 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `PPSA99062.zip`
   * `PPSA99064.zip`
   * `PPSA99072.zip`
-  * `PPSA99082.zip`
   * `PPSA99099.zip`
   * `PPSA99105.zip`
   * `PPSA99131.zip`
@@ -521,14 +521,17 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `PPSA99360.zip`
   * `PPSA99361.zip`
   * `PPSA99362.zip`
+  * `PPSA99364.zip`
   * `PPSA99377.zip`
   * `PPSA99403.zip`
   * `PPSA99404.zip`
   * `PPSA99405.zip`
   * `PPSA99420.zip`
   * `PPSA99423.zip`
+  * `PPSA99424.zip`
   * `PPSA99427.zip`
   * `PPSA99436.zip`
+  * `PPSA99438.zip`
   * `PPSA99460.zip`
   * `PPSA99461.zip`
   * `PPSA99474.zip`

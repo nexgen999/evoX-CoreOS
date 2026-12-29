@@ -32,15 +32,15 @@
     {
       "name": "PS5Term",
       "filename": "FAKE99260.zip",
-      "url": "https://github.com/phantomptr/ps5term/releases/download/00.001.011/PS5Term-00.001.011.zip",
-      "local_path": "downloads/apps/homebrew_page/tool/FAKE99260/00.001.011/FAKE99260.zip",
+      "url": "https://github.com/phantomptr/ps5term/releases/download/00.001.012/PS5Term-00.001.012.zip",
+      "local_path": "downloads/apps/homebrew_page/tool/FAKE99260/00.001.012/FAKE99260.zip",
       "description": "Terminal for jailbroken PS5: a built-in shell, SSH and SFTP, optional Alpine or Ubuntu Linux, and PS5 programs. Controller, keyboard or mouse.",
-      "version": "00.001.011",
+      "version": "00.001.012",
       "category": "Tools",
       "kind": "tool",
       "titleid": "FAKE99260",
       "author": "phantomptr",
-      "checksum": "68800b3c88d525db65243a9069573d5eb8340de49f1c07f56387c121517049ba",
+      "checksum": "15a416acaebf216fe46bffc65c95bef44ad6174a20b44e7a6243252ae744a2f1",
       "source": "https://github.com/phantomptr/ps5term"
     },
     {
@@ -452,15 +452,15 @@
     {
       "name": "PS5 OpenGL Showcase",
       "filename": "PPSA99005.zip",
-      "url": "https://github.com/BlackBearRevived/ps5-opengl/releases/download/v1.0.4/ps5-opengl-showcase-1.0.4-PPSA99005.zip",
-      "local_path": "downloads/apps/homebrew_page/tool/PPSA99005/1.0.4/PPSA99005.zip",
+      "url": "https://github.com/BlackBearRevived/ps5-opengl/releases/download/v1.0.5/ps5-opengl-showcase-1.0.5-PPSA99005.zip",
+      "local_path": "downloads/apps/homebrew_page/tool/PPSA99005/1.0.5/PPSA99005.zip",
       "description": "Watch particles trace a glowing knot above a field of gems in this OpenGL 4.6 demo, with live frame-rate and resolution readouts.",
-      "version": "1.0.4",
+      "version": "1.0.5",
       "category": "Tools",
       "kind": "tool",
       "titleid": "PPSA99005",
       "author": "BlackBearRevived",
-      "checksum": "2b00e567901e88eebfec8f50dcd512621d7482cfcbb52ed6512a34a1575d889c",
+      "checksum": "3d5847fa5917eadf607046f5e90e6a848388c64441b3e70a13d0d459883d3509",
       "source": "https://github.com/BlackBearRevived/ps5-opengl"
     },
     {
@@ -550,15 +550,15 @@
     {
       "name": "ORION Media Center",
       "filename": "PPSA99062.zip",
-      "url": "https://github.com/XeN-Made/Orion-Media-Center/releases/download/01.400.000/PPSA99062.zip",
-      "local_path": "downloads/apps/homebrew_page/tool/PPSA99062/01.400.000/PPSA99062.zip",
+      "url": "https://github.com/XeN-Made/Orion-Media-Center/releases/download/01.401.000/PPSA99062.zip",
+      "local_path": "downloads/apps/homebrew_page/tool/PPSA99062/01.401.000/PPSA99062.zip",
       "description": "A launcher that shows your PS5 and PS4 games, homebrew, media apps and emulated games in one library, with box art, tabs, themes and autoboot.",
-      "version": "01.400.000",
+      "version": "01.401.000",
       "category": "Tools",
       "kind": "tool",
       "titleid": "PPSA99062",
       "author": "XeN-Made",
-      "checksum": "cc347c70f8a296d51ecc893e301bbb46ad5685bfa47437211d2c2bf8493a4ffc",
+      "checksum": "2b1f66eb7799a2b3dad3ab6f373d3c9213f570a8eb52cc25e9358fa5e90e9590",
       "source": "https://github.com/XeN-Made/Orion-Media-Center"
     },
     {
@@ -634,15 +634,15 @@
     {
       "name": "Parallax Browser",
       "filename": "PPSA99207.zip",
-      "url": "https://github.com/rikleigh/parallax-browser/releases/download/v0.6.1/parallax-browser-0.6.1.zip",
-      "local_path": "downloads/apps/homebrew_page/tool/PPSA99207/0.6.1/PPSA99207.zip",
+      "url": "https://github.com/rikleigh/parallax-browser/releases/download/v0.7.0/parallax-browser-0.7.0.zip",
+      "local_path": "downloads/apps/homebrew_page/tool/PPSA99207/0.7.0/PPSA99207.zip",
       "description": "A fast Web browser for the PS5 with WebGL, WebGPU, Gamepad API, hardware video decoding up to 8K, and PS VR2 video playback.",
-      "version": "0.6.1",
+      "version": "0.7.0",
       "category": "Tools",
       "kind": "tool",
       "titleid": "PPSA99207",
       "author": "Rik Leigh",
-      "checksum": "636c1ada080717173e5977d2ee09cb14b1f4ffe217f58e33a576f5dd55a39221",
+      "checksum": "a1b556f6148688e54392586ec23707e53a17f76be7041c6cf2e4ac4c65b47ecd",
       "source": "https://github.com/rikleigh/parallax-browser"
     },
     {
@@ -690,15 +690,15 @@
     {
       "name": "PRISM",
       "filename": "PPSA99377.zip",
-      "url": "https://github.com/m7md301/PRISM/releases/download/v2.2.6/PPSA99377-2.2.6.zip",
-      "local_path": "downloads/apps/homebrew_page/tool/PPSA99377/2.2.6/PPSA99377.zip",
+      "url": "https://github.com/m7md301/PRISM/releases/download/v2.2.7/PPSA99377-2.2.7.zip",
+      "local_path": "downloads/apps/homebrew_page/tool/PPSA99377/2.2.7/PPSA99377.zip",
       "description": "PRISM: local AI image studio on the PS5 GPU — Stable Diffusion, SDXL, FLUX, NVIDIA Nemotron-Labs-Image 30B, Ideogram 4.6 and Qwen-Image 2.1; web UI, API, model downloader.",
-      "version": "2.2.6",
+      "version": "2.2.7",
       "category": "Tools",
       "kind": "tool",
       "titleid": "PPSA99377",
       "author": "m7md301",
-      "checksum": "ddf9a87bde29a9f32ab548d12a770f2eb3ca874ebd422af5293d9f95939a71a2",
+      "checksum": "f0d21c78f037e3c8c7d3cb65001617c5a2daf19ee6e61857023371ed4ff64cb2",
       "source": "https://github.com/m7md301/PRISM"
     },
     {
@@ -844,15 +844,15 @@
     {
       "name": "PS5 PC Game Launcher",
       "filename": "PPSA99587.zip",
-      "url": "https://github.com/sysophelper-droid/ps5pcgl/releases/download/v1.5.0/PPSA99587-1.5.0.zip",
-      "local_path": "downloads/apps/homebrew_page/tool/PPSA99587/1.5.0/PPSA99587.zip",
+      "url": "https://github.com/sysophelper-droid/ps5pcgl/releases/download/v1.5.1/PPSA99587-1.5.1.zip",
+      "local_path": "downloads/apps/homebrew_page/tool/PPSA99587/1.5.1/PPSA99587.zip",
       "description": "Launches your Steam, Epic, GOG and local Windows PC games natively on a jailbroken PS5, with QR sign-in, a private library and DualSense controls.",
-      "version": "1.5.0",
+      "version": "1.5.1",
       "category": "Tools",
       "kind": "tool",
       "titleid": "PPSA99587",
       "author": "sysophelper",
-      "checksum": "786cfb8b4d87afa34c685566e72ce7450ae8c07a39eea0a98b2e5ff0e4b5c58a",
+      "checksum": "3af89e43888ae682d31a378d4ab5fdb2c89e0e2c103d5139ff4cd17710e07185",
       "source": "https://github.com/sysophelper-droid/ps5pcgl"
     },
     {
@@ -1082,15 +1082,15 @@
     {
       "name": "Torrent & DL",
       "filename": "PTDL00000.zip",
-      "url": "https://github.com/MounirHero/Torrent-DL/releases/download/v1.0-beta/PTDL00000.zip",
-      "local_path": "downloads/apps/homebrew_page/tool/PTDL00000/1.0-beta/PTDL00000.zip",
+      "url": "https://github.com/MounirHero/Torrent-DL/releases/download/v1.0.1/PTDL00000.zip",
+      "local_path": "downloads/apps/homebrew_page/tool/PTDL00000/1.0.1/PTDL00000.zip",
       "description": "Download manager for direct links and torrents that keeps going in the background, with debrid accounts (Real-Debrid, AllDebrid and more), search and a web panel for your phone or PC.",
-      "version": "1.0-beta",
+      "version": "1.0.1",
       "category": "Tools",
       "kind": "tool",
       "titleid": "PTDL00000",
       "author": "InsideMatrixDEV",
-      "checksum": "32388f14d9e63311eccf9dedabb2ded68fce470d3d6374f402f7f403cdbdbc1c",
+      "checksum": "049e19ca2d7f3174ff1f306a9a6a5f221cb66bbf012429f813ad06ff1a4432f0",
       "source": "https://github.com/MounirHero/Torrent-DL"
     }
   ]

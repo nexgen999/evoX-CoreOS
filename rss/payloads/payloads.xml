@@ -17,18 +17,6 @@
       <pubDate>v1.0</pubDate>
     </item>
     <item>
-      <title>Garlic-Savemgr V2.0</title>
-      <link/>
-      <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
-      <pubDate>garlic-savemgr</pubDate>
-    </item>
-    <item>
-      <title>Garlic-Worker V1.6.6</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_saves/garlic-worker/v1.6.6/garlic-worker_v1.6.6.elf</link>
-      <description>Garlic worker payload component.</description>
-      <pubDate>v1.6.6</pubDate>
-    </item>
-    <item>
       <title>Savemnt-Offset-Dumper V1.0.0</title>
       <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_saves/savemnt-offset-dumper/1.0.0/savemnt-offset-dumper_v1.0.0.elf</link>
       <description>Offset dumper for save mounting utilities.</description>
@@ -443,10 +431,10 @@
       <pubDate>snes9xPS5</pubDate>
     </item>
     <item>
-      <title>Genplusgxps5 V2.5.0</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_emulator/genplusgxPS5/v2.5.0/genplusgxPS5_v2.5.0.elf</link>
+      <title>Genplusgxps5 V2.6.0</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_emulator/genplusgxPS5/v2.6.0/genplusgxPS5_v2.6.0.elf</link>
       <description>Port of Genesis-Plus-GX for PS55</description>
-      <pubDate>v2.5.0</pubDate>
+      <pubDate>v2.6.0</pubDate>
     </item>
     <item>
       <title>Ps5-Romm V1.5.1</title>
@@ -587,22 +575,16 @@
       <pubDate>v0.6.7</pubDate>
     </item>
     <item>
-      <title>Elf Arsenal V1.6.23</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_hen_loader/ELF_Arsenal/v1.6.23/ELF_Arsenal_v1.6.23.elf</link>
-      <description>Boîte à outils regroupant une collection complète de payloads utilitaires pour les consoles jailbreakées.</description>
-      <pubDate>v1.6.23</pubDate>
-    </item>
-    <item>
       <title>Pizza-Hen V2.00</title>
       <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_hen_loader/PIZZA-HEN/v2.00/PIZZA-HEN_v2.00.elf</link>
       <description>PIZZA HEN is an experimental all-in-one PS5 homebrew environment.</description>
       <pubDate>v2.00</pubDate>
     </item>
     <item>
-      <title>Onionhen V1.0.0-Beta9</title>
-      <link/>
-      <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
-      <pubDate>onionHEN</pubDate>
+      <title>Onionhen V1.1.0</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_hen_loader/onionHEN/v1.1.0/onionHEN_v1.1.0.elf</link>
+      <description>An all-in-one HEN and Toolbox for PlayStation 5.</description>
+      <pubDate>v1.1.0</pubDate>
     </item>
     <item>
       <title>Etahen-2.6B</title>
@@ -647,16 +629,22 @@
       <pubDate>1.0</pubDate>
     </item>
     <item>
-      <title>Ps5-Date-Time-Sync V1.0.0</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_utility/ps5-date-time-sync/v1.0.0/ps5-date-time-sync_v1.0.0.elf</link>
+      <title>Ps5-Date-Time-Sync V1.1.0</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_utility/ps5-date-time-sync/v1.1.0/ps5-date-time-sync_v1.1.0.elf</link>
       <description>A lightweight, standalone PS5 payload that restores the console</description>
-      <pubDate>v1.0.0</pubDate>
+      <pubDate>v1.1.0</pubDate>
     </item>
     <item>
       <title>Fgg-Unpack V0.1</title>
       <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_utility/FGG-Unpack/v0.1/FGG-Unpack_v0.1.elf</link>
       <description>Extract .zip and .7z archives directly on a jailbroken PlayStation 5.</description>
       <pubDate>v0.1</pubDate>
+    </item>
+    <item>
+      <title>Ytps5 V1.4.0</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_utility/ytps5/v1.4.0/ytps5_v1.4.0.elf</link>
+      <description>Filters YouTube ads and skips sponsor segments in the official PS5 video app at runtime. One ELF, native settings panel, no app packages or DRM tools.</description>
+      <pubDate>v1.4.0</pubDate>
     </item>
     <item>
       <title>Ps5-Linux-Loader V2.6</title>
@@ -839,6 +827,12 @@
       <pubDate>ps5-web-file-manager</pubDate>
     </item>
     <item>
+      <title>Elf Arsenal V1.6.23</title>
+      <link/>
+      <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
+      <pubDate>ELF_Arsenal</pubDate>
+    </item>
+    <item>
       <title>Kura V1.6.60</title>
       <link/>
       <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
@@ -849,6 +843,18 @@
       <link/>
       <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
       <pubDate>PoorDS4</pubDate>
+    </item>
+    <item>
+      <title>Garlic-Worker V1.6.6</title>
+      <link/>
+      <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
+      <pubDate>garlic-worker</pubDate>
+    </item>
+    <item>
+      <title>Garlic-Savemgr V2.0</title>
+      <link/>
+      <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
+      <pubDate>garlic-savemgr</pubDate>
     </item>
     <item>
       <title>Ps5X360 V0.5.7</title>

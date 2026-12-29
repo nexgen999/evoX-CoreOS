@@ -1,5 +1,41 @@
 # 📜 Journal des Mises à Jour (Changelog)
 
+## Build du 29/12/2026 à 23:40
+* **PAYLOADS**
+  * `Genplusgxps5 V2.6.0` (v2.6.0) - *Nouveau*
+  * `Onionhen V1.1.0` (v1.1.0) - *Nouveau*
+  * `Ps5-Date-Time-Sync V1.1.0` (v1.1.0) - *Nouveau*
+  * `Ytps5 V1.4.0` (v1.4.0) - *Nouveau*
+  * `Elf Arsenal V1.6.23` (ELF_Arsenal) - *Mise à jour (Précédent: v1.6.23)*
+  * `Garlic-Worker V1.6.6` (garlic-worker) - *Mise à jour (Précédent: v1.6.6)*
+* **HOMEBREW_PAGE**
+  * `Cyberworld Endless` (0.31.0) - *Mise à jour (Précédent: 0.30.3)*
+  * `Playden` (0.15.0-beta.1) - *Mise à jour (Précédent: 0.14.0)*
+  * `PS5Term` (00.001.012) - *Mise à jour (Précédent: 00.001.011)*
+  * `PS5Upload Play` (14.0.15) - *Mise à jour (Précédent: 14.0.14)*
+  * `PC5` (2.7.3) - *Mise à jour (Précédent: 2.7.2)*
+  * `NextPort Store` (1.1.4) - *Mise à jour (Précédent: 1.1.2)*
+  * `ProsperoSunshine` (1.0.0) - *Mise à jour (Précédent: 1.0.0-rc.5)*
+  * `Stremio` (1.6.1) - *Mise à jour (Précédent: 1.5.3)*
+  * `ApazPlayer` (1.0.68) - *Mise à jour (Précédent: 1.0.62)*
+  * `GNU FreeDink` (v1.0.0) - *Mise à jour (Précédent: v0.9.0)*
+  * `BarrelRollPS64 (BRPS64)` (1.1.0) - *Mise à jour (Précédent: 1.0.0)*
+  * `Ultimate IPTV` (0.6.11) - *Mise à jour (Précédent: 0.6.9)*
+  * `PS5 OpenGL Showcase` (1.0.5) - *Mise à jour (Précédent: 1.0.4)*
+  * `ORION Media Center` (01.401.000) - *Mise à jour (Précédent: 01.400.000)*
+  * `Parallax Browser` (0.7.0) - *Mise à jour (Précédent: 0.6.1)*
+  * `PSFlyCast` (1.4.8) - *Mise à jour (Précédent: 1.4.7)*
+  * `Crux2` (v1.0.31) - *Mise à jour (Précédent: v1.0.30)*
+  * `Prospero Horizon` (v0.1.0-alpha.4) - *Nouveau*
+  * `PRISM` (2.2.7) - *Mise à jour (Précédent: 2.2.6)*
+  * `ActionSTORE PS3` (0.3.16) - *Nouveau*
+  * `HotelSuite3` (0.1.0-beta) - *Nouveau*
+  * `Ghost VR` (1.5.4) - *Mise à jour (Précédent: 1.5.2)*
+  * `PS5 PC Game Launcher` (1.5.1) - *Mise à jour (Précédent: 1.5.0)*
+  * `Genesis Plus GX PS5` (v2.6.0) - *Mise à jour (Précédent: v2.5.0)*
+  * `Snes9x PS5` (v2.13) - *Mise à jour (Précédent: v2.12)*
+  * `Torrent & DL` (1.0.1) - *Mise à jour (Précédent: 1.0-beta)*
+
 ## Build du 29/12/2026 à 02:05
 * **PAYLOADS**
   * `Webkit-Autoloader-Installer V0.9.1` (v0.9.1) - *Nouveau*

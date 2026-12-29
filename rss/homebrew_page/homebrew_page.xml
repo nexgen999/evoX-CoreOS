@@ -32,13 +32,13 @@
       <title>Cyberworld Endless</title>
       <link>https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless</link>
       <description>A Battle Network roguelike: a new net every run, with viruses, Navis and chips from BN4, BN5 and BN6, and the Net Square online. It plays the original games from your own ROMs.</description>
-      <pubDate>0.30.3</pubDate>
+      <pubDate>0.31.0</pubDate>
     </item>
     <item>
       <title>Playden</title>
       <link>https://github.com/leolobato/playden-ps5</link>
       <description>Plays your Steam games on the PS5: sign in to Steam, download your Windows games and run each one through Wine as its own title.</description>
-      <pubDate>0.14.0</pubDate>
+      <pubDate>0.15.0-beta.1</pubDate>
     </item>
     <item>
       <title>Playmuth</title>
@@ -50,13 +50,13 @@
       <title>PS5Term</title>
       <link>https://github.com/phantomptr/ps5term</link>
       <description>Terminal for jailbroken PS5: a built-in shell, SSH and SFTP, optional Alpine or Ubuntu Linux, and PS5 programs. Controller, keyboard or mouse.</description>
-      <pubDate>00.001.011</pubDate>
+      <pubDate>00.001.012</pubDate>
     </item>
     <item>
       <title>PS5Upload Play</title>
       <link>https://github.com/phantomptr/ps5upload</link>
       <description>Play a friend's PS5 game on your own PS5 with your controller. Open or join Play Rooms, chat and talk with the room, and set up Remote Play from the couch.</description>
-      <pubDate>14.0.14</pubDate>
+      <pubDate>14.0.15</pubDate>
     </item>
     <item>
       <title>Zork I-II-III</title>
@@ -128,7 +128,7 @@
       <title>PC5</title>
       <link>https://github.com/bornaradusin/PC5</link>
       <description>Launcher for your own PC games via Wine, DXVK and VKD3D-Proton: console or USB installs, Steam emulator, covers, DualSense, up to four players, web page, crash reports and updates.</description>
-      <pubDate>2.7.2</pubDate>
+      <pubDate>2.7.3</pubDate>
     </item>
     <item>
       <title>Home5</title>
@@ -146,7 +146,7 @@
       <title>NextPort Store</title>
       <link>https://github.com/youss17x/nextport-store</link>
       <description>NextPort Store is a native PS5 homebrew storefront and download manager.</description>
-      <pubDate>1.1.2</pubDate>
+      <pubDate>1.1.4</pubDate>
     </item>
     <item>
       <title>SymphonyStation5</title>
@@ -260,7 +260,7 @@
       <title>ProsperoSunshine</title>
       <link>https://github.com/Darkatek7/ProsperoSunshine</link>
       <description>Sunshine-compatible game-stream host: play your PS5 on any Moonlight client in your LAN, with picture, game audio, controller, keyboard and mouse input, and a friend can join as a second player.</description>
-      <pubDate>1.0.0-rc.5</pubDate>
+      <pubDate>1.0.0</pubDate>
     </item>
     <item>
       <title>SudokuZen</title>
@@ -488,7 +488,7 @@
       <title>Stremio</title>
       <link>https://github.com/Sp9nky/unofficial-stremio-ps5-port</link>
       <description>Unofficial Stremio client for the PS5</description>
-      <pubDate>1.5.3</pubDate>
+      <pubDate>1.6.1</pubDate>
     </item>
     <item>
       <title>Pulsar</title>
@@ -553,14 +553,14 @@
     <item>
       <title>ApazPlayer</title>
       <link>https://github.com/apazplayertv/apazplayer-ps5</link>
-      <description>Fast native 4K 60fps IPTV player for PS5 (FW 4.xx-14.42) — Family profiles with cloud sync, +18 filter, 13 languages, 8 themes, quality grouping, EPG &amp; 1-scan QR setup.</description>
-      <pubDate>1.0.62</pubDate>
+      <description>Fast native 4K 60fps IPTV player (M3U/Xtream) for PS5 (FW 4.xx–14.42) — 2-panel Movies/Series &amp; Live-TV browsing, unified search, 13 languages, 8 themes, EPG &amp; 1-scan QR setup.</description>
+      <pubDate>1.0.68</pubDate>
     </item>
     <item>
       <title>GNU FreeDink</title>
       <link>https://github.com/Aykoth/freedink-ps5</link>
       <description>Native PS5 port of GNU FreeDink, the free engine for Dink Smallwood, with HD menus, add-on quests and separate saves. Requires your own copy of the game.</description>
-      <pubDate>v0.9.0</pubDate>
+      <pubDate>v1.0.0</pubDate>
     </item>
     <item>
       <title>ProsperoBlox</title>
@@ -746,7 +746,7 @@
       <title>BarrelRollPS64 (BRPS64)</title>
       <link>https://github.com/geeohgeesus/BRPS64</link>
       <description>Build and play your own Star Fox backup on PS5 with this port of SpaceAnimalsRecomp for update 2.0.0.</description>
-      <pubDate>1.0.0</pubDate>
+      <pubDate>1.1.0</pubDate>
     </item>
     <item>
       <title>SmashStation Ultimate</title>
@@ -932,7 +932,7 @@
       <title>Ultimate IPTV</title>
       <link>https://github.com/larsoss/ultimateiptv-ps5</link>
       <description>IPTV player for your own M3U or Xtream playlist, with TV guide, catch-up and Trakt sync across devices. Contains no channels. Free for 3 days, then a paid licence.</description>
-      <pubDate>0.6.9</pubDate>
+      <pubDate>0.6.11</pubDate>
     </item>
     <item>
       <title>Breath of the Wild VR</title>
@@ -986,7 +986,7 @@
       <title>PS5 OpenGL Showcase</title>
       <link>https://github.com/BlackBearRevived/ps5-opengl</link>
       <description>Watch particles trace a glowing knot above a field of gems in this OpenGL 4.6 demo, with live frame-rate and resolution readouts.</description>
-      <pubDate>1.0.4</pubDate>
+      <pubDate>1.0.5</pubDate>
     </item>
     <item>
       <title>ProsperoPuzzles</title>
@@ -1124,7 +1124,7 @@
       <title>ORION Media Center</title>
       <link>https://github.com/XeN-Made/Orion-Media-Center</link>
       <description>A launcher that shows your PS5 and PS4 games, homebrew, media apps and emulated games in one library, with box art, tabs, themes and autoboot.</description>
-      <pubDate>01.400.000</pubDate>
+      <pubDate>01.401.000</pubDate>
     </item>
     <item>
       <title>Mupen64Plus PS5</title>
@@ -1137,12 +1137,6 @@
       <link>https://github.com/abhi245y/dcord</link>
       <description>Unofficial Discord client, not affiliated with or endorsed by Discord or Sony: chat, voice calls, Go Live, in-game overlay and a Control Center menu.</description>
       <pubDate>0.9.2</pubDate>
-    </item>
-    <item>
-      <title>OpenNOW PS5</title>
-      <link>https://github.com/OpenCloudGaming/OpenNOW-PS5</link>
-      <description>Native PS5 GeForce NOW client with hardware video decoding, GPU presentation and keyboard/mouse forwarding.</description>
-      <pubDate>0.4.12-test</pubDate>
     </item>
     <item>
       <title>wiliwili</title>
@@ -1232,7 +1226,7 @@
       <title>Parallax Browser</title>
       <link>https://github.com/rikleigh/parallax-browser</link>
       <description>A fast Web browser for the PS5 with WebGL, WebGPU, Gamepad API, hardware video decoding up to 8K, and PS VR2 video playback.</description>
-      <pubDate>0.6.1</pubDate>
+      <pubDate>0.7.0</pubDate>
     </item>
     <item>
       <title>Lost Odyssey</title>
@@ -1256,7 +1250,7 @@
       <title>PSFlyCast</title>
       <link>https://github.com/Press5elect/PSFlycast</link>
       <description>Flycast (Dreamcast, NAOMI and Atomiswave) as a standalone PS5 title on RADV, with a controller-only interface.</description>
-      <pubDate>1.4.7</pubDate>
+      <pubDate>1.4.8</pubDate>
     </item>
     <item>
       <title>PSSwanStation</title>
@@ -1268,7 +1262,7 @@
       <title>Crux2</title>
       <link>https://github.com/Press5elect/Crux2</link>
       <description>PCSX2 (PlayStation 2) as a standalone PS5 title on RADV, with a controller-first Big Picture library, network shares, USB disc drives and RetroAchievements.</description>
-      <pubDate>v1.0.30</pubDate>
+      <pubDate>v1.0.31</pubDate>
     </item>
     <item>
       <title>OGBox</title>
@@ -1445,10 +1439,16 @@
       <pubDate>1.000.062</pubDate>
     </item>
     <item>
+      <title>Prospero Horizon</title>
+      <link>https://github.com/canersin/prospero-horizon</link>
+      <description>Unofficial native port of Horizon, a Minecraft: Java Edition 26.4.1 client written in Rust; it needs no Java, and a Microsoft account that owns the game.</description>
+      <pubDate>v0.1.0-alpha.4</pubDate>
+    </item>
+    <item>
       <title>PRISM</title>
       <link>https://github.com/m7md301/PRISM</link>
       <description>PRISM: local AI image studio on the PS5 GPU — Stable Diffusion, SDXL, FLUX, NVIDIA Nemotron-Labs-Image 30B, Ideogram 4.6 and Qwen-Image 2.1; web UI, API, model downloader.</description>
-      <pubDate>2.2.6</pubDate>
+      <pubDate>2.2.7</pubDate>
     </item>
     <item>
       <title>NFS Black Box</title>
@@ -1487,6 +1487,12 @@
       <pubDate>1.2</pubDate>
     </item>
     <item>
+      <title>ActionSTORE PS3</title>
+      <link>https://github.com/DoctorXGR/ps3-store</link>
+      <description>ActionSTORE PS3: PS3 PSN store for PS5.</description>
+      <pubDate>0.3.16</pubDate>
+    </item>
+    <item>
       <title>Couchcord</title>
       <link>https://github.com/emr09-cmd/couchcord-ps5</link>
       <description>Early, unofficial Discord client, not affiliated with Discord or Sony. Using it can get your Discord account banned.</description>
@@ -1497,6 +1503,12 @@
       <link>https://github.com/MochiKernel/MochiBuilder</link>
       <description>Builds a supported game from your own dump on the PS5 itself, no computer needed. For now: Splatoon Raiders 1.1.1 with the Squid2Recomp app, and BOTW 1.9.0 with the Wild2Recomp app.</description>
       <pubDate>0.2.0-beta</pubDate>
+    </item>
+    <item>
+      <title>HotelSuite3</title>
+      <link>https://github.com/MochiKernel/HotelSuite3</link>
+      <description>Unofficial PS5 port of LM3 for Switch, built on a computer from your own decrypted 1.4.0 dump. This app is only a guide; the game you build replaces it under the same title ID.</description>
+      <pubDate>0.1.0-beta</pubDate>
     </item>
     <item>
       <title>Ghost Stream</title>
@@ -1532,7 +1544,7 @@
       <title>Ghost VR</title>
       <link>https://github.com/theghostonline1/Ghost-VR</link>
       <description>PS4 PS VR, PC VR, flat PC and Quest games on PS VR2, from one app on the PS5.</description>
-      <pubDate>1.5.2</pubDate>
+      <pubDate>1.5.4</pubDate>
     </item>
     <item>
       <title>Ghost Launcher</title>
@@ -1628,7 +1640,7 @@
       <title>PS5 PC Game Launcher</title>
       <link>https://github.com/sysophelper-droid/ps5pcgl</link>
       <description>Launches your Steam, Epic, GOG and local Windows PC games natively on a jailbroken PS5, with QR sign-in, a private library and DualSense controls.</description>
-      <pubDate>1.5.0</pubDate>
+      <pubDate>1.5.1</pubDate>
     </item>
     <item>
       <title>Alembic</title>
@@ -1850,13 +1862,13 @@
       <title>Genesis Plus GX PS5</title>
       <link>https://github.com/MisterTemaki/genplusgxPS5</link>
       <description>Genesis Plus GX (Mega Drive, Sega CD, Master System, Game Gear) as a native PS5 app.</description>
-      <pubDate>v2.5.0</pubDate>
+      <pubDate>v2.6.0</pubDate>
     </item>
     <item>
       <title>Snes9x PS5</title>
       <link>https://github.com/MisterTemaki/snes9xPS5</link>
       <description>Snes9x (Super Nintendo) as a native PS5 app.</description>
-      <pubDate>v2.12</pubDate>
+      <pubDate>v2.13</pubDate>
     </item>
     <item>
       <title>FileDen</title>
@@ -1982,7 +1994,7 @@
       <title>Torrent &amp; DL</title>
       <link>https://github.com/MounirHero/Torrent-DL</link>
       <description>Download manager for direct links and torrents that keeps going in the background, with debrid accounts (Real-Debrid, AllDebrid and more), search and a web panel for your phone or PC.</description>
-      <pubDate>1.0-beta</pubDate>
+      <pubDate>1.0.1</pubDate>
     </item>
     <item>
       <title>YTMS</title>

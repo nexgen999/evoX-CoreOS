@@ -24,26 +24,6 @@
       "source": "https://github.com/hgr9519/ps5-wallpaper-modd/releases"
     },
     {
-      "name": "Garlic-Savemgr V2.0",
-      "filename": "garlic-savemgr_v2.0.elf",
-      "url": "",
-      "local_path": "payloads/ps5_saves/garlic-savemgr/v2.0/garlic-savemgr_v2.0.elf",
-      "description": "Récupéré depuis le stockage local (Interne / Fallback)",
-      "version": "garlic-savemgr",
-      "checksum": "805902a1ef3d54854850518b11602e0ab973192e0338fc30b28a3a9e4aae5be6"
-    },
-    {
-      "name": "Garlic-Worker V1.6.6",
-      "filename": "garlic-worker_v1.6.6.elf",
-      "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_saves/garlic-worker/v1.6.6/garlic-worker_v1.6.6.elf",
-      "local_path": "payloads/ps5_saves/garlic-worker/v1.6.6/garlic-worker_v1.6.6.elf",
-      "description": "Garlic worker payload component.",
-      "version": "v1.6.6",
-      "category": "PS5 Saves",
-      "checksum": "4dc08204d76809500037bdecb4050c61bbdd210396cee5c4b08692e898253660",
-      "source": "https://git.etawen.dev/earthonion/garlic-worker/releases"
-    },
-    {
       "name": "Savemnt-Offset-Dumper V1.0.0",
       "filename": "savemnt-offset-dumper_v1.0.0.elf",
       "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_saves/savemnt-offset-dumper/1.0.0/savemnt-offset-dumper_v1.0.0.elf",
@@ -784,7 +764,7 @@
       "description": "Connect your Bluetooth controllers to your PS5 console.",
       "version": "Source-Fixe",
       "category": "PS5 Pad Utility",
-      "checksum": "007a6ae88e677753eb63a271ee966b5a0c9b3695ccfb7480829d04e048e03a47",
+      "checksum": "223d881047c651d10373a04d28fda9e4edeac17455710b67f9e3a94fb7115191",
       "source": "https://github.com/nexgen999/evoX-CoreOS/blob/main/internal/payloads/ps5_pad_utility/AnyPad-PS5/v0.6.0/AnyPad-PS5_v0.6.0.elf"
     },
     {
@@ -797,14 +777,14 @@
       "checksum": "14d5147546ec26d54973fbad975d380539832834d8940e3806f902e2183b2779"
     },
     {
-      "name": "Genplusgxps5 V2.5.0",
-      "filename": "genplusgxPS5_v2.5.0.elf",
-      "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_emulator/genplusgxPS5/v2.5.0/genplusgxPS5_v2.5.0.elf",
-      "local_path": "payloads/ps5_emulator/genplusgxPS5/v2.5.0/genplusgxPS5_v2.5.0.elf",
+      "name": "Genplusgxps5 V2.6.0",
+      "filename": "genplusgxPS5_v2.6.0.elf",
+      "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_emulator/genplusgxPS5/v2.6.0/genplusgxPS5_v2.6.0.elf",
+      "local_path": "payloads/ps5_emulator/genplusgxPS5/v2.6.0/genplusgxPS5_v2.6.0.elf",
       "description": "Port of Genesis-Plus-GX for PS55",
-      "version": "v2.5.0",
+      "version": "v2.6.0",
       "category": "PS5 Emulator",
-      "checksum": "7ef2b73380d71346eb5221f7be6d21439a96cffcff9a1b947526b08c748d0ad4",
+      "checksum": "eb7dde5a7d629f2feb40f99965e7550b9f90d726dae69488dbddd42414c43fac",
       "source": "https://github.com/MisterTemaki/genplusgxPS5/releases"
     },
     {
@@ -1059,17 +1039,6 @@
       "source": "https://github.com/itsPLK/ps5-payload-manager/releases"
     },
     {
-      "name": "Elf Arsenal V1.6.23",
-      "filename": "ELF_Arsenal_v1.6.23.elf",
-      "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_hen_loader/ELF_Arsenal/v1.6.23/ELF_Arsenal_v1.6.23.elf",
-      "local_path": "payloads/ps5_hen_loader/ELF_Arsenal/v1.6.23/ELF_Arsenal_v1.6.23.elf",
-      "description": "Boîte à outils regroupant une collection complète de payloads utilitaires pour les consoles jailbreakées.",
-      "version": "v1.6.23",
-      "category": "PS5 HEN Loader",
-      "checksum": "20cdb0979ce627aff8e684a4506e18390a72492d5e3aa15ecef0bfe1bca08bb5",
-      "source": "https://git.etawen.dev/soniciso/elf-arsenal/releases"
-    },
-    {
       "name": "Pizza-Hen V2.00",
       "filename": "PIZZA-HEN_v2.00.elf",
       "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_hen_loader/PIZZA-HEN/v2.00/PIZZA-HEN_v2.00.elf",
@@ -1081,13 +1050,15 @@
       "source": "https://github.com/Michele-M-Media/PIZZA-HEN/releases"
     },
     {
-      "name": "Onionhen V1.0.0-Beta9",
-      "filename": "onionHEN_v1.0.0-beta9.elf",
-      "url": "",
-      "local_path": "payloads/ps5_hen_loader/onionHEN/v1.0.0-beta9/onionHEN_v1.0.0-beta9.elf",
-      "description": "Récupéré depuis le stockage local (Interne / Fallback)",
-      "version": "onionHEN",
-      "checksum": "f2d4877d42f0a8ecb5595772eea76ecc415da4a71084e89151d745adf32c5515"
+      "name": "Onionhen V1.1.0",
+      "filename": "onionHEN_v1.1.0.elf",
+      "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_hen_loader/onionHEN/v1.1.0/onionHEN_v1.1.0.elf",
+      "local_path": "payloads/ps5_hen_loader/onionHEN/v1.1.0/onionHEN_v1.1.0.elf",
+      "description": "An all-in-one HEN and Toolbox for PlayStation 5.",
+      "version": "v1.1.0",
+      "category": "PS5 HEN Loader",
+      "checksum": "a88f144b6b4b9c034ed54589be2193dcfa05c913f7391f5071ed78d5b5c36b67",
+      "source": "https://github.com/aydencharles/onionHEN/releases"
     },
     {
       "name": "Etahen-2.6B",
@@ -1167,14 +1138,14 @@
       "source": "https://github.com/MasterPS0/PS5-Power-Payloads-Project/releases"
     },
     {
-      "name": "Ps5-Date-Time-Sync V1.0.0",
-      "filename": "ps5-date-time-sync_v1.0.0.elf",
-      "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_utility/ps5-date-time-sync/v1.0.0/ps5-date-time-sync_v1.0.0.elf",
-      "local_path": "payloads/ps5_utility/ps5-date-time-sync/v1.0.0/ps5-date-time-sync_v1.0.0.elf",
+      "name": "Ps5-Date-Time-Sync V1.1.0",
+      "filename": "ps5-date-time-sync_v1.1.0.elf",
+      "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_utility/ps5-date-time-sync/v1.1.0/ps5-date-time-sync_v1.1.0.elf",
+      "local_path": "payloads/ps5_utility/ps5-date-time-sync/v1.1.0/ps5-date-time-sync_v1.1.0.elf",
       "description": "A lightweight, standalone PS5 payload that restores the console",
-      "version": "v1.0.0",
+      "version": "v1.1.0",
       "category": "PS5 Utility",
-      "checksum": "91806229803845930b2173174e1afeadf509e4c171f6396788f929558fad6849",
+      "checksum": "c6c9633615f0d6b1bdaae9195b3eefac8df5f3c7f1179117c92ac93f2c329357",
       "source": "https://github.com/kerrdec97/ps5-date-time-sync/releases"
     },
     {
@@ -1187,6 +1158,17 @@
       "category": "PS5 Utility",
       "checksum": "e8c8e57bbda31b5d16d131797aac6f83b555cae8d439b1f475c952f3d9554eff",
       "source": "https://github.com/FGGstore/FGG-Unpack/releases"
+    },
+    {
+      "name": "Ytps5 V1.4.0",
+      "filename": "ytps5_v1.4.0.elf",
+      "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_utility/ytps5/v1.4.0/ytps5_v1.4.0.elf",
+      "local_path": "payloads/ps5_utility/ytps5/v1.4.0/ytps5_v1.4.0.elf",
+      "description": "Filters YouTube ads and skips sponsor segments in the official PS5 video app at runtime. One ELF, native settings panel, no app packages or DRM tools.",
+      "version": "v1.4.0",
+      "category": "PS5 Utility",
+      "checksum": "b8b663587daa186e5978f724abe1f8bb3120bcedfd76b61c417c1fd59dbf990e",
+      "source": "https://github.com/MasterShivnath007/ytps5-sponsorblock/releases"
     },
     {
       "name": "Ps5-Linux-Loader V2.6",
@@ -1461,6 +1443,15 @@
       "checksum": "409145ec9a1c338ecb5f6f917c3b057c4ba48bfae2e86d621e19dda7ac129bd3"
     },
     {
+      "name": "Elf Arsenal V1.6.23",
+      "filename": "ELF_Arsenal_v1.6.23.elf",
+      "url": "",
+      "local_path": "payloads/ps5_hen_loader/ELF_Arsenal/v1.6.23/ELF_Arsenal_v1.6.23.elf",
+      "description": "Récupéré depuis le stockage local (Interne / Fallback)",
+      "version": "ELF_Arsenal",
+      "checksum": "20cdb0979ce627aff8e684a4506e18390a72492d5e3aa15ecef0bfe1bca08bb5"
+    },
+    {
       "name": "Kura V1.6.60",
       "filename": "Kura_v1.6.60.elf",
       "url": "",
@@ -1477,6 +1468,24 @@
       "description": "Récupéré depuis le stockage local (Interne / Fallback)",
       "version": "PoorDS4",
       "checksum": "e1b9f257f51678a977edaeafd4ca1f8a03e9df0afda7d5dd84435841fa20795d"
+    },
+    {
+      "name": "Garlic-Worker V1.6.6",
+      "filename": "garlic-worker_v1.6.6.elf",
+      "url": "",
+      "local_path": "payloads/ps5_saves/garlic-worker/v1.6.6/garlic-worker_v1.6.6.elf",
+      "description": "Récupéré depuis le stockage local (Interne / Fallback)",
+      "version": "garlic-worker",
+      "checksum": "4dc08204d76809500037bdecb4050c61bbdd210396cee5c4b08692e898253660"
+    },
+    {
+      "name": "Garlic-Savemgr V2.0",
+      "filename": "garlic-savemgr_v2.0.elf",
+      "url": "",
+      "local_path": "payloads/ps5_saves/garlic-savemgr/v2.0/garlic-savemgr_v2.0.elf",
+      "description": "Récupéré depuis le stockage local (Interne / Fallback)",
+      "version": "garlic-savemgr",
+      "checksum": "805902a1ef3d54854850518b11602e0ab973192e0338fc30b28a3a9e4aae5be6"
     },
     {
       "name": "Ps5X360 V0.5.7",

@@ -2,25 +2,25 @@
   "name": "PS5 Emulator",
   "payloads": [
     {
-      "name": "Snes9Xps5 V2.12",
-      "filename": "snes9xPS5_v2.12.elf",
-      "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_emulator/snes9xPS5/v2.12/snes9xPS5_v2.12.elf",
-      "local_path": "payloads/ps5_emulator/snes9xPS5/v2.12/snes9xPS5_v2.12.elf",
+      "name": "Snes9Xps5 V2.13",
+      "filename": "snes9xPS5_v2.13.elf",
+      "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_emulator/snes9xPS5/v2.13/snes9xPS5_v2.13.elf",
+      "local_path": "payloads/ps5_emulator/snes9xPS5/v2.13/snes9xPS5_v2.13.elf",
       "description": "snes9x emulator",
-      "version": "v2.12",
+      "version": "v2.13",
       "category": "PS5 Emulator",
-      "checksum": "2a7143dfe4c8c4071a1e7e50c59e841c8ff68dc15e1342c92bcd2788be10cfd3",
+      "checksum": "be91f5431066e570108e900bb81e4abe57aa8ed9eb136087464db2c085127911",
       "source": "https://github.com/MisterTemaki/snes9xPS5/releases"
     },
     {
-      "name": "Genplusgxps5 V2.5.0",
-      "filename": "genplusgxPS5_v2.5.0.elf",
-      "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_emulator/genplusgxPS5/v2.5.0/genplusgxPS5_v2.5.0.elf",
-      "local_path": "payloads/ps5_emulator/genplusgxPS5/v2.5.0/genplusgxPS5_v2.5.0.elf",
+      "name": "Genplusgxps5 V2.6.0",
+      "filename": "genplusgxPS5_v2.6.0.elf",
+      "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_emulator/genplusgxPS5/v2.6.0/genplusgxPS5_v2.6.0.elf",
+      "local_path": "payloads/ps5_emulator/genplusgxPS5/v2.6.0/genplusgxPS5_v2.6.0.elf",
       "description": "Port of Genesis-Plus-GX for PS55",
-      "version": "v2.5.0",
+      "version": "v2.6.0",
       "category": "PS5 Emulator",
-      "checksum": "7ef2b73380d71346eb5221f7be6d21439a96cffcff9a1b947526b08c748d0ad4",
+      "checksum": "eb7dde5a7d629f2feb40f99965e7550b9f90d726dae69488dbddd42414c43fac",
       "source": "https://github.com/MisterTemaki/genplusgxPS5/releases"
     },
     {

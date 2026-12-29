@@ -35,17 +35,6 @@
       "source": "https://github.com/itsPLK/ps5-payload-manager/releases"
     },
     {
-      "name": "Elf Arsenal V1.6.23",
-      "filename": "ELF_Arsenal_v1.6.23.elf",
-      "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_hen_loader/ELF_Arsenal/v1.6.23/ELF_Arsenal_v1.6.23.elf",
-      "local_path": "payloads/ps5_hen_loader/ELF_Arsenal/v1.6.23/ELF_Arsenal_v1.6.23.elf",
-      "description": "Boîte à outils regroupant une collection complète de payloads utilitaires pour les consoles jailbreakées.",
-      "version": "v1.6.23",
-      "category": "PS5 HEN Loader",
-      "checksum": "20cdb0979ce627aff8e684a4506e18390a72492d5e3aa15ecef0bfe1bca08bb5",
-      "source": "https://git.etawen.dev/soniciso/elf-arsenal/releases"
-    },
-    {
       "name": "Pizza-Hen V2.00",
       "filename": "PIZZA-HEN_v2.00.elf",
       "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_hen_loader/PIZZA-HEN/v2.00/PIZZA-HEN_v2.00.elf",
@@ -57,14 +46,14 @@
       "source": "https://github.com/Michele-M-Media/PIZZA-HEN/releases"
     },
     {
-      "name": "Onionhen V1.0.0-Beta10",
-      "filename": "onionHEN_v1.0.0-beta10.elf",
-      "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_hen_loader/onionHEN/v1.0.0-beta10/onionHEN_v1.0.0-beta10.elf",
-      "local_path": "payloads/ps5_hen_loader/onionHEN/v1.0.0-beta10/onionHEN_v1.0.0-beta10.elf",
+      "name": "Onionhen V1.1.0",
+      "filename": "onionHEN_v1.1.0.elf",
+      "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_hen_loader/onionHEN/v1.1.0/onionHEN_v1.1.0.elf",
+      "local_path": "payloads/ps5_hen_loader/onionHEN/v1.1.0/onionHEN_v1.1.0.elf",
       "description": "An all-in-one HEN and Toolbox for PlayStation 5.",
-      "version": "v1.0.0-beta10",
+      "version": "v1.1.0",
       "category": "PS5 HEN Loader",
-      "checksum": "5da49a32c9b555e075834224e10ef788bf6b8fb0978ddb7dac501795b2b0f44b",
+      "checksum": "a88f144b6b4b9c034ed54589be2193dcfa05c913f7391f5071ed78d5b5c36b67",
       "source": "https://github.com/aydencharles/onionHEN/releases"
     },
     {

@@ -57,14 +57,14 @@
       "source": "https://github.com/MasterPS0/PS5-Power-Payloads-Project/releases"
     },
     {
-      "name": "Ps5-Date-Time-Sync V1.0.0",
-      "filename": "ps5-date-time-sync_v1.0.0.elf",
-      "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_utility/ps5-date-time-sync/v1.0.0/ps5-date-time-sync_v1.0.0.elf",
-      "local_path": "payloads/ps5_utility/ps5-date-time-sync/v1.0.0/ps5-date-time-sync_v1.0.0.elf",
+      "name": "Ps5-Date-Time-Sync V1.1.0",
+      "filename": "ps5-date-time-sync_v1.1.0.elf",
+      "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_utility/ps5-date-time-sync/v1.1.0/ps5-date-time-sync_v1.1.0.elf",
+      "local_path": "payloads/ps5_utility/ps5-date-time-sync/v1.1.0/ps5-date-time-sync_v1.1.0.elf",
       "description": "A lightweight, standalone PS5 payload that restores the console",
-      "version": "v1.0.0",
+      "version": "v1.1.0",
       "category": "PS5 Utility",
-      "checksum": "91806229803845930b2173174e1afeadf509e4c171f6396788f929558fad6849",
+      "checksum": "c6c9633615f0d6b1bdaae9195b3eefac8df5f3c7f1179117c92ac93f2c329357",
       "source": "https://github.com/kerrdec97/ps5-date-time-sync/releases"
     },
     {
@@ -77,6 +77,17 @@
       "category": "PS5 Utility",
       "checksum": "e8c8e57bbda31b5d16d131797aac6f83b555cae8d439b1f475c952f3d9554eff",
       "source": "https://github.com/FGGstore/FGG-Unpack/releases"
+    },
+    {
+      "name": "Ytps5 V1.4.0",
+      "filename": "ytps5_v1.4.0.elf",
+      "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_utility/ytps5/v1.4.0/ytps5_v1.4.0.elf",
+      "local_path": "payloads/ps5_utility/ytps5/v1.4.0/ytps5_v1.4.0.elf",
+      "description": "Filters YouTube ads and skips sponsor segments in the official PS5 video app at runtime. One ELF, native settings panel, no app packages or DRM tools.",
+      "version": "v1.4.0",
+      "category": "PS5 Utility",
+      "checksum": "b8b663587daa186e5978f724abe1f8bb3120bcedfd76b61c417c1fd59dbf990e",
+      "source": "https://github.com/MasterShivnath007/ytps5-sponsorblock/releases"
     }
   ]
 }
