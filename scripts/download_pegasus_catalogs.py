@@ -16,7 +16,8 @@ def download_catalogs():
         "dlps.json": "https://pegasus-dl.dev/catalogs/dlps.json",
         "pippo.json": "https://pegasus-dl.dev/catalogs/pippo.json",
         "pfs.json": "https://pegasus-dl.dev/catalogs/pfs.json",
-        "zer0.json": "https://pegasus-dl.dev/catalogs/zer0.json"
+        "superpsx.json": "https://pegasus-dl.dev/catalogs/superpsx.json",
+        "padrino-store.json": "https://pegasus-dl.dev/catalogs/padrino-store.json"
     }
 
     headers = {
