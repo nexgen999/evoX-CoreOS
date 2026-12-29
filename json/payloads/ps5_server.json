@@ -2,17 +2,6 @@
   "name": "PS5 Server",
   "payloads": [
     {
-      "name": "Zftpd-Ps5-V1.8.1",
-      "filename": "zftpd-ps5-v1.8.1.elf",
-      "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_server/zftpd/v1.8.1/zftpd-ps5-v1.8.1.elf",
-      "local_path": "payloads/ps5_server/zftpd/v1.8.1/zftpd-ps5-v1.8.1.elf",
-      "description": "FTP server payload for PS5. Port: 21",
-      "version": "v1.8.1",
-      "category": "PS5 Server",
-      "checksum": "9765b248051c3a4a73f895cf651f8e71032b9ed1514ba3b1415e4b8b9b2d6418",
-      "source": "https://github.com/seregonwar/zftpd/releases"
-    },
-    {
       "name": "Zftpd-Ps5-Zhttp-V1.8.1",
       "filename": "zftpd-ps5-zhttp-v1.8.1.elf",
       "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_server/zftpd/v1.8.1/zftpd-ps5-zhttp-v1.8.1.elf",
@@ -21,6 +10,17 @@
       "version": "v1.8.1",
       "category": "PS5 Server",
       "checksum": "8e3dcf4aa3b18325d5f6ced2eaa2ae90f3d076406d56f201c31479648338a269",
+      "source": "https://github.com/seregonwar/zftpd/releases"
+    },
+    {
+      "name": "Zftpd-Ps5-V1.8.1",
+      "filename": "zftpd-ps5-v1.8.1.elf",
+      "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_server/zftpd/v1.8.1/zftpd-ps5-v1.8.1.elf",
+      "local_path": "payloads/ps5_server/zftpd/v1.8.1/zftpd-ps5-v1.8.1.elf",
+      "description": "FTP server payload for PS5. Port: 21",
+      "version": "v1.8.1",
+      "category": "PS5 Server",
+      "checksum": "9765b248051c3a4a73f895cf651f8e71032b9ed1514ba3b1415e4b8b9b2d6418",
       "source": "https://github.com/seregonwar/zftpd/releases"
     },
     {
@@ -42,7 +42,7 @@
       "description": "FTP server background daemon. Port: 21",
       "version": "v0.23",
       "category": "PS5 Server",
-      "checksum": "93a20d6279e41af4a3d7c5d19edfa7954711a30e6dee921f7a33f3e447ef2ab9",
+      "checksum": "c8d81fdbc075f45470363a50d2e6be0be63f1ebb862efebbeb9be671d2ac6330",
       "source": "https://github.com/ps5-payload-dev/ftpsrv/releases"
     },
     {
@@ -75,7 +75,7 @@
       "description": "Kernel log server daemon. Port: 3232",
       "version": "v0.9",
       "category": "PS5 Server",
-      "checksum": "7e89c33eb90d44ea4644b80c56c29084d93faf415a9d64f1397a58ac7ca752d8",
+      "checksum": "e828ec144231f81547cb58bc7d2c396fa984be0c2295f31364b58017816dcceb",
       "source": "https://github.com/ps5-payload-dev/klogsrv/releases"
     },
     {
@@ -86,7 +86,7 @@
       "description": "Drakmor",
       "version": "1.16.1-ng",
       "category": "PS5 Server",
-      "checksum": "e3763a66c5a91bb90a7a90d00bed7e701aa94828fb42451eb1beb8c0dc4ee0f4",
+      "checksum": "69f7cecb38c4b820884ecea146c779ef84a8ef9cc4334daafad6e9880c85d5b2",
       "source": "https://github.com/drakmor/ftpsrv/releases"
     },
     {

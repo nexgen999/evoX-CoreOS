@@ -1,5 +1,41 @@
 # 📜 Journal des Mises à Jour (Changelog)
 
+## Build du 29/12/2026 à 02:05
+* **PAYLOADS**
+  * `Webkit-Autoloader-Installer V0.9.1` (v0.9.1) - *Nouveau*
+  * `Genplusgxps5 V2.5.0` (v2.5.0) - *Nouveau*
+  * `Fbneo-Ps5 V2.7` (v2.7) - *Nouveau*
+  * `Pkg-Manager V1.5.2` (v1.5.2) - *Nouveau*
+  * `Ps5 Unified Autoloader V0.1.9-E026Df9` (v0.1.9-e026df9) - *Nouveau*
+  * `Pldmgr V0.6.7` (v0.6.7) - *Nouveau*
+  * `Pkg-Receiver V1.2.9` (pkg-receiver) - *Mise à jour (Précédent: v1.2.9)*
+* **HOMEBREW_PAGE**
+  * `NextPort Store` (1.1.2) - *Mise à jour (Précédent: 1.1.1)*
+  * `FL 27 & PES 21` (1.3.4) - *Mise à jour (Précédent: 1.3.3)*
+  * `Lantern Miner` (0.12.0-beta) - *Mise à jour (Précédent: 0.11.0-beta)*
+  * `MCVR` (1.20) - *Mise à jour (Précédent: 1.2)*
+  * `Stremio` (1.5.3) - *Mise à jour (Précédent: 1.5.2)*
+  * `Debrid Manager` (2.5.1) - *Nouveau*
+  * `ApazPlayer` (1.0.62) - *Mise à jour (Précédent: 1.0.59)*
+  * `Engstrom` (0.2.5) - *Mise à jour (Précédent: 0.2.4)*
+  * `Ultimate IPTV` (0.6.9) - *Mise à jour (Précédent: 0.6.7)*
+  * `Breath of the Wild VR` (1.0.1) - *Mise à jour (Précédent: 1.0.0)*
+  * `Nuvio RS` (0.14.8) - *Mise à jour (Précédent: 0.14.6)*
+  * `Padrino Store` (1.86) - *Mise à jour (Précédent: 1.84)*
+  * `Spot5` (1.2.0) - *Mise à jour (Précédent: 1.1.0)*
+  * `Dcord` (0.9.2) - *Mise à jour (Précédent: 0.9.1)*
+  * `PSFlyCast` (1.4.7) - *Mise à jour (Précédent: 1.4.6)*
+  * `PSSwanStation` (build34) - *Mise à jour (Précédent: build33)*
+  * `Crux2` (v1.0.30) - *Mise à jour (Précédent: v1.0.29)*
+  * `OGBox` (1.1.8) - *Mise à jour (Précédent: 1.1.7)*
+  * `PSGopher` (0.0.4) - *Mise à jour (Précédent: 0.0.3)*
+  * `PS5 Guard` (1.000.062) - *Mise à jour (Précédent: 1.000.060)*
+  * `Ghost VR` (1.5.2) - *Mise à jour (Précédent: 1.5.0)*
+  * `Photo Splat VR` (0.7.1) - *Mise à jour (Précédent: 0.7.0)*
+  * `Genesis Plus GX PS5` (v2.5.0) - *Mise à jour (Précédent: v2.4.0)*
+  * `FBNeo PS5` (v2.7) - *Mise à jour (Précédent: v2.6)*
+  * `New Blitz 2027` (v1.1.7) - *Mise à jour (Précédent: v1.1.6)*
+
 ## Build du 28/12/2026 à 15:59
 * **HOMEBREW_PAGE**
   * `Cyberworld Endless` (0.30.3) - *Mise à jour (Précédent: 0.30.2)*

@@ -254,6 +254,20 @@
       "source": "https://github.com/grzegorz2047/PS5Buddy"
     },
     {
+      "name": "Debrid Manager",
+      "filename": "PPSA83626.zip",
+      "url": "https://github.com/johninnl-mirror/debrid-manager/releases/download/v2.5.1/PPSA83626.zip",
+      "local_path": "downloads/apps/homebrew_page/tool/PPSA83626/2.5.1/PPSA83626.zip",
+      "description": "Your TorBox, Real-Debrid, Premiumize and AllDebrid cloud on the PS5: browse, download, unpack and install with the controller. Downloads keep going with the app closed.",
+      "version": "2.5.1",
+      "category": "Tools",
+      "kind": "tool",
+      "titleid": "PPSA83626",
+      "author": "JohninNL",
+      "checksum": "8f8ca0a5232df2941935023c61a1a1492b970921e58ea19d80ddbc01807bfd68",
+      "source": "https://github.com/johninnl-mirror/debrid-manager"
+    },
+    {
       "name": "Game Shop",
       "filename": "PPSA87500.zip",
       "url": "https://github.com/MrRobotto512/GameLib/releases/download/01.000.000/PPSA87500.zip",
@@ -550,15 +564,15 @@
     {
       "name": "Dcord",
       "filename": "PPSA99072.zip",
-      "url": "https://github.com/abhi245y/dcord/releases/download/v0.9.1/dcord-app-v0.9.1.zip",
-      "local_path": "downloads/apps/homebrew_page/tool/PPSA99072/0.9.1/PPSA99072.zip",
+      "url": "https://github.com/abhi245y/dcord/releases/download/v0.9.2/dcord-app-v0.9.2.zip",
+      "local_path": "downloads/apps/homebrew_page/tool/PPSA99072/0.9.2/PPSA99072.zip",
       "description": "Unofficial Discord client, not affiliated with or endorsed by Discord or Sony: chat, voice calls, Go Live, in-game overlay and a Control Center menu.",
-      "version": "0.9.1",
+      "version": "0.9.2",
       "category": "Tools",
       "kind": "tool",
       "titleid": "PPSA99072",
       "author": "abhi245y",
-      "checksum": "dc4a9f7e8b89c3f5bdeccf3193add88fdf42bb226f40f238bc4e09a9d3161d19",
+      "checksum": "0de025359e1cc0598179a78afbed2f452b63219a4c69a98e4d2334d190763d27",
       "source": "https://github.com/abhi245y/dcord"
     },
     {
@@ -662,15 +676,15 @@
     {
       "name": "PS5 Guard",
       "filename": "PPSA99362.zip",
-      "url": "https://github.com/m7md301/PS5-Guard-App/releases/download/1.000.060/PPSA99362.zip",
-      "local_path": "downloads/apps/homebrew_page/tool/PPSA99362/1.000.060/PPSA99362.zip",
+      "url": "https://github.com/m7md301/PS5-Guard-App/releases/download/1.000.062/PPSA99362.zip",
+      "local_path": "downloads/apps/homebrew_page/tool/PPSA99362/1.000.062/PPSA99362.zip",
       "description": "PS5 Guard: home-screen tile that starts the bundled payload itself, then opens its tamper-detection dashboard in the browser on port 8081 (needs the payload loader on 9021; no separate install).",
-      "version": "1.000.060",
+      "version": "1.000.062",
       "category": "Tools",
       "kind": "tool",
       "titleid": "PPSA99362",
       "author": "m7md301",
-      "checksum": "e0521ef6b476c8cdd02ea6776982ff5cfff4251c79d3df2fd525d9ac810c751f",
+      "checksum": "d87c6219353fb17318b14a7811a9bb4e9e38c1968cb589c97e34a52759584718",
       "source": "https://github.com/m7md301/PS5-Guard-App"
     },
     {
@@ -886,15 +900,15 @@
     {
       "name": "Photo Splat VR",
       "filename": "PPSA99770.zip",
-      "url": "https://github.com/Papyszoo/photo-splat-vr/releases/download/v0.7.0/photo-splat-vr-v0.7.0.zip",
-      "local_path": "downloads/apps/homebrew_page/tool/PPSA99770/0.7.0/PPSA99770.zip",
+      "url": "https://github.com/Papyszoo/photo-splat-vr/releases/download/v0.7.1/photo-splat-vr-v0.7.1.zip",
+      "local_path": "downloads/apps/homebrew_page/tool/PPSA99770/0.7.1/PPSA99770.zip",
       "description": "Turns your photos into 3D Gaussian splat scenes on the console and lets you view them in PSVR2. Works offline; photos and scenes can also live on SMB or NFS shares.",
-      "version": "0.7.0",
+      "version": "0.7.1",
       "category": "Tools",
       "kind": "tool",
       "titleid": "PPSA99770",
       "author": "Papyszoo",
-      "checksum": "1655f5873abd3f33e7f520147665237b5051924423888081e87efabaef2c348b",
+      "checksum": "7edb014d11ca52e1e3ae13b54720518ab242668e7ec49a7343c9565a9d5e3691",
       "source": "https://github.com/Papyszoo/photo-splat-vr"
     },
     {

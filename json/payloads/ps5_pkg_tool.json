@@ -2,26 +2,15 @@
   "name": "PS5 Pkg Tool",
   "payloads": [
     {
-      "name": "Pkg-Manager V1.5.1",
-      "filename": "pkg-manager_v1.5.1.elf",
-      "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_pkg_tool/ps5-pkg-manager/v1.5.1/pkg-manager_v1.5.1.elf",
-      "local_path": "payloads/ps5_pkg_tool/ps5-pkg-manager/v1.5.1/pkg-manager_v1.5.1.elf",
+      "name": "Pkg-Manager V1.5.2",
+      "filename": "pkg-manager_v1.5.2.elf",
+      "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_pkg_tool/ps5-pkg-manager/v1.5.2/pkg-manager_v1.5.2.elf",
+      "local_path": "payloads/ps5_pkg_tool/ps5-pkg-manager/v1.5.2/pkg-manager_v1.5.2.elf",
       "description": "A clean and intuitive package manager for PlayStation 5",
-      "version": "v1.5.1",
+      "version": "v1.5.2",
       "category": "PS5 Pkg Tool",
-      "checksum": "82e3548edcc41419b644482cccaef65689334fc0315dc20247f48b90bf182dca",
+      "checksum": "ca0917b574e5ddf9bfc9569e4bbda982486bcb143dd3a0574daa859b555e67d4",
       "source": "https://github.com/itsPLK/ps5-pkg-manager/releases"
-    },
-    {
-      "name": "Pkg-Receiver V1.2.9",
-      "filename": "pkg-receiver_v1.2.9.elf",
-      "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_pkg_tool/pkg-receiver/v1.2.9/pkg-receiver_v1.2.9.elf",
-      "local_path": "payloads/ps5_pkg_tool/pkg-receiver/v1.2.9/pkg-receiver_v1.2.9.elf",
-      "description": "A package manager for PlayStation 5 need PkgSender android app or windows app",
-      "version": "v1.2.9",
-      "category": "PS5 Pkg Tool",
-      "checksum": "6946d52c6c04a3f43d3141a505394ba8e0c6923f17fe471054e11567c9a526c7",
-      "source": "https://github.com/Loopayeh/pkg-sender/releases"
     }
   ]
 }
