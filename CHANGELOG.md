@@ -1,5 +1,30 @@
 # 📜 Journal des Mises à Jour (Changelog)
 
+## Build du 30/12/2026 à 14:15
+* **PAYLOADS**
+  * `Garlic-Worker V1.6.6` (v1.6.6) - *Mise à jour (Précédent: garlic-worker)*
+  * `Zftpd-Ps5-V1.9.0` (v1.9.0) - *Nouveau*
+  * `Zftpd-Ps5-Zhttp-V1.9.0` (v1.9.0) - *Nouveau*
+  * `Np-Fake-Signin-Ps5` (v1.4) - *Nouveau*
+  * `Elf Arsenal V1.6.23` (v1.6.23) - *Mise à jour (Précédent: ELF_Arsenal)*
+  * `Zftpd-Ps5-Zhttp-V1.8.1` (zftpd) - *Mise à jour (Précédent: v1.8.1)*
+  * `Zftpd-Ps5-V1.8.1` (zftpd) - *Mise à jour (Précédent: v1.8.1)*
+* **HOMEBREW_PAGE**
+  * `PS5Upload Play` (14.0.19) - *Mise à jour (Précédent: 14.0.17)*
+  * `PlayKaraoke` (0.4.0) - *Mise à jour (Précédent: 0.3.0)*
+  * `NextPort Store` (1.1.7) - *Mise à jour (Précédent: 1.1.4)*
+  * `SuperPuppy` (01.000.000) - *Nouveau*
+  * `ApazPlayer` (1.0.71) - *Mise à jour (Précédent: 1.0.70)*
+  * `Ultimate IPTV` (0.6.12) - *Mise à jour (Précédent: 0.6.11)*
+  * `ProsperoLight` (1.000.440) - *Mise à jour (Précédent: 1.000.420)*
+  * `Wild2Recomp` (0.2.1-beta) - *Mise à jour (Précédent: 0.2.0-beta)*
+  * `PRISM` (2.2.13) - *Mise à jour (Précédent: 2.2.7)*
+  * `Sahin` (01.011.000) - *Mise à jour (Précédent: 01.009.000)*
+  * `FUTBOL13` (01.000.003) - *Mise à jour (Précédent: 01.000.002)*
+  * `ActionSTORE PS3` (0.3.18) - *Mise à jour (Précédent: 0.3.16)*
+  * `BuzzCast PS5 Installer` (1.0.0-beta.1) - *Nouveau*
+  * `Patch Radar` (01.000.008) - *Mise à jour (Précédent: 01.000.007)*
+
 ## Build du 30/12/2026 à 05:29
 * **HOMEBREW_PAGE**
   * `Cyberworld Endless` (0.31.1) - *Mise à jour (Précédent: 0.31.0)*

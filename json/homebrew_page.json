@@ -116,15 +116,15 @@
     {
       "name": "PS5Upload Play",
       "filename": "FAKE99261.zip",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.17/PS5Upload-Play-FAKE99261-14.0.17.zip",
-      "local_path": "downloads/apps/homebrew_page/app/FAKE99261/14.0.17/FAKE99261.zip",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.19/PS5Upload-Play-FAKE99261-14.0.19.zip",
+      "local_path": "downloads/apps/homebrew_page/app/FAKE99261/14.0.19/FAKE99261.zip",
       "description": "Play a friend's PS5 game on your own PS5 with your controller. Open or join Play Rooms, chat and talk with the room, and set up Remote Play from the couch.",
-      "version": "14.0.17",
+      "version": "14.0.19",
       "category": "Apps",
       "kind": "app",
       "titleid": "FAKE99261",
       "author": "phantomptr",
-      "checksum": "ac818bbd81ca246c41a3203baa57f458f6fe79eb78bc4ccdd35f19f329f286a8",
+      "checksum": "cd7678aecc84b35d2467de1577ccc0d6cf104dec217facb24ccc82bbf526afce",
       "source": "https://github.com/phantomptr/ps5upload"
     },
     {
@@ -186,15 +186,15 @@
     {
       "name": "PlayKaraoke",
       "filename": "PLKR00001.zip",
-      "url": "https://github.com/PlayKaraoke/PS5-PlayKaraoke-Player/releases/download/v0.3.0/PLKR00001.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PLKR00001/0.3.0/PLKR00001.zip",
+      "url": "https://github.com/PlayKaraoke/PS5-PlayKaraoke-Player/releases/download/v0.4.0/PLKR00001.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PLKR00001/0.4.0/PLKR00001.zip",
       "description": "Offline karaoke player for jailbroken PS5: CDG (MP3+G) and 4K MP4 playback, real-time ±12 semitone pitch shifting, fair singer rotation, and song requests from phones via QR code.",
-      "version": "0.3.0",
+      "version": "0.4.0",
       "category": "Apps",
       "kind": "app",
       "titleid": "PLKR00001",
       "author": "PlayKaraoke",
-      "checksum": "2cb11756c973cc3b9c27270a31429368dd75958eb61611563b3da9c587ca6379",
+      "checksum": "925d796a7dfd62c03bbd1fbeb232592ba3817998b574126d5a240fc02b8a5ff6",
       "source": "https://github.com/PlayKaraoke/PS5-PlayKaraoke-Player"
     },
     {
@@ -326,15 +326,15 @@
     {
       "name": "NextPort Store",
       "filename": "PPSA13099.zip",
-      "url": "https://github.com/youss17x/nextport-store/releases/download/v1.1.4/PPSA13099-NextPort-Store-PS5-v1.1.4.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA13099/1.1.4/PPSA13099.zip",
+      "url": "https://github.com/youss17x/nextport-store/releases/download/v1.1.7/PPSA13099-NextPort-Store-PS5-v1.1.7.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA13099/1.1.7/PPSA13099.zip",
       "description": "NextPort Store is a native PS5 homebrew storefront and download manager.",
-      "version": "1.1.4",
+      "version": "1.1.7",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA13099",
       "author": "youss17x",
-      "checksum": "b1768081f667651fc01c258dd080e50f3cfcae16ff4d0c236ca83f1f7f97cb3b",
+      "checksum": "28eb7d5def6958b23271270967cd19c07718de0733261167779ec166353a0fcf",
       "source": "https://github.com/youss17x/nextport-store"
     },
     {
@@ -1038,6 +1038,20 @@
       "source": "https://github.com/s0liton/RipperPS"
     },
     {
+      "name": "SuperPuppy",
+      "filename": "PPSA77001.zip",
+      "url": "https://github.com/ntroot/SuperPuppy-PS5/releases/download/01.000.000/PPSA77001.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA77001/01.000.000/PPSA77001.zip",
+      "description": "A bilingual (Turkish/English) 3D educational adventure game for kids built natively for PS5 (PPSA77001).",
+      "version": "01.000.000",
+      "category": "Games",
+      "kind": "game",
+      "titleid": "PPSA77001",
+      "author": "NTRooT",
+      "checksum": "c92c282b7277dc6ea34abff87fa3f94265e39b282e882368307e408bb4398cb8",
+      "source": "https://github.com/ntroot/SuperPuppy-PS5"
+    },
+    {
       "name": "Parasite Eve PS5",
       "filename": "PPSA77022.zip",
       "url": "https://github.com/GUMMIBRI/parasite-eve-ps5/releases/download/v1.3.1/Parasite-Eve-PS5-v1.3.1.zip",
@@ -1278,15 +1292,15 @@
     {
       "name": "ApazPlayer",
       "filename": "PPSA88127.zip",
-      "url": "https://github.com/apazplayertv/apazplayer-ps5/releases/download/v1.0.70/ApazPlayer-PS5-1.0.70-PPSA88127.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA88127/1.0.70/PPSA88127.zip",
+      "url": "https://github.com/apazplayertv/apazplayer-ps5/releases/download/v1.0.71/ApazPlayer-PS5-1.0.71-PPSA88127.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA88127/1.0.71/PPSA88127.zip",
       "description": "Fast native 4K 60fps IPTV player (M3U/Xtream) for PS5 (FW 4.xx–14.42) — 2-panel Movies/Series & Live-TV browsing, unified search, 13 languages, 8 themes, EPG & 1-scan QR setup.",
-      "version": "1.0.70",
+      "version": "1.0.71",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA88127",
       "author": "ApazPlayer",
-      "checksum": "e0a1fdd1b4c3b1353b32cb87dff41ee3456baa5579e69abb7fd92616eec13f8e",
+      "checksum": "f83af9f0ba1e31d48619581da9899b316ce43995f0e37c11f177a9a6cc8b8f6b",
       "source": "https://github.com/apazplayertv/apazplayer-ps5"
     },
     {
@@ -2160,15 +2174,15 @@
     {
       "name": "Ultimate IPTV",
       "filename": "PPSA98686.zip",
-      "url": "https://github.com/larsoss/ultimateiptv-ps5/releases/download/v0.6.11/PPSA98686.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA98686/0.6.11/PPSA98686.zip",
+      "url": "https://github.com/larsoss/ultimateiptv-ps5/releases/download/v0.6.12/PPSA98686.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA98686/0.6.12/PPSA98686.zip",
       "description": "IPTV player for your own M3U or Xtream playlist, with TV guide, catch-up and Trakt sync across devices. Contains no channels. Free for 3 days, then a paid licence.",
-      "version": "0.6.11",
+      "version": "0.6.12",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA98686",
       "author": "larsoss",
-      "checksum": "581970c669bab139f7c659d395bd675a6a1177665de7a234acb365aaf6618559",
+      "checksum": "e429ad07b2eb19dc28095ce2a60e7015b3db2bc4a1212637f80b097eb2e74b3e",
       "source": "https://github.com/larsoss/ultimateiptv-ps5"
     },
     {
@@ -2244,15 +2258,15 @@
     {
       "name": "ProsperoLight",
       "filename": "PPSA99002.zip",
-      "url": "https://github.com/BlackBearRevived/ProsperoLight/releases/download/1.000.420/PPSA99002.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA99002/1.000.420/PPSA99002.zip",
+      "url": "https://github.com/BlackBearRevived/ProsperoLight/releases/download/1.000.440/PPSA99002.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA99002/1.000.440/PPSA99002.zip",
       "description": "Unofficial Moonlight game streaming port for PS5.",
-      "version": "1.000.420",
+      "version": "1.000.440",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA99002",
       "author": "BlackBearRevived",
-      "checksum": "90b5f51909cdec3a898acba2055a30a0474eb011c0f5c64878bbc4b629bb0bfe",
+      "checksum": "a428b160e30f366b0ee02ce511aef3b0d7b78a60ec2c2f51dae480d453283dab",
       "source": "https://github.com/BlackBearRevived/ProsperoLight"
     },
     {
@@ -3266,15 +3280,15 @@
     {
       "name": "Wild2Recomp",
       "filename": "PPSA99330.zip",
-      "url": "https://github.com/MochiKernel/Wild2Recomp/releases/download/v0.2.0-beta/PPSA99330.zip",
-      "local_path": "downloads/apps/homebrew_page/game/PPSA99330/0.2.0-beta/PPSA99330.zip",
+      "url": "https://github.com/MochiKernel/Wild2Recomp/releases/download/v0.2.1-beta/PPSA99330.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA99330/0.2.1-beta/PPSA99330.zip",
       "description": "Unofficial PS5 port of BOTW, Nintendo Switch 2 Edition. Install Mochi Builder too: it builds the game's code on the PS5 from your own dump (1.9.0).",
-      "version": "0.2.0-beta",
+      "version": "0.2.1-beta",
       "category": "Games",
       "kind": "game",
       "titleid": "PPSA99330",
       "author": "MochiKernel",
-      "checksum": "25494f64de3316ac8040e7164ed782b182e88137f0daffef707ae40fc150f260",
+      "checksum": "971a903fc5872f23d87f41db425d50a718252c2233cd7e6f08a0495569b2e474",
       "source": "https://github.com/MochiKernel/Wild2Recomp"
     },
     {
@@ -3364,15 +3378,15 @@
     {
       "name": "PRISM",
       "filename": "PPSA99377.zip",
-      "url": "https://github.com/m7md301/PRISM/releases/download/v2.2.7/PPSA99377-2.2.7.zip",
-      "local_path": "downloads/apps/homebrew_page/tool/PPSA99377/2.2.7/PPSA99377.zip",
-      "description": "PRISM: local AI image studio on the PS5 GPU — Stable Diffusion, SDXL, FLUX, NVIDIA Nemotron-Labs-Image 30B, Ideogram 4.6 and Qwen-Image 2.1; web UI, API, model downloader.",
-      "version": "2.2.7",
+      "url": "https://github.com/m7md301/PRISM/releases/download/v2.2.13/PPSA99377.zip",
+      "local_path": "downloads/apps/homebrew_page/tool/PPSA99377/2.2.13/PPSA99377.zip",
+      "description": "PRISM: local AI image studio on the PS5 GPU — Stable Diffusion, SDXL, FLUX, NVIDIA Nemotron-Labs-Image 30B, Ideogram 4.6, Qwen-Image 2.1, Ming-Image 0.2; web UI, API, tiled upscale.",
+      "version": "2.2.13",
       "category": "Tools",
       "kind": "tool",
       "titleid": "PPSA99377",
       "author": "m7md301",
-      "checksum": "f0d21c78f037e3c8c7d3cb65001617c5a2daf19ee6e61857023371ed4ff64cb2",
+      "checksum": "a31867eacf42db2e89ec0a4cdea8b4afb694c1ed37404a53b281493cd3c2dbf0",
       "source": "https://github.com/m7md301/PRISM"
     },
     {
@@ -3406,29 +3420,29 @@
     {
       "name": "Sahin",
       "filename": "PPSA99404.zip",
-      "url": "https://github.com/7tg/sahin/releases/download/01.009.000/PPSA99404.zip",
-      "local_path": "downloads/apps/homebrew_page/game/PPSA99404/01.009.000/PPSA99404.zip",
+      "url": "https://github.com/7tg/sahin/releases/download/01.011.000/PPSA99404.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA99404/01.011.000/PPSA99404.zip",
       "description": "Your own PC copy of Blur as a homebrew app on a jailbroken PS5, through prospero-win, with split screen and Amax online play (bring your own copy).",
-      "version": "01.009.000",
+      "version": "01.011.000",
       "category": "Games",
       "kind": "game",
       "titleid": "PPSA99404",
       "author": "7tg",
-      "checksum": "f4f0c01d87d252c1690b0a22c8a073d69754ed90abf67611800277204329f2b7",
+      "checksum": "0f9a5c96ad7c43be94e0f8ada3b92fe285f9f1e69889cb7997d8d8d74fddd78e",
       "source": "https://github.com/7tg/sahin"
     },
     {
       "name": "FUTBOL13",
       "filename": "PPSA99405.zip",
-      "url": "https://github.com/7tg/futbol13/releases/download/01.000.002/PPSA99405.zip",
-      "local_path": "downloads/apps/homebrew_page/game/PPSA99405/01.000.002/PPSA99405.zip",
+      "url": "https://github.com/7tg/futbol13/releases/download/01.000.003/PPSA99405.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA99405/01.000.003/PPSA99405.zip",
       "description": "Your own PC copy of Pro Evolution Soccer 2013 as a homebrew app on a jailbroken PS5, through prospero-win, squad updates and commentary mods included (bring your own copy).",
-      "version": "01.000.002",
+      "version": "01.000.003",
       "category": "Games",
       "kind": "game",
       "titleid": "PPSA99405",
       "author": "7tg",
-      "checksum": "6da4e6d24f5d51579a5ee78982f1c3b238d589cdbc893f101ebc1c2eae8c3fc8",
+      "checksum": "d85c0c6aab2505c2718639c5fc73bca72ebf7c562ddfda7c40517fd8a9e941be",
       "source": "https://github.com/7tg/futbol13"
     },
     {
@@ -3462,15 +3476,15 @@
     {
       "name": "ActionSTORE PS3",
       "filename": "PPSA99424.zip",
-      "url": "https://github.com/DoctorXGR/ps3-store/releases/download/v0.3.16/ActionStorePS3-PPSA99424-v0.3.16.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA99424/0.3.16/PPSA99424.zip",
+      "url": "https://github.com/DoctorXGR/ps3-store/releases/download/v0.3.18/ActionStorePS3-PPSA99424-v0.3.18.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA99424/0.3.18/PPSA99424.zip",
       "description": "ActionSTORE PS3: PS3 PSN store for PS5.",
-      "version": "0.3.16",
+      "version": "0.3.18",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA99424",
       "author": "Action MAN",
-      "checksum": "3d671d50d46e332a8f667c11f73f53a2834a742ed6c71b9e5448e5d5f74fa916",
+      "checksum": "275f9bf3ffedcd6d596b5eaeac2f6ef2ae4cf47d81e21d7287625aaf7cafaf0a",
       "source": "https://github.com/DoctorXGR/ps3-store"
     },
     {
@@ -3542,6 +3556,20 @@
       "author": "theghostonline",
       "checksum": "a6cb3122b164ca13abbe9fa8584892792d6ed841d258a034eb8d28ac8574a4cd",
       "source": "https://github.com/theghostonline1/Ghost-Play"
+    },
+    {
+      "name": "BuzzCast PS5 Installer",
+      "filename": "PPSA99468.zip",
+      "url": "https://github.com/Free-Pass/BuzzCast-PS5-Installer/releases/download/v1.0.0-beta.1/BuzzCast-PS5-Installer-1.0-EN.zip",
+      "local_path": "downloads/apps/homebrew_page/tool/PPSA99468/1.0.0-beta.1/PPSA99468.zip",
+      "description": "Install or remove BuzzCast support for up to eight phone buzzers in Buzz! games on standard PS5SX3 1.0, with local version checks and backups.",
+      "version": "1.0.0-beta.1",
+      "category": "Tools",
+      "kind": "tool",
+      "titleid": "PPSA99468",
+      "author": "Free-Pass",
+      "checksum": "9ef079e4ca8f2baf335ba07d49676a77bfd0ca16516547a6be9db4aa9bfa4bb5",
+      "source": "https://github.com/Free-Pass/BuzzCast-PS5-Installer"
     },
     {
       "name": "Twispero",
@@ -3742,15 +3770,15 @@
     {
       "name": "Patch Radar",
       "filename": "PPSA99562.zip",
-      "url": "https://github.com/Anostraca/patch-radar-ps5/releases/download/01.000.007/PPSA99562.zip",
-      "local_path": "downloads/apps/homebrew_page/tool/PPSA99562/01.000.007/PPSA99562.zip",
+      "url": "https://github.com/Anostraca/patch-radar-ps5/releases/download/01.000.008/PPSA99562.zip",
+      "local_path": "downloads/apps/homebrew_page/tool/PPSA99562/01.000.008/PPSA99562.zip",
       "description": "Shows whether newer versions of your installed games exist, with official dates, sizes and firmware needs; it reads version data only and never downloads anything.",
-      "version": "01.000.007",
+      "version": "01.000.008",
       "category": "Tools",
       "kind": "tool",
       "titleid": "PPSA99562",
       "author": "Anostraca",
-      "checksum": "fa0ab681ee04f5a00a8db8b6be1f8f7701029c495be4aa8d9822b304361cabb0",
+      "checksum": "14450b6e52c78befc084c39dcbb8fd21d527174b1e8360c540aeb52e0ae853ac",
       "source": "https://github.com/Anostraca/patch-radar-ps5"
     },
     {

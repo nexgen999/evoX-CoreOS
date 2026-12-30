@@ -1,4 +1,4 @@
-### 🚀 Synthèse de la mise à jour (v2026.12.30-0529)
+### 🚀 Synthèse de la mise à jour (v2026.12.30-1415)
 
 Le store PlayStation 5 a été mis à jour avec succès.
 
@@ -56,6 +56,8 @@ Le store PlayStation 5 a été mis à jour avec succès.
 * **payloads**
   * `PS5-Custom-Tool-Manager-_vCustom.elf`
   * `ps5-wallpaper-modd_v1.0.elf`
+  * `garlic-savemgr_v2.0.elf`
+  * `garlic-worker_v1.6.6.elf`
   * `savemnt-offset-dumper_v1.0.0.elf`
   * `CheatRunner_v0.18.elf`
   * `Common_FPS_PS5_v1.2.6.elf`
@@ -89,8 +91,8 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `Host-PSM-pooP2JB-v1.2.0-instala-onionhen-en_v1.2.0.elf`
   * `Host-PSM-pooP2JB-v1.2.0-instala-pldmgr_v1.2.0.elf`
   * `Host-PSM-pooP2JB-v1.2.0-instala-pldmgr-en_v1.2.0.elf`
-  * `zftpd-ps5-zhttp-v1.8.1.elf`
-  * `zftpd-ps5-v1.8.1.elf`
+  * `zftpd-ps5-v1.9.0.elf`
+  * `zftpd-ps5-zhttp-v1.9.0.elf`
   * `elfldr_v0.28.elf`
   * `ftpsrv_ps5-payload_v0.23.elf`
   * `websrv_v0.34.elf`
@@ -130,6 +132,7 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `fbneo-ps5_v2.7.elf`
   * `PHU-Sandbox.Exit_v1.0.elf`
   * `pkg-manager_v1.5.2.elf`
+  * `np-fake-signin-ps5.elf`
   * `ps5-fan-control_v0.3.elf`
   * `fan_target_75c_v0.1.elf`
   * `fan_target_85c_v0.1.elf`
@@ -149,6 +152,7 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `etaHEN_v2.5B.bin`
   * `PS5_Unified_Autoloader_v0.1.9-e026df9.elf`
   * `pldmgr_v0.6.7.elf`
+  * `ELF_Arsenal_v1.6.23.elf`
   * `PIZZA-HEN_v2.00.elf`
   * `onionHEN_v1.1.0.elf`
   * `etaHEN-2.6B.bin`
@@ -163,6 +167,8 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `ytps5_v1.4.0.elf`
   * `ps5-linux-loader_v2.6.elf`
   * `pkg-receiver_v1.2.9.elf`
+  * `zftpd-ps5-zhttp-v1.8.1.elf`
+  * `zftpd-ps5-v1.8.1.elf`
   * `zftpd-ps5-zhttp-v1.8.0.elf`
   * `zftpd-ps5-v1.8.0.elf`
   * `zftpd-ps5-v1.7.1.elf`
@@ -191,11 +197,8 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `web-file-mgr_v1.9.elf`
   * `web-file-mgr-v1.9.elf`
   * `web-file-mgr-v1.10.elf`
-  * `ELF_Arsenal_v1.6.23.elf`
   * `Kura_v1.6.60.elf`
   * `PoorDS4rc51_v0.1.0-rc51.elf`
-  * `garlic-worker_v1.6.6.elf`
-  * `garlic-savemgr_v2.0.elf`
   * `PS5X360_v0.5.7.elf`
   * `ps5_overlay_shellui.elf`
   * `ps5_overlay.elf`
@@ -358,6 +361,7 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `PPSA75866.zip`
   * `PPSA76677.zip`
   * `PPSA76700.zip`
+  * `PPSA77001.zip`
   * `PPSA77022.zip`
   * `PPSA77023.zip`
   * `PPSA77025.zip`
@@ -534,6 +538,7 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `PPSA99438.zip`
   * `PPSA99460.zip`
   * `PPSA99461.zip`
+  * `PPSA99468.zip`
   * `PPSA99474.zip`
   * `PPSA99477.zip`
   * `PPSA99480.zip`

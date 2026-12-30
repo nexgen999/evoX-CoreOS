@@ -18,15 +18,15 @@
     {
       "name": "PS5Upload Play",
       "filename": "FAKE99261.zip",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.17/PS5Upload-Play-FAKE99261-14.0.17.zip",
-      "local_path": "downloads/apps/homebrew_page/app/FAKE99261/14.0.17/FAKE99261.zip",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.19/PS5Upload-Play-FAKE99261-14.0.19.zip",
+      "local_path": "downloads/apps/homebrew_page/app/FAKE99261/14.0.19/FAKE99261.zip",
       "description": "Play a friend's PS5 game on your own PS5 with your controller. Open or join Play Rooms, chat and talk with the room, and set up Remote Play from the couch.",
-      "version": "14.0.17",
+      "version": "14.0.19",
       "category": "Apps",
       "kind": "app",
       "titleid": "FAKE99261",
       "author": "phantomptr",
-      "checksum": "ac818bbd81ca246c41a3203baa57f458f6fe79eb78bc4ccdd35f19f329f286a8",
+      "checksum": "cd7678aecc84b35d2467de1577ccc0d6cf104dec217facb24ccc82bbf526afce",
       "source": "https://github.com/phantomptr/ps5upload"
     },
     {
@@ -46,15 +46,15 @@
     {
       "name": "PlayKaraoke",
       "filename": "PLKR00001.zip",
-      "url": "https://github.com/PlayKaraoke/PS5-PlayKaraoke-Player/releases/download/v0.3.0/PLKR00001.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PLKR00001/0.3.0/PLKR00001.zip",
+      "url": "https://github.com/PlayKaraoke/PS5-PlayKaraoke-Player/releases/download/v0.4.0/PLKR00001.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PLKR00001/0.4.0/PLKR00001.zip",
       "description": "Offline karaoke player for jailbroken PS5: CDG (MP3+G) and 4K MP4 playback, real-time ±12 semitone pitch shifting, fair singer rotation, and song requests from phones via QR code.",
-      "version": "0.3.0",
+      "version": "0.4.0",
       "category": "Apps",
       "kind": "app",
       "titleid": "PLKR00001",
       "author": "PlayKaraoke",
-      "checksum": "2cb11756c973cc3b9c27270a31429368dd75958eb61611563b3da9c587ca6379",
+      "checksum": "925d796a7dfd62c03bbd1fbeb232592ba3817998b574126d5a240fc02b8a5ff6",
       "source": "https://github.com/PlayKaraoke/PS5-PlayKaraoke-Player"
     },
     {
@@ -116,15 +116,15 @@
     {
       "name": "NextPort Store",
       "filename": "PPSA13099.zip",
-      "url": "https://github.com/youss17x/nextport-store/releases/download/v1.1.4/PPSA13099-NextPort-Store-PS5-v1.1.4.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA13099/1.1.4/PPSA13099.zip",
+      "url": "https://github.com/youss17x/nextport-store/releases/download/v1.1.7/PPSA13099-NextPort-Store-PS5-v1.1.7.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA13099/1.1.7/PPSA13099.zip",
       "description": "NextPort Store is a native PS5 homebrew storefront and download manager.",
-      "version": "1.1.4",
+      "version": "1.1.7",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA13099",
       "author": "youss17x",
-      "checksum": "b1768081f667651fc01c258dd080e50f3cfcae16ff4d0c236ca83f1f7f97cb3b",
+      "checksum": "28eb7d5def6958b23271270967cd19c07718de0733261167779ec166353a0fcf",
       "source": "https://github.com/youss17x/nextport-store"
     },
     {
@@ -410,15 +410,15 @@
     {
       "name": "ApazPlayer",
       "filename": "PPSA88127.zip",
-      "url": "https://github.com/apazplayertv/apazplayer-ps5/releases/download/v1.0.70/ApazPlayer-PS5-1.0.70-PPSA88127.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA88127/1.0.70/PPSA88127.zip",
+      "url": "https://github.com/apazplayertv/apazplayer-ps5/releases/download/v1.0.71/ApazPlayer-PS5-1.0.71-PPSA88127.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA88127/1.0.71/PPSA88127.zip",
       "description": "Fast native 4K 60fps IPTV player (M3U/Xtream) for PS5 (FW 4.xx–14.42) — 2-panel Movies/Series & Live-TV browsing, unified search, 13 languages, 8 themes, EPG & 1-scan QR setup.",
-      "version": "1.0.70",
+      "version": "1.0.71",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA88127",
       "author": "ApazPlayer",
-      "checksum": "e0a1fdd1b4c3b1353b32cb87dff41ee3456baa5579e69abb7fd92616eec13f8e",
+      "checksum": "f83af9f0ba1e31d48619581da9899b316ce43995f0e37c11f177a9a6cc8b8f6b",
       "source": "https://github.com/apazplayertv/apazplayer-ps5"
     },
     {
@@ -704,15 +704,15 @@
     {
       "name": "Ultimate IPTV",
       "filename": "PPSA98686.zip",
-      "url": "https://github.com/larsoss/ultimateiptv-ps5/releases/download/v0.6.11/PPSA98686.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA98686/0.6.11/PPSA98686.zip",
+      "url": "https://github.com/larsoss/ultimateiptv-ps5/releases/download/v0.6.12/PPSA98686.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA98686/0.6.12/PPSA98686.zip",
       "description": "IPTV player for your own M3U or Xtream playlist, with TV guide, catch-up and Trakt sync across devices. Contains no channels. Free for 3 days, then a paid licence.",
-      "version": "0.6.11",
+      "version": "0.6.12",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA98686",
       "author": "larsoss",
-      "checksum": "581970c669bab139f7c659d395bd675a6a1177665de7a234acb365aaf6618559",
+      "checksum": "e429ad07b2eb19dc28095ce2a60e7015b3db2bc4a1212637f80b097eb2e74b3e",
       "source": "https://github.com/larsoss/ultimateiptv-ps5"
     },
     {
@@ -774,15 +774,15 @@
     {
       "name": "ProsperoLight",
       "filename": "PPSA99002.zip",
-      "url": "https://github.com/BlackBearRevived/ProsperoLight/releases/download/1.000.420/PPSA99002.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA99002/1.000.420/PPSA99002.zip",
+      "url": "https://github.com/BlackBearRevived/ProsperoLight/releases/download/1.000.440/PPSA99002.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA99002/1.000.440/PPSA99002.zip",
       "description": "Unofficial Moonlight game streaming port for PS5.",
-      "version": "1.000.420",
+      "version": "1.000.440",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA99002",
       "author": "BlackBearRevived",
-      "checksum": "90b5f51909cdec3a898acba2055a30a0474eb011c0f5c64878bbc4b629bb0bfe",
+      "checksum": "a428b160e30f366b0ee02ce511aef3b0d7b78a60ec2c2f51dae480d453283dab",
       "source": "https://github.com/BlackBearRevived/ProsperoLight"
     },
     {
@@ -1208,15 +1208,15 @@
     {
       "name": "ActionSTORE PS3",
       "filename": "PPSA99424.zip",
-      "url": "https://github.com/DoctorXGR/ps3-store/releases/download/v0.3.16/ActionStorePS3-PPSA99424-v0.3.16.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA99424/0.3.16/PPSA99424.zip",
+      "url": "https://github.com/DoctorXGR/ps3-store/releases/download/v0.3.18/ActionStorePS3-PPSA99424-v0.3.18.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA99424/0.3.18/PPSA99424.zip",
       "description": "ActionSTORE PS3: PS3 PSN store for PS5.",
-      "version": "0.3.16",
+      "version": "0.3.18",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA99424",
       "author": "Action MAN",
-      "checksum": "3d671d50d46e332a8f667c11f73f53a2834a742ed6c71b9e5448e5d5f74fa916",
+      "checksum": "275f9bf3ffedcd6d596b5eaeac2f6ef2ae4cf47d81e21d7287625aaf7cafaf0a",
       "source": "https://github.com/DoctorXGR/ps3-store"
     },
     {
