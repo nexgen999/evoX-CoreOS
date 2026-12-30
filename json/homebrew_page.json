@@ -60,15 +60,15 @@
     {
       "name": "Cyberworld Endless",
       "filename": "CWEN00001.zip",
-      "url": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.31.0/cyberworld-endless-ps5.zip",
-      "local_path": "downloads/apps/homebrew_page/game/CWEN00001/0.31.0/CWEN00001.zip",
+      "url": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.31.1/cyberworld-endless-ps5.zip",
+      "local_path": "downloads/apps/homebrew_page/game/CWEN00001/0.31.1/CWEN00001.zip",
       "description": "A Battle Network roguelike: a new net every run, with viruses, Navis and chips from BN4, BN5 and BN6, and the Net Square online. It plays the original games from your own ROMs.",
-      "version": "0.31.0",
+      "version": "0.31.1",
       "category": "Games",
       "kind": "game",
       "titleid": "CWEN00001",
       "author": "Saschb2b",
-      "checksum": "e581e5808476c76ec7a3dc33b8c8db9fb02dd601034494a9af66a68ac69e6177",
+      "checksum": "9a1700c750e40ca9e7f3ff87af42b5a2bcd38cef9c0add7bc064c7a6d9d6063b",
       "source": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless"
     },
     {
@@ -116,15 +116,15 @@
     {
       "name": "PS5Upload Play",
       "filename": "FAKE99261.zip",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.15/PS5Upload-Play-FAKE99261-14.0.15.zip",
-      "local_path": "downloads/apps/homebrew_page/app/FAKE99261/14.0.15/FAKE99261.zip",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.17/PS5Upload-Play-FAKE99261-14.0.17.zip",
+      "local_path": "downloads/apps/homebrew_page/app/FAKE99261/14.0.17/FAKE99261.zip",
       "description": "Play a friend's PS5 game on your own PS5 with your controller. Open or join Play Rooms, chat and talk with the room, and set up Remote Play from the couch.",
-      "version": "14.0.15",
+      "version": "14.0.17",
       "category": "Apps",
       "kind": "app",
       "titleid": "FAKE99261",
       "author": "phantomptr",
-      "checksum": "e6f3b3846e7d838e2305557785e14ce2c24a12447825ce21cd27def7998897bd",
+      "checksum": "ac818bbd81ca246c41a3203baa57f458f6fe79eb78bc4ccdd35f19f329f286a8",
       "source": "https://github.com/phantomptr/ps5upload"
     },
     {
@@ -284,15 +284,15 @@
     {
       "name": "PC5",
       "filename": "PPSA11018.zip",
-      "url": "https://github.com/bornaradusin/PC5/releases/download/v2.7.3/PPSA11018.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA11018/2.7.3/PPSA11018.zip",
+      "url": "https://github.com/bornaradusin/PC5/releases/download/v2.7.4/PPSA11018.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA11018/2.7.4/PPSA11018.zip",
       "description": "Launcher for your own PC games via Wine, DXVK and VKD3D-Proton: console or USB installs, Steam emulator, covers, DualSense, up to four players, web page, crash reports and updates.",
-      "version": "2.7.3",
+      "version": "2.7.4",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA11018",
       "author": "bornaradusin",
-      "checksum": "17bc22ce4246418b8bb086a97f713095f67c95f9ffade22d1ecbb3b04f55cae2",
+      "checksum": "18425c6c8f5b23178cb3a46812d5c37784746f979b0b7dc046a0d9999d401f0c",
       "source": "https://github.com/bornaradusin/PC5"
     },
     {
@@ -1278,15 +1278,15 @@
     {
       "name": "ApazPlayer",
       "filename": "PPSA88127.zip",
-      "url": "https://github.com/apazplayertv/apazplayer-ps5/releases/download/v1.0.68/ApazPlayer-PS5-1.0.68-PPSA88127.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA88127/1.0.68/PPSA88127.zip",
+      "url": "https://github.com/apazplayertv/apazplayer-ps5/releases/download/v1.0.70/ApazPlayer-PS5-1.0.70-PPSA88127.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA88127/1.0.70/PPSA88127.zip",
       "description": "Fast native 4K 60fps IPTV player (M3U/Xtream) for PS5 (FW 4.xx–14.42) — 2-panel Movies/Series & Live-TV browsing, unified search, 13 languages, 8 themes, EPG & 1-scan QR setup.",
-      "version": "1.0.68",
+      "version": "1.0.70",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA88127",
       "author": "ApazPlayer",
-      "checksum": "b41dc8df9fdfa31747cce8140a0ffdca078e3e338f0fb9c7c2e492df6d871b9e",
+      "checksum": "e0a1fdd1b4c3b1353b32cb87dff41ee3456baa5579e69abb7fd92616eec13f8e",
       "source": "https://github.com/apazplayertv/apazplayer-ps5"
     },
     {
@@ -1740,15 +1740,15 @@
     {
       "name": "SmashStation Ultimate",
       "filename": "PPSA96505.zip",
-      "url": "https://github.com/geeohgeesus/SmashStation-Ultimate/releases/download/v1.0.5/PPSA96505.zip",
-      "local_path": "downloads/apps/homebrew_page/game/PPSA96505/1.0.5/PPSA96505.zip",
+      "url": "https://github.com/geeohgeesus/SmashStation-Ultimate/releases/download/v1.0.6/PPSA96505.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA96505/1.0.6/PPSA96505.zip",
       "description": "Build and play your own Super Smash Bros. Ultimate backup on PS5 with OpenSmash online play and a GameBanana mod browser.",
-      "version": "1.0.5",
+      "version": "1.0.6",
       "category": "Games",
       "kind": "game",
       "titleid": "PPSA96505",
       "author": "geeohgeesus",
-      "checksum": "902bcabdc2c1eaf346ee341eb83c4f7bc1517ac7e049010d79cd3681d3fe97c1",
+      "checksum": "aab4892490ced41935f4bc0b3b7f8a5a467a6d99e5f03f7b7c23a4578ac53888",
       "source": "https://github.com/geeohgeesus/SmashStation-Ultimate"
     },
     {

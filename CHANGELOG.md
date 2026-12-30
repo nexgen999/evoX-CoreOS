@@ -1,5 +1,13 @@
 # 📜 Journal des Mises à Jour (Changelog)
 
+## Build du 30/12/2026 à 05:29
+* **HOMEBREW_PAGE**
+  * `Cyberworld Endless` (0.31.1) - *Mise à jour (Précédent: 0.31.0)*
+  * `PS5Upload Play` (14.0.17) - *Mise à jour (Précédent: 14.0.15)*
+  * `PC5` (2.7.4) - *Mise à jour (Précédent: 2.7.3)*
+  * `ApazPlayer` (1.0.70) - *Mise à jour (Précédent: 1.0.68)*
+  * `SmashStation Ultimate` (1.0.6) - *Mise à jour (Précédent: 1.0.5)*
+
 ## Build du 29/12/2026 à 23:40
 * **PAYLOADS**
   * `Genplusgxps5 V2.6.0` (v2.6.0) - *Nouveau*
