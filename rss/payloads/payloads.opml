@@ -6,8 +6,6 @@
   <body>
     <outline text="Ps5-Custom-Tool-Manager- Vcustom" title="Ps5-Custom-Tool-Manager- Vcustom" type="rss" xmlUrl="https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_themes-avatars/PS5-Custom-Tool-Manager-/Custom/PS5-Custom-Tool-Manager-_vCustom.elf" description="Custom manager tool for PS5 personalization."/>
     <outline text="Ps5-Wallpaper-Modd V1.0" title="Ps5-Wallpaper-Modd V1.0" type="rss" xmlUrl="https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_themes-avatars/ps5-wallpaper-modd/v1.0/ps5-wallpaper-modd_v1.0.elf" description="Wallpaper modification utility for PS5."/>
-    <outline text="Garlic-Savemgr V2.0" title="Garlic-Savemgr V2.0" type="rss" xmlUrl="" description="Récupéré depuis le stockage local (Interne / Fallback)"/>
-    <outline text="Garlic-Worker V1.6.6" title="Garlic-Worker V1.6.6" type="rss" xmlUrl="https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_saves/garlic-worker/v1.6.6/garlic-worker_v1.6.6.elf" description="Garlic worker payload component."/>
     <outline text="Savemnt-Offset-Dumper V1.0.0" title="Savemnt-Offset-Dumper V1.0.0" type="rss" xmlUrl="https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_saves/savemnt-offset-dumper/1.0.0/savemnt-offset-dumper_v1.0.0.elf" description="Offset dumper for save mounting utilities."/>
     <outline text="Cheatrunner V0.18" title="Cheatrunner V0.18" type="rss" xmlUrl="" description="Récupéré depuis le stockage local (Interne / Fallback)"/>
     <outline text="Common Fps Ps5 V1.2.6" title="Common Fps Ps5 V1.2.6" type="rss" xmlUrl="https://nexgen999.github.io/evoX-CoreOS/payloads/PS5_Overlay/Common-FPS-for-PS5/v1.2.6/Common_FPS_PS5_v1.2.6.elf" description="A lightweight, open-source real-time FPS counter for PlayStation 5."/>
@@ -82,7 +80,6 @@
     <outline text="Fbneo-Ps5 V2.7" title="Fbneo-Ps5 V2.7" type="rss" xmlUrl="https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_emulator/fbneo-ps5/v2.7/fbneo-ps5_v2.7.elf" description="FBNeo for ps5"/>
     <outline text="Phu-Sandbox.Exit V1.0" title="Phu-Sandbox.Exit V1.0" type="rss" xmlUrl="https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_emulator/PHU-Sandbox.Exit/Source-Fixe/PHU-Sandbox.Exit_v1.0.elf" description="addon for Markus-PHU Emupack"/>
     <outline text="Pkg-Manager V1.5.2" title="Pkg-Manager V1.5.2" type="rss" xmlUrl="https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_pkg_tool/ps5-pkg-manager/v1.5.2/pkg-manager_v1.5.2.elf" description="A clean and intuitive package manager for PlayStation 5"/>
-    <outline text="Np-Fake-Signin-Ps5" title="Np-Fake-Signin-Ps5" type="rss" xmlUrl="https://nexgen999.github.io/evoX-CoreOS/payloads/PS5_Activation/np-fake-signin/v1.4/np-fake-signin-ps5.elf" description="Fake activate PS5 without PSN."/>
     <outline text="Ps5-Fan-Control V0.3" title="Ps5-Fan-Control V0.3" type="rss" xmlUrl="https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_fan/ps5-fan-control/v0.3/ps5-fan-control_v0.3.elf" description="Small PS5 daemon payload ELF that sets the system fan temperature."/>
     <outline text="Fan Target 75C V0.1" title="Fan Target 75C V0.1" type="rss" xmlUrl="https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_fan/fan_target/0.1/fan_target_75c_v0.1.elf" description="fan_target keeps the PS5 fan controller at a selected target temperature while leaving the console"/>
     <outline text="Fan Target 85C V0.1" title="Fan Target 85C V0.1" type="rss" xmlUrl="https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_fan/fan_target/0.1/fan_target_85c_v0.1.elf" description="fan_target keeps the PS5 fan controller at a selected target temperature while leaving the console"/>
@@ -96,13 +93,12 @@
     <outline text="Kstuff-A53 Sonic Vkstuffbackport" title="Kstuff-A53 Sonic Vkstuffbackport" type="rss" xmlUrl="https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_kstuff/kstuff-a53_SoNic/kstuffbackport/kstuff-a53_SoNic_vkstuffbackport.elf" description="SoNic variant of kstuff-a53."/>
     <outline text="Bfpilot V0.5.2" title="Bfpilot V0.5.2" type="rss" xmlUrl="https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_file_explorer/BFpilot/v0.5.2/BFpilot_v0.5.2.elf" description="BFpilot is a lightweight PS5 payload that serves a browser-based file manager."/>
     <outline text="Lapy Jb Daemon" title="Lapy Jb Daemon" type="rss" xmlUrl="https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_file_explorer/Lapy_JB_Daemon/Source-Fixe/lapy_jb_daemon.elf" description="Daemon pour le jailbreak de Lapy"/>
-    <outline text="Web-File-Mgr-V1.18" title="Web-File-Mgr-V1.18" type="rss" xmlUrl="https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_file_explorer/ps5-web-file-manager/v1.18/web-file-mgr-v1.18.elf" description="PS5 Web File Manager http://your-ps5-ip:8888."/>
-    <outline text="Wfm-7Zip-Helper" title="Wfm-7Zip-Helper" type="rss" xmlUrl="https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_file_explorer/ps5-web-file-manager/v1.18/wfm-7zip-helper.elf" description="PS5 Web File Manager http://your-ps5-ip:8888."/>
+    <outline text="Web-File-Mgr-V1.19" title="Web-File-Mgr-V1.19" type="rss" xmlUrl="https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_file_explorer/ps5-web-file-manager/v1.19/web-file-mgr-v1.19.elf" description="PS5 Web File Manager http://your-ps5-ip:8888."/>
+    <outline text="Wfm-7Zip-Helper" title="Wfm-7Zip-Helper" type="rss" xmlUrl="https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_file_explorer/ps5-web-file-manager/v1.19/wfm-7zip-helper.elf" description="PS5 Web File Manager http://your-ps5-ip:8888."/>
     <outline text="Ps5-File-Explorer Vfile-Explorer-V0.2.1" title="Ps5-File-Explorer Vfile-Explorer-V0.2.1" type="rss" xmlUrl="https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_file_explorer/PS5-File-Explorer/file-explorer-v0.2.1/PS5-File-Explorer_vfile-explorer-v0.2.1.elf" description="PS5 File Explorer http://your-ps5-ip:5905."/>
     <outline text="Etahen V2.5B" title="Etahen V2.5B" type="rss" xmlUrl="https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_hen_loader/etaHEN/2.5B/etaHEN_v2.5B.bin" description="Le Homebrew Enabler (HEN) de référence pour la PS5 avec serveurs de triche, plugins et gestionnaire de mémoire intégrés."/>
     <outline text="Ps5 Unified Autoloader V0.1.9-E026Df9" title="Ps5 Unified Autoloader V0.1.9-E026Df9" type="rss" xmlUrl="https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_hen_loader/PS5_Unified_Autoloader/v0.1.9-e026df9/PS5_Unified_Autoloader_v0.1.9-e026df9.elf" description="Chargeur universel de payloads permettant de lancer automatiquement vos outils favoris au démarrage de l"/>
     <outline text="Pldmgr V0.6.7" title="Pldmgr V0.6.7" type="rss" xmlUrl="https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_hen_loader/PS5_Payload_Manager/v0.6.7/pldmgr_v0.6.7.elf" description="Interface d"/>
-    <outline text="Elf Arsenal V1.6.23" title="Elf Arsenal V1.6.23" type="rss" xmlUrl="https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_hen_loader/ELF_Arsenal/v1.6.23/ELF_Arsenal_v1.6.23.elf" description="Boîte à outils regroupant une collection complète de payloads utilitaires pour les consoles jailbreakées."/>
     <outline text="Pizza-Hen V2.00" title="Pizza-Hen V2.00" type="rss" xmlUrl="https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_hen_loader/PIZZA-HEN/v2.00/PIZZA-HEN_v2.00.elf" description="PIZZA HEN is an experimental all-in-one PS5 homebrew environment."/>
     <outline text="Onionhen V1.1.0" title="Onionhen V1.1.0" type="rss" xmlUrl="https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_hen_loader/onionHEN/v1.1.0/onionHEN_v1.1.0.elf" description="An all-in-one HEN and Toolbox for PlayStation 5."/>
     <outline text="Etahen-2.6B" title="Etahen-2.6B" type="rss" xmlUrl="https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_hen_loader/etaHEN-Beta/Source-Fixe/etaHEN-2.6B.bin" description="etahen beta version experimental."/>
@@ -134,6 +130,7 @@
     <outline text="Zftpd-Ps5-Zhttp-V1.9.0-Beta" title="Zftpd-Ps5-Zhttp-V1.9.0-Beta" type="rss" xmlUrl="" description="Récupéré depuis le stockage local (Interne / Fallback)"/>
     <outline text="Zftpd-Ps5-V1.9.0-Beta" title="Zftpd-Ps5-V1.9.0-Beta" type="rss" xmlUrl="" description="Récupéré depuis le stockage local (Interne / Fallback)"/>
     <outline text="Nuvio-Ps5 V1.8.0" title="Nuvio-Ps5 V1.8.0" type="rss" xmlUrl="" description="Récupéré depuis le stockage local (Interne / Fallback)"/>
+    <outline text="Np-Fake-Signin-Ps5" title="Np-Fake-Signin-Ps5" type="rss" xmlUrl="" description="Récupéré depuis le stockage local (Interne / Fallback)"/>
     <outline text="Web-File-Mgr-V1.15" title="Web-File-Mgr-V1.15" type="rss" xmlUrl="" description="Récupéré depuis le stockage local (Interne / Fallback)"/>
     <outline text="Web-File-Mgr-V1.14" title="Web-File-Mgr-V1.14" type="rss" xmlUrl="" description="Récupéré depuis le stockage local (Interne / Fallback)"/>
     <outline text="Web-File-Mgr-V1.16" title="Web-File-Mgr-V1.16" type="rss" xmlUrl="" description="Récupéré depuis le stockage local (Interne / Fallback)"/>
@@ -143,12 +140,16 @@
     <outline text="Web-File-Mgr-V1.12" title="Web-File-Mgr-V1.12" type="rss" xmlUrl="" description="Récupéré depuis le stockage local (Interne / Fallback)"/>
     <outline text="Web-File-Mgr-V1.15B" title="Web-File-Mgr-V1.15B" type="rss" xmlUrl="" description="Récupéré depuis le stockage local (Interne / Fallback)"/>
     <outline text="Web-File-Mgr-V1.13-Rc1" title="Web-File-Mgr-V1.13-Rc1" type="rss" xmlUrl="" description="Récupéré depuis le stockage local (Interne / Fallback)"/>
+    <outline text="Web-File-Mgr-V1.18" title="Web-File-Mgr-V1.18" type="rss" xmlUrl="" description="Récupéré depuis le stockage local (Interne / Fallback)"/>
     <outline text="Web-File-Mgr-V1.11" title="Web-File-Mgr-V1.11" type="rss" xmlUrl="" description="Récupéré depuis le stockage local (Interne / Fallback)"/>
     <outline text="Web-File-Mgr V1.9" title="Web-File-Mgr V1.9" type="rss" xmlUrl="" description="Récupéré depuis le stockage local (Interne / Fallback)"/>
     <outline text="Web-File-Mgr-V1.9" title="Web-File-Mgr-V1.9" type="rss" xmlUrl="" description="Récupéré depuis le stockage local (Interne / Fallback)"/>
     <outline text="Web-File-Mgr-V1.10" title="Web-File-Mgr-V1.10" type="rss" xmlUrl="" description="Récupéré depuis le stockage local (Interne / Fallback)"/>
+    <outline text="Elf Arsenal V1.6.23" title="Elf Arsenal V1.6.23" type="rss" xmlUrl="" description="Récupéré depuis le stockage local (Interne / Fallback)"/>
     <outline text="Kura V1.6.60" title="Kura V1.6.60" type="rss" xmlUrl="" description="Récupéré depuis le stockage local (Interne / Fallback)"/>
     <outline text="Poords4Rc51 V0.1.0-Rc51" title="Poords4Rc51 V0.1.0-Rc51" type="rss" xmlUrl="" description="Récupéré depuis le stockage local (Interne / Fallback)"/>
+    <outline text="Garlic-Worker V1.6.6" title="Garlic-Worker V1.6.6" type="rss" xmlUrl="" description="Récupéré depuis le stockage local (Interne / Fallback)"/>
+    <outline text="Garlic-Savemgr V2.0" title="Garlic-Savemgr V2.0" type="rss" xmlUrl="" description="Récupéré depuis le stockage local (Interne / Fallback)"/>
     <outline text="Ps5X360 V0.5.7" title="Ps5X360 V0.5.7" type="rss" xmlUrl="" description="Récupéré depuis le stockage local (Interne / Fallback)"/>
     <outline text="Ps5 Overlay Shellui" title="Ps5 Overlay Shellui" type="rss" xmlUrl="" description="Récupéré depuis le stockage local (Interne / Fallback)"/>
     <outline text="Ps5 Overlay" title="Ps5 Overlay" type="rss" xmlUrl="" description="Récupéré depuis le stockage local (Interne / Fallback)"/>

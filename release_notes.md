@@ -1,4 +1,4 @@
-### 🚀 Synthèse de la mise à jour (v2026.12.30-1415)
+### 🚀 Synthèse de la mise à jour (v2026.12.31-0002)
 
 Le store PlayStation 5 a été mis à jour avec succès.
 
@@ -56,8 +56,6 @@ Le store PlayStation 5 a été mis à jour avec succès.
 * **payloads**
   * `PS5-Custom-Tool-Manager-_vCustom.elf`
   * `ps5-wallpaper-modd_v1.0.elf`
-  * `garlic-savemgr_v2.0.elf`
-  * `garlic-worker_v1.6.6.elf`
   * `savemnt-offset-dumper_v1.0.0.elf`
   * `CheatRunner_v0.18.elf`
   * `Common_FPS_PS5_v1.2.6.elf`
@@ -132,7 +130,6 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `fbneo-ps5_v2.7.elf`
   * `PHU-Sandbox.Exit_v1.0.elf`
   * `pkg-manager_v1.5.2.elf`
-  * `np-fake-signin-ps5.elf`
   * `ps5-fan-control_v0.3.elf`
   * `fan_target_75c_v0.1.elf`
   * `fan_target_85c_v0.1.elf`
@@ -146,13 +143,12 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `kstuff-a53_SoNic_vkstuffbackport.elf`
   * `BFpilot_v0.5.2.elf`
   * `lapy_jb_daemon.elf`
-  * `web-file-mgr-v1.18.elf`
+  * `web-file-mgr-v1.19.elf`
   * `wfm-7zip-helper.elf`
   * `PS5-File-Explorer_vfile-explorer-v0.2.1.elf`
   * `etaHEN_v2.5B.bin`
   * `PS5_Unified_Autoloader_v0.1.9-e026df9.elf`
   * `pldmgr_v0.6.7.elf`
-  * `ELF_Arsenal_v1.6.23.elf`
   * `PIZZA-HEN_v2.00.elf`
   * `onionHEN_v1.1.0.elf`
   * `etaHEN-2.6B.bin`
@@ -184,6 +180,7 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `zftpd-ps5-zhttp-v1.9.0-beta.elf`
   * `zftpd-ps5-v1.9.0-beta.elf`
   * `Nuvio-PS5_v1.8.0.elf`
+  * `np-fake-signin-ps5.elf`
   * `web-file-mgr-v1.15.elf`
   * `web-file-mgr-v1.14.elf`
   * `web-file-mgr-v1.16.elf`
@@ -193,12 +190,16 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `web-file-mgr-v1.12.elf`
   * `web-file-mgr-v1.15b.elf`
   * `web-file-mgr-v1.13-rc1.elf`
+  * `web-file-mgr-v1.18.elf`
   * `web-file-mgr-v1.11.elf`
   * `web-file-mgr_v1.9.elf`
   * `web-file-mgr-v1.9.elf`
   * `web-file-mgr-v1.10.elf`
+  * `ELF_Arsenal_v1.6.23.elf`
   * `Kura_v1.6.60.elf`
   * `PoorDS4rc51_v0.1.0-rc51.elf`
+  * `garlic-worker_v1.6.6.elf`
+  * `garlic-savemgr_v2.0.elf`
   * `PS5X360_v0.5.7.elf`
   * `ps5_overlay_shellui.elf`
   * `ps5_overlay.elf`
@@ -544,6 +545,7 @@ Le store PlayStation 5 a été mis à jour avec succès.
   * `PPSA99480.zip`
   * `PPSA99490.zip`
   * `PPSA99500.zip`
+  * `PPSA99501.zip`
   * `PPSA99505.zip`
   * `PPSA99510.zip`
   * `PPSA99515.zip`

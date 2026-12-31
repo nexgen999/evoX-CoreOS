@@ -522,15 +522,15 @@
     {
       "name": "SuperPuppy",
       "filename": "PPSA77001.zip",
-      "url": "https://github.com/ntroot/SuperPuppy-PS5/releases/download/01.000.000/PPSA77001.zip",
-      "local_path": "downloads/apps/homebrew_page/game/PPSA77001/01.000.000/PPSA77001.zip",
+      "url": "https://github.com/ntroot/SuperPuppy-PS5/releases/download/01.000.002/PPSA77001.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA77001/01.000.002/PPSA77001.zip",
       "description": "A bilingual (Turkish/English) 3D educational adventure game for kids built natively for PS5 (PPSA77001).",
-      "version": "01.000.000",
+      "version": "01.000.002",
       "category": "Games",
       "kind": "game",
       "titleid": "PPSA77001",
       "author": "NTRooT",
-      "checksum": "c92c282b7277dc6ea34abff87fa3f94265e39b282e882368307e408bb4398cb8",
+      "checksum": "a64a060c080843bafb1ae96988f483d2733544d3563bc45f8d36e1dd08d75fa8",
       "source": "https://github.com/ntroot/SuperPuppy-PS5"
     },
     {
@@ -1894,15 +1894,15 @@
     {
       "name": "ProsperoCraft",
       "filename": "PPSA99874.zip",
-      "url": "https://github.com/mateo-cogeanu/ProsperoCraft/releases/download/01.000.339/PPSA99874.zip",
-      "local_path": "downloads/apps/homebrew_page/game/PPSA99874/01.000.339/PPSA99874.zip",
+      "url": "https://github.com/mateo-cogeanu/ProsperoCraft/releases/download/01.000.344/PPSA99874.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA99874/01.000.344/PPSA99874.zip",
       "description": "Minecraft Java runs natively on PS5 with a Native Java 25 Runtime. Java ownership required. GUI: mihawk-99/PS5_VKHomebrewUI; icons: MultiMC/Prism.",
-      "version": "01.000.339",
+      "version": "01.000.344",
       "category": "Games",
       "kind": "game",
       "titleid": "PPSA99874",
       "author": "mateo-cogeanu",
-      "checksum": "c932312abc07fbb45e5b9e2369f6459dedcdfda4cacc6ae40a386f1fd3a64ec0",
+      "checksum": "21fb97b27c6103d6bfb0bf259b7c08c5a0a694c9a0a0f8bd45288021d5a432b6",
       "source": "https://github.com/mateo-cogeanu/ProsperoCraft"
     },
     {

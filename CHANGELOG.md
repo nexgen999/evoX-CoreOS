@@ -1,5 +1,22 @@
 # 📜 Journal des Mises à Jour (Changelog)
 
+## Build du 31/12/2026 à 00:02
+* **PAYLOADS**
+  * `Web-File-Mgr-V1.19` (v1.19) - *Nouveau*
+  * `Wfm-7Zip-Helper` (v1.19) - *Mise à jour (Précédent: v1.18)*
+  * `Np-Fake-Signin-Ps5` (np-fake-signin) - *Mise à jour (Précédent: v1.4)*
+  * `Web-File-Mgr-V1.18` (ps5-web-file-manager) - *Mise à jour (Précédent: v1.18)*
+  * `Elf Arsenal V1.6.23` (ELF_Arsenal) - *Mise à jour (Précédent: v1.6.23)*
+  * `Garlic-Worker V1.6.6` (garlic-worker) - *Mise à jour (Précédent: v1.6.6)*
+* **HOMEBREW_PAGE**
+  * `SuperPuppy` (01.000.002) - *Mise à jour (Précédent: 01.000.000)*
+  * `Stremio` (1.6.3) - *Mise à jour (Précédent: 1.6.1)*
+  * `ApazPlayer` (1.0.75) - *Mise à jour (Précédent: 1.0.71)*
+  * `Nuvio RS` (0.14.9) - *Mise à jour (Précédent: 0.14.8)*
+  * `PartyLink` (1.1.0) - *Nouveau*
+  * `PS5 PC Game Launcher` (1.6.0) - *Mise à jour (Précédent: 1.5.1)*
+  * `ProsperoCraft` (01.000.344) - *Mise à jour (Précédent: 01.000.339)*
+
 ## Build du 30/12/2026 à 14:15
 * **PAYLOADS**
   * `Garlic-Worker V1.6.6` (v1.6.6) - *Mise à jour (Précédent: garlic-worker)*

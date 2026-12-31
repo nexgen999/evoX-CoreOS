@@ -1040,15 +1040,15 @@
         {
             "name": "SuperPuppy",
             "filename": "PPSA77001.zip",
-            "url": "https://github.com/ntroot/SuperPuppy-PS5/releases/download/01.000.000/PPSA77001.zip",
-            "local_path": "downloads/apps/homebrew_page/game/PPSA77001/01.000.000/PPSA77001.zip",
+            "url": "https://github.com/ntroot/SuperPuppy-PS5/releases/download/01.000.002/PPSA77001.zip",
+            "local_path": "downloads/apps/homebrew_page/game/PPSA77001/01.000.002/PPSA77001.zip",
             "description": "A bilingual (Turkish/English) 3D educational adventure game for kids built natively for PS5 (PPSA77001).",
-            "version": "01.000.000",
+            "version": "01.000.002",
             "category": "Games",
             "kind": "game",
             "titleid": "PPSA77001",
             "author": "NTRooT",
-            "checksum": "c92c282b7277dc6ea34abff87fa3f94265e39b282e882368307e408bb4398cb8",
+            "checksum": "a64a060c080843bafb1ae96988f483d2733544d3563bc45f8d36e1dd08d75fa8",
             "source": "https://github.com/ntroot/SuperPuppy-PS5"
         },
         {
@@ -1138,15 +1138,15 @@
         {
             "name": "Stremio",
             "filename": "PPSA77711.zip",
-            "url": "https://github.com/Sp9nky/unofficial-stremio-ps5-port/releases/download/v1.6.1/PPSA77711.zip",
-            "local_path": "downloads/apps/homebrew_page/app/PPSA77711/1.6.1/PPSA77711.zip",
+            "url": "https://github.com/Sp9nky/unofficial-stremio-ps5-port/releases/download/v1.6.3/PPSA77711.zip",
+            "local_path": "downloads/apps/homebrew_page/app/PPSA77711/1.6.3/PPSA77711.zip",
             "description": "Unofficial Stremio client for the PS5",
-            "version": "1.6.1",
+            "version": "1.6.3",
             "category": "Apps",
             "kind": "app",
             "titleid": "PPSA77711",
             "author": "Argyris Vazaios",
-            "checksum": "556b37575a1b48c82bd797411fb4f90f151631344d9b0c4a88cc1f296474d463",
+            "checksum": "72fbb0892d84a14cd3df193fd5a6761ea8f61fdc2276a1cc10c2063fcbfc8f6e",
             "source": "https://github.com/Sp9nky/unofficial-stremio-ps5-port"
         },
         {
@@ -1292,15 +1292,15 @@
         {
             "name": "ApazPlayer",
             "filename": "PPSA88127.zip",
-            "url": "https://github.com/apazplayertv/apazplayer-ps5/releases/download/v1.0.71/ApazPlayer-PS5-1.0.71-PPSA88127.zip",
-            "local_path": "downloads/apps/homebrew_page/app/PPSA88127/1.0.71/PPSA88127.zip",
-            "description": "Fast native 4K 60fps IPTV player (M3U/Xtream) for PS5 (FW 4.xx–14.42) — 2-panel Movies/Series & Live-TV browsing, unified search, 13 languages, 8 themes, EPG & 1-scan QR setup.",
-            "version": "1.0.71",
+            "url": "https://github.com/apazplayertv/apazplayer-ps5/releases/download/v1.0.75/ApazPlayer-PS5-1.0.75-PPSA88127.zip",
+            "local_path": "downloads/apps/homebrew_page/app/PPSA88127/1.0.75/PPSA88127.zip",
+            "description": "Fast native 4K 60fps IPTV player (M3U/Xtream) for PS5 (FW 4.xx–14.42) — 2-panel Movies/Series & Live-TV browsing, unified search, 13 languages, 8 themes, EPG, 1-scan QR setup & 1-click auto-update.",
+            "version": "1.0.75",
             "category": "Apps",
             "kind": "app",
             "titleid": "PPSA88127",
             "author": "ApazPlayer",
-            "checksum": "f83af9f0ba1e31d48619581da9899b316ce43995f0e37c11f177a9a6cc8b8f6b",
+            "checksum": "bc71ba5c6e72722949e3fa0835aa1ce8ba946af3612a7896038328a52ae2de39",
             "source": "https://github.com/apazplayertv/apazplayer-ps5"
         },
         {
@@ -2216,15 +2216,15 @@
         {
             "name": "Nuvio RS",
             "filename": "PPSA98787.zip",
-            "url": "https://github.com/mutexfs/nuvio-rs-ps5/releases/download/v0.14.8/Nuvio-RS-PS5-v0.14.8.zip",
-            "local_path": "downloads/apps/homebrew_page/app/PPSA98787/0.14.8/PPSA98787.zip",
+            "url": "https://github.com/mutexfs/nuvio-rs-ps5/releases/download/v0.14.9/Nuvio-RS-PS5-v0.14.9.zip",
+            "local_path": "downloads/apps/homebrew_page/app/PPSA98787/0.14.9/PPSA98787.zip",
             "description": "Unofficial native port of Nuvio TV for jailbroken PS5, written in Rust and C, with its own interface instead of the PS5 browser, 4K HDR playback and USB files.",
-            "version": "0.14.8",
+            "version": "0.14.9",
             "category": "Apps",
             "kind": "app",
             "titleid": "PPSA98787",
             "author": "mutexfs",
-            "checksum": "67d309ef2fe450d2c18ac581d78525fc4e13e625d31033e3e0e209ed741a2a66",
+            "checksum": "4da4b66d7941cb26d4e9663f3a4ffe892a6af9e299895561edefec9c6c85b394",
             "source": "https://github.com/mutexfs/nuvio-rs-ps5"
         },
         {
@@ -3656,6 +3656,20 @@
             "source": "https://github.com/thelinkin3000/SlipstreamCE"
         },
         {
+            "name": "PartyLink",
+            "filename": "PPSA99501.zip",
+            "url": "https://github.com/PXVLOMUSIC/partylink-ps5/releases/download/v1.1.0/PartyLink-v1.1.0-PPSA99501.zip",
+            "local_path": "downloads/apps/homebrew_page/app/PPSA99501/1.1.0/PPSA99501.zip",
+            "description": "PartyLink — Native PS5 homebrew app & background daemon for PSN Voice Parties, Friends, Messaging & HD Video Clips.",
+            "version": "1.1.0",
+            "category": "Apps",
+            "kind": "app",
+            "titleid": "PPSA99501",
+            "author": "PXVLO",
+            "checksum": "ce30e9ce1a42d7ff474e94dab25865f38ce94e4e564104c4b6a9214b26acd143",
+            "source": "https://github.com/PXVLOMUSIC/partylink-ps5"
+        },
+        {
             "name": "Jelly5",
             "filename": "PPSA99505.zip",
             "url": "https://github.com/02dnot/Jelly5/releases/download/v0.9.1/Jelly5-00.009.001.zip",
@@ -3840,15 +3854,15 @@
         {
             "name": "PS5 PC Game Launcher",
             "filename": "PPSA99587.zip",
-            "url": "https://github.com/sysophelper-droid/ps5pcgl/releases/download/v1.5.1/PPSA99587-1.5.1.zip",
-            "local_path": "downloads/apps/homebrew_page/tool/PPSA99587/1.5.1/PPSA99587.zip",
+            "url": "https://github.com/sysophelper-droid/ps5pcgl/releases/download/v1.6.0/PPSA99587-1.6.0.zip",
+            "local_path": "downloads/apps/homebrew_page/tool/PPSA99587/1.6.0/PPSA99587.zip",
             "description": "Launches your Steam, Epic, GOG and local Windows PC games natively on a jailbroken PS5, with QR sign-in, a private library and DualSense controls.",
-            "version": "1.5.1",
+            "version": "1.6.0",
             "category": "Tools",
             "kind": "tool",
             "titleid": "PPSA99587",
             "author": "sysophelper",
-            "checksum": "3af89e43888ae682d31a378d4ab5fdb2c89e0e2c103d5139ff4cd17710e07185",
+            "checksum": "d80cd2ec3452726630846e607c532c9f297abfe991227880b7aa71edb76b3bff",
             "source": "https://github.com/sysophelper-droid/ps5pcgl"
         },
         {
@@ -4316,15 +4330,15 @@
         {
             "name": "ProsperoCraft",
             "filename": "PPSA99874.zip",
-            "url": "https://github.com/mateo-cogeanu/ProsperoCraft/releases/download/01.000.339/PPSA99874.zip",
-            "local_path": "downloads/apps/homebrew_page/game/PPSA99874/01.000.339/PPSA99874.zip",
+            "url": "https://github.com/mateo-cogeanu/ProsperoCraft/releases/download/01.000.344/PPSA99874.zip",
+            "local_path": "downloads/apps/homebrew_page/game/PPSA99874/01.000.344/PPSA99874.zip",
             "description": "Minecraft Java runs natively on PS5 with a Native Java 25 Runtime. Java ownership required. GUI: mihawk-99/PS5_VKHomebrewUI; icons: MultiMC/Prism.",
-            "version": "01.000.339",
+            "version": "01.000.344",
             "category": "Games",
             "kind": "game",
             "titleid": "PPSA99874",
             "author": "mateo-cogeanu",
-            "checksum": "c932312abc07fbb45e5b9e2369f6459dedcdfda4cacc6ae40a386f1fd3a64ec0",
+            "checksum": "21fb97b27c6103d6bfb0bf259b7c08c5a0a694c9a0a0f8bd45288021d5a432b6",
             "source": "https://github.com/mateo-cogeanu/ProsperoCraft"
         },
         {
