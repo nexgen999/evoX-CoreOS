@@ -1,5 +1,27 @@
 # 📜 Journal des Mises à Jour (Changelog)
 
+## Build du 31/12/2026 à 05:32
+* **HOMEBREW_PAGE**
+  * `PS5Upload Play` (14.0.20) - *Mise à jour (Précédent: 14.0.19)*
+  * `Onyx Stream` (0.5.0) - *Nouveau*
+  * `PC5` (2.7.5) - *Mise à jour (Précédent: 2.7.4)*
+  * `BlackBox` (2.3.0) - *Mise à jour (Précédent: 2.2.0)*
+  * `NextPort Store` (1.1.9) - *Mise à jour (Précédent: 1.1.7)*
+  * `ApazPlayer` (1.0.77) - *Mise à jour (Précédent: 1.0.75)*
+  * `SmashStation Ultimate` (1.0.8) - *Mise à jour (Précédent: 1.0.6)*
+  * `Mariachii` (nightly-95d376e) - *Mise à jour (Précédent: 01.000.004)*
+  * `BattleShip Remix` (v2.0.1-port.20) - *Mise à jour (Précédent: v2.0.1-port.18)*
+  * `ActionSTORE PS3` (0.3.21) - *Mise à jour (Précédent: 0.3.18)*
+  * `Ghost Play` (1.3.0) - *Mise à jour (Précédent: 1.2.0)*
+  * `BuzzCast PS5 Installer` (1.0.0-beta.2) - *Mise à jour (Précédent: 1.0.0-beta.1)*
+  * `Morrowind (OpenMW)` (v1.0.2) - *Mise à jour (Précédent: v1.0.1)*
+  * `Wind Waker HD` (ps5-v0.1.3) - *Mise à jour (Précédent: ps5-v0.1.2)*
+  * `Animal Crossing for PS5` (v1.0.1) - *Mise à jour (Précédent: v1.0.0)*
+  * `Link’s Awakening for PS5` (v0.1.2) - *Mise à jour (Précédent: v0.1.0)*
+  * `Naruto: Rise of a Ninja for PS5` (v0.1.1) - *Mise à jour (Précédent: v0.1.0)*
+  * `Forza Horizon for PS5` (v0.2.0) - *Mise à jour (Précédent: v0.1.0)*
+  * `PSBox Cloud Gaming` (2.0.2) - *Mise à jour (Précédent: 2.0.1)*
+
 ## Build du 31/12/2026 à 00:02
 * **PAYLOADS**
   * `Web-File-Mgr-V1.19` (v1.19) - *Nouveau*

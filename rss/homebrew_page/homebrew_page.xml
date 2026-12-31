@@ -56,7 +56,7 @@
       <title>PS5Upload Play</title>
       <link>https://github.com/phantomptr/ps5upload</link>
       <description>Play a friend's PS5 game on your own PS5 with your controller. Open or join Play Rooms, chat and talk with the room, and set up Remote Play from the couch.</description>
-      <pubDate>14.0.19</pubDate>
+      <pubDate>14.0.20</pubDate>
     </item>
     <item>
       <title>Zork I-II-III</title>
@@ -81,6 +81,12 @@
       <link>https://github.com/willindiana/navi5</link>
       <description>Navidrome/OpenSubsonic music client for jailbroken PS5, featuring a minimalist liquid-glass UI, artist, album and playlist browsing, search, and gapless playback.</description>
       <pubDate>1.0.5</pubDate>
+    </item>
+    <item>
+      <title>Onyx Stream</title>
+      <link>https://github.com/hexanyxlabs/Onyx-Stream-PS5</link>
+      <description>Free, open source PS5 IPTV player for your own M3U playlists and Xtream accounts, with HLS streaming and DualSense navigation. No subscription or fees, no content included.</description>
+      <pubDate>0.5.0</pubDate>
     </item>
     <item>
       <title>PlayKaraoke</title>
@@ -128,7 +134,7 @@
       <title>PC5</title>
       <link>https://github.com/bornaradusin/PC5</link>
       <description>Launcher for your own PC games via Wine, DXVK and VKD3D-Proton: console or USB installs, Steam emulator, covers, DualSense, up to four players, web page, crash reports and updates.</description>
-      <pubDate>2.7.4</pubDate>
+      <pubDate>2.7.5</pubDate>
     </item>
     <item>
       <title>Home5</title>
@@ -140,13 +146,13 @@
       <title>BlackBox</title>
       <link>https://github.com/D3ATHLY/blackbox</link>
       <description>BlackBox is a homebrew storefront and download manager developed for PS5 consoles.</description>
-      <pubDate>2.2.0</pubDate>
+      <pubDate>2.3.0</pubDate>
     </item>
     <item>
       <title>NextPort Store</title>
       <link>https://github.com/youss17x/nextport-store</link>
       <description>NextPort Store is a native PS5 homebrew storefront and download manager.</description>
-      <pubDate>1.1.7</pubDate>
+      <pubDate>1.1.9</pubDate>
     </item>
     <item>
       <title>SymphonyStation5</title>
@@ -527,12 +533,6 @@
       <pubDate>v1.0.1</pubDate>
     </item>
     <item>
-      <title>Debrid Manager</title>
-      <link>https://github.com/johninnl-mirror/debrid-manager</link>
-      <description>Your TorBox, Real-Debrid, Premiumize and AllDebrid cloud on the PS5: browse, download, unpack and install with the controller. Downloads keep going with the app closed.</description>
-      <pubDate>2.5.1</pubDate>
-    </item>
-    <item>
       <title>FLEX</title>
       <link>https://github.com/MrRobotto512/FLEX</link>
       <description>Player for the movies and TV shows on your own Windows PC running the FLEX media server (required): poster grid, themed home rows, search, resume, and updates from the PC.</description>
@@ -560,7 +560,7 @@
       <title>ApazPlayer</title>
       <link>https://github.com/apazplayertv/apazplayer-ps5</link>
       <description>Fast native 4K 60fps IPTV player (M3U/Xtream) for PS5 (FW 4.xx–14.42) — 2-panel Movies/Series &amp; Live-TV browsing, unified search, 13 languages, 8 themes, EPG, 1-scan QR setup &amp; 1-click auto-update.</description>
-      <pubDate>1.0.75</pubDate>
+      <pubDate>1.0.77</pubDate>
     </item>
     <item>
       <title>GNU FreeDink</title>
@@ -758,7 +758,7 @@
       <title>SmashStation Ultimate</title>
       <link>https://github.com/geeohgeesus/SmashStation-Ultimate</link>
       <description>Build and play your own Super Smash Bros. Ultimate backup on PS5 with OpenSmash online play and a GameBanana mod browser.</description>
-      <pubDate>1.0.6</pubDate>
+      <pubDate>1.0.8</pubDate>
     </item>
     <item>
       <title>GridClash</title>
@@ -1046,7 +1046,7 @@
       <title>Mariachii</title>
       <link>https://github.com/mihawk-99/PS5_Mariachii</link>
       <description>Mariachii is an independent Switch 2 emulator for PS5 and PS5 Pro with a purpose-built core that uses high-level emulation (HLE) without guest firmware or game decryption keys.</description>
-      <pubDate>01.000.004</pubDate>
+      <pubDate>nightly-95d376e</pubDate>
     </item>
     <item>
       <title>reSOT (Prince of Persia: The Sands of Time)</title>
@@ -1286,7 +1286,7 @@
       <title>BattleShip Remix</title>
       <link>https://github.com/lucasliet/BattleShip-remix</link>
       <description>Native PS5 port of Smash Remix, the Super Smash Bros. 64 mod, built on the SSB64 decompilation and libultraship. Bring your own Smash Remix ROM.</description>
-      <pubDate>v2.0.1-port.18</pubDate>
+      <pubDate>v2.0.1-port.20</pubDate>
     </item>
     <item>
       <title>PSGopher</title>
@@ -1496,7 +1496,7 @@
       <title>ActionSTORE PS3</title>
       <link>https://github.com/DoctorXGR/ps3-store</link>
       <description>ActionSTORE PS3: PS3 PSN store for PS5.</description>
-      <pubDate>0.3.18</pubDate>
+      <pubDate>0.3.21</pubDate>
     </item>
     <item>
       <title>Couchcord</title>
@@ -1526,13 +1526,13 @@
       <title>Ghost Play</title>
       <link>https://github.com/theghostonline1/Ghost-Play</link>
       <description>A media player for your files, shares, media servers and IPTV, with 4K HDR.</description>
-      <pubDate>1.2.0</pubDate>
+      <pubDate>1.3.0</pubDate>
     </item>
     <item>
       <title>BuzzCast PS5 Installer</title>
       <link>https://github.com/Free-Pass/BuzzCast-PS5-Installer</link>
       <description>Install or remove BuzzCast support for up to eight phone buzzers in Buzz! games on standard PS5SX3 1.0, with local version checks and backups.</description>
-      <pubDate>1.0.0-beta.1</pubDate>
+      <pubDate>1.0.0-beta.2</pubDate>
     </item>
     <item>
       <title>Twispero</title>
@@ -1712,7 +1712,7 @@
       <title>Morrowind (OpenMW)</title>
       <link>https://github.com/mshivam019/morrowind-ps5</link>
       <description>Native PS5 port of OpenMW for Morrowind; requires your own Morrowind game data.</description>
-      <pubDate>v1.0.1</pubDate>
+      <pubDate>v1.0.2</pubDate>
     </item>
     <item>
       <title>Twilight Princess (Dusklight)</title>
@@ -1724,7 +1724,7 @@
       <title>Wind Waker HD</title>
       <link>https://github.com/mshivam019/ww-ps5</link>
       <description>Native PS5 port of Wind Waker HD. Requires game files prepared from your own USA Wii U dump.</description>
-      <pubDate>ps5-v0.1.2</pubDate>
+      <pubDate>ps5-v0.1.3</pubDate>
     </item>
     <item>
       <title>sm64coopdx</title>
@@ -1736,7 +1736,7 @@
       <title>Animal Crossing for PS5</title>
       <link>https://github.com/mshivam019/ac-ps5</link>
       <description>Unofficial native port of Animal Crossing for GameCube; requires your own USA revision 0 game data.</description>
-      <pubDate>v1.0.0</pubDate>
+      <pubDate>v1.0.1</pubDate>
     </item>
     <item>
       <title>DOOM Native Port</title>
@@ -1748,19 +1748,19 @@
       <title>Link’s Awakening for PS5</title>
       <link>https://github.com/mshivam019/la-ps5</link>
       <description>Native PS5 port of Link’s Awakening. Requires game files prepared from your own Switch version 1.0.0 base-game dump.</description>
-      <pubDate>v0.1.0</pubDate>
+      <pubDate>v0.1.2</pubDate>
     </item>
     <item>
       <title>Naruto: Rise of a Ninja for PS5</title>
       <link>https://github.com/mshivam019/naruto-ps5</link>
       <description>Native PS5 port of Naruto: Rise of a Ninja. Requires game files prepared from your own Xbox 360 disc.</description>
-      <pubDate>v0.1.0</pubDate>
+      <pubDate>v0.1.1</pubDate>
     </item>
     <item>
       <title>Forza Horizon for PS5</title>
       <link>https://github.com/mshivam019/fh-ps5</link>
       <description>Native PS5 port of Forza Horizon (Xbox 360). Requires game files prepared from your own disc with the release's setup.</description>
-      <pubDate>v0.1.0</pubDate>
+      <pubDate>v0.2.0</pubDate>
     </item>
     <item>
       <title>Machete AI Studio</title>
@@ -1826,7 +1826,7 @@
       <title>PSBox Cloud Gaming</title>
       <link>https://github.com/RafaelNGP/psbox-cloud-gaming</link>
       <description>Unofficial Xbox Cloud Gaming &amp; GeForce NOW client: stream Xbox Cloud, GeForce NOW and Xbox Remote Play at 1080p60 with sound, DualSense support, and PSBox Loft.</description>
-      <pubDate>2.0.1</pubDate>
+      <pubDate>2.0.2</pubDate>
     </item>
     <item>
       <title>Prospero Chain</title>

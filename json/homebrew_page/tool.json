@@ -254,20 +254,6 @@
       "source": "https://github.com/grzegorz2047/PS5Buddy"
     },
     {
-      "name": "Debrid Manager",
-      "filename": "PPSA83626.zip",
-      "url": "https://github.com/johninnl-mirror/debrid-manager/releases/download/v2.5.1/PPSA83626.zip",
-      "local_path": "downloads/apps/homebrew_page/tool/PPSA83626/2.5.1/PPSA83626.zip",
-      "description": "Your TorBox, Real-Debrid, Premiumize and AllDebrid cloud on the PS5: browse, download, unpack and install with the controller. Downloads keep going with the app closed.",
-      "version": "2.5.1",
-      "category": "Tools",
-      "kind": "tool",
-      "titleid": "PPSA83626",
-      "author": "JohninNL",
-      "checksum": "8f8ca0a5232df2941935023c61a1a1492b970921e58ea19d80ddbc01807bfd68",
-      "source": "https://github.com/johninnl-mirror/debrid-manager"
-    },
-    {
       "name": "Game Shop",
       "filename": "PPSA87500.zip",
       "url": "https://github.com/MrRobotto512/GameLib/releases/download/01.000.000/PPSA87500.zip",
@@ -732,15 +718,15 @@
     {
       "name": "BuzzCast PS5 Installer",
       "filename": "PPSA99468.zip",
-      "url": "https://github.com/Free-Pass/BuzzCast-PS5-Installer/releases/download/v1.0.0-beta.1/BuzzCast-PS5-Installer-1.0-EN.zip",
-      "local_path": "downloads/apps/homebrew_page/tool/PPSA99468/1.0.0-beta.1/PPSA99468.zip",
+      "url": "https://github.com/Free-Pass/BuzzCast-PS5-Installer/releases/download/v1.0.0-beta.2/BuzzCast-PS5-Installer-1.0-EN.zip",
+      "local_path": "downloads/apps/homebrew_page/tool/PPSA99468/1.0.0-beta.2/PPSA99468.zip",
       "description": "Install or remove BuzzCast support for up to eight phone buzzers in Buzz! games on standard PS5SX3 1.0, with local version checks and backups.",
-      "version": "1.0.0-beta.1",
+      "version": "1.0.0-beta.2",
       "category": "Tools",
       "kind": "tool",
       "titleid": "PPSA99468",
       "author": "Free-Pass",
-      "checksum": "9ef079e4ca8f2baf335ba07d49676a77bfd0ca16516547a6be9db4aa9bfa4bb5",
+      "checksum": "9cd5c9203541f12837e7cf4fb3c26d85d9cdd8c83156fd071323a8b4892bc09f",
       "source": "https://github.com/Free-Pass/BuzzCast-PS5-Installer"
     },
     {
