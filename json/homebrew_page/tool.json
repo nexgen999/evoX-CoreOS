@@ -114,6 +114,20 @@
       "source": "https://github.com/eudanh/HolyBiblePS5"
     },
     {
+      "name": "netBlocker",
+      "filename": "PPSA48753.zip",
+      "url": "https://github.com/prastegar/netblocker/releases/download/v0.10.1/PPSA48753.zip",
+      "local_path": "downloads/apps/homebrew_page/tool/PPSA48753/v0.10.1/PPSA48753.zip",
+      "description": "PS5 DNS filtering with game profiles, custom blocklists, live activity and network diagnostics. Requires ShadowMountPlus and the matching netBlocker.elf service. PSN blocked by default.",
+      "version": "v0.10.1",
+      "category": "Tools",
+      "kind": "tool",
+      "titleid": "PPSA48753",
+      "author": "prastegar",
+      "checksum": "02396bb7bb4d8b3b8527143ca3a1816d9c09dd3430892eddfcf7b8a918b5a1cf",
+      "source": "https://github.com/prastegar/netblocker"
+    },
+    {
       "name": "PayLoader",
       "filename": "PPSA67670.zip",
       "url": "https://github.com/Marice/ps5-payloader/releases/download/v00.001.004/PPSA67670.zip",
@@ -312,15 +326,15 @@
     {
       "name": "RDR2 PS5 Port",
       "filename": "PPSA91899.zip",
-      "url": "https://github.com/theghostonline1/RDR2-PS5-PORT/releases/download/v1.1.3/RDR2-PS5-PORT-PPSA91899.zip",
-      "local_path": "downloads/apps/homebrew_page/tool/PPSA91899/1.1.3/PPSA91899.zip",
+      "url": "https://github.com/theghostonline1/RDR2-PS5-PORT/releases/download/v1.1.4/RDR2-PS5-PORT-PPSA91899.zip",
+      "local_path": "downloads/apps/homebrew_page/tool/PPSA91899/1.1.4/PPSA91899.zip",
       "description": "Red Dead Redemption 2 built for PS5: 60 fps, adaptive triggers and a story mode menu. Free, unofficial mod for your own copy of Red Dead Redemption 2 (PS4)",
-      "version": "1.1.3",
+      "version": "1.1.4",
       "category": "Tools",
       "kind": "tool",
       "titleid": "PPSA91899",
       "author": "theghostonline",
-      "checksum": "8b51743e92b66245c58af45b6b5b3838ebc06c8641c547f4676e3ef88af19c35",
+      "checksum": "f2047236a5ef1be0d694b5977e7e41fe20ec2c0a385ca63851a4de47326a81f4",
       "source": "https://github.com/theghostonline1/RDR2-PS5-PORT"
     },
     {
@@ -662,15 +676,15 @@
     {
       "name": "PS5 Guard",
       "filename": "PPSA99362.zip",
-      "url": "https://github.com/m7md301/PS5-Guard-App/releases/download/1.000.062/PPSA99362.zip",
-      "local_path": "downloads/apps/homebrew_page/tool/PPSA99362/1.000.062/PPSA99362.zip",
+      "url": "https://github.com/m7md301/PS5-Guard-App/releases/download/1.000.064/PPSA99362.zip",
+      "local_path": "downloads/apps/homebrew_page/tool/PPSA99362/1.000.064/PPSA99362.zip",
       "description": "PS5 Guard: home-screen tile that starts the bundled payload itself, then opens its tamper-detection dashboard in the browser on port 8081 (needs the payload loader on 9021; no separate install).",
-      "version": "1.000.062",
+      "version": "1.000.064",
       "category": "Tools",
       "kind": "tool",
       "titleid": "PPSA99362",
       "author": "m7md301",
-      "checksum": "d87c6219353fb17318b14a7811a9bb4e9e38c1968cb589c97e34a52759584718",
+      "checksum": "4cadfa5e7e6209bd5a68c49109d9ca75bf81efb5edf2d8c661707c8df9355f7b",
       "source": "https://github.com/m7md301/PS5-Guard-App"
     },
     {
@@ -1054,15 +1068,15 @@
     {
       "name": "PS5 Cleanup",
       "filename": "PSCL00001.zip",
-      "url": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.9/PS5Cleanup_App_1.9.zip",
-      "local_path": "downloads/apps/homebrew_page/tool/PSCL00001/1.9/PSCL00001.zip",
+      "url": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v2.0/PS5Cleanup_App_2.0.zip",
+      "local_path": "downloads/apps/homebrew_page/tool/PSCL00001/2.0/PSCL00001.zip",
       "description": "Cleans up a jailbroken PS5 like new without a reinstall: finds leftovers of games, homebrew and payloads and deletes only what you confirm.",
-      "version": "1.9",
+      "version": "2.0",
       "category": "Tools",
       "kind": "tool",
       "titleid": "PSCL00001",
       "author": "da_Chris86",
-      "checksum": "e32da4697b2565e6411afbd3f8f1df86aad09d16f516633408c55cbd3452cbc9",
+      "checksum": "f7a3c9a2231336560e0db92f677b8f1609314e59f160fce793fa214b815d558d",
       "source": "https://github.com/xXBneutzerNameXx/PS5-Cleanup"
     },
     {

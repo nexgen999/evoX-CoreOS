@@ -116,15 +116,15 @@
     {
       "name": "PS5Upload Play",
       "filename": "FAKE99261.zip",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.20/PS5Upload-Play-FAKE99261-14.0.20.zip",
-      "local_path": "downloads/apps/homebrew_page/app/FAKE99261/14.0.20/FAKE99261.zip",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.21/PS5Upload-Play-FAKE99261-14.0.21.zip",
+      "local_path": "downloads/apps/homebrew_page/app/FAKE99261/14.0.21/FAKE99261.zip",
       "description": "Play a friend's PS5 game on your own PS5 with your controller. Open or join Play Rooms, chat and talk with the room, and set up Remote Play from the couch.",
-      "version": "14.0.20",
+      "version": "14.0.21",
       "category": "Apps",
       "kind": "app",
       "titleid": "FAKE99261",
       "author": "phantomptr",
-      "checksum": "fdb2505112ed328f177f087620e8da21c07b953862b2a110db30c03aa78f264c",
+      "checksum": "848d90bcfb32f860c5a23814c73ccf3a05d932a723acd7fe599fea6c83a29261",
       "source": "https://github.com/phantomptr/ps5upload"
     },
     {
@@ -340,15 +340,15 @@
     {
       "name": "NextPort Store",
       "filename": "PPSA13099.zip",
-      "url": "https://github.com/youss17x/nextport-store/releases/download/v1.1.9/PPSA13099-NextPort-Store-PS5-v1.1.9.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA13099/1.1.9/PPSA13099.zip",
+      "url": "https://github.com/youss17x/nextport-store/releases/download/v1.2.1/PPSA13099-NextPort-Store-PS5-v1.2.1.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA13099/1.2.1/PPSA13099.zip",
       "description": "NextPort Store is a native PS5 homebrew storefront and download manager.",
-      "version": "1.1.9",
+      "version": "1.2.1",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA13099",
       "author": "youss17x",
-      "checksum": "dee96ced731a74fd4147069dc5d985f53f84049ad2259d456329c8ce5aa045e6",
+      "checksum": "15f45be7dc4f4dcb574831666eda06f7bc59abeb8f1e6ce51e1adcff1ae5647a",
       "source": "https://github.com/youss17x/nextport-store"
     },
     {
@@ -618,6 +618,20 @@
       "source": "https://github.com/Darkatek7/ProsperoSunshine"
     },
     {
+      "name": "netBlocker",
+      "filename": "PPSA48753.zip",
+      "url": "https://github.com/prastegar/netblocker/releases/download/v0.10.1/PPSA48753.zip",
+      "local_path": "downloads/apps/homebrew_page/tool/PPSA48753/v0.10.1/PPSA48753.zip",
+      "description": "PS5 DNS filtering with game profiles, custom blocklists, live activity and network diagnostics. Requires ShadowMountPlus and the matching netBlocker.elf service. PSN blocked by default.",
+      "version": "v0.10.1",
+      "category": "Tools",
+      "kind": "tool",
+      "titleid": "PPSA48753",
+      "author": "prastegar",
+      "checksum": "02396bb7bb4d8b3b8527143ca3a1816d9c09dd3430892eddfcf7b8a918b5a1cf",
+      "source": "https://github.com/prastegar/netblocker"
+    },
+    {
       "name": "SudokuZen",
       "filename": "PPSA50001.zip",
       "url": "https://github.com/Bruce303lee/sudokuzen/releases/download/01.000.010/PPSA50001.zip",
@@ -690,15 +704,15 @@
     {
       "name": "Codename Engine (PS5 port)",
       "filename": "PPSA52210.zip",
-      "url": "https://github.com/Richie133/Friday-Night-Funkin-Codename-Ps5-port/releases/download/v0.1.8-beta/PPSA52210.zip",
-      "local_path": "downloads/apps/homebrew_page/game/PPSA52210/0.1.8-beta/PPSA52210.zip",
+      "url": "https://github.com/Richie133/Friday-Night-Funkin-Codename-Ps5-port/releases/download/v0.2.0-beta/PPSA52210.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA52210/0.2.0-beta/PPSA52210.zip",
       "description": "unauthorized port of the codename engine for ps5 and maybe ps4 later on. based on haxelfixel. Very buggy",
-      "version": "0.1.8-beta",
+      "version": "0.2.0-beta",
       "category": "Games",
       "kind": "game",
       "titleid": "PPSA52210",
       "author": "Richie133",
-      "checksum": "311b76196be6c0ffcc98899d425e0184fed09d53567ac03bf0fc3bb4f869469f",
+      "checksum": "30d9dec0461c172b257454745c997e030d0043fee7f71474aa2944a00cf4b042",
       "source": "https://github.com/Richie133/Friday-Night-Funkin-Codename-Ps5-port"
     },
     {
@@ -1208,15 +1222,15 @@
     {
       "name": "TrinityXSX",
       "filename": "PPSA83601.zip",
-      "url": "https://github.com/grzegorz2047/TrinityXSX/releases/download/v0.3.0/PPSA83601.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA83601/v0.3.0/PPSA83601.zip",
+      "url": "https://github.com/grzegorz2047/TrinityXSX/releases/download/v0.3.1/PPSA83601.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA83601/v0.3.1/PPSA83601.zip",
       "description": "Standalone Xbox Series X|S (GDK), preliminary Xbox One & PC/GOG game library/runtime for PS5: GOG installer, Wine Mono, Touchpad HUD, Mouse+KB toggle, LAN input, Web Companion & FrameGen.",
-      "version": "v0.3.0",
+      "version": "v0.3.1",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA83601",
       "author": "grzegorz2047",
-      "checksum": "d68a3d8e2b18fc3430fa8dfd55938e44bb77cfafda75b40d2b89317306f51085",
+      "checksum": "e672e75e0c654bee076de9e65d70e11dd98951bda663273dc548e980ea978e35",
       "source": "https://github.com/grzegorz2047/TrinityXSX"
     },
     {
@@ -1432,15 +1446,15 @@
     {
       "name": "RDR2 PS5 Port",
       "filename": "PPSA91899.zip",
-      "url": "https://github.com/theghostonline1/RDR2-PS5-PORT/releases/download/v1.1.3/RDR2-PS5-PORT-PPSA91899.zip",
-      "local_path": "downloads/apps/homebrew_page/tool/PPSA91899/1.1.3/PPSA91899.zip",
+      "url": "https://github.com/theghostonline1/RDR2-PS5-PORT/releases/download/v1.1.4/RDR2-PS5-PORT-PPSA91899.zip",
+      "local_path": "downloads/apps/homebrew_page/tool/PPSA91899/1.1.4/PPSA91899.zip",
       "description": "Red Dead Redemption 2 built for PS5: 60 fps, adaptive triggers and a story mode menu. Free, unofficial mod for your own copy of Red Dead Redemption 2 (PS4)",
-      "version": "1.1.3",
+      "version": "1.1.4",
       "category": "Tools",
       "kind": "tool",
       "titleid": "PPSA91899",
       "author": "theghostonline",
-      "checksum": "8b51743e92b66245c58af45b6b5b3838ebc06c8641c547f4676e3ef88af19c35",
+      "checksum": "f2047236a5ef1be0d694b5977e7e41fe20ec2c0a385ca63851a4de47326a81f4",
       "source": "https://github.com/theghostonline1/RDR2-PS5-PORT"
     },
     {
@@ -3070,15 +3084,15 @@
     {
       "name": "PS5SX3",
       "filename": "PPSA99303.zip",
-      "url": "https://github.com/Swordpdf/PS5SX3/releases/download/v1.0/PS5SX3-1.0.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA99303/1.0/PPSA99303.zip",
+      "url": "https://github.com/Swordpdf/PS5SX3/releases/download/v1.10/PS5SX3-1.10.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA99303/1.10/PPSA99303.zip",
       "description": "Unofficial port of the RPCS3 PS3 emulator to a jailbroken PS5 (work in progress). Not affiliated with RPCS3 or Sony.",
-      "version": "1.0",
+      "version": "1.10",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA99303",
       "author": "Swordpdf",
-      "checksum": "19126bf05510f572f45296843be33a45c24d997a45cd736d42fff2ed74a722af",
+      "checksum": "c3bedd83b8cdb04d397ad925c3884669bd7d843b6f16e583162de01438dd7e70",
       "source": "https://github.com/Swordpdf/PS5SX3"
     },
     {
@@ -3350,15 +3364,15 @@
     {
       "name": "PS5 Guard",
       "filename": "PPSA99362.zip",
-      "url": "https://github.com/m7md301/PS5-Guard-App/releases/download/1.000.062/PPSA99362.zip",
-      "local_path": "downloads/apps/homebrew_page/tool/PPSA99362/1.000.062/PPSA99362.zip",
+      "url": "https://github.com/m7md301/PS5-Guard-App/releases/download/1.000.064/PPSA99362.zip",
+      "local_path": "downloads/apps/homebrew_page/tool/PPSA99362/1.000.064/PPSA99362.zip",
       "description": "PS5 Guard: home-screen tile that starts the bundled payload itself, then opens its tamper-detection dashboard in the browser on port 8081 (needs the payload loader on 9021; no separate install).",
-      "version": "1.000.062",
+      "version": "1.000.064",
       "category": "Tools",
       "kind": "tool",
       "titleid": "PPSA99362",
       "author": "m7md301",
-      "checksum": "d87c6219353fb17318b14a7811a9bb4e9e38c1968cb589c97e34a52759584718",
+      "checksum": "4cadfa5e7e6209bd5a68c49109d9ca75bf81efb5edf2d8c661707c8df9355f7b",
       "source": "https://github.com/m7md301/PS5-Guard-App"
     },
     {
@@ -3460,6 +3474,20 @@
       "source": "https://github.com/Notedop/xbmc-ps5"
     },
     {
+      "name": "ActionSTORE PS2",
+      "filename": "PPSA99421.zip",
+      "url": "https://github.com/DoctorXGR/ps2-store/releases/download/v0.3.0/ActionStorePS2-PPSA99421-v0.3.0.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA99421/0.3.0/PPSA99421.zip",
+      "description": "ActionSTORE PS2: PS2 game store for PS5.",
+      "version": "0.3.0",
+      "category": "Apps",
+      "kind": "app",
+      "titleid": "PPSA99421",
+      "author": "Action MAN",
+      "checksum": "0eb557869ebaa35ced0083dded7827e54042459a8f876453909694e2cfefcb0f",
+      "source": "https://github.com/DoctorXGR/ps2-store"
+    },
+    {
       "name": "Kid Icarus Uprising",
       "filename": "PPSA99423.zip",
       "url": "https://github.com/KongaTime/Kid-Icarus-Uprising-PS5-Port/releases/download/v1.2/PPSA99423.zip",
@@ -3476,15 +3504,15 @@
     {
       "name": "ActionSTORE PS3",
       "filename": "PPSA99424.zip",
-      "url": "https://github.com/DoctorXGR/ps3-store/releases/download/v0.3.21/ActionStorePS3-PPSA99424-v0.3.21.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA99424/0.3.21/PPSA99424.zip",
+      "url": "https://github.com/DoctorXGR/ps3-store/releases/download/v0.4.0/ActionStorePS3-PPSA99424-v0.4.0.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA99424/0.4.0/PPSA99424.zip",
       "description": "ActionSTORE PS3: PS3 PSN store for PS5.",
-      "version": "0.3.21",
+      "version": "0.4.0",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA99424",
       "author": "Action MAN",
-      "checksum": "c535c607278240d75f49ffe30bed118ce705ee07a23f8ee484b7c967abf5aa01",
+      "checksum": "7cd176a446d9fabb1583fca9c6affc56f6aa493f22c64bacae097f9860eb5834",
       "source": "https://github.com/DoctorXGR/ps3-store"
     },
     {
@@ -3658,15 +3686,15 @@
     {
       "name": "PartyLink",
       "filename": "PPSA99501.zip",
-      "url": "https://github.com/PXVLOMUSIC/partylink-ps5/releases/download/v1.1.0/PartyLink-v1.1.0-PPSA99501.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA99501/1.1.0/PPSA99501.zip",
+      "url": "https://github.com/PXVLOMUSIC/partylink-ps5/releases/download/v1.1.1/PartyLink-v1.1.1-PPSA99501.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA99501/1.1.1/PPSA99501.zip",
       "description": "PartyLink — Native PS5 homebrew app & background daemon for PSN Voice Parties, Friends, Messaging & HD Video Clips.",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA99501",
       "author": "PXVLO",
-      "checksum": "ce30e9ce1a42d7ff474e94dab25865f38ce94e4e564104c4b6a9214b26acd143",
+      "checksum": "9a7fc3385449ccd6cc6d3cd0c1e1b15e41ea3b9510579262b633c6bda9601fc0",
       "source": "https://github.com/PXVLOMUSIC/partylink-ps5"
     },
     {
@@ -3952,29 +3980,29 @@
     {
       "name": "Ship of Harkinian (Ocarina of Time)",
       "filename": "PPSA99620.zip",
-      "url": "https://github.com/mshivam019/oot64-ps5/releases/download/v1.2.0/PPSA99620.zip",
-      "local_path": "downloads/apps/homebrew_page/game/PPSA99620/v1.2.0/PPSA99620.zip",
+      "url": "https://github.com/mshivam019/oot64-ps5/releases/download/v1.2.2/PPSA99620.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA99620/v1.2.2/PPSA99620.zip",
       "description": "Native PS5 port of Ship of Harkinian for Ocarina of Time; requires your own game assets.",
-      "version": "v1.2.0",
+      "version": "v1.2.2",
       "category": "Games",
       "kind": "game",
       "titleid": "PPSA99620",
       "author": "mshivam019",
-      "checksum": "ec67bdd356f57fbf8766771ef410243feb41072a07f04822a67f2b2aa603e119",
+      "checksum": "b257ee96b993afd6b9e536468489675e231d8c29999490f494153d00d2ca7817",
       "source": "https://github.com/mshivam019/oot64-ps5"
     },
     {
       "name": "2 Ship 2 Harkinian (Majora's Mask)",
       "filename": "PPSA99621.zip",
-      "url": "https://github.com/mshivam019/tmm64-ps5/releases/download/v1.1.0/PPSA99621.zip",
-      "local_path": "downloads/apps/homebrew_page/game/PPSA99621/v1.1.0/PPSA99621.zip",
+      "url": "https://github.com/mshivam019/tmm64-ps5/releases/download/v1.1.2/PPSA99621.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA99621/v1.1.2/PPSA99621.zip",
       "description": "Native PS5 port of 2 Ship 2 Harkinian for Majora's Mask; requires your own game assets.",
-      "version": "v1.1.0",
+      "version": "v1.1.2",
       "category": "Games",
       "kind": "game",
       "titleid": "PPSA99621",
       "author": "mshivam019",
-      "checksum": "1b53678522e2c2f453c186ecb7af863abdf27a8b2515f8af4f1b43c8fcb17722",
+      "checksum": "d53450f35c79b72d5605e045db9813d4a006f5f274492b5739544d98a78bbe1f",
       "source": "https://github.com/mshivam019/tmm64-ps5"
     },
     {
@@ -4008,15 +4036,15 @@
     {
       "name": "Wind Waker HD",
       "filename": "PPSA99641.zip",
-      "url": "https://github.com/mshivam019/ww-ps5/releases/download/ps5-v0.1.3/PPSA99641.zip",
-      "local_path": "downloads/apps/homebrew_page/game/PPSA99641/ps5-v0.1.3/PPSA99641.zip",
+      "url": "https://github.com/mshivam019/ww-ps5/releases/download/ps5-v0.1.4/PPSA99641.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA99641/ps5-v0.1.4/PPSA99641.zip",
       "description": "Native PS5 port of Wind Waker HD. Requires game files prepared from your own USA Wii U dump.",
-      "version": "ps5-v0.1.3",
+      "version": "ps5-v0.1.4",
       "category": "Games",
       "kind": "game",
       "titleid": "PPSA99641",
       "author": "mshivam019",
-      "checksum": "8c04cb3d4e8c4158b79bfd27e63670c15433f596e1c362090ef56c20d6cd1ac1",
+      "checksum": "da0a0a18573e476f4e2a060a9b98860f0e33c24b368fecf4f2f0bd1904ba4fcb",
       "source": "https://github.com/mshivam019/ww-ps5"
     },
     {
@@ -4032,6 +4060,20 @@
       "author": "KongaTime",
       "checksum": "77001959dd6ad8d353b731bfee10e63b2776aa2b92a71ee5e3e0d53b72d547e4",
       "source": "https://github.com/KongaTime/SM64CoopDX-PS5-Edition"
+    },
+    {
+      "name": "New Super Mario Forever 2012 for PS5",
+      "filename": "PPSA99650.zip",
+      "url": "https://github.com/mshivam019/NSMF2012-PS5/releases/download/v1.0.0/PPSA99650.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA99650/v1.0.0/PPSA99650.zip",
+      "description": "Native PS5 port of the fan game New Super Mario Forever 2012, with widescreen. Needs the game's own files; the setup guide links the safe source.",
+      "version": "v1.0.0",
+      "category": "Games",
+      "kind": "game",
+      "titleid": "PPSA99650",
+      "author": "mshivam019",
+      "checksum": "03ff7f59dcbdfb714dc7d31083160564023cf554274a1ff593407640405a9988",
+      "source": "https://github.com/mshivam019/NSMF2012-PS5"
     },
     {
       "name": "Animal Crossing for PS5",
@@ -4330,15 +4372,15 @@
     {
       "name": "ProsperoCraft",
       "filename": "PPSA99874.zip",
-      "url": "https://github.com/mateo-cogeanu/ProsperoCraft/releases/download/01.000.344/PPSA99874.zip",
-      "local_path": "downloads/apps/homebrew_page/game/PPSA99874/01.000.344/PPSA99874.zip",
+      "url": "https://github.com/mateo-cogeanu/ProsperoCraft/releases/download/01.000.348/PPSA99874.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA99874/01.000.348/PPSA99874.zip",
       "description": "Minecraft Java runs natively on PS5 with a Native Java 25 Runtime. Java ownership required. GUI: mihawk-99/PS5_VKHomebrewUI; icons: MultiMC/Prism.",
-      "version": "01.000.344",
+      "version": "01.000.348",
       "category": "Games",
       "kind": "game",
       "titleid": "PPSA99874",
       "author": "mateo-cogeanu",
-      "checksum": "21fb97b27c6103d6bfb0bf259b7c08c5a0a694c9a0a0f8bd45288021d5a432b6",
+      "checksum": "05683caef696ddbeb98ac6cac57bec262a9a78113a6bfd552077c787b0cc2cef",
       "source": "https://github.com/mateo-cogeanu/ProsperoCraft"
     },
     {
@@ -4498,15 +4540,15 @@
     {
       "name": "New Blitz 2027",
       "filename": "PPSA99961.zip",
-      "url": "https://github.com/blitzrecomp/newblitz/releases/download/v1.1.7/PPSA99961.zip",
-      "local_path": "downloads/apps/homebrew_page/game/PPSA99961/v1.1.7/PPSA99961.zip",
+      "url": "https://github.com/blitzrecomp/newblitz/releases/download/v1.1.8/PPSA99961.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA99961/v1.1.8/PPSA99961.zip",
       "description": "Native PS5 port of New Blitz 2027, a recompilation of NFL Blitz 2000 (N64). Needs your own USA v1.1 ROM; no game data included. 1.0.2 was tested on a PS5; newer builds aren't yet. Testers wanted!",
-      "version": "v1.1.7",
+      "version": "v1.1.8",
       "category": "Games",
       "kind": "game",
       "titleid": "PPSA99961",
       "author": "Blitz Recomp",
-      "checksum": "abc0020afb43c663eedb190522ff97db2722b5533dc911333fa3f143b2f77759",
+      "checksum": "bba534293d7f39b157815514661e52546ff7481e592782d84f29994acf4c9d80",
       "source": "https://github.com/blitzrecomp/newblitz"
     },
     {
@@ -4652,15 +4694,15 @@
     {
       "name": "PS5 Cleanup",
       "filename": "PSCL00001.zip",
-      "url": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.9/PS5Cleanup_App_1.9.zip",
-      "local_path": "downloads/apps/homebrew_page/tool/PSCL00001/1.9/PSCL00001.zip",
+      "url": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v2.0/PS5Cleanup_App_2.0.zip",
+      "local_path": "downloads/apps/homebrew_page/tool/PSCL00001/2.0/PSCL00001.zip",
       "description": "Cleans up a jailbroken PS5 like new without a reinstall: finds leftovers of games, homebrew and payloads and deletes only what you confirm.",
-      "version": "1.9",
+      "version": "2.0",
       "category": "Tools",
       "kind": "tool",
       "titleid": "PSCL00001",
       "author": "da_Chris86",
-      "checksum": "e32da4697b2565e6411afbd3f8f1df86aad09d16f516633408c55cbd3452cbc9",
+      "checksum": "f7a3c9a2231336560e0db92f677b8f1609314e59f160fce793fa214b815d558d",
       "source": "https://github.com/xXBneutzerNameXx/PS5-Cleanup"
     },
     {

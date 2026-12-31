@@ -42,7 +42,7 @@
       "description": "FTP server background daemon. Port: 21",
       "version": "v0.23",
       "category": "PS5 Server",
-      "checksum": "c8d81fdbc075f45470363a50d2e6be0be63f1ebb862efebbeb9be671d2ac6330",
+      "checksum": "50f413e2b5f35958fefec315a210fa39ee6f64bcc3f82f2c7568fd82fc889888",
       "source": "https://github.com/ps5-payload-dev/ftpsrv/releases"
     },
     {
@@ -64,7 +64,7 @@
       "description": "GDB Debugger server payload. Port: 1234",
       "version": "v0.9",
       "category": "PS5 Server",
-      "checksum": "fc91ea233cdbb47acd8087b93d557d9f8a663d0f47cb75908a05a024d07e7efb",
+      "checksum": "80952d75f423768b95385f0944e5a5c2f417dcc10c22c1bb6516a923ad8894e5",
       "source": "https://github.com/ps5-payload-dev/gdbsrv/releases"
     },
     {

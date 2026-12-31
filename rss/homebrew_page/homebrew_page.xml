@@ -56,7 +56,7 @@
       <title>PS5Upload Play</title>
       <link>https://github.com/phantomptr/ps5upload</link>
       <description>Play a friend's PS5 game on your own PS5 with your controller. Open or join Play Rooms, chat and talk with the room, and set up Remote Play from the couch.</description>
-      <pubDate>14.0.20</pubDate>
+      <pubDate>14.0.21</pubDate>
     </item>
     <item>
       <title>Zork I-II-III</title>
@@ -152,7 +152,7 @@
       <title>NextPort Store</title>
       <link>https://github.com/youss17x/nextport-store</link>
       <description>NextPort Store is a native PS5 homebrew storefront and download manager.</description>
-      <pubDate>1.1.9</pubDate>
+      <pubDate>1.2.1</pubDate>
     </item>
     <item>
       <title>SymphonyStation5</title>
@@ -269,6 +269,12 @@
       <pubDate>1.0.0</pubDate>
     </item>
     <item>
+      <title>netBlocker</title>
+      <link>https://github.com/prastegar/netblocker</link>
+      <description>PS5 DNS filtering with game profiles, custom blocklists, live activity and network diagnostics. Requires ShadowMountPlus and the matching netBlocker.elf service. PSN blocked by default.</description>
+      <pubDate>v0.10.1</pubDate>
+    </item>
+    <item>
       <title>SudokuZen</title>
       <link>https://github.com/Bruce303lee/sudokuzen</link>
       <description>A quiet 9x9 Sudoku game for PS5 with six themes, a color-tile mode, animated backdrops, an undo stack, and a demo mode that narrates each solving technique.</description>
@@ -302,7 +308,7 @@
       <title>Codename Engine (PS5 port)</title>
       <link>https://github.com/Richie133/Friday-Night-Funkin-Codename-Ps5-port</link>
       <description>unauthorized port of the codename engine for ps5 and maybe ps4 later on. based on haxelfixel. Very buggy</description>
-      <pubDate>0.1.8-beta</pubDate>
+      <pubDate>0.2.0-beta</pubDate>
     </item>
     <item>
       <title>Lantern Miner</title>
@@ -524,7 +530,7 @@
       <title>TrinityXSX</title>
       <link>https://github.com/grzegorz2047/TrinityXSX</link>
       <description>Standalone Xbox Series X|S (GDK), preliminary Xbox One &amp; PC/GOG game library/runtime for PS5: GOG installer, Wine Mono, Touchpad HUD, Mouse+KB toggle, LAN input, Web Companion &amp; FrameGen.</description>
-      <pubDate>v0.3.0</pubDate>
+      <pubDate>v0.3.1</pubDate>
     </item>
     <item>
       <title>PS5Buddy</title>
@@ -620,7 +626,7 @@
       <title>RDR2 PS5 Port</title>
       <link>https://github.com/theghostonline1/RDR2-PS5-PORT</link>
       <description>Red Dead Redemption 2 built for PS5: 60 fps, adaptive triggers and a story mode menu. Free, unofficial mod for your own copy of Red Dead Redemption 2 (PS4)</description>
-      <pubDate>1.1.3</pubDate>
+      <pubDate>1.1.4</pubDate>
     </item>
     <item>
       <title>RecompStore</title>
@@ -1322,7 +1328,7 @@
       <title>PS5SX3</title>
       <link>https://github.com/Swordpdf/PS5SX3</link>
       <description>Unofficial port of the RPCS3 PS3 emulator to a jailbroken PS5 (work in progress). Not affiliated with RPCS3 or Sony.</description>
-      <pubDate>1.0</pubDate>
+      <pubDate>1.10</pubDate>
     </item>
     <item>
       <title>Dusklight</title>
@@ -1442,7 +1448,7 @@
       <title>PS5 Guard</title>
       <link>https://github.com/m7md301/PS5-Guard-App</link>
       <description>PS5 Guard: home-screen tile that starts the bundled payload itself, then opens its tamper-detection dashboard in the browser on port 8081 (needs the payload loader on 9021; no separate install).</description>
-      <pubDate>1.000.062</pubDate>
+      <pubDate>1.000.064</pubDate>
     </item>
     <item>
       <title>Prospero Horizon</title>
@@ -1487,6 +1493,12 @@
       <pubDate>22.000.004</pubDate>
     </item>
     <item>
+      <title>ActionSTORE PS2</title>
+      <link>https://github.com/DoctorXGR/ps2-store</link>
+      <description>ActionSTORE PS2: PS2 game store for PS5.</description>
+      <pubDate>0.3.0</pubDate>
+    </item>
+    <item>
       <title>Kid Icarus Uprising</title>
       <link>https://github.com/KongaTime/Kid-Icarus-Uprising-PS5-Port</link>
       <description>Kid Icarus: Uprising on a homebrew-enabled PS5 at 4K and 60 FPS, from your own copy of the game. Unofficial fan port built on UprisingHack.</description>
@@ -1496,7 +1508,7 @@
       <title>ActionSTORE PS3</title>
       <link>https://github.com/DoctorXGR/ps3-store</link>
       <description>ActionSTORE PS3: PS3 PSN store for PS5.</description>
-      <pubDate>0.3.21</pubDate>
+      <pubDate>0.4.0</pubDate>
     </item>
     <item>
       <title>Couchcord</title>
@@ -1574,7 +1586,7 @@
       <title>PartyLink</title>
       <link>https://github.com/PXVLOMUSIC/partylink-ps5</link>
       <description>PartyLink — Native PS5 homebrew app &amp; background daemon for PSN Voice Parties, Friends, Messaging &amp; HD Video Clips.</description>
-      <pubDate>1.1.0</pubDate>
+      <pubDate>1.1.1</pubDate>
     </item>
     <item>
       <title>Jelly5</title>
@@ -1700,13 +1712,13 @@
       <title>Ship of Harkinian (Ocarina of Time)</title>
       <link>https://github.com/mshivam019/oot64-ps5</link>
       <description>Native PS5 port of Ship of Harkinian for Ocarina of Time; requires your own game assets.</description>
-      <pubDate>v1.2.0</pubDate>
+      <pubDate>v1.2.2</pubDate>
     </item>
     <item>
       <title>2 Ship 2 Harkinian (Majora's Mask)</title>
       <link>https://github.com/mshivam019/tmm64-ps5</link>
       <description>Native PS5 port of 2 Ship 2 Harkinian for Majora's Mask; requires your own game assets.</description>
-      <pubDate>v1.1.0</pubDate>
+      <pubDate>v1.1.2</pubDate>
     </item>
     <item>
       <title>Morrowind (OpenMW)</title>
@@ -1724,13 +1736,19 @@
       <title>Wind Waker HD</title>
       <link>https://github.com/mshivam019/ww-ps5</link>
       <description>Native PS5 port of Wind Waker HD. Requires game files prepared from your own USA Wii U dump.</description>
-      <pubDate>ps5-v0.1.3</pubDate>
+      <pubDate>ps5-v0.1.4</pubDate>
     </item>
     <item>
       <title>sm64coopdx</title>
       <link>https://github.com/KongaTime/SM64CoopDX-PS5-Edition</link>
       <description>SM64CoopDX on PS5: online co-op Super Mario 64 running natively at 60 fps, with a launcher, a built-in mod browser and the PS5 keyboard. No ROM included.</description>
       <pubDate>1.2</pubDate>
+    </item>
+    <item>
+      <title>New Super Mario Forever 2012 for PS5</title>
+      <link>https://github.com/mshivam019/NSMF2012-PS5</link>
+      <description>Native PS5 port of the fan game New Super Mario Forever 2012, with widescreen. Needs the game's own files; the setup guide links the safe source.</description>
+      <pubDate>v1.0.0</pubDate>
     </item>
     <item>
       <title>Animal Crossing for PS5</title>
@@ -1862,7 +1880,7 @@
       <title>ProsperoCraft</title>
       <link>https://github.com/mateo-cogeanu/ProsperoCraft</link>
       <description>Minecraft Java runs natively on PS5 with a Native Java 25 Runtime. Java ownership required. GUI: mihawk-99/PS5_VKHomebrewUI; icons: MultiMC/Prism.</description>
-      <pubDate>01.000.344</pubDate>
+      <pubDate>01.000.348</pubDate>
     </item>
     <item>
       <title>Soul Calibur 2 (RO)</title>
@@ -1934,7 +1952,7 @@
       <title>New Blitz 2027</title>
       <link>https://github.com/blitzrecomp/newblitz</link>
       <description>Native PS5 port of New Blitz 2027, a recompilation of NFL Blitz 2000 (N64). Needs your own USA v1.1 ROM; no game data included. 1.0.2 was tested on a PS5; newer builds aren't yet. Testers wanted!</description>
-      <pubDate>v1.1.7</pubDate>
+      <pubDate>v1.1.8</pubDate>
     </item>
     <item>
       <title>Hand in Hand</title>
@@ -2000,7 +2018,7 @@
       <title>PS5 Cleanup</title>
       <link>https://github.com/xXBneutzerNameXx/PS5-Cleanup</link>
       <description>Cleans up a jailbroken PS5 like new without a reinstall: finds leftovers of games, homebrew and payloads and deletes only what you confirm.</description>
-      <pubDate>1.9</pubDate>
+      <pubDate>2.0</pubDate>
     </item>
     <item>
       <title>PS Play 3.0</title>

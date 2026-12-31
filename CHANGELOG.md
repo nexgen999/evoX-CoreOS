@@ -1,5 +1,26 @@
 # 📜 Journal des Mises à Jour (Changelog)
 
+## Build du 31/12/2026 à 14:13
+* **HOMEBREW_PAGE**
+  * `PS5Upload Play` (14.0.21) - *Mise à jour (Précédent: 14.0.20)*
+  * `NextPort Store` (1.2.1) - *Mise à jour (Précédent: 1.1.9)*
+  * `netBlocker` (v0.10.1) - *Nouveau*
+  * `Codename Engine (PS5 port)` (0.2.0-beta) - *Mise à jour (Précédent: 0.1.8-beta)*
+  * `TrinityXSX` (v0.3.1) - *Mise à jour (Précédent: v0.3.0)*
+  * `RDR2 PS5 Port` (1.1.4) - *Mise à jour (Précédent: 1.1.3)*
+  * `PS5SX3` (1.10) - *Mise à jour (Précédent: 1.0)*
+  * `PS5 Guard` (1.000.064) - *Mise à jour (Précédent: 1.000.062)*
+  * `ActionSTORE PS2` (0.3.0) - *Nouveau*
+  * `ActionSTORE PS3` (0.4.0) - *Mise à jour (Précédent: 0.3.21)*
+  * `PartyLink` (1.1.1) - *Mise à jour (Précédent: 1.1.0)*
+  * `Ship of Harkinian (Ocarina of Time)` (v1.2.2) - *Mise à jour (Précédent: v1.2.0)*
+  * `2 Ship 2 Harkinian (Majora's Mask)` (v1.1.2) - *Mise à jour (Précédent: v1.1.0)*
+  * `Wind Waker HD` (ps5-v0.1.4) - *Mise à jour (Précédent: ps5-v0.1.3)*
+  * `New Super Mario Forever 2012 for PS5` (v1.0.0) - *Nouveau*
+  * `ProsperoCraft` (01.000.348) - *Mise à jour (Précédent: 01.000.344)*
+  * `New Blitz 2027` (v1.1.8) - *Mise à jour (Précédent: v1.1.7)*
+  * `PS5 Cleanup` (2.0) - *Mise à jour (Précédent: 1.9)*
+
 ## Build du 31/12/2026 à 05:32
 * **HOMEBREW_PAGE**
   * `PS5Upload Play` (14.0.20) - *Mise à jour (Précédent: 14.0.19)*

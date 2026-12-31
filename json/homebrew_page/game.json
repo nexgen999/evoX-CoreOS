@@ -312,15 +312,15 @@
     {
       "name": "Codename Engine (PS5 port)",
       "filename": "PPSA52210.zip",
-      "url": "https://github.com/Richie133/Friday-Night-Funkin-Codename-Ps5-port/releases/download/v0.1.8-beta/PPSA52210.zip",
-      "local_path": "downloads/apps/homebrew_page/game/PPSA52210/0.1.8-beta/PPSA52210.zip",
+      "url": "https://github.com/Richie133/Friday-Night-Funkin-Codename-Ps5-port/releases/download/v0.2.0-beta/PPSA52210.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA52210/0.2.0-beta/PPSA52210.zip",
       "description": "unauthorized port of the codename engine for ps5 and maybe ps4 later on. based on haxelfixel. Very buggy",
-      "version": "0.1.8-beta",
+      "version": "0.2.0-beta",
       "category": "Games",
       "kind": "game",
       "titleid": "PPSA52210",
       "author": "Richie133",
-      "checksum": "311b76196be6c0ffcc98899d425e0184fed09d53567ac03bf0fc3bb4f869469f",
+      "checksum": "30d9dec0461c172b257454745c997e030d0043fee7f71474aa2944a00cf4b042",
       "source": "https://github.com/Richie133/Friday-Night-Funkin-Codename-Ps5-port"
     },
     {
@@ -1684,29 +1684,29 @@
     {
       "name": "Ship of Harkinian (Ocarina of Time)",
       "filename": "PPSA99620.zip",
-      "url": "https://github.com/mshivam019/oot64-ps5/releases/download/v1.2.0/PPSA99620.zip",
-      "local_path": "downloads/apps/homebrew_page/game/PPSA99620/v1.2.0/PPSA99620.zip",
+      "url": "https://github.com/mshivam019/oot64-ps5/releases/download/v1.2.2/PPSA99620.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA99620/v1.2.2/PPSA99620.zip",
       "description": "Native PS5 port of Ship of Harkinian for Ocarina of Time; requires your own game assets.",
-      "version": "v1.2.0",
+      "version": "v1.2.2",
       "category": "Games",
       "kind": "game",
       "titleid": "PPSA99620",
       "author": "mshivam019",
-      "checksum": "ec67bdd356f57fbf8766771ef410243feb41072a07f04822a67f2b2aa603e119",
+      "checksum": "b257ee96b993afd6b9e536468489675e231d8c29999490f494153d00d2ca7817",
       "source": "https://github.com/mshivam019/oot64-ps5"
     },
     {
       "name": "2 Ship 2 Harkinian (Majora's Mask)",
       "filename": "PPSA99621.zip",
-      "url": "https://github.com/mshivam019/tmm64-ps5/releases/download/v1.1.0/PPSA99621.zip",
-      "local_path": "downloads/apps/homebrew_page/game/PPSA99621/v1.1.0/PPSA99621.zip",
+      "url": "https://github.com/mshivam019/tmm64-ps5/releases/download/v1.1.2/PPSA99621.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA99621/v1.1.2/PPSA99621.zip",
       "description": "Native PS5 port of 2 Ship 2 Harkinian for Majora's Mask; requires your own game assets.",
-      "version": "v1.1.0",
+      "version": "v1.1.2",
       "category": "Games",
       "kind": "game",
       "titleid": "PPSA99621",
       "author": "mshivam019",
-      "checksum": "1b53678522e2c2f453c186ecb7af863abdf27a8b2515f8af4f1b43c8fcb17722",
+      "checksum": "d53450f35c79b72d5605e045db9813d4a006f5f274492b5739544d98a78bbe1f",
       "source": "https://github.com/mshivam019/tmm64-ps5"
     },
     {
@@ -1740,15 +1740,15 @@
     {
       "name": "Wind Waker HD",
       "filename": "PPSA99641.zip",
-      "url": "https://github.com/mshivam019/ww-ps5/releases/download/ps5-v0.1.3/PPSA99641.zip",
-      "local_path": "downloads/apps/homebrew_page/game/PPSA99641/ps5-v0.1.3/PPSA99641.zip",
+      "url": "https://github.com/mshivam019/ww-ps5/releases/download/ps5-v0.1.4/PPSA99641.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA99641/ps5-v0.1.4/PPSA99641.zip",
       "description": "Native PS5 port of Wind Waker HD. Requires game files prepared from your own USA Wii U dump.",
-      "version": "ps5-v0.1.3",
+      "version": "ps5-v0.1.4",
       "category": "Games",
       "kind": "game",
       "titleid": "PPSA99641",
       "author": "mshivam019",
-      "checksum": "8c04cb3d4e8c4158b79bfd27e63670c15433f596e1c362090ef56c20d6cd1ac1",
+      "checksum": "da0a0a18573e476f4e2a060a9b98860f0e33c24b368fecf4f2f0bd1904ba4fcb",
       "source": "https://github.com/mshivam019/ww-ps5"
     },
     {
@@ -1764,6 +1764,20 @@
       "author": "KongaTime",
       "checksum": "77001959dd6ad8d353b731bfee10e63b2776aa2b92a71ee5e3e0d53b72d547e4",
       "source": "https://github.com/KongaTime/SM64CoopDX-PS5-Edition"
+    },
+    {
+      "name": "New Super Mario Forever 2012 for PS5",
+      "filename": "PPSA99650.zip",
+      "url": "https://github.com/mshivam019/NSMF2012-PS5/releases/download/v1.0.0/PPSA99650.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA99650/v1.0.0/PPSA99650.zip",
+      "description": "Native PS5 port of the fan game New Super Mario Forever 2012, with widescreen. Needs the game's own files; the setup guide links the safe source.",
+      "version": "v1.0.0",
+      "category": "Games",
+      "kind": "game",
+      "titleid": "PPSA99650",
+      "author": "mshivam019",
+      "checksum": "03ff7f59dcbdfb714dc7d31083160564023cf554274a1ff593407640405a9988",
+      "source": "https://github.com/mshivam019/NSMF2012-PS5"
     },
     {
       "name": "Animal Crossing for PS5",
@@ -1894,15 +1908,15 @@
     {
       "name": "ProsperoCraft",
       "filename": "PPSA99874.zip",
-      "url": "https://github.com/mateo-cogeanu/ProsperoCraft/releases/download/01.000.344/PPSA99874.zip",
-      "local_path": "downloads/apps/homebrew_page/game/PPSA99874/01.000.344/PPSA99874.zip",
+      "url": "https://github.com/mateo-cogeanu/ProsperoCraft/releases/download/01.000.348/PPSA99874.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA99874/01.000.348/PPSA99874.zip",
       "description": "Minecraft Java runs natively on PS5 with a Native Java 25 Runtime. Java ownership required. GUI: mihawk-99/PS5_VKHomebrewUI; icons: MultiMC/Prism.",
-      "version": "01.000.344",
+      "version": "01.000.348",
       "category": "Games",
       "kind": "game",
       "titleid": "PPSA99874",
       "author": "mateo-cogeanu",
-      "checksum": "21fb97b27c6103d6bfb0bf259b7c08c5a0a694c9a0a0f8bd45288021d5a432b6",
+      "checksum": "05683caef696ddbeb98ac6cac57bec262a9a78113a6bfd552077c787b0cc2cef",
       "source": "https://github.com/mateo-cogeanu/ProsperoCraft"
     },
     {
@@ -1936,15 +1950,15 @@
     {
       "name": "New Blitz 2027",
       "filename": "PPSA99961.zip",
-      "url": "https://github.com/blitzrecomp/newblitz/releases/download/v1.1.7/PPSA99961.zip",
-      "local_path": "downloads/apps/homebrew_page/game/PPSA99961/v1.1.7/PPSA99961.zip",
+      "url": "https://github.com/blitzrecomp/newblitz/releases/download/v1.1.8/PPSA99961.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA99961/v1.1.8/PPSA99961.zip",
       "description": "Native PS5 port of New Blitz 2027, a recompilation of NFL Blitz 2000 (N64). Needs your own USA v1.1 ROM; no game data included. 1.0.2 was tested on a PS5; newer builds aren't yet. Testers wanted!",
-      "version": "v1.1.7",
+      "version": "v1.1.8",
       "category": "Games",
       "kind": "game",
       "titleid": "PPSA99961",
       "author": "Blitz Recomp",
-      "checksum": "abc0020afb43c663eedb190522ff97db2722b5533dc911333fa3f143b2f77759",
+      "checksum": "bba534293d7f39b157815514661e52546ff7481e592782d84f29994acf4c9d80",
       "source": "https://github.com/blitzrecomp/newblitz"
     },
     {

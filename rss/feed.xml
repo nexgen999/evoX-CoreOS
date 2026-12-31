@@ -5,528 +5,6 @@
     <link>https://nexgen999.github.io/evoX-CoreOS</link>
     <description>Flux RSS global de toutes les mises à jour du store PS5</description>
     <item>
-      <title>[Payloads] Ps5-Custom-Tool-Manager- Vcustom</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_themes-avatars/PS5-Custom-Tool-Manager-/Custom/PS5-Custom-Tool-Manager-_vCustom.elf</link>
-      <description>Custom manager tool for PS5 personalization.</description>
-      <pubDate>Custom</pubDate>
-    </item>
-    <item>
-      <title>[Payloads] Ps5-Wallpaper-Modd V1.0</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_themes-avatars/ps5-wallpaper-modd/v1.0/ps5-wallpaper-modd_v1.0.elf</link>
-      <description>Wallpaper modification utility for PS5.</description>
-      <pubDate>v1.0</pubDate>
-    </item>
-    <item>
-      <title>[Payloads] Savemnt-Offset-Dumper V1.0.0</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_saves/savemnt-offset-dumper/1.0.0/savemnt-offset-dumper_v1.0.0.elf</link>
-      <description>Offset dumper for save mounting utilities.</description>
-      <pubDate>1.0.0</pubDate>
-    </item>
-    <item>
-      <title>[Payloads] Cheatrunner V0.18</title>
-      <link/>
-      <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
-      <pubDate>CheatRunner</pubDate>
-    </item>
-    <item>
-      <title>[Payloads] Common Fps Ps5 V1.2.6</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/PS5_Overlay/Common-FPS-for-PS5/v1.2.6/Common_FPS_PS5_v1.2.6.elf</link>
-      <description>A lightweight, open-source real-time FPS counter for PlayStation 5.</description>
-      <pubDate>v1.2.6</pubDate>
-    </item>
-    <item>
-      <title>[Payloads] Ps5-Overlay-Kus V1.0.19</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/PS5_Overlay/ps5-new-overlay/v1.0.19/ps5-overlay-kus_v1.0.19.elf</link>
-      <description>A lightweight, standalone hardware monitoring overlay for jailbroken PlayStation 5 consoles (FW 1.xx - 10.xx+).</description>
-      <pubDate>v1.0.19</pubDate>
-    </item>
-    <item>
-      <title>[Payloads] Overlay Payload</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/PS5_Overlay/ps5-new-overlay/v1.0.19/overlay_payload.elf</link>
-      <description>A lightweight, standalone hardware monitoring overlay for jailbroken PlayStation 5 consoles (FW 1.xx - 10.xx+).</description>
-      <pubDate>v1.0.19</pubDate>
-    </item>
-    <item>
-      <title>[Payloads] Ps5-Game-Compressor V1.0.4</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_game_dump/PS5-Game-Compressor/v1.0.4/PS5-Game-Compressor_v1.0.4.elf</link>
-      <description>Tool to compress PS5 games.</description>
-      <pubDate>v1.0.4</pubDate>
-    </item>
-    <item>
-      <title>[Payloads] Ps5-App-Dumper V2.10</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_game_dump/ps5-app-dumper/v2.10/ps5-app-dumper_v2.10.elf</link>
-      <description>PS5 App Dumper payload.</description>
-      <pubDate>v2.10</pubDate>
-    </item>
-    <item>
-      <title>[Payloads] Shadowmountplus</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_game_dump/ShadowMountPlus/1.17beta13b/shadowmountplus.elf</link>
-      <description>ShadowMountPlus payload for game mounting.</description>
-      <pubDate>1.17beta13b</pubDate>
-    </item>
-    <item>
-      <title>[Payloads] Backpork V0.1</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_game_dump/BackPork/0.1/BackPork_v0.1.elf</link>
-      <description>BackPork PS5 tool.</description>
-      <pubDate>0.1</pubDate>
-    </item>
-    <item>
-      <title>[Payloads] Apr Emu Updater V2.0.6</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_game_dump/apr-emu-updater/v2.0.6/apr_emu_updater_v2.0.6.elf</link>
-      <description>APR Emu Updater must always be loaded.</description>
-      <pubDate>v2.0.6</pubDate>
-    </item>
-    <item>
-      <title>[Payloads] Ps5-Game-Compressor Fork V1.1.1</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_game_dump/PS5-Game-Compressor_fork/v1.1.1/PS5-Game-Compressor_fork_v1.1.1.elf</link>
-      <description>Fork Tool to compress PS5 games.</description>
-      <pubDate>v1.1.1</pubDate>
-    </item>
-    <item>
-      <title>[Payloads] Actremotelink Pin Notify V2.0</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/PS5_Remote/ActRemoteLink-13.x/v2.0/actremotelink_pin_notify_v2.0.elf</link>
-      <description>ActRemoteLink is a set of payloads and utilities for PS5 jailbreak workflows focused on offline activation of a local account and Remote Play</description>
-      <pubDate>v2.0</pubDate>
-    </item>
-    <item>
-      <title>[Payloads] Actremotelink Agent V2.0</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/PS5_Remote/ActRemoteLink-13.x/v2.0/actremotelink_agent_v2.0.elf</link>
-      <description>ActRemoteLink is a set of payloads and utilities for PS5 jailbreak workflows focused on offline activation of a local account and Remote Play</description>
-      <pubDate>v2.0</pubDate>
-    </item>
-    <item>
-      <title>[Payloads] A53-Kstuff-Shadowmountplus-3In1</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/PS5_Beta/A53-Kstuff-ShadowMountPlus-3in1_SoNic-AIO_Experimental/Source-Fixe/A53-Kstuff-ShadowMountPlus-3in1.elf</link>
-      <description>Experimental AIO by SoNic credit to EchoStrech DrakMor</description>
-      <pubDate>Source-Fixe</pubDate>
-    </item>
-    <item>
-      <title>[Payloads] A53-Kstuff-Smp</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/PS5_Beta/A53-kstuff-SMP_SoNic-AIO_Experimental/Source-Fixe/A53-kstuff-SMP.elf</link>
-      <description>Experimental AIO by SoNic credit to EchoStrech DrakMor</description>
-      <pubDate>Source-Fixe</pubDate>
-    </item>
-    <item>
-      <title>[Payloads] Kstuff-Ng V1.00</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/PS5_Beta/Kstuff-NG_EchoStrech_Experimental/Source-Fixe/Kstuff-NG_v1.00.elf</link>
-      <description>Experimental Kstuff NG</description>
-      <pubDate>Source-Fixe</pubDate>
-    </item>
-    <item>
-      <title>[Payloads] Kstuff-1.13-Fpkg-Dr-Test5</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/PS5_Beta/kstuff_Drakmor_Experimental/Source-Fixe/kstuff-1.13-fpkg-dr-test5.elf</link>
-      <description>Experimental Kstuff DrakMor - kstuff-1.13-fpkg-dr-test3</description>
-      <pubDate>Source-Fixe</pubDate>
-    </item>
-    <item>
-      <title>[Payloads] A53 Ppr Install 1140 20.09</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/PS5_Beta/A53_1.00-11.40_Experimental_KS-D/Source-Fixe/a53_ppr_install_1140_20.09.elf</link>
-      <description>a53_ppr_install_1140_20.09.elf - support 1.00-11.40</description>
-      <pubDate>Source-Fixe</pubDate>
-    </item>
-    <item>
-      <title>[Payloads] A53 Ppr Install 1160 20.09</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/PS5_Beta/A53_11.60_only_Experimental_KS-D/Source-Fixe/a53_ppr_install_1160_20.09.elf</link>
-      <description>a53_ppr_install_1160_20.09.elf - 11.60 only</description>
-      <pubDate>Source-Fixe</pubDate>
-    </item>
-    <item>
-      <title>[Payloads] Bfplayer-Standalone</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_video_player/BFplayer-standalone/v0.1.0-alpha.44/bfplayer-standalone.elf</link>
-      <description>BFplayer is a native media library and player for jailbroken PlayStation 5 consoles.</description>
-      <pubDate>v0.1.0-alpha.44</pubDate>
-    </item>
-    <item>
-      <title>[Payloads] Prosperoplayer V1.0</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_video_player/ProsperoPlayer/v1.0/ProsperoPlayer_v1.0.elf</link>
-      <description>A homebrew media player for jailbroken PS5.</description>
-      <pubDate>v1.0</pubDate>
-    </item>
-    <item>
-      <title>[Payloads] Svtplay V0.3</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_video_player/svtplay/v0.3/svtplay_v0.3.elf</link>
-      <description>This is an unofficial 10-foot UI for SVT Play, the Swedish public service television broadcaster.</description>
-      <pubDate>v0.3</pubDate>
-    </item>
-    <item>
-      <title>[Payloads] Ps-Play V2.1</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_video_player/PS-Play/2.1/PS-Play_v2.1.elf</link>
-      <description>All-in-one media hub for jailbroken PlayStation 5</description>
-      <pubDate>2.1</pubDate>
-    </item>
-    <item>
-      <title>[Payloads] Fgg-Playpods-Gui V0.1.5</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_audio_utility/FGG-PlayPods-GUI/v0.1.5/FGG-PlayPods-GUI_v0.1.5.elf</link>
-      <description>AudioBridge GUI PS5 Bluetooth A2DP Web GUI, based on FGG-PlayPods by FathiGhanem.</description>
-      <pubDate>v0.1.5</pubDate>
-    </item>
-    <item>
-      <title>[Payloads] Fgg-Playpods V1.0</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_audio_utility/FGG-PlayPods/1.0/FGG-PlayPods_v1.0.elf</link>
-      <description>Hear your PlayStation 5 on an ordinary Bluetooth headset.</description>
-      <pubDate>1.0</pubDate>
-    </item>
-    <item>
-      <title>[Payloads] Ps5Shopappkg-Dpi</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_freeshop/ps5shopappkg-dpi/Source-Fixe/ps5shopappkg-dpi.elf</link>
-      <description>You need PS5-SHOP-APPKG.pkg DPI port 9040.</description>
-      <pubDate>Source-Fixe</pubDate>
-    </item>
-    <item>
-      <title>[Payloads] Ps5Library-Agent</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_freeshop/PS5Library/v0.2.109/ps5library-agent.elf</link>
-      <description>You need PS5Library.pkg.</description>
-      <pubDate>v0.2.109</pubDate>
-    </item>
-    <item>
-      <title>[Payloads] Orbit Store</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_freeshop/orbit-store-ps5/v1.9.7/orbit_store.elf</link>
-      <description>A modern, no-BS download manager for PS5.</description>
-      <pubDate>v1.9.7</pubDate>
-    </item>
-    <item>
-      <title>[Payloads] Webkit-Autoloader-Installer V0.9.1</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5-webkit-autoloader/ps5-webkit-autoloader/v0.9.1/webkit-autoloader-installer_v0.9.1.elf</link>
-      <description>Installs WebKit Autoloader on homescreen for firmwares 9.00-12.00.</description>
-      <pubDate>v0.9.1</pubDate>
-    </item>
-    <item>
-      <title>[Payloads] Host-Psm-Poop2Jb-V1.2.0-Instala-Onionhen V1.2.0</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5-webkit-autoloader/Host-PSM_pooP2JB/v1.2.0/Host-PSM-pooP2JB-v1.2.0-instala-onionhen_v1.2.0.elf</link>
-      <description>Host-PSM pooP2JB.</description>
-      <pubDate>v1.2.0</pubDate>
-    </item>
-    <item>
-      <title>[Payloads] Host-Psm-Poop2Jb-V1.2.0-Instala-Onionhen-En V1.2.0</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5-webkit-autoloader/Host-PSM_pooP2JB/v1.2.0/Host-PSM-pooP2JB-v1.2.0-instala-onionhen-en_v1.2.0.elf</link>
-      <description>Host-PSM pooP2JB.</description>
-      <pubDate>v1.2.0</pubDate>
-    </item>
-    <item>
-      <title>[Payloads] Host-Psm-Poop2Jb-V1.2.0-Instala-Pldmgr V1.2.0</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5-webkit-autoloader/Host-PSM_pooP2JB/v1.2.0/Host-PSM-pooP2JB-v1.2.0-instala-pldmgr_v1.2.0.elf</link>
-      <description>Host-PSM pooP2JB.</description>
-      <pubDate>v1.2.0</pubDate>
-    </item>
-    <item>
-      <title>[Payloads] Host-Psm-Poop2Jb-V1.2.0-Instala-Pldmgr-En V1.2.0</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5-webkit-autoloader/Host-PSM_pooP2JB/v1.2.0/Host-PSM-pooP2JB-v1.2.0-instala-pldmgr-en_v1.2.0.elf</link>
-      <description>Host-PSM pooP2JB.</description>
-      <pubDate>v1.2.0</pubDate>
-    </item>
-    <item>
-      <title>[Payloads] Zftpd-Ps5-V1.9.0</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_server/zftpd/v1.9.0/zftpd-ps5-v1.9.0.elf</link>
-      <description>FTP server payload for PS5. Port: 21</description>
-      <pubDate>v1.9.0</pubDate>
-    </item>
-    <item>
-      <title>[Payloads] Zftpd-Ps5-Zhttp-V1.9.0</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_server/zftpd/v1.9.0/zftpd-ps5-zhttp-v1.9.0.elf</link>
-      <description>FTP server payload for PS5. Port: 21</description>
-      <pubDate>v1.9.0</pubDate>
-    </item>
-    <item>
-      <title>[Payloads] Elfldr V0.28</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_server/elfldr/v0.28/elfldr_v0.28.elf</link>
-      <description>ELF Loader utility. Port: 9020 / 9021</description>
-      <pubDate>v0.28</pubDate>
-    </item>
-    <item>
-      <title>[Payloads] Ftpsrv Ps5-Payload V0.23</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_server/ftpsrv_ps5-payload/v0.23/ftpsrv_ps5-payload_v0.23.elf</link>
-      <description>FTP server background daemon. Port: 21</description>
-      <pubDate>v0.23</pubDate>
-    </item>
-    <item>
-      <title>[Payloads] Websrv V0.34</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_server/websrv/v0.34/websrv_v0.34.elf</link>
-      <description>HTTP Web server payload. Port: 8080</description>
-      <pubDate>v0.34</pubDate>
-    </item>
-    <item>
-      <title>[Payloads] Gdbsrv V0.9</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_server/gdbsrv/v0.9/gdbsrv_v0.9.elf</link>
-      <description>GDB Debugger server payload. Port: 1234</description>
-      <pubDate>v0.9</pubDate>
-    </item>
-    <item>
-      <title>[Payloads] Klogsrv V0.9</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_server/klogsrv/v0.9/klogsrv_v0.9.elf</link>
-      <description>Kernel log server daemon. Port: 3232</description>
-      <pubDate>v0.9</pubDate>
-    </item>
-    <item>
-      <title>[Payloads] Ftpsrv Drakmor V1.16.1-Ng</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_server/ftpsrv_drakmor/1.16.1-ng/ftpsrv_drakmor_v1.16.1-ng.elf</link>
-      <description>Drakmor</description>
-      <pubDate>1.16.1-ng</pubDate>
-    </item>
-    <item>
-      <title>[Payloads] Ps5-Ezremote-Client V2.26</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_server/ps5-ezremote-client/2.26/ps5-ezremote-client_v2.26.elf</link>
-      <description>Easy remote client application for PS5.</description>
-      <pubDate>2.26</pubDate>
-    </item>
-    <item>
-      <title>[Payloads] Ps5-Ezremote-Server V1.13</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_server/ps5-ezremote-server/1.13/ps5-ezremote-server_v1.13.elf</link>
-      <description>Easy remote server component. Port: 8080</description>
-      <pubDate>1.13</pubDate>
-    </item>
-    <item>
-      <title>[Payloads] Ps5Upload V9.5.1</title>
-      <link/>
-      <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
-      <pubDate>ps5upload</pubDate>
-    </item>
-    <item>
-      <title>[Payloads] Airpsx V0.19</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_server/airpsx/0.19/airpsx_v0.19.elf</link>
-      <description>AirPSX server tool for PS5 ecosystem.</description>
-      <pubDate>0.19</pubDate>
-    </item>
-    <item>
-      <title>[Payloads] Nanodns V0.4A</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_dns/nanoDNS/0.4a/nanoDNS_v0.4a.elf</link>
-      <description>Un serveur DNS ultra-léger et rapide idéal pour rediriger les requêtes de la console vers votre hôte local d</description>
-      <pubDate>0.4a</pubDate>
-    </item>
-    <item>
-      <title>[Payloads] Chukei Dns V0.9.0</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_dns/Chukei_DNS/0.9.0/Chukei_DNS_v0.9.0.elf</link>
-      <description>Serveur DNS de redirection d</description>
-      <pubDate>0.9.0</pubDate>
-    </item>
-    <item>
-      <title>[Payloads] Ps5Debug-Ng V1.3.5</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_sdk_debug/ps5debug-NG/1.3.5/ps5debug-NG_v1.3.5.elf</link>
-      <description>Next generation debugger payload for PS5.</description>
-      <pubDate>1.3.5</pubDate>
-    </item>
-    <item>
-      <title>[Payloads] Ps5-Fw-Spoof</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_sdk_debug/ps5-fw-spoof/26616621599/ps5-fw-spoof.elf</link>
-      <description>Firmware spoofer utility for PS5.</description>
-      <pubDate>26616621599</pubDate>
-    </item>
-    <item>
-      <title>[Payloads] Ps5-Self-Pager-Game</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_sdk_debug/ps5-self-pager/v1.2/ps5-self-pager-game.elf</link>
-      <description>SELF pager payload tool.</description>
-      <pubDate>v1.2</pubDate>
-    </item>
-    <item>
-      <title>[Payloads] Ps5-Self-Pager-System-Common-Lib</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_sdk_debug/ps5-self-pager/v1.2/ps5-self-pager-system-common-lib.elf</link>
-      <description>SELF pager payload tool.</description>
-      <pubDate>v1.2</pubDate>
-    </item>
-    <item>
-      <title>[Payloads] Ps5-Self-Pager-Full-System</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_sdk_debug/ps5-self-pager/v1.2/ps5-self-pager-full-system.elf</link>
-      <description>SELF pager payload tool.</description>
-      <pubDate>v1.2</pubDate>
-    </item>
-    <item>
-      <title>[Payloads] Ps5-Self-Pager-Shellcore</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_sdk_debug/ps5-self-pager/v1.2/ps5-self-pager-shellcore.elf</link>
-      <description>SELF pager payload tool.</description>
-      <pubDate>v1.2</pubDate>
-    </item>
-    <item>
-      <title>[Payloads] Ps5-Self-Decrypter-Shellcore</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_sdk_debug/PS5-SELF-Decrypter/v0.5.2/ps5-self-decrypter-shellcore.elf</link>
-      <description>SELF decrypter tool for PS5 binaries.</description>
-      <pubDate>v0.5.2</pubDate>
-    </item>
-    <item>
-      <title>[Payloads] Ps5-Self-Decrypter-System-Common-Lib</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_sdk_debug/PS5-SELF-Decrypter/v0.5.2/ps5-self-decrypter-system-common-lib.elf</link>
-      <description>SELF decrypter tool for PS5 binaries.</description>
-      <pubDate>v0.5.2</pubDate>
-    </item>
-    <item>
-      <title>[Payloads] Ps5-Self-Decrypter-Full-System</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_sdk_debug/PS5-SELF-Decrypter/v0.5.2/ps5-self-decrypter-full-system.elf</link>
-      <description>SELF decrypter tool for PS5 binaries.</description>
-      <pubDate>v0.5.2</pubDate>
-    </item>
-    <item>
-      <title>[Payloads] Ps5-Self-Decrypter-Game</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_sdk_debug/PS5-SELF-Decrypter/v0.5.2/ps5-self-decrypter-game.elf</link>
-      <description>SELF decrypter tool for PS5 binaries.</description>
-      <pubDate>v0.5.2</pubDate>
-    </item>
-    <item>
-      <title>[Payloads] Ps5-Remoteplay-Get-Pin V0.1.1</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_sdk_debug/ps5-remoteplay-get-pin/v0.1.1/ps5-remoteplay-get-pin_v0.1.1.elf</link>
-      <description>Utility to get Remote Play PIN.</description>
-      <pubDate>v0.1.1</pubDate>
-    </item>
-    <item>
-      <title>[Payloads] Memdbg Vnightly-20261112-G6E31144</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_sdk_debug/MemDBG/nightly-20261112-g6e31144/MemDBG_vnightly-20261112-g6e31144.elf</link>
-      <description>Memory debugging and inspection suite.</description>
-      <pubDate>nightly-20261112-g6e31144</pubDate>
-    </item>
-    <item>
-      <title>[Payloads] Ps5-Hwinfo V0.1</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_sdk_debug/ps5-hwinfo/0.1/ps5-hwinfo_v0.1.elf</link>
-      <description>PS5 payload for collecting hardware and runtime telemetry.</description>
-      <pubDate>0.1</pubDate>
-    </item>
-    <item>
-      <title>[Payloads] Poords4-Stop V0.3.0</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_pad_utility/PoorDS4/v0.3.0/PoorDS4-stop_v0.3.0.elf</link>
-      <description>PoorDS4 lets a wireless DualShock 4 paired with a jailbroken PS5.</description>
-      <pubDate>v0.3.0</pubDate>
-    </item>
-    <item>
-      <title>[Payloads] Poords4-Status V0.3.0</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_pad_utility/PoorDS4/v0.3.0/PoorDS4-status_v0.3.0.elf</link>
-      <description>PoorDS4 lets a wireless DualShock 4 paired with a jailbroken PS5.</description>
-      <pubDate>v0.3.0</pubDate>
-    </item>
-    <item>
-      <title>[Payloads] Poords4 V0.3.0</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_pad_utility/PoorDS4/v0.3.0/PoorDS4_v0.3.0.elf</link>
-      <description>PoorDS4 lets a wireless DualShock 4 paired with a jailbroken PS5.</description>
-      <pubDate>v0.3.0</pubDate>
-    </item>
-    <item>
-      <title>[Payloads] Omnipad-Ps5 V1.0.4-Hotfix1</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_pad_utility/OmniPad-PS5/v1.0.4-hotfix1/OmniPad-PS5_v1.0.4-hotfix1.elf</link>
-      <description>Universal controller engine and Web Dashboard for PlayStation 5 (FW 7.00 - 13.60).</description>
-      <pubDate>v1.0.4-hotfix1</pubDate>
-    </item>
-    <item>
-      <title>[Payloads] Fgg-Xsense V1.1</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_pad_utility/FGG-XSense/1.1/FGG-XSense_v1.1.elf</link>
-      <description>Use an Xbox controller on a jailbroken PlayStation 5.</description>
-      <pubDate>1.1</pubDate>
-    </item>
-    <item>
-      <title>[Payloads] Ghost-Toothapi</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_pad_utility/ghost-toothAPI/Source-Fixe/ghost-toothAPI.elf</link>
-      <description>ghost-toothAPI.</description>
-      <pubDate>Source-Fixe</pubDate>
-    </item>
-    <item>
-      <title>[Payloads] Pad2C V2.2.0</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_pad_utility/pad2c/v2.2.0/pad2c_v2.2.0.elf</link>
-      <description>Use the 8BitDo Ultimate 2C Wireless controller on a jailbroken PS5 as a second DualSense, through its 2.4G USB dongle - no Bluetooth.</description>
-      <pubDate>v2.2.0</pubDate>
-    </item>
-    <item>
-      <title>[Payloads] Anypad-Ps5 V0.6.0</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_pad_utility/Any-Pad-ps5/Source-Fixe/AnyPad-PS5_v0.6.0.elf</link>
-      <description>Connect your Bluetooth controllers to your PS5 console.</description>
-      <pubDate>Source-Fixe</pubDate>
-    </item>
-    <item>
-      <title>[Payloads] Snes9Xps5 V2.9</title>
-      <link/>
-      <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
-      <pubDate>snes9xPS5</pubDate>
-    </item>
-    <item>
-      <title>[Payloads] Genplusgxps5 V2.6.0</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_emulator/genplusgxPS5/v2.6.0/genplusgxPS5_v2.6.0.elf</link>
-      <description>Port of Genesis-Plus-GX for PS55</description>
-      <pubDate>v2.6.0</pubDate>
-    </item>
-    <item>
-      <title>[Payloads] Ps5-Romm V1.5.1</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_emulator/ps5-romm/v1.5.1/ps5-romm_v1.5.1.elf</link>
-      <description>ps5-romm for ps5</description>
-      <pubDate>v1.5.1</pubDate>
-    </item>
-    <item>
-      <title>[Payloads] Fbneo-Ps5 V2.7</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_emulator/fbneo-ps5/v2.7/fbneo-ps5_v2.7.elf</link>
-      <description>FBNeo for ps5</description>
-      <pubDate>v2.7</pubDate>
-    </item>
-    <item>
-      <title>[Payloads] Phu-Sandbox.Exit V1.0</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_emulator/PHU-Sandbox.Exit/Source-Fixe/PHU-Sandbox.Exit_v1.0.elf</link>
-      <description>addon for Markus-PHU Emupack</description>
-      <pubDate>Source-Fixe</pubDate>
-    </item>
-    <item>
-      <title>[Payloads] Pkg-Manager V1.5.2</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_pkg_tool/ps5-pkg-manager/v1.5.2/pkg-manager_v1.5.2.elf</link>
-      <description>A clean and intuitive package manager for PlayStation 5</description>
-      <pubDate>v1.5.2</pubDate>
-    </item>
-    <item>
-      <title>[Payloads] Ps5-Fan-Control V0.3</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_fan/ps5-fan-control/v0.3/ps5-fan-control_v0.3.elf</link>
-      <description>Small PS5 daemon payload ELF that sets the system fan temperature.</description>
-      <pubDate>v0.3</pubDate>
-    </item>
-    <item>
-      <title>[Payloads] Fan Target 75C V0.1</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_fan/fan_target/0.1/fan_target_75c_v0.1.elf</link>
-      <description>fan_target keeps the PS5 fan controller at a selected target temperature while leaving the console</description>
-      <pubDate>0.1</pubDate>
-    </item>
-    <item>
-      <title>[Payloads] Fan Target 85C V0.1</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_fan/fan_target/0.1/fan_target_85c_v0.1.elf</link>
-      <description>fan_target keeps the PS5 fan controller at a selected target temperature while leaving the console</description>
-      <pubDate>0.1</pubDate>
-    </item>
-    <item>
-      <title>[Payloads] Fan Target V0.1</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_fan/fan_target/0.1/fan_target_v0.1.elf</link>
-      <description>fan_target keeps the PS5 fan controller at a selected target temperature while leaving the console</description>
-      <pubDate>0.1</pubDate>
-    </item>
-    <item>
-      <title>[Payloads] Fan Target 65C V0.1</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_fan/fan_target/0.1/fan_target_65c_v0.1.elf</link>
-      <description>fan_target keeps the PS5 fan controller at a selected target temperature while leaving the console</description>
-      <pubDate>0.1</pubDate>
-    </item>
-    <item>
-      <title>[Payloads] Fan Target 80C V0.1</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_fan/fan_target/0.1/fan_target_80c_v0.1.elf</link>
-      <description>fan_target keeps the PS5 fan controller at a selected target temperature while leaving the console</description>
-      <pubDate>0.1</pubDate>
-    </item>
-    <item>
-      <title>[Payloads] Fan Target 70C V0.1</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_fan/fan_target/0.1/fan_target_70c_v0.1.elf</link>
-      <description>fan_target keeps the PS5 fan controller at a selected target temperature while leaving the console</description>
-      <pubDate>0.1</pubDate>
-    </item>
-    <item>
-      <title>[Payloads] Kstuff Echostretch V1.6.7</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_kstuff/kstuff_EchoStretch/v1.6.7/kstuff_EchoStretch_v1.6.7.elf</link>
-      <description>Fnd Kstuff payload for PS5.</description>
-      <pubDate>v1.6.7</pubDate>
-    </item>
-    <item>
-      <title>[Payloads] Kstuff-Lite Echostretch V1.11</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_kstuff/kstuff-lite_EchoStretch/v1.11/kstuff-lite_EchoStretch_v1.11.elf</link>
-      <description>Lightweight version of kstuff.</description>
-      <pubDate>v1.11</pubDate>
-    </item>
-    <item>
-      <title>[Payloads] Kstuff-Lite Drakmor V1.2-Dr-Test2</title>
-      <link/>
-      <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
-      <pubDate>kstuff-lite_drakmor</pubDate>
-    </item>
-    <item>
-      <title>[Payloads] Kstuff-A53 Sonic Vkstuffbackport</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_kstuff/kstuff-a53_SoNic/kstuffbackport/kstuff-a53_SoNic_vkstuffbackport.elf</link>
-      <description>SoNic variant of kstuff-a53.</description>
-      <pubDate>kstuff+backport</pubDate>
-    </item>
-    <item>
       <title>[Payloads] Bfpilot V0.5.2</title>
       <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_file_explorer/BFpilot/v0.5.2/BFpilot_v0.5.2.elf</link>
       <description>BFpilot is a lightweight PS5 payload that serves a browser-based file manager.</description>
@@ -539,14 +17,14 @@
       <pubDate>Source-Fixe</pubDate>
     </item>
     <item>
-      <title>[Payloads] Web-File-Mgr-V1.19</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_file_explorer/ps5-web-file-manager/v1.19/web-file-mgr-v1.19.elf</link>
+      <title>[Payloads] Wfm-7Zip-Helper</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_file_explorer/ps5-web-file-manager/v1.19/wfm-7zip-helper.elf</link>
       <description>PS5 Web File Manager http://your-ps5-ip:8888.</description>
       <pubDate>v1.19</pubDate>
     </item>
     <item>
-      <title>[Payloads] Wfm-7Zip-Helper</title>
-      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_file_explorer/ps5-web-file-manager/v1.19/wfm-7zip-helper.elf</link>
+      <title>[Payloads] Web-File-Mgr-V1.19</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_file_explorer/ps5-web-file-manager/v1.19/web-file-mgr-v1.19.elf</link>
       <description>PS5 Web File Manager http://your-ps5-ip:8888.</description>
       <pubDate>v1.19</pubDate>
     </item>
@@ -647,10 +125,532 @@
       <pubDate>v1.4.0</pubDate>
     </item>
     <item>
+      <title>[Payloads] Ps5-Game-Compressor V1.0.4</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_game_dump/PS5-Game-Compressor/v1.0.4/PS5-Game-Compressor_v1.0.4.elf</link>
+      <description>Tool to compress PS5 games.</description>
+      <pubDate>v1.0.4</pubDate>
+    </item>
+    <item>
+      <title>[Payloads] Ps5-App-Dumper V2.10</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_game_dump/ps5-app-dumper/v2.10/ps5-app-dumper_v2.10.elf</link>
+      <description>PS5 App Dumper payload.</description>
+      <pubDate>v2.10</pubDate>
+    </item>
+    <item>
+      <title>[Payloads] Shadowmountplus</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_game_dump/ShadowMountPlus/1.17beta13b/shadowmountplus.elf</link>
+      <description>ShadowMountPlus payload for game mounting.</description>
+      <pubDate>1.17beta13b</pubDate>
+    </item>
+    <item>
+      <title>[Payloads] Backpork V0.1</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_game_dump/BackPork/0.1/BackPork_v0.1.elf</link>
+      <description>BackPork PS5 tool.</description>
+      <pubDate>0.1</pubDate>
+    </item>
+    <item>
+      <title>[Payloads] Apr Emu Updater V2.0.6</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_game_dump/apr-emu-updater/v2.0.6/apr_emu_updater_v2.0.6.elf</link>
+      <description>APR Emu Updater must always be loaded.</description>
+      <pubDate>v2.0.6</pubDate>
+    </item>
+    <item>
+      <title>[Payloads] Ps5-Game-Compressor Fork V1.1.1</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_game_dump/PS5-Game-Compressor_fork/v1.1.1/PS5-Game-Compressor_fork_v1.1.1.elf</link>
+      <description>Fork Tool to compress PS5 games.</description>
+      <pubDate>v1.1.1</pubDate>
+    </item>
+    <item>
+      <title>[Payloads] Cheatrunner V0.18</title>
+      <link/>
+      <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
+      <pubDate>CheatRunner</pubDate>
+    </item>
+    <item>
+      <title>[Payloads] Kstuff Echostretch V1.6.7</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_kstuff/kstuff_EchoStretch/v1.6.7/kstuff_EchoStretch_v1.6.7.elf</link>
+      <description>Fnd Kstuff payload for PS5.</description>
+      <pubDate>v1.6.7</pubDate>
+    </item>
+    <item>
+      <title>[Payloads] Kstuff-Lite Echostretch V1.11</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_kstuff/kstuff-lite_EchoStretch/v1.11/kstuff-lite_EchoStretch_v1.11.elf</link>
+      <description>Lightweight version of kstuff.</description>
+      <pubDate>v1.11</pubDate>
+    </item>
+    <item>
+      <title>[Payloads] Kstuff-Lite Drakmor V1.2-Dr-Test2</title>
+      <link/>
+      <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
+      <pubDate>kstuff-lite_drakmor</pubDate>
+    </item>
+    <item>
+      <title>[Payloads] Kstuff-A53 Sonic Vkstuffbackport</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_kstuff/kstuff-a53_SoNic/kstuffbackport/kstuff-a53_SoNic_vkstuffbackport.elf</link>
+      <description>SoNic variant of kstuff-a53.</description>
+      <pubDate>kstuff+backport</pubDate>
+    </item>
+    <item>
+      <title>[Payloads] Fgg-Playpods-Gui V0.1.5</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_audio_utility/FGG-PlayPods-GUI/v0.1.5/FGG-PlayPods-GUI_v0.1.5.elf</link>
+      <description>AudioBridge GUI PS5 Bluetooth A2DP Web GUI, based on FGG-PlayPods by FathiGhanem.</description>
+      <pubDate>v0.1.5</pubDate>
+    </item>
+    <item>
+      <title>[Payloads] Fgg-Playpods V1.0</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_audio_utility/FGG-PlayPods/1.0/FGG-PlayPods_v1.0.elf</link>
+      <description>Hear your PlayStation 5 on an ordinary Bluetooth headset.</description>
+      <pubDate>1.0</pubDate>
+    </item>
+    <item>
+      <title>[Payloads] Ps5Debug-Ng V1.3.5</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_sdk_debug/ps5debug-NG/1.3.5/ps5debug-NG_v1.3.5.elf</link>
+      <description>Next generation debugger payload for PS5.</description>
+      <pubDate>1.3.5</pubDate>
+    </item>
+    <item>
+      <title>[Payloads] Ps5-Fw-Spoof</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_sdk_debug/ps5-fw-spoof/26616621599/ps5-fw-spoof.elf</link>
+      <description>Firmware spoofer utility for PS5.</description>
+      <pubDate>26616621599</pubDate>
+    </item>
+    <item>
+      <title>[Payloads] Ps5-Self-Pager-Full-System</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_sdk_debug/ps5-self-pager/v1.2/ps5-self-pager-full-system.elf</link>
+      <description>SELF pager payload tool.</description>
+      <pubDate>v1.2</pubDate>
+    </item>
+    <item>
+      <title>[Payloads] Ps5-Self-Pager-System-Common-Lib</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_sdk_debug/ps5-self-pager/v1.2/ps5-self-pager-system-common-lib.elf</link>
+      <description>SELF pager payload tool.</description>
+      <pubDate>v1.2</pubDate>
+    </item>
+    <item>
+      <title>[Payloads] Ps5-Self-Pager-Shellcore</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_sdk_debug/ps5-self-pager/v1.2/ps5-self-pager-shellcore.elf</link>
+      <description>SELF pager payload tool.</description>
+      <pubDate>v1.2</pubDate>
+    </item>
+    <item>
+      <title>[Payloads] Ps5-Self-Pager-Game</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_sdk_debug/ps5-self-pager/v1.2/ps5-self-pager-game.elf</link>
+      <description>SELF pager payload tool.</description>
+      <pubDate>v1.2</pubDate>
+    </item>
+    <item>
+      <title>[Payloads] Ps5-Self-Decrypter-Full-System</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_sdk_debug/PS5-SELF-Decrypter/v0.5.2/ps5-self-decrypter-full-system.elf</link>
+      <description>SELF decrypter tool for PS5 binaries.</description>
+      <pubDate>v0.5.2</pubDate>
+    </item>
+    <item>
+      <title>[Payloads] Ps5-Self-Decrypter-Shellcore</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_sdk_debug/PS5-SELF-Decrypter/v0.5.2/ps5-self-decrypter-shellcore.elf</link>
+      <description>SELF decrypter tool for PS5 binaries.</description>
+      <pubDate>v0.5.2</pubDate>
+    </item>
+    <item>
+      <title>[Payloads] Ps5-Self-Decrypter-Game</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_sdk_debug/PS5-SELF-Decrypter/v0.5.2/ps5-self-decrypter-game.elf</link>
+      <description>SELF decrypter tool for PS5 binaries.</description>
+      <pubDate>v0.5.2</pubDate>
+    </item>
+    <item>
+      <title>[Payloads] Ps5-Self-Decrypter-System-Common-Lib</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_sdk_debug/PS5-SELF-Decrypter/v0.5.2/ps5-self-decrypter-system-common-lib.elf</link>
+      <description>SELF decrypter tool for PS5 binaries.</description>
+      <pubDate>v0.5.2</pubDate>
+    </item>
+    <item>
+      <title>[Payloads] Ps5-Remoteplay-Get-Pin V0.1.1</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_sdk_debug/ps5-remoteplay-get-pin/v0.1.1/ps5-remoteplay-get-pin_v0.1.1.elf</link>
+      <description>Utility to get Remote Play PIN.</description>
+      <pubDate>v0.1.1</pubDate>
+    </item>
+    <item>
+      <title>[Payloads] Memdbg Vnightly-20261112-G6E31144</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_sdk_debug/MemDBG/nightly-20261112-g6e31144/MemDBG_vnightly-20261112-g6e31144.elf</link>
+      <description>Memory debugging and inspection suite.</description>
+      <pubDate>nightly-20261112-g6e31144</pubDate>
+    </item>
+    <item>
+      <title>[Payloads] Ps5-Hwinfo V0.1</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_sdk_debug/ps5-hwinfo/0.1/ps5-hwinfo_v0.1.elf</link>
+      <description>PS5 payload for collecting hardware and runtime telemetry.</description>
+      <pubDate>0.1</pubDate>
+    </item>
+    <item>
+      <title>[Payloads] Zftpd-Ps5-V1.9.0</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_server/zftpd/v1.9.0/zftpd-ps5-v1.9.0.elf</link>
+      <description>FTP server payload for PS5. Port: 21</description>
+      <pubDate>v1.9.0</pubDate>
+    </item>
+    <item>
+      <title>[Payloads] Zftpd-Ps5-Zhttp-V1.9.0</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_server/zftpd/v1.9.0/zftpd-ps5-zhttp-v1.9.0.elf</link>
+      <description>FTP server payload for PS5. Port: 21</description>
+      <pubDate>v1.9.0</pubDate>
+    </item>
+    <item>
+      <title>[Payloads] Elfldr V0.28</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_server/elfldr/v0.28/elfldr_v0.28.elf</link>
+      <description>ELF Loader utility. Port: 9020 / 9021</description>
+      <pubDate>v0.28</pubDate>
+    </item>
+    <item>
+      <title>[Payloads] Ftpsrv Ps5-Payload V0.23</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_server/ftpsrv_ps5-payload/v0.23/ftpsrv_ps5-payload_v0.23.elf</link>
+      <description>FTP server background daemon. Port: 21</description>
+      <pubDate>v0.23</pubDate>
+    </item>
+    <item>
+      <title>[Payloads] Websrv V0.34</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_server/websrv/v0.34/websrv_v0.34.elf</link>
+      <description>HTTP Web server payload. Port: 8080</description>
+      <pubDate>v0.34</pubDate>
+    </item>
+    <item>
+      <title>[Payloads] Gdbsrv V0.9</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_server/gdbsrv/v0.9/gdbsrv_v0.9.elf</link>
+      <description>GDB Debugger server payload. Port: 1234</description>
+      <pubDate>v0.9</pubDate>
+    </item>
+    <item>
+      <title>[Payloads] Klogsrv V0.9</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_server/klogsrv/v0.9/klogsrv_v0.9.elf</link>
+      <description>Kernel log server daemon. Port: 3232</description>
+      <pubDate>v0.9</pubDate>
+    </item>
+    <item>
+      <title>[Payloads] Ftpsrv Drakmor V1.16.1-Ng</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_server/ftpsrv_drakmor/1.16.1-ng/ftpsrv_drakmor_v1.16.1-ng.elf</link>
+      <description>Drakmor</description>
+      <pubDate>1.16.1-ng</pubDate>
+    </item>
+    <item>
+      <title>[Payloads] Ps5-Ezremote-Client V2.26</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_server/ps5-ezremote-client/2.26/ps5-ezremote-client_v2.26.elf</link>
+      <description>Easy remote client application for PS5.</description>
+      <pubDate>2.26</pubDate>
+    </item>
+    <item>
+      <title>[Payloads] Ps5-Ezremote-Server V1.13</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_server/ps5-ezremote-server/1.13/ps5-ezremote-server_v1.13.elf</link>
+      <description>Easy remote server component. Port: 8080</description>
+      <pubDate>1.13</pubDate>
+    </item>
+    <item>
+      <title>[Payloads] Ps5Upload V9.5.1</title>
+      <link/>
+      <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
+      <pubDate>ps5upload</pubDate>
+    </item>
+    <item>
+      <title>[Payloads] Airpsx V0.19</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_server/airpsx/0.19/airpsx_v0.19.elf</link>
+      <description>AirPSX server tool for PS5 ecosystem.</description>
+      <pubDate>0.19</pubDate>
+    </item>
+    <item>
+      <title>[Payloads] Ps5Shopappkg-Dpi</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_freeshop/ps5shopappkg-dpi/Source-Fixe/ps5shopappkg-dpi.elf</link>
+      <description>You need PS5-SHOP-APPKG.pkg DPI port 9040.</description>
+      <pubDate>Source-Fixe</pubDate>
+    </item>
+    <item>
+      <title>[Payloads] Ps5Library-Agent</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_freeshop/PS5Library/v0.2.109/ps5library-agent.elf</link>
+      <description>You need PS5Library.pkg.</description>
+      <pubDate>v0.2.109</pubDate>
+    </item>
+    <item>
+      <title>[Payloads] Orbit Store</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_freeshop/orbit-store-ps5/v1.9.7/orbit_store.elf</link>
+      <description>A modern, no-BS download manager for PS5.</description>
+      <pubDate>v1.9.7</pubDate>
+    </item>
+    <item>
+      <title>[Payloads] Savemnt-Offset-Dumper V1.0.0</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_saves/savemnt-offset-dumper/1.0.0/savemnt-offset-dumper_v1.0.0.elf</link>
+      <description>Offset dumper for save mounting utilities.</description>
+      <pubDate>1.0.0</pubDate>
+    </item>
+    <item>
+      <title>[Payloads] Webkit-Autoloader-Installer V0.9.1</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5-webkit-autoloader/ps5-webkit-autoloader/v0.9.1/webkit-autoloader-installer_v0.9.1.elf</link>
+      <description>Installs WebKit Autoloader on homescreen for firmwares 9.00-12.00.</description>
+      <pubDate>v0.9.1</pubDate>
+    </item>
+    <item>
+      <title>[Payloads] Host-Psm-Poop2Jb-V1.2.0-Instala-Pldmgr-En V1.2.0</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5-webkit-autoloader/Host-PSM_pooP2JB/v1.2.0/Host-PSM-pooP2JB-v1.2.0-instala-pldmgr-en_v1.2.0.elf</link>
+      <description>Host-PSM pooP2JB.</description>
+      <pubDate>v1.2.0</pubDate>
+    </item>
+    <item>
+      <title>[Payloads] Host-Psm-Poop2Jb-V1.2.0-Instala-Pldmgr V1.2.0</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5-webkit-autoloader/Host-PSM_pooP2JB/v1.2.0/Host-PSM-pooP2JB-v1.2.0-instala-pldmgr_v1.2.0.elf</link>
+      <description>Host-PSM pooP2JB.</description>
+      <pubDate>v1.2.0</pubDate>
+    </item>
+    <item>
+      <title>[Payloads] Host-Psm-Poop2Jb-V1.2.0-Instala-Onionhen V1.2.0</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5-webkit-autoloader/Host-PSM_pooP2JB/v1.2.0/Host-PSM-pooP2JB-v1.2.0-instala-onionhen_v1.2.0.elf</link>
+      <description>Host-PSM pooP2JB.</description>
+      <pubDate>v1.2.0</pubDate>
+    </item>
+    <item>
+      <title>[Payloads] Host-Psm-Poop2Jb-V1.2.0-Instala-Onionhen-En V1.2.0</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5-webkit-autoloader/Host-PSM_pooP2JB/v1.2.0/Host-PSM-pooP2JB-v1.2.0-instala-onionhen-en_v1.2.0.elf</link>
+      <description>Host-PSM pooP2JB.</description>
+      <pubDate>v1.2.0</pubDate>
+    </item>
+    <item>
+      <title>[Payloads] Snes9Xps5 V2.9</title>
+      <link/>
+      <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
+      <pubDate>snes9xPS5</pubDate>
+    </item>
+    <item>
+      <title>[Payloads] Genplusgxps5 V2.6.0</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_emulator/genplusgxPS5/v2.6.0/genplusgxPS5_v2.6.0.elf</link>
+      <description>Port of Genesis-Plus-GX for PS55</description>
+      <pubDate>v2.6.0</pubDate>
+    </item>
+    <item>
+      <title>[Payloads] Ps5-Romm V1.5.1</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_emulator/ps5-romm/v1.5.1/ps5-romm_v1.5.1.elf</link>
+      <description>ps5-romm for ps5</description>
+      <pubDate>v1.5.1</pubDate>
+    </item>
+    <item>
+      <title>[Payloads] Fbneo-Ps5 V2.7</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_emulator/fbneo-ps5/v2.7/fbneo-ps5_v2.7.elf</link>
+      <description>FBNeo for ps5</description>
+      <pubDate>v2.7</pubDate>
+    </item>
+    <item>
+      <title>[Payloads] Phu-Sandbox.Exit V1.0</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_emulator/PHU-Sandbox.Exit/Source-Fixe/PHU-Sandbox.Exit_v1.0.elf</link>
+      <description>addon for Markus-PHU Emupack</description>
+      <pubDate>Source-Fixe</pubDate>
+    </item>
+    <item>
+      <title>[Payloads] Ps5-Fan-Control V0.3</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_fan/ps5-fan-control/v0.3/ps5-fan-control_v0.3.elf</link>
+      <description>Small PS5 daemon payload ELF that sets the system fan temperature.</description>
+      <pubDate>v0.3</pubDate>
+    </item>
+    <item>
+      <title>[Payloads] Fan Target 70C V0.1</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_fan/fan_target/0.1/fan_target_70c_v0.1.elf</link>
+      <description>fan_target keeps the PS5 fan controller at a selected target temperature while leaving the console</description>
+      <pubDate>0.1</pubDate>
+    </item>
+    <item>
+      <title>[Payloads] Fan Target 65C V0.1</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_fan/fan_target/0.1/fan_target_65c_v0.1.elf</link>
+      <description>fan_target keeps the PS5 fan controller at a selected target temperature while leaving the console</description>
+      <pubDate>0.1</pubDate>
+    </item>
+    <item>
+      <title>[Payloads] Fan Target V0.1</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_fan/fan_target/0.1/fan_target_v0.1.elf</link>
+      <description>fan_target keeps the PS5 fan controller at a selected target temperature while leaving the console</description>
+      <pubDate>0.1</pubDate>
+    </item>
+    <item>
+      <title>[Payloads] Fan Target 80C V0.1</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_fan/fan_target/0.1/fan_target_80c_v0.1.elf</link>
+      <description>fan_target keeps the PS5 fan controller at a selected target temperature while leaving the console</description>
+      <pubDate>0.1</pubDate>
+    </item>
+    <item>
+      <title>[Payloads] Fan Target 85C V0.1</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_fan/fan_target/0.1/fan_target_85c_v0.1.elf</link>
+      <description>fan_target keeps the PS5 fan controller at a selected target temperature while leaving the console</description>
+      <pubDate>0.1</pubDate>
+    </item>
+    <item>
+      <title>[Payloads] Fan Target 75C V0.1</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_fan/fan_target/0.1/fan_target_75c_v0.1.elf</link>
+      <description>fan_target keeps the PS5 fan controller at a selected target temperature while leaving the console</description>
+      <pubDate>0.1</pubDate>
+    </item>
+    <item>
+      <title>[Payloads] Nanodns V0.4A</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_dns/nanoDNS/0.4a/nanoDNS_v0.4a.elf</link>
+      <description>Un serveur DNS ultra-léger et rapide idéal pour rediriger les requêtes de la console vers votre hôte local d</description>
+      <pubDate>0.4a</pubDate>
+    </item>
+    <item>
+      <title>[Payloads] Chukei Dns V0.9.0</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_dns/Chukei_DNS/0.9.0/Chukei_DNS_v0.9.0.elf</link>
+      <description>Serveur DNS de redirection d</description>
+      <pubDate>0.9.0</pubDate>
+    </item>
+    <item>
+      <title>[Payloads] Ps5-Custom-Tool-Manager- Vcustom</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_themes-avatars/PS5-Custom-Tool-Manager-/Custom/PS5-Custom-Tool-Manager-_vCustom.elf</link>
+      <description>Custom manager tool for PS5 personalization.</description>
+      <pubDate>Custom</pubDate>
+    </item>
+    <item>
+      <title>[Payloads] Ps5-Wallpaper-Modd V1.0</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_themes-avatars/ps5-wallpaper-modd/v1.0/ps5-wallpaper-modd_v1.0.elf</link>
+      <description>Wallpaper modification utility for PS5.</description>
+      <pubDate>v1.0</pubDate>
+    </item>
+    <item>
+      <title>[Payloads] A53-Kstuff-Shadowmountplus-3In1</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/PS5_Beta/A53-Kstuff-ShadowMountPlus-3in1_SoNic-AIO_Experimental/Source-Fixe/A53-Kstuff-ShadowMountPlus-3in1.elf</link>
+      <description>Experimental AIO by SoNic credit to EchoStrech DrakMor</description>
+      <pubDate>Source-Fixe</pubDate>
+    </item>
+    <item>
+      <title>[Payloads] A53-Kstuff-Smp</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/PS5_Beta/A53-kstuff-SMP_SoNic-AIO_Experimental/Source-Fixe/A53-kstuff-SMP.elf</link>
+      <description>Experimental AIO by SoNic credit to EchoStrech DrakMor</description>
+      <pubDate>Source-Fixe</pubDate>
+    </item>
+    <item>
+      <title>[Payloads] Kstuff-Ng V1.00</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/PS5_Beta/Kstuff-NG_EchoStrech_Experimental/Source-Fixe/Kstuff-NG_v1.00.elf</link>
+      <description>Experimental Kstuff NG</description>
+      <pubDate>Source-Fixe</pubDate>
+    </item>
+    <item>
+      <title>[Payloads] Kstuff-1.13-Fpkg-Dr-Test5</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/PS5_Beta/kstuff_Drakmor_Experimental/Source-Fixe/kstuff-1.13-fpkg-dr-test5.elf</link>
+      <description>Experimental Kstuff DrakMor - kstuff-1.13-fpkg-dr-test3</description>
+      <pubDate>Source-Fixe</pubDate>
+    </item>
+    <item>
+      <title>[Payloads] A53 Ppr Install 1140 20.09</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/PS5_Beta/A53_1.00-11.40_Experimental_KS-D/Source-Fixe/a53_ppr_install_1140_20.09.elf</link>
+      <description>a53_ppr_install_1140_20.09.elf - support 1.00-11.40</description>
+      <pubDate>Source-Fixe</pubDate>
+    </item>
+    <item>
+      <title>[Payloads] A53 Ppr Install 1160 20.09</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/PS5_Beta/A53_11.60_only_Experimental_KS-D/Source-Fixe/a53_ppr_install_1160_20.09.elf</link>
+      <description>a53_ppr_install_1160_20.09.elf - 11.60 only</description>
+      <pubDate>Source-Fixe</pubDate>
+    </item>
+    <item>
+      <title>[Payloads] Common Fps Ps5 V1.2.6</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/PS5_Overlay/Common-FPS-for-PS5/v1.2.6/Common_FPS_PS5_v1.2.6.elf</link>
+      <description>A lightweight, open-source real-time FPS counter for PlayStation 5.</description>
+      <pubDate>v1.2.6</pubDate>
+    </item>
+    <item>
+      <title>[Payloads] Overlay Payload</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/PS5_Overlay/ps5-new-overlay/v1.0.19/overlay_payload.elf</link>
+      <description>A lightweight, standalone hardware monitoring overlay for jailbroken PlayStation 5 consoles (FW 1.xx - 10.xx+).</description>
+      <pubDate>v1.0.19</pubDate>
+    </item>
+    <item>
+      <title>[Payloads] Ps5-Overlay-Kus V1.0.19</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/PS5_Overlay/ps5-new-overlay/v1.0.19/ps5-overlay-kus_v1.0.19.elf</link>
+      <description>A lightweight, standalone hardware monitoring overlay for jailbroken PlayStation 5 consoles (FW 1.xx - 10.xx+).</description>
+      <pubDate>v1.0.19</pubDate>
+    </item>
+    <item>
+      <title>[Payloads] Actremotelink Pin Notify V2.0</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/PS5_Remote/ActRemoteLink-13.x/v2.0/actremotelink_pin_notify_v2.0.elf</link>
+      <description>ActRemoteLink is a set of payloads and utilities for PS5 jailbreak workflows focused on offline activation of a local account and Remote Play</description>
+      <pubDate>v2.0</pubDate>
+    </item>
+    <item>
+      <title>[Payloads] Actremotelink Agent V2.0</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/PS5_Remote/ActRemoteLink-13.x/v2.0/actremotelink_agent_v2.0.elf</link>
+      <description>ActRemoteLink is a set of payloads and utilities for PS5 jailbreak workflows focused on offline activation of a local account and Remote Play</description>
+      <pubDate>v2.0</pubDate>
+    </item>
+    <item>
       <title>[Payloads] Ps5-Linux-Loader V2.6</title>
       <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_linux/ps5-linux-loader/v2.6/ps5-linux-loader_v2.6.elf</link>
       <description>Linux loader payload for the PS5.</description>
       <pubDate>v2.6</pubDate>
+    </item>
+    <item>
+      <title>[Payloads] Bfplayer-Standalone</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_video_player/BFplayer-standalone/v0.1.0-alpha.44/bfplayer-standalone.elf</link>
+      <description>BFplayer is a native media library and player for jailbroken PlayStation 5 consoles.</description>
+      <pubDate>v0.1.0-alpha.44</pubDate>
+    </item>
+    <item>
+      <title>[Payloads] Prosperoplayer V1.0</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_video_player/ProsperoPlayer/v1.0/ProsperoPlayer_v1.0.elf</link>
+      <description>A homebrew media player for jailbroken PS5.</description>
+      <pubDate>v1.0</pubDate>
+    </item>
+    <item>
+      <title>[Payloads] Svtplay V0.3</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_video_player/svtplay/v0.3/svtplay_v0.3.elf</link>
+      <description>This is an unofficial 10-foot UI for SVT Play, the Swedish public service television broadcaster.</description>
+      <pubDate>v0.3</pubDate>
+    </item>
+    <item>
+      <title>[Payloads] Ps-Play V2.1</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_video_player/PS-Play/2.1/PS-Play_v2.1.elf</link>
+      <description>All-in-one media hub for jailbroken PlayStation 5</description>
+      <pubDate>2.1</pubDate>
+    </item>
+    <item>
+      <title>[Payloads] Poords4-Stop V0.3.0</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_pad_utility/PoorDS4/v0.3.0/PoorDS4-stop_v0.3.0.elf</link>
+      <description>PoorDS4 lets a wireless DualShock 4 paired with a jailbroken PS5.</description>
+      <pubDate>v0.3.0</pubDate>
+    </item>
+    <item>
+      <title>[Payloads] Poords4 V0.3.0</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_pad_utility/PoorDS4/v0.3.0/PoorDS4_v0.3.0.elf</link>
+      <description>PoorDS4 lets a wireless DualShock 4 paired with a jailbroken PS5.</description>
+      <pubDate>v0.3.0</pubDate>
+    </item>
+    <item>
+      <title>[Payloads] Poords4-Status V0.3.0</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_pad_utility/PoorDS4/v0.3.0/PoorDS4-status_v0.3.0.elf</link>
+      <description>PoorDS4 lets a wireless DualShock 4 paired with a jailbroken PS5.</description>
+      <pubDate>v0.3.0</pubDate>
+    </item>
+    <item>
+      <title>[Payloads] Omnipad-Ps5 V1.0.4-Hotfix1</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_pad_utility/OmniPad-PS5/v1.0.4-hotfix1/OmniPad-PS5_v1.0.4-hotfix1.elf</link>
+      <description>Universal controller engine and Web Dashboard for PlayStation 5 (FW 7.00 - 13.60).</description>
+      <pubDate>v1.0.4-hotfix1</pubDate>
+    </item>
+    <item>
+      <title>[Payloads] Fgg-Xsense V1.1</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_pad_utility/FGG-XSense/1.1/FGG-XSense_v1.1.elf</link>
+      <description>Use an Xbox controller on a jailbroken PlayStation 5.</description>
+      <pubDate>1.1</pubDate>
+    </item>
+    <item>
+      <title>[Payloads] Ghost-Toothapi</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_pad_utility/ghost-toothAPI/Source-Fixe/ghost-toothAPI.elf</link>
+      <description>ghost-toothAPI.</description>
+      <pubDate>Source-Fixe</pubDate>
+    </item>
+    <item>
+      <title>[Payloads] Pad2C V2.2.0</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_pad_utility/pad2c/v2.2.0/pad2c_v2.2.0.elf</link>
+      <description>Use the 8BitDo Ultimate 2C Wireless controller on a jailbroken PS5 as a second DualSense, through its 2.4G USB dongle - no Bluetooth.</description>
+      <pubDate>v2.2.0</pubDate>
+    </item>
+    <item>
+      <title>[Payloads] Anypad-Ps5 V0.6.0</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_pad_utility/Any-Pad-ps5/Source-Fixe/AnyPad-PS5_v0.6.0.elf</link>
+      <description>Connect your Bluetooth controllers to your PS5 console.</description>
+      <pubDate>Source-Fixe</pubDate>
+    </item>
+    <item>
+      <title>[Payloads] Pkg-Manager V1.5.2</title>
+      <link>https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_pkg_tool/ps5-pkg-manager/v1.5.2/pkg-manager_v1.5.2.elf</link>
+      <description>A clean and intuitive package manager for PlayStation 5</description>
+      <pubDate>v1.5.2</pubDate>
     </item>
     <item>
       <title>[Payloads] Pkg-Receiver V1.2.9</title>
@@ -659,34 +659,100 @@
       <pubDate>pkg-receiver</pubDate>
     </item>
     <item>
-      <title>[Payloads] Zftpd-Ps5-Zhttp-V1.8.1</title>
+      <title>[Payloads] Ps5 Overlay Shellui</title>
       <link/>
       <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
-      <pubDate>zftpd</pubDate>
+      <pubDate>ps5-new-overlay</pubDate>
     </item>
     <item>
-      <title>[Payloads] Zftpd-Ps5-V1.8.1</title>
+      <title>[Payloads] Ps5 Overlay</title>
       <link/>
       <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
-      <pubDate>zftpd</pubDate>
+      <pubDate>ps5-new-overlay</pubDate>
     </item>
     <item>
-      <title>[Payloads] Zftpd-Ps5-Zhttp-V1.8.0</title>
+      <title>[Payloads] Ps5X360 V0.5.7</title>
       <link/>
       <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
-      <pubDate>zftpd</pubDate>
+      <pubDate>PS5X360</pubDate>
     </item>
     <item>
-      <title>[Payloads] Zftpd-Ps5-V1.8.0</title>
+      <title>[Payloads] Nuvio-Ps5 V1.8.0</title>
       <link/>
       <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
-      <pubDate>zftpd</pubDate>
+      <pubDate>Nuvio-PS5</pubDate>
     </item>
     <item>
-      <title>[Payloads] Zftpd-Ps5-V1.7.1</title>
+      <title>[Payloads] Ps5-Phstore Vphstore</title>
       <link/>
       <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
-      <pubDate>zftpd</pubDate>
+      <pubDate>PS5-PHStore</pubDate>
+    </item>
+    <item>
+      <title>[Payloads] Spectrum-Library V1.4.8</title>
+      <link/>
+      <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
+      <pubDate>Spectrum-Library</pubDate>
+    </item>
+    <item>
+      <title>[Payloads] Ps5Library-Agent-0.2.70</title>
+      <link/>
+      <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
+      <pubDate>PS5Library</pubDate>
+    </item>
+    <item>
+      <title>[Payloads] Ps5Library-Agent-0.2.55</title>
+      <link/>
+      <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
+      <pubDate>PS5Library</pubDate>
+    </item>
+    <item>
+      <title>[Payloads] Pegasus-Dl V1.11.0</title>
+      <link/>
+      <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
+      <pubDate>pegasus-dl</pubDate>
+    </item>
+    <item>
+      <title>[Payloads] Kylin-Core V2.0.0-Community-Lite</title>
+      <link/>
+      <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
+      <pubDate>kylin-core</pubDate>
+    </item>
+    <item>
+      <title>[Payloads] Poords4Rc51 V0.1.0-Rc51</title>
+      <link/>
+      <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
+      <pubDate>PoorDS4</pubDate>
+    </item>
+    <item>
+      <title>[Payloads] Np-Fake-Signin-Ps5</title>
+      <link/>
+      <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
+      <pubDate>np-fake-signin</pubDate>
+    </item>
+    <item>
+      <title>[Payloads] Garlic-Savemgr V2.0</title>
+      <link/>
+      <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
+      <pubDate>garlic-savemgr</pubDate>
+    </item>
+    <item>
+      <title>[Payloads] Garlic-Worker V1.6.6</title>
+      <link/>
+      <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
+      <pubDate>garlic-worker</pubDate>
+    </item>
+    <item>
+      <title>[Payloads] Elf Arsenal V1.6.23</title>
+      <link/>
+      <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
+      <pubDate>ELF_Arsenal</pubDate>
+    </item>
+    <item>
+      <title>[Payloads] Kura V1.6.60</title>
+      <link/>
+      <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
+      <pubDate>Kura</pubDate>
     </item>
     <item>
       <title>[Payloads] Zftpd-Ps5-Zhttp-V1.7.1</title>
@@ -695,49 +761,7 @@
       <pubDate>zftpd</pubDate>
     </item>
     <item>
-      <title>[Payloads] Zftpd-Ps5-V1.7.0</title>
-      <link/>
-      <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
-      <pubDate>zftpd</pubDate>
-    </item>
-    <item>
-      <title>[Payloads] Zftpd-Ps5-Zhttp-V1.7.0</title>
-      <link/>
-      <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
-      <pubDate>zftpd</pubDate>
-    </item>
-    <item>
-      <title>[Payloads] Zftpd-Ps5-Zhttp-V1.6.0</title>
-      <link/>
-      <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
-      <pubDate>zftpd</pubDate>
-    </item>
-    <item>
-      <title>[Payloads] Zftpd-Ps5-V1.6.0</title>
-      <link/>
-      <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
-      <pubDate>zftpd</pubDate>
-    </item>
-    <item>
-      <title>[Payloads] Zftpd-Ps5-Zhttp-V1.7.3</title>
-      <link/>
-      <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
-      <pubDate>zftpd</pubDate>
-    </item>
-    <item>
-      <title>[Payloads] Zftpd-Ps5-V1.7.3</title>
-      <link/>
-      <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
-      <pubDate>zftpd</pubDate>
-    </item>
-    <item>
-      <title>[Payloads] Zftpd-Ps5-V1.7.2</title>
-      <link/>
-      <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
-      <pubDate>zftpd</pubDate>
-    </item>
-    <item>
-      <title>[Payloads] Zftpd-Ps5-Zhttp-V1.7.2</title>
+      <title>[Payloads] Zftpd-Ps5-V1.7.1</title>
       <link/>
       <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
       <pubDate>zftpd</pubDate>
@@ -755,19 +779,79 @@
       <pubDate>zftpd</pubDate>
     </item>
     <item>
-      <title>[Payloads] Nuvio-Ps5 V1.8.0</title>
+      <title>[Payloads] Zftpd-Ps5-Zhttp-V1.8.0</title>
       <link/>
       <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
-      <pubDate>Nuvio-PS5</pubDate>
+      <pubDate>zftpd</pubDate>
     </item>
     <item>
-      <title>[Payloads] Np-Fake-Signin-Ps5</title>
+      <title>[Payloads] Zftpd-Ps5-V1.8.0</title>
       <link/>
       <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
-      <pubDate>np-fake-signin</pubDate>
+      <pubDate>zftpd</pubDate>
     </item>
     <item>
-      <title>[Payloads] Web-File-Mgr-V1.15</title>
+      <title>[Payloads] Zftpd-Ps5-V1.7.0</title>
+      <link/>
+      <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
+      <pubDate>zftpd</pubDate>
+    </item>
+    <item>
+      <title>[Payloads] Zftpd-Ps5-Zhttp-V1.7.0</title>
+      <link/>
+      <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
+      <pubDate>zftpd</pubDate>
+    </item>
+    <item>
+      <title>[Payloads] Zftpd-Ps5-Zhttp-V1.8.1</title>
+      <link/>
+      <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
+      <pubDate>zftpd</pubDate>
+    </item>
+    <item>
+      <title>[Payloads] Zftpd-Ps5-V1.8.1</title>
+      <link/>
+      <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
+      <pubDate>zftpd</pubDate>
+    </item>
+    <item>
+      <title>[Payloads] Zftpd-Ps5-Zhttp-V1.7.2</title>
+      <link/>
+      <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
+      <pubDate>zftpd</pubDate>
+    </item>
+    <item>
+      <title>[Payloads] Zftpd-Ps5-V1.7.2</title>
+      <link/>
+      <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
+      <pubDate>zftpd</pubDate>
+    </item>
+    <item>
+      <title>[Payloads] Zftpd-Ps5-V1.6.0</title>
+      <link/>
+      <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
+      <pubDate>zftpd</pubDate>
+    </item>
+    <item>
+      <title>[Payloads] Zftpd-Ps5-Zhttp-V1.6.0</title>
+      <link/>
+      <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
+      <pubDate>zftpd</pubDate>
+    </item>
+    <item>
+      <title>[Payloads] Zftpd-Ps5-Zhttp-V1.7.3</title>
+      <link/>
+      <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
+      <pubDate>zftpd</pubDate>
+    </item>
+    <item>
+      <title>[Payloads] Zftpd-Ps5-V1.7.3</title>
+      <link/>
+      <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
+      <pubDate>zftpd</pubDate>
+    </item>
+    <item>
+      <title>[Payloads] Web-File-Mgr-V1.10</title>
       <link/>
       <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
       <pubDate>ps5-web-file-manager</pubDate>
@@ -779,55 +863,7 @@
       <pubDate>ps5-web-file-manager</pubDate>
     </item>
     <item>
-      <title>[Payloads] Web-File-Mgr-V1.16</title>
-      <link/>
-      <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
-      <pubDate>ps5-web-file-manager</pubDate>
-    </item>
-    <item>
       <title>[Payloads] Web-File-Mgr-V1.11B</title>
-      <link/>
-      <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
-      <pubDate>ps5-web-file-manager</pubDate>
-    </item>
-    <item>
-      <title>[Payloads] Web-File-Mgr-V1.13-Rc2</title>
-      <link/>
-      <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
-      <pubDate>ps5-web-file-manager</pubDate>
-    </item>
-    <item>
-      <title>[Payloads] Web-File-Mgr-V1.17</title>
-      <link/>
-      <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
-      <pubDate>ps5-web-file-manager</pubDate>
-    </item>
-    <item>
-      <title>[Payloads] Web-File-Mgr-V1.12</title>
-      <link/>
-      <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
-      <pubDate>ps5-web-file-manager</pubDate>
-    </item>
-    <item>
-      <title>[Payloads] Web-File-Mgr-V1.15B</title>
-      <link/>
-      <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
-      <pubDate>ps5-web-file-manager</pubDate>
-    </item>
-    <item>
-      <title>[Payloads] Web-File-Mgr-V1.13-Rc1</title>
-      <link/>
-      <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
-      <pubDate>ps5-web-file-manager</pubDate>
-    </item>
-    <item>
-      <title>[Payloads] Web-File-Mgr-V1.18</title>
-      <link/>
-      <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
-      <pubDate>ps5-web-file-manager</pubDate>
-    </item>
-    <item>
-      <title>[Payloads] Web-File-Mgr-V1.11</title>
       <link/>
       <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
       <pubDate>ps5-web-file-manager</pubDate>
@@ -845,94 +881,58 @@
       <pubDate>ps5-web-file-manager</pubDate>
     </item>
     <item>
-      <title>[Payloads] Web-File-Mgr-V1.10</title>
+      <title>[Payloads] Web-File-Mgr-V1.17</title>
       <link/>
       <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
       <pubDate>ps5-web-file-manager</pubDate>
     </item>
     <item>
-      <title>[Payloads] Elf Arsenal V1.6.23</title>
+      <title>[Payloads] Web-File-Mgr-V1.16</title>
       <link/>
       <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
-      <pubDate>ELF_Arsenal</pubDate>
+      <pubDate>ps5-web-file-manager</pubDate>
     </item>
     <item>
-      <title>[Payloads] Kura V1.6.60</title>
+      <title>[Payloads] Web-File-Mgr-V1.15B</title>
       <link/>
       <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
-      <pubDate>Kura</pubDate>
+      <pubDate>ps5-web-file-manager</pubDate>
     </item>
     <item>
-      <title>[Payloads] Poords4Rc51 V0.1.0-Rc51</title>
+      <title>[Payloads] Web-File-Mgr-V1.18</title>
       <link/>
       <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
-      <pubDate>PoorDS4</pubDate>
+      <pubDate>ps5-web-file-manager</pubDate>
     </item>
     <item>
-      <title>[Payloads] Garlic-Worker V1.6.6</title>
+      <title>[Payloads] Web-File-Mgr-V1.12</title>
       <link/>
       <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
-      <pubDate>garlic-worker</pubDate>
+      <pubDate>ps5-web-file-manager</pubDate>
     </item>
     <item>
-      <title>[Payloads] Garlic-Savemgr V2.0</title>
+      <title>[Payloads] Web-File-Mgr-V1.11</title>
       <link/>
       <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
-      <pubDate>garlic-savemgr</pubDate>
+      <pubDate>ps5-web-file-manager</pubDate>
     </item>
     <item>
-      <title>[Payloads] Ps5X360 V0.5.7</title>
+      <title>[Payloads] Web-File-Mgr-V1.13-Rc1</title>
       <link/>
       <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
-      <pubDate>PS5X360</pubDate>
+      <pubDate>ps5-web-file-manager</pubDate>
     </item>
     <item>
-      <title>[Payloads] Ps5 Overlay Shellui</title>
+      <title>[Payloads] Web-File-Mgr-V1.15</title>
       <link/>
       <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
-      <pubDate>ps5-new-overlay</pubDate>
+      <pubDate>ps5-web-file-manager</pubDate>
     </item>
     <item>
-      <title>[Payloads] Ps5 Overlay</title>
+      <title>[Payloads] Web-File-Mgr-V1.13-Rc2</title>
       <link/>
       <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
-      <pubDate>ps5-new-overlay</pubDate>
-    </item>
-    <item>
-      <title>[Payloads] Kylin-Core V2.0.0-Community-Lite</title>
-      <link/>
-      <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
-      <pubDate>kylin-core</pubDate>
-    </item>
-    <item>
-      <title>[Payloads] Pegasus-Dl V1.11.0</title>
-      <link/>
-      <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
-      <pubDate>pegasus-dl</pubDate>
-    </item>
-    <item>
-      <title>[Payloads] Ps5Library-Agent-0.2.70</title>
-      <link/>
-      <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
-      <pubDate>PS5Library</pubDate>
-    </item>
-    <item>
-      <title>[Payloads] Ps5Library-Agent-0.2.55</title>
-      <link/>
-      <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
-      <pubDate>PS5Library</pubDate>
-    </item>
-    <item>
-      <title>[Payloads] Ps5-Phstore Vphstore</title>
-      <link/>
-      <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
-      <pubDate>PS5-PHStore</pubDate>
-    </item>
-    <item>
-      <title>[Payloads] Spectrum-Library V1.4.8</title>
-      <link/>
-      <description>Récupéré depuis le stockage local (Interne / Fallback)</description>
-      <pubDate>Spectrum-Library</pubDate>
+      <pubDate>ps5-web-file-manager</pubDate>
     </item>
     <item>
       <title>[Packages PKG] Ps5Pkg Ps5Webit-Nexgen999 Installer V1.00</title>
@@ -1049,48 +1049,6 @@
       <pubDate>02.000.055</pubDate>
     </item>
     <item>
-      <title>[Applications] Castation-0.4.0</title>
-      <link>https://github.com/BrinooTk/castation/releases/download/v0.4.0/castation-0.4.0.zip</link>
-      <description>Dreamcast emulator based on Flycast PlayStation 5 homebrew</description>
-      <pubDate>v0.4.0</pubDate>
-    </item>
-    <item>
-      <title>[Applications] Dump Installer</title>
-      <link>https://github.com/EchoStretch/dump_installer/releases/download/1.07/dump_installer.zip</link>
-      <description>Dump installer howmebrew</description>
-      <pubDate>1.07</pubDate>
-    </item>
-    <item>
-      <title>[Applications] Dump Runner</title>
-      <link>https://github.com/EchoStretch/dump_runner/releases/download/v1.02/dump_runner.zip</link>
-      <description>Dump runner howmebrew</description>
-      <pubDate>v1.02</pubDate>
-    </item>
-    <item>
-      <title>[Applications] Ps5Mc-1.2-Kodi21-Ppsa99421</title>
-      <link>https://github.com/VivaLaVent/PS5MC/releases/download/1.2/PS5MC-1.2-kodi21-PPSA99421.zip</link>
-      <description>kodi-ps5</description>
-      <pubDate>1.2</pubDate>
-    </item>
-    <item>
-      <title>[Applications] Ps5Mc-1.2-Kodi22-Ppsa99420</title>
-      <link>https://github.com/VivaLaVent/PS5MC/releases/download/1.2/PS5MC-1.2-kodi22-PPSA99420.zip</link>
-      <description>kodi-ps5</description>
-      <pubDate>1.2</pubDate>
-    </item>
-    <item>
-      <title>[Applications] Ppsa99000</title>
-      <link>https://github.com/darkxex/ProsperoStore/releases/download/v1.000.124/PPSA99000.zip</link>
-      <description>homebrew store</description>
-      <pubDate>v1.000.124</pubDate>
-    </item>
-    <item>
-      <title>[Applications] Emustore-Ps5-V0.4.0</title>
-      <link>https://github.com/romanocry/EmuStore-PS5/releases/download/v0.4.0/EmuStore-PS5-v0.4.0.zip</link>
-      <description>hEmuStore-PS5</description>
-      <pubDate>v0.4.0</pubDate>
-    </item>
-    <item>
       <title>[Applications] Flycast-Ps5-2026.10.06</title>
       <link>https://github.com/rpf16rj/flycast-ps5-libretro-core/releases/download/v2026.10.06-run14/flycast-ps5-2026.10.06.zip</link>
       <description>flycast-ps5-libretro-core</description>
@@ -1125,6 +1083,12 @@
       <link>https://github.com/ZiZc3/XPSemu/releases/download/v3.6/PPSA97358.zip</link>
       <description>Xbox emulator (Xemu) port for the PS5</description>
       <pubDate>v3.6</pubDate>
+    </item>
+    <item>
+      <title>[Applications] Castation-0.4.0</title>
+      <link>https://github.com/BrinooTk/castation/releases/download/v0.4.0/castation-0.4.0.zip</link>
+      <description>Dreamcast flycast emu for ps5</description>
+      <pubDate>v0.4.0</pubDate>
     </item>
     <item>
       <title>[Applications] Porpoise-5.5-Installer</title>
@@ -1241,6 +1205,42 @@
       <pubDate>v1.000.100</pubDate>
     </item>
     <item>
+      <title>[Applications] Dump Installer</title>
+      <link>https://github.com/EchoStretch/dump_installer/releases/download/1.07/dump_installer.zip</link>
+      <description>Dump installer howmebrew</description>
+      <pubDate>1.07</pubDate>
+    </item>
+    <item>
+      <title>[Applications] Dump Runner</title>
+      <link>https://github.com/EchoStretch/dump_runner/releases/download/v1.02/dump_runner.zip</link>
+      <description>Dump runner howmebrew</description>
+      <pubDate>v1.02</pubDate>
+    </item>
+    <item>
+      <title>[Applications] Ps5Mc-1.2-Kodi21-Ppsa99421</title>
+      <link>https://github.com/VivaLaVent/PS5MC/releases/download/1.2/PS5MC-1.2-kodi21-PPSA99421.zip</link>
+      <description>kodi-ps5</description>
+      <pubDate>1.2</pubDate>
+    </item>
+    <item>
+      <title>[Applications] Ps5Mc-1.2-Kodi22-Ppsa99420</title>
+      <link>https://github.com/VivaLaVent/PS5MC/releases/download/1.2/PS5MC-1.2-kodi22-PPSA99420.zip</link>
+      <description>kodi-ps5</description>
+      <pubDate>1.2</pubDate>
+    </item>
+    <item>
+      <title>[Applications] Ppsa99000</title>
+      <link>https://github.com/darkxex/ProsperoStore/releases/download/v1.000.124/PPSA99000.zip</link>
+      <description>homebrew store</description>
+      <pubDate>v1.000.124</pubDate>
+    </item>
+    <item>
+      <title>[Applications] Emustore-Ps5-V0.4.0</title>
+      <link>https://github.com/romanocry/EmuStore-PS5/releases/download/v0.4.0/EmuStore-PS5-v0.4.0.zip</link>
+      <description>hEmuStore-PS5</description>
+      <pubDate>v0.4.0</pubDate>
+    </item>
+    <item>
       <title>[ProsperoStore] Droid Station 5</title>
       <link>https://github.com/MounirHero/droid-station-5</link>
       <description>Use your Android phone's apps on the PS5 with the DualSense, over USB or Wi-Fi: apps on the TV, screen mirroring, files both ways, and the phone's notifications and sound on the TV.</description>
@@ -1292,7 +1292,7 @@
       <title>[ProsperoStore] PS5Upload Play</title>
       <link>https://github.com/phantomptr/ps5upload</link>
       <description>Play a friend's PS5 game on your own PS5 with your controller. Open or join Play Rooms, chat and talk with the room, and set up Remote Play from the couch.</description>
-      <pubDate>14.0.20</pubDate>
+      <pubDate>14.0.21</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] Zork I-II-III</title>
@@ -1388,7 +1388,7 @@
       <title>[ProsperoStore] NextPort Store</title>
       <link>https://github.com/youss17x/nextport-store</link>
       <description>NextPort Store is a native PS5 homebrew storefront and download manager.</description>
-      <pubDate>1.1.9</pubDate>
+      <pubDate>1.2.1</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] SymphonyStation5</title>
@@ -1505,6 +1505,12 @@
       <pubDate>1.0.0</pubDate>
     </item>
     <item>
+      <title>[ProsperoStore] netBlocker</title>
+      <link>https://github.com/prastegar/netblocker</link>
+      <description>PS5 DNS filtering with game profiles, custom blocklists, live activity and network diagnostics. Requires ShadowMountPlus and the matching netBlocker.elf service. PSN blocked by default.</description>
+      <pubDate>v0.10.1</pubDate>
+    </item>
+    <item>
       <title>[ProsperoStore] SudokuZen</title>
       <link>https://github.com/Bruce303lee/sudokuzen</link>
       <description>A quiet 9x9 Sudoku game for PS5 with six themes, a color-tile mode, animated backdrops, an undo stack, and a demo mode that narrates each solving technique.</description>
@@ -1538,7 +1544,7 @@
       <title>[ProsperoStore] Codename Engine (PS5 port)</title>
       <link>https://github.com/Richie133/Friday-Night-Funkin-Codename-Ps5-port</link>
       <description>unauthorized port of the codename engine for ps5 and maybe ps4 later on. based on haxelfixel. Very buggy</description>
-      <pubDate>0.1.8-beta</pubDate>
+      <pubDate>0.2.0-beta</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] Lantern Miner</title>
@@ -1760,7 +1766,7 @@
       <title>[ProsperoStore] TrinityXSX</title>
       <link>https://github.com/grzegorz2047/TrinityXSX</link>
       <description>Standalone Xbox Series X|S (GDK), preliminary Xbox One &amp; PC/GOG game library/runtime for PS5: GOG installer, Wine Mono, Touchpad HUD, Mouse+KB toggle, LAN input, Web Companion &amp; FrameGen.</description>
-      <pubDate>v0.3.0</pubDate>
+      <pubDate>v0.3.1</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] PS5Buddy</title>
@@ -1856,7 +1862,7 @@
       <title>[ProsperoStore] RDR2 PS5 Port</title>
       <link>https://github.com/theghostonline1/RDR2-PS5-PORT</link>
       <description>Red Dead Redemption 2 built for PS5: 60 fps, adaptive triggers and a story mode menu. Free, unofficial mod for your own copy of Red Dead Redemption 2 (PS4)</description>
-      <pubDate>1.1.3</pubDate>
+      <pubDate>1.1.4</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] RecompStore</title>
@@ -2558,7 +2564,7 @@
       <title>[ProsperoStore] PS5SX3</title>
       <link>https://github.com/Swordpdf/PS5SX3</link>
       <description>Unofficial port of the RPCS3 PS3 emulator to a jailbroken PS5 (work in progress). Not affiliated with RPCS3 or Sony.</description>
-      <pubDate>1.0</pubDate>
+      <pubDate>1.10</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] Dusklight</title>
@@ -2678,7 +2684,7 @@
       <title>[ProsperoStore] PS5 Guard</title>
       <link>https://github.com/m7md301/PS5-Guard-App</link>
       <description>PS5 Guard: home-screen tile that starts the bundled payload itself, then opens its tamper-detection dashboard in the browser on port 8081 (needs the payload loader on 9021; no separate install).</description>
-      <pubDate>1.000.062</pubDate>
+      <pubDate>1.000.064</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] Prospero Horizon</title>
@@ -2723,6 +2729,12 @@
       <pubDate>22.000.004</pubDate>
     </item>
     <item>
+      <title>[ProsperoStore] ActionSTORE PS2</title>
+      <link>https://github.com/DoctorXGR/ps2-store</link>
+      <description>ActionSTORE PS2: PS2 game store for PS5.</description>
+      <pubDate>0.3.0</pubDate>
+    </item>
+    <item>
       <title>[ProsperoStore] Kid Icarus Uprising</title>
       <link>https://github.com/KongaTime/Kid-Icarus-Uprising-PS5-Port</link>
       <description>Kid Icarus: Uprising on a homebrew-enabled PS5 at 4K and 60 FPS, from your own copy of the game. Unofficial fan port built on UprisingHack.</description>
@@ -2732,7 +2744,7 @@
       <title>[ProsperoStore] ActionSTORE PS3</title>
       <link>https://github.com/DoctorXGR/ps3-store</link>
       <description>ActionSTORE PS3: PS3 PSN store for PS5.</description>
-      <pubDate>0.3.21</pubDate>
+      <pubDate>0.4.0</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] Couchcord</title>
@@ -2810,7 +2822,7 @@
       <title>[ProsperoStore] PartyLink</title>
       <link>https://github.com/PXVLOMUSIC/partylink-ps5</link>
       <description>PartyLink — Native PS5 homebrew app &amp; background daemon for PSN Voice Parties, Friends, Messaging &amp; HD Video Clips.</description>
-      <pubDate>1.1.0</pubDate>
+      <pubDate>1.1.1</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] Jelly5</title>
@@ -2936,13 +2948,13 @@
       <title>[ProsperoStore] Ship of Harkinian (Ocarina of Time)</title>
       <link>https://github.com/mshivam019/oot64-ps5</link>
       <description>Native PS5 port of Ship of Harkinian for Ocarina of Time; requires your own game assets.</description>
-      <pubDate>v1.2.0</pubDate>
+      <pubDate>v1.2.2</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] 2 Ship 2 Harkinian (Majora's Mask)</title>
       <link>https://github.com/mshivam019/tmm64-ps5</link>
       <description>Native PS5 port of 2 Ship 2 Harkinian for Majora's Mask; requires your own game assets.</description>
-      <pubDate>v1.1.0</pubDate>
+      <pubDate>v1.1.2</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] Morrowind (OpenMW)</title>
@@ -2960,13 +2972,19 @@
       <title>[ProsperoStore] Wind Waker HD</title>
       <link>https://github.com/mshivam019/ww-ps5</link>
       <description>Native PS5 port of Wind Waker HD. Requires game files prepared from your own USA Wii U dump.</description>
-      <pubDate>ps5-v0.1.3</pubDate>
+      <pubDate>ps5-v0.1.4</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] sm64coopdx</title>
       <link>https://github.com/KongaTime/SM64CoopDX-PS5-Edition</link>
       <description>SM64CoopDX on PS5: online co-op Super Mario 64 running natively at 60 fps, with a launcher, a built-in mod browser and the PS5 keyboard. No ROM included.</description>
       <pubDate>1.2</pubDate>
+    </item>
+    <item>
+      <title>[ProsperoStore] New Super Mario Forever 2012 for PS5</title>
+      <link>https://github.com/mshivam019/NSMF2012-PS5</link>
+      <description>Native PS5 port of the fan game New Super Mario Forever 2012, with widescreen. Needs the game's own files; the setup guide links the safe source.</description>
+      <pubDate>v1.0.0</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] Animal Crossing for PS5</title>
@@ -3098,7 +3116,7 @@
       <title>[ProsperoStore] ProsperoCraft</title>
       <link>https://github.com/mateo-cogeanu/ProsperoCraft</link>
       <description>Minecraft Java runs natively on PS5 with a Native Java 25 Runtime. Java ownership required. GUI: mihawk-99/PS5_VKHomebrewUI; icons: MultiMC/Prism.</description>
-      <pubDate>01.000.344</pubDate>
+      <pubDate>01.000.348</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] Soul Calibur 2 (RO)</title>
@@ -3170,7 +3188,7 @@
       <title>[ProsperoStore] New Blitz 2027</title>
       <link>https://github.com/blitzrecomp/newblitz</link>
       <description>Native PS5 port of New Blitz 2027, a recompilation of NFL Blitz 2000 (N64). Needs your own USA v1.1 ROM; no game data included. 1.0.2 was tested on a PS5; newer builds aren't yet. Testers wanted!</description>
-      <pubDate>v1.1.7</pubDate>
+      <pubDate>v1.1.8</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] Hand in Hand</title>
@@ -3236,7 +3254,7 @@
       <title>[ProsperoStore] PS5 Cleanup</title>
       <link>https://github.com/xXBneutzerNameXx/PS5-Cleanup</link>
       <description>Cleans up a jailbroken PS5 like new without a reinstall: finds leftovers of games, homebrew and payloads and deletes only what you confirm.</description>
-      <pubDate>1.9</pubDate>
+      <pubDate>2.0</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] PS Play 3.0</title>

@@ -13,17 +13,6 @@
       "source": "https://github.com/ItsBlurf/PoorDS4/releases"
     },
     {
-      "name": "Poords4-Status V0.3.0",
-      "filename": "PoorDS4-status_v0.3.0.elf",
-      "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_pad_utility/PoorDS4/v0.3.0/PoorDS4-status_v0.3.0.elf",
-      "local_path": "payloads/ps5_pad_utility/PoorDS4/v0.3.0/PoorDS4-status_v0.3.0.elf",
-      "description": "PoorDS4 lets a wireless DualShock 4 paired with a jailbroken PS5.",
-      "version": "v0.3.0",
-      "category": "PS5 Pad Utility",
-      "checksum": "cb20534d803606af93516169217a027048d191e18f8eff584bda97f0215cbe42",
-      "source": "https://github.com/ItsBlurf/PoorDS4/releases"
-    },
-    {
       "name": "Poords4 V0.3.0",
       "filename": "PoorDS4_v0.3.0.elf",
       "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_pad_utility/PoorDS4/v0.3.0/PoorDS4_v0.3.0.elf",
@@ -32,6 +21,17 @@
       "version": "v0.3.0",
       "category": "PS5 Pad Utility",
       "checksum": "713ccc43852b30c9b4022b82cad0c13a1abf0802c8b8079f0df9687392a2c194",
+      "source": "https://github.com/ItsBlurf/PoorDS4/releases"
+    },
+    {
+      "name": "Poords4-Status V0.3.0",
+      "filename": "PoorDS4-status_v0.3.0.elf",
+      "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_pad_utility/PoorDS4/v0.3.0/PoorDS4-status_v0.3.0.elf",
+      "local_path": "payloads/ps5_pad_utility/PoorDS4/v0.3.0/PoorDS4-status_v0.3.0.elf",
+      "description": "PoorDS4 lets a wireless DualShock 4 paired with a jailbroken PS5.",
+      "version": "v0.3.0",
+      "category": "PS5 Pad Utility",
+      "checksum": "cb20534d803606af93516169217a027048d191e18f8eff584bda97f0215cbe42",
       "source": "https://github.com/ItsBlurf/PoorDS4/releases"
     },
     {
@@ -75,7 +75,7 @@
       "description": "Use the 8BitDo Ultimate 2C Wireless controller on a jailbroken PS5 as a second DualSense, through its 2.4G USB dongle - no Bluetooth.",
       "version": "v2.2.0",
       "category": "PS5 Pad Utility",
-      "checksum": "748c0e291546054822608cdbe83668833c55901c1b3808b51b150fe102d131be",
+      "checksum": "0a05fab160a53cc19e7e46e1f365eec55c38ae9f8019159091787b75d7722562",
       "source": "https://github.com/sub0x00001/pad2c/releases"
     },
     {
@@ -86,7 +86,7 @@
       "description": "Connect your Bluetooth controllers to your PS5 console.",
       "version": "Source-Fixe",
       "category": "PS5 Pad Utility",
-      "checksum": "19ed0d375a4d0886e5a91798f4b9372c40c7f8c7e41bc8509a1d96bc6336082f",
+      "checksum": "07f9baf6de13b6d6943d95655602fb675c686f814ed2dd64640a128f42febdb0",
       "source": "https://github.com/nexgen999/evoX-CoreOS/blob/main/internal/payloads/ps5_pad_utility/AnyPad-PS5/v0.6.0/AnyPad-PS5_v0.6.0.elf"
     }
   ]
