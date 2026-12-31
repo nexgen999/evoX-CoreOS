@@ -1,5 +1,30 @@
 # 📜 Journal des Mises à Jour (Changelog)
 
+## Build du 31/12/2026 à 23:40
+* **PAYLOADS**
+  * `Etahen V3.0B` (3.0B) - *Nouveau*
+* **HOMEBREW_PAGE**
+  * `FruityStation` (0.7.0-beta) - *Nouveau*
+  * `Playden` (0.15.0-beta.2) - *Mise à jour (Précédent: 0.15.0-beta.1)*
+  * `PS5Term` (00.001.013) - *Mise à jour (Précédent: 00.001.012)*
+  * `NextPort Store` (1.2.2) - *Mise à jour (Précédent: 1.2.1)*
+  * `SuperPuppy` (01.000.003) - *Mise à jour (Précédent: 01.000.002)*
+  * `Debrid Manager` (2.5.1) - *Nouveau*
+  * `ApazPlayer` (1.0.78) - *Mise à jour (Précédent: 1.0.77)*
+  * `TyzenTube` (1.36.4) - *Nouveau*
+  * `TeW` (0.4.2) - *Nouveau*
+  * `Nuvio RS` (0.15.0) - *Mise à jour (Précédent: 0.14.9)*
+  * `ProsperoLight` (1.000.460) - *Mise à jour (Précédent: 1.000.440)*
+  * `Padrino Store` (1.90) - *Mise à jour (Précédent: 1.86)*
+  * `Mario Kart World: Pit Stop` (ps5-0.5.1) - *Mise à jour (Précédent: ps5-0.5.0)*
+  * `Crux2` (v1.0.32) - *Mise à jour (Précédent: v1.0.31)*
+  * `Cemu PS5` (1.0.0) - *Nouveau*
+  * `Sahin` (01.012.000) - *Mise à jour (Précédent: 01.011.000)*
+  * `ActionSTORE Switch` (2.9.26) - *Nouveau*
+  * `Ghost VR` (1.5.5) - *Mise à jour (Précédent: 1.5.4)*
+  * `ProsperoCraft` (01.000.349) - *Mise à jour (Précédent: 01.000.348)*
+  * `Nuvio Pro` (0.3.0-alpha.2) - *Mise à jour (Précédent: 0.3.0-alpha.1)*
+
 ## Build du 31/12/2026 à 14:13
 * **HOMEBREW_PAGE**
   * `PS5Upload Play` (14.0.21) - *Mise à jour (Précédent: 14.0.20)*

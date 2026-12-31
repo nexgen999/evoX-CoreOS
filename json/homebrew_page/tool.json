@@ -32,15 +32,15 @@
     {
       "name": "PS5Term",
       "filename": "FAKE99260.zip",
-      "url": "https://github.com/phantomptr/ps5term/releases/download/00.001.012/PS5Term-00.001.012.zip",
-      "local_path": "downloads/apps/homebrew_page/tool/FAKE99260/00.001.012/FAKE99260.zip",
+      "url": "https://github.com/phantomptr/ps5term/releases/download/00.001.013/PS5Term-00.001.013.zip",
+      "local_path": "downloads/apps/homebrew_page/tool/FAKE99260/00.001.013/FAKE99260.zip",
       "description": "Terminal for jailbroken PS5: a built-in shell, SSH and SFTP, optional Alpine or Ubuntu Linux, and PS5 programs. Controller, keyboard or mouse.",
-      "version": "00.001.012",
+      "version": "00.001.013",
       "category": "Tools",
       "kind": "tool",
       "titleid": "FAKE99260",
       "author": "phantomptr",
-      "checksum": "15a416acaebf216fe46bffc65c95bef44ad6174a20b44e7a6243252ae744a2f1",
+      "checksum": "2b81ac983cbc40645e1ae54522e8990a13e23346967b1274c859d494eafed857",
       "source": "https://github.com/phantomptr/ps5term"
     },
     {
@@ -268,6 +268,20 @@
       "source": "https://github.com/grzegorz2047/PS5Buddy"
     },
     {
+      "name": "Debrid Manager",
+      "filename": "PPSA83626.zip",
+      "url": "https://github.com/JohninNL1/Debrid-Manager/releases/download/v2.5.1/PPSA83626.zip",
+      "local_path": "downloads/apps/homebrew_page/tool/PPSA83626/2.5.1/PPSA83626.zip",
+      "description": "Debrid Manager: TorBox, Real-Debrid and Premiumize on the PS5 as a native full-screen app",
+      "version": "2.5.1",
+      "category": "Tools",
+      "kind": "tool",
+      "titleid": "PPSA83626",
+      "author": "JohninNL",
+      "checksum": "83dd8b446f27f70ac6f0e7b29d0769be09b2f3ded1513bf0ff988ebc889c4807",
+      "source": "https://github.com/JohninNL1/Debrid-Manager"
+    },
+    {
       "name": "Game Shop",
       "filename": "PPSA87500.zip",
       "url": "https://github.com/MrRobotto512/GameLib/releases/download/01.000.000/PPSA87500.zip",
@@ -420,6 +434,20 @@
       "author": "lazyboy6791",
       "checksum": "cb333f3cc752b7de8f8d4d24285bba70cd8f53374ac9fd6ac22986c9d6410d51",
       "source": "https://github.com/lazyboy6791/PS5HomeScreenManager"
+    },
+    {
+      "name": "TeW",
+      "filename": "PPSA98390.zip",
+      "url": "https://github.com/theendwiki/tew-ps5/releases/download/v0.4.2/PPSA98390.zip",
+      "local_path": "downloads/apps/homebrew_page/tool/PPSA98390/0.4.2/PPSA98390.zip",
+      "description": "Remember every game you play. TeW sends the hours and trophies from your PS5 to your free tew.gg profile, next to your PSN ones, and shows what your friends are playing, finishing and rating.",
+      "version": "0.4.2",
+      "category": "Tools",
+      "kind": "tool",
+      "titleid": "PPSA98390",
+      "author": "TeW",
+      "checksum": "323cafde8107f80ecc21d6f66ea0f89f1880ce132abb2d0644d703a273fc18ae",
+      "source": "https://github.com/theendwiki/tew-ps5"
     },
     {
       "name": "DriftCheck",

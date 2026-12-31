@@ -2,17 +2,31 @@
   "name": "Apps",
   "apps": [
     {
+      "name": "FruityStation",
+      "filename": "FAKE20260.zip",
+      "url": "https://github.com/luvmyrice/FruityStation/releases/download/v0.7.0-beta/FAKE20260.zip",
+      "local_path": "downloads/apps/homebrew_page/app/FAKE20260/0.7.0-beta/FAKE20260.zip",
+      "description": "Runs the official Windows version of FL Studio 2026: free trial or your own license. Guided setup and controller wheels. Unofficial, not affiliated with Image-Line or Sony.",
+      "version": "0.7.0-beta",
+      "category": "Apps",
+      "kind": "app",
+      "titleid": "FAKE20260",
+      "author": "luvmyrice",
+      "checksum": "baa45cc0bdff539dbeda010b5858b387ef01defcf1e70683bfd928ca246c257d",
+      "source": "https://github.com/luvmyrice/FruityStation"
+    },
+    {
       "name": "Playden",
       "filename": "FAKE77031.zip",
-      "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.15.0-beta.1/playden-ps5-0.15.0-beta.1.zip",
-      "local_path": "downloads/apps/homebrew_page/app/FAKE77031/0.15.0-beta.1/FAKE77031.zip",
+      "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.15.0-beta.2/playden-ps5-0.15.0-beta.2.zip",
+      "local_path": "downloads/apps/homebrew_page/app/FAKE77031/0.15.0-beta.2/FAKE77031.zip",
       "description": "Plays your Steam games on the PS5: sign in to Steam, download your Windows games and run each one through Wine as its own title.",
-      "version": "0.15.0-beta.1",
+      "version": "0.15.0-beta.2",
       "category": "Apps",
       "kind": "app",
       "titleid": "FAKE77031",
       "author": "leolobato",
-      "checksum": "cb45fd3658ed1080815bcc4db7942d7798885165de0b4ceca2566f087dd1b770",
+      "checksum": "7f48130a8c8667b3f29ed4b1d5a53afdd76458603ab45188ad94d6a973007698",
       "source": "https://github.com/leolobato/playden-ps5"
     },
     {
@@ -130,15 +144,15 @@
     {
       "name": "NextPort Store",
       "filename": "PPSA13099.zip",
-      "url": "https://github.com/youss17x/nextport-store/releases/download/v1.2.1/PPSA13099-NextPort-Store-PS5-v1.2.1.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA13099/1.2.1/PPSA13099.zip",
+      "url": "https://github.com/youss17x/nextport-store/releases/download/v1.2.2/PPSA13099-NextPort-Store-PS5-v1.2.2.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA13099/1.2.2/PPSA13099.zip",
       "description": "NextPort Store is a native PS5 homebrew storefront and download manager.",
-      "version": "1.2.1",
+      "version": "1.2.2",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA13099",
       "author": "youss17x",
-      "checksum": "15f45be7dc4f4dcb574831666eda06f7bc59abeb8f1e6ce51e1adcff1ae5647a",
+      "checksum": "7a5182127d9b97f436839bbe4fc54e67e9f6c540eb9a586882f51e6a063c5bf7",
       "source": "https://github.com/youss17x/nextport-store"
     },
     {
@@ -424,15 +438,15 @@
     {
       "name": "ApazPlayer",
       "filename": "PPSA88127.zip",
-      "url": "https://github.com/apazplayertv/apazplayer-ps5/releases/download/v1.0.77/ApazPlayer-PS5-1.0.77-PPSA88127.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA88127/1.0.77/PPSA88127.zip",
+      "url": "https://github.com/apazplayertv/apazplayer-ps5/releases/download/v1.0.78/ApazPlayer-PS5-1.0.78-PPSA88127.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA88127/1.0.78/PPSA88127.zip",
       "description": "Fast native 4K 60fps IPTV player (M3U/Xtream) for PS5 (FW 4.xx–14.42) — 2-panel Movies/Series & Live-TV browsing, unified search, 13 languages, 8 themes, EPG, 1-scan QR setup & 1-click auto-update.",
-      "version": "1.0.77",
+      "version": "1.0.78",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA88127",
       "author": "ApazPlayer",
-      "checksum": "9fb55d283bcb81af485fda7b4ff5a8a570406c81147907ad3bcfc98a15f70786",
+      "checksum": "379fa323d1b973e44f70df1d315b73f947e9a24862993ee74b702b7a548b9a7b",
       "source": "https://github.com/apazplayertv/apazplayer-ps5"
     },
     {
@@ -518,6 +532,20 @@
       "author": "AZiZ",
       "checksum": "7dd34570d6288b1e5fd64064c91fbbe9bbc870f49152defa8b52c54f8f50e524",
       "source": "https://github.com/ZiZc3/XPSemu"
+    },
+    {
+      "name": "TyzenTube",
+      "filename": "PPSA97425.zip",
+      "url": "https://github.com/vexashen/TyzenTube/releases/download/v1.36.4/TyzenTube-PS5-1.36.4.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA97425/1.36.4/PPSA97425.zip",
+      "description": "A native premium YouTube client for PS5 homebrew featuring personalized profiles, SponsorBlock, a floating video player and an audio visualizer for music and podcast streaming. Inspired by SmartTube.",
+      "version": "1.36.4",
+      "category": "Apps",
+      "kind": "app",
+      "titleid": "PPSA97425",
+      "author": "VexAshen",
+      "checksum": "09e3e8d5eb656a54b6e3c1323390d2fcbd54333d779e8446fc8ab79f57c2d673",
+      "source": "https://github.com/vexashen/TyzenTube"
     },
     {
       "name": "PSXS5",
@@ -746,15 +774,15 @@
     {
       "name": "Nuvio RS",
       "filename": "PPSA98787.zip",
-      "url": "https://github.com/mutexfs/nuvio-rs-ps5/releases/download/v0.14.9/Nuvio-RS-PS5-v0.14.9.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA98787/0.14.9/PPSA98787.zip",
+      "url": "https://github.com/mutexfs/nuvio-rs-ps5/releases/download/v0.15.0/Nuvio-RS-PS5-v0.15.0.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA98787/0.15.0/PPSA98787.zip",
       "description": "Unofficial native port of Nuvio TV for jailbroken PS5, written in Rust and C, with its own interface instead of the PS5 browser, 4K HDR playback and USB files.",
-      "version": "0.14.9",
+      "version": "0.15.0",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA98787",
       "author": "mutexfs",
-      "checksum": "4da4b66d7941cb26d4e9663f3a4ffe892a6af9e299895561edefec9c6c85b394",
+      "checksum": "796cc03427e5a5d030ae33027b654ebabe966fb0b599ed9b75126bbd44b54719",
       "source": "https://github.com/mutexfs/nuvio-rs-ps5"
     },
     {
@@ -788,15 +816,15 @@
     {
       "name": "ProsperoLight",
       "filename": "PPSA99002.zip",
-      "url": "https://github.com/BlackBearRevived/ProsperoLight/releases/download/1.000.440/PPSA99002.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA99002/1.000.440/PPSA99002.zip",
+      "url": "https://github.com/BlackBearRevived/ProsperoLight/releases/download/1.000.460/PPSA99002.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA99002/1.000.460/PPSA99002.zip",
       "description": "Unofficial Moonlight game streaming port for PS5.",
-      "version": "1.000.440",
+      "version": "1.000.460",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA99002",
       "author": "BlackBearRevived",
-      "checksum": "a428b160e30f366b0ee02ce511aef3b0d7b78a60ec2c2f51dae480d453283dab",
+      "checksum": "824146c12f8b0ac82e4b7c585b7d28aaee86678c29a4c6ecdea145d02f1356dd",
       "source": "https://github.com/BlackBearRevived/ProsperoLight"
     },
     {
@@ -886,15 +914,15 @@
     {
       "name": "Padrino Store",
       "filename": "PPSA99059.zip",
-      "url": "https://github.com/B4ckd0orl/Padrino-Store/releases/download/v1.86/update-app.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA99059/1.86/PPSA99059.zip",
+      "url": "https://github.com/B4ckd0orl/Padrino-Store/releases/download/v1.90/update-app.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA99059/1.90/PPSA99059.zip",
       "description": "Padrino Store es una aplicación homebrew para PS5.",
-      "version": "1.86",
+      "version": "1.90",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA99059",
       "author": "Padrino",
-      "checksum": "d4eabff1086fd758645f876457674afc6eb0a1f48dd29104a0a7c829fc6a78b4",
+      "checksum": "86b640b63294e09ded7c08ae5e96870972dddb1258db7d517e04afb1a00b9f5c",
       "source": "https://github.com/B4ckd0orl/Padrino-Store"
     },
     {
@@ -1082,16 +1110,30 @@
     {
       "name": "Crux2",
       "filename": "PPSA99249.zip",
-      "url": "https://github.com/Press5elect/Crux2/releases/download/v1.0.31/Crux2-v1.0.31.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA99249/v1.0.31/PPSA99249.zip",
+      "url": "https://github.com/Press5elect/Crux2/releases/download/v1.0.32/Crux2-v1.0.32.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA99249/v1.0.32/PPSA99249.zip",
       "description": "PCSX2 (PlayStation 2) as a standalone PS5 title on RADV, with a controller-first Big Picture library, network shares, USB disc drives and RetroAchievements.",
-      "version": "v1.0.31",
+      "version": "v1.0.32",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA99249",
       "author": "Press5elect",
-      "checksum": "99b288861f294955aa6d0f903c155d9ff8ef6140af749278de1d2933743c36ed",
+      "checksum": "9598be51cf53391cf88f1f921f2d4bf47b245b7469af289fd86a695a75d0367b",
       "source": "https://github.com/Press5elect/Crux2"
+    },
+    {
+      "name": "Cemu PS5",
+      "filename": "PPSA99250.zip",
+      "url": "https://github.com/Press5elect/Cemu-PS5/releases/download/v1.0.0/Cemu-PS5-v1.0.0.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA99250/1.0.0/PPSA99250.zip",
+      "description": "Native PlayStation 5 port of Cemu, the Wii U emulator.",
+      "version": "1.0.0",
+      "category": "Apps",
+      "kind": "app",
+      "titleid": "PPSA99250",
+      "author": "Press5elect",
+      "checksum": "9568d8adb0579b20e4748811b86fc4e7101ff94811036d8944936c839806e157",
+      "source": "https://github.com/Press5elect/Cemu-PS5"
     },
     {
       "name": "OGBox",
@@ -1234,6 +1276,20 @@
       "source": "https://github.com/DoctorXGR/ps2-store"
     },
     {
+      "name": "ActionSTORE Switch",
+      "filename": "PPSA99422.zip",
+      "url": "https://github.com/DoctorXGR/switch-store/releases/download/v2.9.26/ActionStoreSwitch-PPSA99422-v2.9.26.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA99422/2.9.26/PPSA99422.zip",
+      "description": "A Switch storefront for PS5.",
+      "version": "2.9.26",
+      "category": "Apps",
+      "kind": "app",
+      "titleid": "PPSA99422",
+      "author": "Action MAN",
+      "checksum": "32482ad86271260782cd8883007750e98af1a87bafffce31f31151f577aba45c",
+      "source": "https://github.com/DoctorXGR/switch-store"
+    },
+    {
       "name": "ActionSTORE PS3",
       "filename": "PPSA99424.zip",
       "url": "https://github.com/DoctorXGR/ps3-store/releases/download/v0.4.0/ActionStorePS3-PPSA99424-v0.4.0.zip",
@@ -1320,15 +1376,15 @@
     {
       "name": "Ghost VR",
       "filename": "PPSA99480.zip",
-      "url": "https://github.com/theghostonline1/Ghost-VR/releases/download/v1.5.4/Ghost-VR-PPSA99480.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA99480/1.5.4/PPSA99480.zip",
+      "url": "https://github.com/theghostonline1/Ghost-VR/releases/download/v1.5.5/Ghost-VR-PPSA99480.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA99480/1.5.5/PPSA99480.zip",
       "description": "PS4 PS VR, PC VR, flat PC and Quest games on PS VR2, from one app on the PS5.",
-      "version": "1.5.4",
+      "version": "1.5.5",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA99480",
       "author": "theghostonline",
-      "checksum": "6ca8be62aa18d20a45aaf0a61f139d3e91c5f8299c7bbd174806c2e1c9f9b0d8",
+      "checksum": "0f6f52e40a767c87e55fc6820b630fcde0cc21ca85ecd2bf4cda7d0f7c44b3fe",
       "source": "https://github.com/theghostonline1/Ghost-VR"
     },
     {
@@ -1586,15 +1642,15 @@
     {
       "name": "Nuvio Pro",
       "filename": "PPSA99996.zip",
-      "url": "https://github.com/speed-y/nuvio-pro-ps5/releases/download/v0.3.0-alpha.1/PPSA99996.zip",
-      "local_path": "downloads/apps/homebrew_page/app/PPSA99996/0.3.0-alpha.1/PPSA99996.zip",
+      "url": "https://github.com/speed-y/nuvio-pro-ps5/releases/download/v0.3.0-alpha.2/PPSA99996.zip",
+      "local_path": "downloads/apps/homebrew_page/app/PPSA99996/0.3.0-alpha.2/PPSA99996.zip",
       "description": "Nuvio Pro is a controller-first streaming app for jailbroken PS5s, with EVO Player playback, PS5 keyboard search, profiles and resume support. The console hosts its own UI. Tested on firmware 12.70.",
-      "version": "0.3.0-alpha.1",
+      "version": "0.3.0-alpha.2",
       "category": "Apps",
       "kind": "app",
       "titleid": "PPSA99996",
       "author": "Shashank",
-      "checksum": "d507009ff87004fecc5ff0ab976a5c8f91242ced1d0982f40e79d75c736ece1e",
+      "checksum": "57d17a31c6097b80821de116814e1e83355fc38cdacf5595340161387421bc68",
       "source": "https://github.com/speed-y/nuvio-pro-ps5"
     },
     {

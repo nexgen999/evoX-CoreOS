@@ -35,10 +35,16 @@
       <pubDate>0.31.1</pubDate>
     </item>
     <item>
+      <title>FruityStation</title>
+      <link>https://github.com/luvmyrice/FruityStation</link>
+      <description>Runs the official Windows version of FL Studio 2026: free trial or your own license. Guided setup and controller wheels. Unofficial, not affiliated with Image-Line or Sony.</description>
+      <pubDate>0.7.0-beta</pubDate>
+    </item>
+    <item>
       <title>Playden</title>
       <link>https://github.com/leolobato/playden-ps5</link>
       <description>Plays your Steam games on the PS5: sign in to Steam, download your Windows games and run each one through Wine as its own title.</description>
-      <pubDate>0.15.0-beta.1</pubDate>
+      <pubDate>0.15.0-beta.2</pubDate>
     </item>
     <item>
       <title>Playmuth</title>
@@ -50,7 +56,7 @@
       <title>PS5Term</title>
       <link>https://github.com/phantomptr/ps5term</link>
       <description>Terminal for jailbroken PS5: a built-in shell, SSH and SFTP, optional Alpine or Ubuntu Linux, and PS5 programs. Controller, keyboard or mouse.</description>
-      <pubDate>00.001.012</pubDate>
+      <pubDate>00.001.013</pubDate>
     </item>
     <item>
       <title>PS5Upload Play</title>
@@ -152,7 +158,7 @@
       <title>NextPort Store</title>
       <link>https://github.com/youss17x/nextport-store</link>
       <description>NextPort Store is a native PS5 homebrew storefront and download manager.</description>
-      <pubDate>1.2.1</pubDate>
+      <pubDate>1.2.2</pubDate>
     </item>
     <item>
       <title>SymphonyStation5</title>
@@ -464,7 +470,7 @@
       <title>SuperPuppy</title>
       <link>https://github.com/ntroot/SuperPuppy-PS5</link>
       <description>A bilingual (Turkish/English) 3D educational adventure game for kids built natively for PS5 (PPSA77001).</description>
-      <pubDate>01.000.002</pubDate>
+      <pubDate>01.000.003</pubDate>
     </item>
     <item>
       <title>Parasite Eve PS5</title>
@@ -539,6 +545,12 @@
       <pubDate>v1.0.1</pubDate>
     </item>
     <item>
+      <title>Debrid Manager</title>
+      <link>https://github.com/JohninNL1/Debrid-Manager</link>
+      <description>Debrid Manager: TorBox, Real-Debrid and Premiumize on the PS5 as a native full-screen app</description>
+      <pubDate>2.5.1</pubDate>
+    </item>
+    <item>
       <title>FLEX</title>
       <link>https://github.com/MrRobotto512/FLEX</link>
       <description>Player for the movies and TV shows on your own Windows PC running the FLEX media server (required): poster grid, themed home rows, search, resume, and updates from the PC.</description>
@@ -566,7 +578,7 @@
       <title>ApazPlayer</title>
       <link>https://github.com/apazplayertv/apazplayer-ps5</link>
       <description>Fast native 4K 60fps IPTV player (M3U/Xtream) for PS5 (FW 4.xx–14.42) — 2-panel Movies/Series &amp; Live-TV browsing, unified search, 13 languages, 8 themes, EPG, 1-scan QR setup &amp; 1-click auto-update.</description>
-      <pubDate>1.0.77</pubDate>
+      <pubDate>1.0.78</pubDate>
     </item>
     <item>
       <title>GNU FreeDink</title>
@@ -785,6 +797,12 @@
       <pubDate>v3.6</pubDate>
     </item>
     <item>
+      <title>TyzenTube</title>
+      <link>https://github.com/vexashen/TyzenTube</link>
+      <description>A native premium YouTube client for PS5 homebrew featuring personalized profiles, SponsorBlock, a floating video player and an audio visualizer for music and podcast streaming. Inspired by SmartTube.</description>
+      <pubDate>1.36.4</pubDate>
+    </item>
+    <item>
       <title>PSXS5</title>
       <link>https://github.com/SynoPiia/PSXS5</link>
       <description>PSXS5 (PlayStation X Super 5): a PlayStation 1 emulator running natively on jailbroken PS5, based on PCSX-ReARMed. Cover-flow shelf, xBR upscaling, RetroAchievements, cheats.</description>
@@ -825,6 +843,12 @@
       <link>https://github.com/fthdgn-gh/Engstrom</link>
       <description>An open-source engine for Juiced (2005): street racing, crews, bets and pink slips. Needs your own copy of the PC game's files.</description>
       <pubDate>0.2.5</pubDate>
+    </item>
+    <item>
+      <title>TeW</title>
+      <link>https://github.com/theendwiki/tew-ps5</link>
+      <description>Remember every game you play. TeW sends the hours and trophies from your PS5 to your free tew.gg profile, next to your PSN ones, and shows what your friends are playing, finishing and rating.</description>
+      <pubDate>0.4.2</pubDate>
     </item>
     <item>
       <title>CD Player</title>
@@ -962,7 +986,7 @@
       <title>Nuvio RS</title>
       <link>https://github.com/mutexfs/nuvio-rs-ps5</link>
       <description>Unofficial native port of Nuvio TV for jailbroken PS5, written in Rust and C, with its own interface instead of the PS5 browser, 4K HDR playback and USB files.</description>
-      <pubDate>0.14.9</pubDate>
+      <pubDate>0.15.0</pubDate>
     </item>
     <item>
       <title>ProsperoStore</title>
@@ -980,7 +1004,7 @@
       <title>ProsperoLight</title>
       <link>https://github.com/BlackBearRevived/ProsperoLight</link>
       <description>Unofficial Moonlight game streaming port for PS5.</description>
-      <pubDate>1.000.440</pubDate>
+      <pubDate>1.000.460</pubDate>
     </item>
     <item>
       <title>ProsperoTV</title>
@@ -1118,7 +1142,7 @@
       <title>Padrino Store</title>
       <link>https://github.com/B4ckd0orl/Padrino-Store</link>
       <description>Padrino Store es una aplicación homebrew para PS5.</description>
-      <pubDate>1.86</pubDate>
+      <pubDate>1.90</pubDate>
     </item>
     <item>
       <title>EarthRitu</title>
@@ -1226,7 +1250,7 @@
       <title>Mario Kart World: Pit Stop</title>
       <link>https://github.com/exploitizm/mkw-pit-stop</link>
       <description>Native PS5 port of Mario Kart World (mkw-recomp). Build the full title from your own Switch 2 dump (1.8.0 or 1.0.0) on the PS5 itself (press Triangle) or on your PC.</description>
-      <pubDate>ps5-0.5.0</pubDate>
+      <pubDate>ps5-0.5.1</pubDate>
     </item>
     <item>
       <title>PS5SX2</title>
@@ -1274,7 +1298,13 @@
       <title>Crux2</title>
       <link>https://github.com/Press5elect/Crux2</link>
       <description>PCSX2 (PlayStation 2) as a standalone PS5 title on RADV, with a controller-first Big Picture library, network shares, USB disc drives and RetroAchievements.</description>
-      <pubDate>v1.0.31</pubDate>
+      <pubDate>v1.0.32</pubDate>
+    </item>
+    <item>
+      <title>Cemu PS5</title>
+      <link>https://github.com/Press5elect/Cemu-PS5</link>
+      <description>Native PlayStation 5 port of Cemu, the Wii U emulator.</description>
+      <pubDate>1.0.0</pubDate>
     </item>
     <item>
       <title>OGBox</title>
@@ -1478,7 +1508,7 @@
       <title>Sahin</title>
       <link>https://github.com/7tg/sahin</link>
       <description>Your own PC copy of Blur as a homebrew app on a jailbroken PS5, through prospero-win, with split screen and Amax online play (bring your own copy).</description>
-      <pubDate>01.011.000</pubDate>
+      <pubDate>01.012.000</pubDate>
     </item>
     <item>
       <title>FUTBOL13</title>
@@ -1497,6 +1527,12 @@
       <link>https://github.com/DoctorXGR/ps2-store</link>
       <description>ActionSTORE PS2: PS2 game store for PS5.</description>
       <pubDate>0.3.0</pubDate>
+    </item>
+    <item>
+      <title>ActionSTORE Switch</title>
+      <link>https://github.com/DoctorXGR/switch-store</link>
+      <description>A Switch storefront for PS5.</description>
+      <pubDate>2.9.26</pubDate>
     </item>
     <item>
       <title>Kid Icarus Uprising</title>
@@ -1568,7 +1604,7 @@
       <title>Ghost VR</title>
       <link>https://github.com/theghostonline1/Ghost-VR</link>
       <description>PS4 PS VR, PC VR, flat PC and Quest games on PS VR2, from one app on the PS5.</description>
-      <pubDate>1.5.4</pubDate>
+      <pubDate>1.5.5</pubDate>
     </item>
     <item>
       <title>Ghost Launcher</title>
@@ -1880,7 +1916,7 @@
       <title>ProsperoCraft</title>
       <link>https://github.com/mateo-cogeanu/ProsperoCraft</link>
       <description>Minecraft Java runs natively on PS5 with a Native Java 25 Runtime. Java ownership required. GUI: mihawk-99/PS5_VKHomebrewUI; icons: MultiMC/Prism.</description>
-      <pubDate>01.000.348</pubDate>
+      <pubDate>01.000.349</pubDate>
     </item>
     <item>
       <title>Soul Calibur 2 (RO)</title>
@@ -2000,7 +2036,7 @@
       <title>Nuvio Pro</title>
       <link>https://github.com/speed-y/nuvio-pro-ps5</link>
       <description>Nuvio Pro is a controller-first streaming app for jailbroken PS5s, with EVO Player playback, PS5 keyboard search, profiles and resume support. The console hosts its own UI. Tested on firmware 12.70.</description>
-      <pubDate>0.3.0-alpha.1</pubDate>
+      <pubDate>0.3.0-alpha.2</pubDate>
     </item>
     <item>
       <title>Nuvio PS5</title>

@@ -522,15 +522,15 @@
     {
       "name": "SuperPuppy",
       "filename": "PPSA77001.zip",
-      "url": "https://github.com/ntroot/SuperPuppy-PS5/releases/download/01.000.002/PPSA77001.zip",
-      "local_path": "downloads/apps/homebrew_page/game/PPSA77001/01.000.002/PPSA77001.zip",
+      "url": "https://github.com/ntroot/SuperPuppy-PS5/releases/download/01.000.003/PPSA77001.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA77001/01.000.003/PPSA77001.zip",
       "description": "A bilingual (Turkish/English) 3D educational adventure game for kids built natively for PS5 (PPSA77001).",
-      "version": "01.000.002",
+      "version": "01.000.003",
       "category": "Games",
       "kind": "game",
       "titleid": "PPSA77001",
       "author": "NTRooT",
-      "checksum": "a64a060c080843bafb1ae96988f483d2733544d3563bc45f8d36e1dd08d75fa8",
+      "checksum": "4adcb3b5ff15e1e5aa7c6ed103d72a1616a5720931cbe8535428388356b855e3",
       "source": "https://github.com/ntroot/SuperPuppy-PS5"
     },
     {
@@ -1180,15 +1180,15 @@
     {
       "name": "Mario Kart World: Pit Stop",
       "filename": "PPSA99193.zip",
-      "url": "https://github.com/exploitizm/mkw-pit-stop/releases/download/ps5-0.5.0/mkw-pit-stop-0.5.0-ps5-placeholder-PPSA99193.zip",
-      "local_path": "downloads/apps/homebrew_page/game/PPSA99193/ps5-0.5.0/PPSA99193.zip",
+      "url": "https://github.com/exploitizm/mkw-pit-stop/releases/download/ps5-0.5.1/mkw-pit-stop-0.5.1-ps5-placeholder-PPSA99193.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA99193/ps5-0.5.1/PPSA99193.zip",
       "description": "Native PS5 port of Mario Kart World (mkw-recomp). Build the full title from your own Switch 2 dump (1.8.0 or 1.0.0) on the PS5 itself (press Triangle) or on your PC.",
-      "version": "ps5-0.5.0",
+      "version": "ps5-0.5.1",
       "category": "Games",
       "kind": "game",
       "titleid": "PPSA99193",
       "author": "exploitizm",
-      "checksum": "f0de2a64aa1e2453949abd8b74fee50704b945c60dafd090fcbe4df47a170383",
+      "checksum": "b5c65f94469d2c6708374915d66069a3c156cb1e290668cc33b3ab8af024bb19",
       "source": "https://github.com/exploitizm/mkw-pit-stop"
     },
     {
@@ -1530,15 +1530,15 @@
     {
       "name": "Sahin",
       "filename": "PPSA99404.zip",
-      "url": "https://github.com/7tg/sahin/releases/download/01.011.000/PPSA99404.zip",
-      "local_path": "downloads/apps/homebrew_page/game/PPSA99404/01.011.000/PPSA99404.zip",
+      "url": "https://github.com/7tg/sahin/releases/download/01.012.000/PPSA99404.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA99404/01.012.000/PPSA99404.zip",
       "description": "Your own PC copy of Blur as a homebrew app on a jailbroken PS5, through prospero-win, with split screen and Amax online play (bring your own copy).",
-      "version": "01.011.000",
+      "version": "01.012.000",
       "category": "Games",
       "kind": "game",
       "titleid": "PPSA99404",
       "author": "7tg",
-      "checksum": "0f9a5c96ad7c43be94e0f8ada3b92fe285f9f1e69889cb7997d8d8d74fddd78e",
+      "checksum": "26a70cf9185c78a6be5a00362a1240ba051f4c59c8dde99a687c8cb29f344ecb",
       "source": "https://github.com/7tg/sahin"
     },
     {
@@ -1908,15 +1908,15 @@
     {
       "name": "ProsperoCraft",
       "filename": "PPSA99874.zip",
-      "url": "https://github.com/mateo-cogeanu/ProsperoCraft/releases/download/01.000.348/PPSA99874.zip",
-      "local_path": "downloads/apps/homebrew_page/game/PPSA99874/01.000.348/PPSA99874.zip",
+      "url": "https://github.com/mateo-cogeanu/ProsperoCraft/releases/download/01.000.349/PPSA99874.zip",
+      "local_path": "downloads/apps/homebrew_page/game/PPSA99874/01.000.349/PPSA99874.zip",
       "description": "Minecraft Java runs natively on PS5 with a Native Java 25 Runtime. Java ownership required. GUI: mihawk-99/PS5_VKHomebrewUI; icons: MultiMC/Prism.",
-      "version": "01.000.348",
+      "version": "01.000.349",
       "category": "Games",
       "kind": "game",
       "titleid": "PPSA99874",
       "author": "mateo-cogeanu",
-      "checksum": "05683caef696ddbeb98ac6cac57bec262a9a78113a6bfd552077c787b0cc2cef",
+      "checksum": "47e1efc7860367530a9cc54f1e197c7a927c64605680d9e1159706d3717cae01",
       "source": "https://github.com/mateo-cogeanu/ProsperoCraft"
     },
     {

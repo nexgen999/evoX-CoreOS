@@ -24,17 +24,6 @@
       "source": "https://github.com/illusionyy/ps5-fw-spoof/releases"
     },
     {
-      "name": "Ps5-Self-Pager-Full-System",
-      "filename": "ps5-self-pager-full-system.elf",
-      "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_sdk_debug/ps5-self-pager/v1.2/ps5-self-pager-full-system.elf",
-      "local_path": "payloads/ps5_sdk_debug/ps5-self-pager/v1.2/ps5-self-pager-full-system.elf",
-      "description": "SELF pager payload tool.",
-      "version": "v1.2",
-      "category": "PS5 Sdk Debug",
-      "checksum": "fb498d4112611619150281e0c44afbd09f144c09eaca3ab3f5b306b39450d13a",
-      "source": "https://github.com/idlesauce/ps5-self-pager/releases"
-    },
-    {
       "name": "Ps5-Self-Pager-System-Common-Lib",
       "filename": "ps5-self-pager-system-common-lib.elf",
       "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_sdk_debug/ps5-self-pager/v1.2/ps5-self-pager-system-common-lib.elf",
@@ -43,6 +32,17 @@
       "version": "v1.2",
       "category": "PS5 Sdk Debug",
       "checksum": "a86c3e69ed38656310b41af4f9221bdb2264ff4daf93fb4c2515fd54a216b701",
+      "source": "https://github.com/idlesauce/ps5-self-pager/releases"
+    },
+    {
+      "name": "Ps5-Self-Pager-Full-System",
+      "filename": "ps5-self-pager-full-system.elf",
+      "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_sdk_debug/ps5-self-pager/v1.2/ps5-self-pager-full-system.elf",
+      "local_path": "payloads/ps5_sdk_debug/ps5-self-pager/v1.2/ps5-self-pager-full-system.elf",
+      "description": "SELF pager payload tool.",
+      "version": "v1.2",
+      "category": "PS5 Sdk Debug",
+      "checksum": "fb498d4112611619150281e0c44afbd09f144c09eaca3ab3f5b306b39450d13a",
       "source": "https://github.com/idlesauce/ps5-self-pager/releases"
     },
     {

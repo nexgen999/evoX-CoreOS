@@ -2,14 +2,14 @@
   "name": "PS5 HEN Loader",
   "payloads": [
     {
-      "name": "Etahen V2.5B",
-      "filename": "etaHEN_v2.5B.bin",
-      "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_hen_loader/etaHEN/2.5B/etaHEN_v2.5B.bin",
-      "local_path": "payloads/ps5_hen_loader/etaHEN/2.5B/etaHEN_v2.5B.bin",
+      "name": "Etahen V3.0B",
+      "filename": "etaHEN_v3.0B.elf",
+      "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_hen_loader/etaHEN/3.0B/etaHEN_v3.0B.elf",
+      "local_path": "payloads/ps5_hen_loader/etaHEN/3.0B/etaHEN_v3.0B.elf",
       "description": "Le Homebrew Enabler (HEN) de référence pour la PS5 avec serveurs de triche, plugins et gestionnaire de mémoire intégrés.",
-      "version": "2.5B",
+      "version": "3.0B",
       "category": "PS5 HEN Loader",
-      "checksum": "4845cac45095361b8983b14d6690622183b0dcfbf6d7fda16e161aa91ff0531e",
+      "checksum": "30494fec48ce597016ee6b5dfb1d325d55aab5e0b93d0aa7d186a8a19923010d",
       "source": "https://github.com/etaHEN/etaHEN/releases"
     },
     {
