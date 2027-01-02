@@ -1,5 +1,52 @@
 # 📜 Journal des Mises à Jour (Changelog)
 
+## Build du 02/01/2027 à 13:30
+* **HOMEBREW_PAGE**
+  * `Droid Station 5` (0.1-test40) - *Mise à jour (Précédent: 0.1-test35)*
+  * `Chromium PS5` (1.0-b72) - *Mise à jour (Précédent: 1.0-b70)*
+  * `FruityStation` (0.7.1-beta) - *Mise à jour (Précédent: 0.7.0-beta)*
+  * `Playden` (0.15.0-beta.3) - *Mise à jour (Précédent: 0.15.0-beta.2)*
+  * `PS5Upload Play` (14.0.26) - *Mise à jour (Précédent: 14.0.21)*
+  * `Music Player` (1.0.1) - *Nouveau*
+  * `PC5` (2.7.6) - *Mise à jour (Précédent: 2.7.5)*
+  * `BlackBox` (2.3.1) - *Mise à jour (Précédent: 2.3.0)*
+  * `KamTape for PS5` (0.5.0-beta) - *Mise à jour (Précédent: 0.4.0-beta)*
+  * `MCVR` (1.23) - *Mise à jour (Précédent: 1.20)*
+  * `Lmkg TV` (v1.2.1) - *Nouveau*
+  * `Majora's Mask 3D Recompiled` (v0.9.2) - *Nouveau*
+  * `Ocarina of Time 3D Recompiled` (v0.9.0) - *Nouveau*
+  * `TrinityXSX` (v0.3.2) - *Mise à jour (Précédent: v0.3.1)*
+  * `Debrid Manager` (2.6.0) - *Mise à jour (Précédent: 2.5.1)*
+  * `ApazPlayer` (1.0.82) - *Mise à jour (Précédent: 1.0.78)*
+  * `GNU FreeDink` (v1.0.1) - *Mise à jour (Précédent: v1.0.0)*
+  * `ProsperoBlox` (v1.1.6) - *Mise à jour (Précédent: v1.1.5)*
+  * `Conker's Bad Fur Day Recompiled` (00.001.006) - *Mise à jour (Précédent: 00.001.005)*
+  * `J2Play` (1.1) - *Nouveau*
+  * `SmashStation Ultimate` (1.0.9) - *Mise à jour (Précédent: 1.0.8)*
+  * `PS5VR` (1.4.0) - *Mise à jour (Précédent: 1.3.42)*
+  * `TyzenTube` (1.38.0) - *Mise à jour (Précédent: 1.36.4)*
+  * `YmirPS5` (0.7.8) - *Mise à jour (Précédent: 0.7.7)*
+  * `ChihiroStation` (1.2.0) - *Mise à jour (Précédent: 1.0.0)*
+  * `Ultimate IPTV` (0.6.13) - *Mise à jour (Précédent: 0.6.12)*
+  * `Padrino Store` (1.91) - *Mise à jour (Précédent: 1.90)*
+  * `Spot5` (1.3.0) - *Mise à jour (Précédent: 1.2.0)*
+  * `ORION Media Center` (01.402.000) - *Mise à jour (Précédent: 01.401.000)*
+  * `wiliwili` (1.6.0.9) - *Mise à jour (Précédent: 1.6.0.8)*
+  * `Minecraft Dungeons II Online Launcher` (01.000.000) - *Nouveau*
+  * `OGBox` (1.1.9) - *Mise à jour (Précédent: 1.1.8)*
+  * `BattleShip Remix` (v2.0.1-port.21) - *Mise à jour (Précédent: v2.0.1-port.20)*
+  * `PRISM` (2.2.14) - *Mise à jour (Précédent: 2.2.13)*
+  * `ActionSTORE` (1.0.70) - *Nouveau*
+  * `Ghost VR` (1.5.7) - *Mise à jour (Précédent: 1.5.5)*
+  * `PS5LM Strata` (0.10.14) - *Nouveau*
+  * `Ship of Harkinian (Ocarina of Time)` (v1.3.0) - *Mise à jour (Précédent: v1.2.2)*
+  * `2 Ship 2 Harkinian (Majora's Mask)` (v1.2.0) - *Mise à jour (Précédent: v1.1.2)*
+  * `New Super Mario Forever 2012 for PS5` (v1.1.0) - *Mise à jour (Précédent: v1.0.0)*
+  * `Punktfunk` (0.4.0) - *Mise à jour (Précédent: 0.3.1)*
+  * `Project Ura` (1.0.0) - *Nouveau*
+  * `Exiled Kingdoms Recompiled` (v0.9.2) - *Nouveau*
+  * `Nuvio Pro` (0.3.0-alpha.3) - *Mise à jour (Précédent: 0.3.0-alpha.2)*
+
 ## Build du 31/12/2026 à 23:40
 * **PAYLOADS**
   * `Etahen V3.0B` (3.0B) - *Nouveau*

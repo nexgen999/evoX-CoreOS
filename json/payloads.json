@@ -64,7 +64,7 @@
       "description": "PS5 Web File Manager http://your-ps5-ip:8888.",
       "version": "v1.19",
       "category": "PS5 File Explorer",
-      "checksum": "d9ed8bfba5d674cb23ccbf51ac5c68248bc4e8439093ab68c33544b31115d03e",
+      "checksum": "a67e978de362eac5f0b368fe86c8bfe9c8c60c06c6af573791d21992723137f8",
       "source": "https://github.com/owendswang/ps5-web-file-manager/releases"
     },
     {
@@ -1004,7 +1004,7 @@
       "description": "Connect your Bluetooth controllers to your PS5 console.",
       "version": "Source-Fixe",
       "category": "PS5 Pad Utility",
-      "checksum": "c51bbc53e27519aa858dab7f4286926c86ddac036379a704a63535d04f9476a4",
+      "checksum": "ebb804e149ebf2c8be4848770af7038010ef306b64761f3117a88ee68ef0100d",
       "source": "https://github.com/nexgen999/evoX-CoreOS/blob/main/internal/payloads/ps5_pad_utility/AnyPad-PS5/v0.6.0/AnyPad-PS5_v0.6.0.elf"
     },
     {

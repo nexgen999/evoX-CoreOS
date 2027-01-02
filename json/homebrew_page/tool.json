@@ -4,29 +4,29 @@
     {
       "name": "Droid Station 5",
       "filename": "ANDL00000.zip",
-      "url": "https://github.com/MounirHero/droid-station-5/releases/download/v0.1-test35/DroidStation5-app.zip",
-      "local_path": "downloads/apps/homebrew_page/tool/ANDL00000/0.1-test35/ANDL00000.zip",
+      "url": "https://github.com/MounirHero/droid-station-5/releases/download/v0.1-test40/DroidStation5-app.zip",
+      "local_path": "downloads/apps/homebrew_page/tool/ANDL00000/0.1-test40/ANDL00000.zip",
       "description": "Use your Android phone's apps on the PS5 with the DualSense, over USB or Wi-Fi: apps on the TV, screen mirroring, files both ways, and the phone's notifications and sound on the TV.",
-      "version": "0.1-test35",
+      "version": "0.1-test40",
       "category": "Tools",
       "kind": "tool",
       "titleid": "ANDL00000",
       "author": "InsideMatrixDEV",
-      "checksum": "5784e431dcc5cceaa2f41e3a09e4992564bfc6d6f4644877d03c9ad09956f988",
+      "checksum": "808916cb2bf07bec1c0984511b0cb5b18a1f11d3dac03e1bf25130433aba5d95",
       "source": "https://github.com/MounirHero/droid-station-5"
     },
     {
       "name": "Chromium PS5",
       "filename": "CHRM00000.zip",
-      "url": "https://github.com/MounirHero/Chromium-PS5/releases/download/v1.0-b70/CHRM00000.zip",
-      "local_path": "downloads/apps/homebrew_page/tool/CHRM00000/1.0-b70/CHRM00000.zip",
+      "url": "https://github.com/MounirHero/Chromium-PS5/releases/download/v1.0-b72/CHRM00000.zip",
+      "local_path": "downloads/apps/homebrew_page/tool/CHRM00000/1.0-b72/CHRM00000.zip",
       "description": "Real Chromium (Debian's x86-64 build) running natively on the PS5: tabs, WebGL and WebGPU on the console GPU, Google sign-in, extensions, translate, downloads and file uploads.",
-      "version": "1.0-b70",
+      "version": "1.0-b72",
       "category": "Tools",
       "kind": "tool",
       "titleid": "CHRM00000",
       "author": "InsideMatrixDEV",
-      "checksum": "9a8cf66d41f2b3af5287ddbe1a6b36c0d306e6df6383388345030e474d28b609",
+      "checksum": "8b15c75ed4fe0b6fdfc0b8e8a7b285590317b7ab0cf5748317afe6990d17e0a5",
       "source": "https://github.com/MounirHero/Chromium-PS5"
     },
     {
@@ -270,15 +270,15 @@
     {
       "name": "Debrid Manager",
       "filename": "PPSA83626.zip",
-      "url": "https://github.com/JohninNL1/Debrid-Manager/releases/download/v2.5.1/PPSA83626.zip",
-      "local_path": "downloads/apps/homebrew_page/tool/PPSA83626/2.5.1/PPSA83626.zip",
+      "url": "https://github.com/JohninNL1/Debrid-Manager/releases/download/v2.6.0/PPSA83626.zip",
+      "local_path": "downloads/apps/homebrew_page/tool/PPSA83626/2.6.0/PPSA83626.zip",
       "description": "Debrid Manager: TorBox, Real-Debrid and Premiumize on the PS5 as a native full-screen app",
-      "version": "2.5.1",
+      "version": "2.6.0",
       "category": "Tools",
       "kind": "tool",
       "titleid": "PPSA83626",
       "author": "JohninNL",
-      "checksum": "83dd8b446f27f70ac6f0e7b29d0769be09b2f3ded1513bf0ff988ebc889c4807",
+      "checksum": "89f8184642ee54ce6687f2e61e4b8e73728a07268249d513eccd3483db878797",
       "source": "https://github.com/JohninNL1/Debrid-Manager"
     },
     {
@@ -520,20 +520,6 @@
       "source": "https://github.com/bizkut/ps5-forever"
     },
     {
-      "name": "Noble Quran PS5",
-      "filename": "PPSA99040.zip",
-      "url": "https://github.com/jet2230/ps5-al-quran/releases/download/01.000.015/PPSA99040.zip",
-      "local_path": "downloads/apps/homebrew_page/tool/PPSA99040/01.000.015/PPSA99040.zip",
-      "description": "Read and recite the complete Quran on your TV: 114 surahs in Arabic, 111 translations in 44 languages, word-by-word recitation highlighting, search, bookmarks and day/night themes.",
-      "version": "01.000.015",
-      "category": "Tools",
-      "kind": "tool",
-      "titleid": "PPSA99040",
-      "author": "Zahir Ali",
-      "checksum": "7e87cbc0764983a7162d9e5477ba05673c8f61727c31243077b0a67c286ce57c",
-      "source": "https://github.com/jet2230/ps5-al-quran"
-    },
-    {
       "name": "Homebrew UI Lab",
       "filename": "PPSA99050.zip",
       "url": "https://github.com/BlackBearRevived/ps5-homebrew-ui/releases/download/1.000.090/PPSA99050.zip",
@@ -578,15 +564,15 @@
     {
       "name": "ORION Media Center",
       "filename": "PPSA99062.zip",
-      "url": "https://github.com/XeN-Made/Orion-Media-Center/releases/download/01.401.000/PPSA99062.zip",
-      "local_path": "downloads/apps/homebrew_page/tool/PPSA99062/01.401.000/PPSA99062.zip",
+      "url": "https://github.com/XeN-Made/Orion-Media-Center/releases/download/01.402.000/PPSA99062.zip",
+      "local_path": "downloads/apps/homebrew_page/tool/PPSA99062/01.402.000/PPSA99062.zip",
       "description": "A launcher that shows your PS5 and PS4 games, homebrew, media apps and emulated games in one library, with box art, tabs, themes and autoboot.",
-      "version": "01.401.000",
+      "version": "01.402.000",
       "category": "Tools",
       "kind": "tool",
       "titleid": "PPSA99062",
       "author": "XeN-Made",
-      "checksum": "2b1f66eb7799a2b3dad3ab6f373d3c9213f570a8eb52cc25e9358fa5e90e9590",
+      "checksum": "49b7bfad145debe855f4b2d3096b7c81a7800b9af64284cab3b9fddedab31dea",
       "source": "https://github.com/XeN-Made/Orion-Media-Center"
     },
     {
@@ -630,6 +616,20 @@
       "author": "earthonion",
       "checksum": "533a98d3bad2b68dccc1c4563d0e38d016d2a22aa39f580df1f5c664afd3f0a2",
       "source": "https://github.com/earthonion/garlic-save-companion"
+    },
+    {
+      "name": "Minecraft Dungeons II Online Launcher",
+      "filename": "PPSA99164.zip",
+      "url": "https://github.com/bizkut/mcd2-launcher/releases/download/01.000.000/PPSA99164.zip",
+      "local_path": "downloads/apps/homebrew_page/tool/PPSA99164/01.000.000/PPSA99164.zip",
+      "description": "Unofficial launcher for your own copy of Minecraft Dungeons II (01.100.100): starts the mcd2-server community multiplayer payload, then the game. Needs a payload loader on port 9021.",
+      "version": "01.000.000",
+      "category": "Tools",
+      "kind": "tool",
+      "titleid": "PPSA99164",
+      "author": "bizkut",
+      "checksum": "c728377d7650ecc023fb1825d994da3cc077ee3e38d2e2672c3a683709db76d0",
+      "source": "https://github.com/bizkut/mcd2-launcher"
     },
     {
       "name": "PKG Folderizer",
@@ -718,15 +718,15 @@
     {
       "name": "PRISM",
       "filename": "PPSA99377.zip",
-      "url": "https://github.com/m7md301/PRISM/releases/download/v2.2.13/PPSA99377.zip",
-      "local_path": "downloads/apps/homebrew_page/tool/PPSA99377/2.2.13/PPSA99377.zip",
-      "description": "PRISM: local AI image studio on the PS5 GPU — Stable Diffusion, SDXL, FLUX, NVIDIA Nemotron-Labs-Image 30B, Ideogram 4.6, Qwen-Image 2.1, Ming-Image 0.2; web UI, API, tiled upscale.",
-      "version": "2.2.13",
+      "url": "https://github.com/m7md301/PRISM/releases/download/v2.2.14/PPSA99377.zip",
+      "local_path": "downloads/apps/homebrew_page/tool/PPSA99377/2.2.14/PPSA99377.zip",
+      "description": "PRISM: local AI image studio on the PS5 GPU — Stable Diffusion, SDXL, FLUX, Nemotron, Ideogram 4.6, Qwen-Image 2.1, Ming-Image 0.2; web UI, API, tiled upscale, edit-aware Enhance.",
+      "version": "2.2.14",
       "category": "Tools",
       "kind": "tool",
       "titleid": "PPSA99377",
       "author": "m7md301",
-      "checksum": "a31867eacf42db2e89ec0a4cdea8b4afb694c1ed37404a53b281493cd3c2dbf0",
+      "checksum": "6d62d4145dcfdf624e018588ae5e15b42f2abf152adec8e3da9a2fca60877090",
       "source": "https://github.com/m7md301/PRISM"
     },
     {
@@ -882,6 +882,20 @@
       "author": "Abhiram",
       "checksum": "5f4b4aad87c3b9e4b29a9bafd056e510e7805cf87522af1a34a4d01be1b628d2",
       "source": "https://github.com/abhi245y/PS5LM-Plus"
+    },
+    {
+      "name": "PS5LM Strata",
+      "filename": "PPSA99582.zip",
+      "url": "https://github.com/drix93/ps5-strata-lm/releases/download/v0.10.14/ps5lm-strata-v0.10.14.zip",
+      "local_path": "downloads/apps/homebrew_page/tool/PPSA99582/0.10.14/PPSA99582.zip",
+      "description": "Runs local GGUF LLMs (Qwen4, Gemma 4, Inkling 2, Qwen3.6/3.8) on PS5 GPU with Strata NVMe MoE & disk PLE, :8082 web dashboard, Headless Boot, benchmarks, and 12-conn downloads.",
+      "version": "0.10.14",
+      "category": "Tools",
+      "kind": "tool",
+      "titleid": "PPSA99582",
+      "author": "drix93",
+      "checksum": "02619d6e2dfa546f43149d8cddbdb0b5fc089b275b8f4493bc41cc02d07f96df",
+      "source": "https://github.com/drix93/ps5-strata-lm"
     },
     {
       "name": "PS5 PC Game Launcher",

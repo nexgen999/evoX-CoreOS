@@ -1,4 +1,4 @@
-# 🔍 État des Sources & Dépôts (31/12/2026 à 23:40)
+# 🔍 État des Sources & Dépôts (02/01/2027 à 13:30)
 
 Test de validité et de disponibilité des sources distantes intégrées dans le store.
 
@@ -10,4 +10,4 @@ Test de validité et de disponibilité des sources distantes intégrées dans le
 | [pkg] Ps5Pkg Ps5Webit-Nexgen999 Installer V1.00 | [https://github.com/nexgen999/Evox_PS5PKG_Private/releases/download/v1.0/PS5PKG_PS5Webit-Nexgen999_Installer_v1.00.pkg](https://github.com/nexgen999/Evox_PS5PKG_Private/releases/download/v1.0/PS5PKG_PS5Webit-Nexgen999_Installer_v1.00.pkg) | ✅ Valide (200 OK) | Artefact / Source |
 | [ffpfsc] Evoplayer-V0.14.5-Ppsa99039-Pro | [https://github.com/sainsaji/EVO-PLAYER-PS5/releases/download/v0.14.5/EVOPlayer-v0.14.5-PPSA99039-pro.ffpfsc](https://github.com/sainsaji/EVO-PLAYER-PS5/releases/download/v0.14.5/EVOPlayer-v0.14.5-PPSA99039-pro.ffpfsc) | ✅ Valide (200 OK) | Artefact / Source |
 | [apps] Flycast-Ps5-2026.10.06 | [https://github.com/rpf16rj/flycast-ps5-libretro-core/releases/download/v2026.10.06-run14/flycast-ps5-2026.10.06.zip](https://github.com/rpf16rj/flycast-ps5-libretro-core/releases/download/v2026.10.06-run14/flycast-ps5-2026.10.06.zip) | ✅ Valide (200 OK) | Artefact / Source |
-| [homebrew_page] Droid Station 5 | [https://github.com/MounirHero/droid-station-5/releases/download/v0.1-test35/DroidStation5-app.zip](https://github.com/MounirHero/droid-station-5/releases/download/v0.1-test35/DroidStation5-app.zip) | ✅ Valide (200 OK) | Artefact / Source |
+| [homebrew_page] Droid Station 5 | [https://github.com/MounirHero/droid-station-5/releases/download/v0.1-test40/DroidStation5-app.zip](https://github.com/MounirHero/droid-station-5/releases/download/v0.1-test40/DroidStation5-app.zip) | ✅ Valide (200 OK) | Artefact / Source |

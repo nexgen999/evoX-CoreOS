@@ -1244,7 +1244,7 @@
       <title>[ProsperoStore] Droid Station 5</title>
       <link>https://github.com/MounirHero/droid-station-5</link>
       <description>Use your Android phone's apps on the PS5 with the DualSense, over USB or Wi-Fi: apps on the TV, screen mirroring, files both ways, and the phone's notifications and sound on the TV.</description>
-      <pubDate>0.1-test35</pubDate>
+      <pubDate>0.1-test40</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] Bounce Tales</title>
@@ -1262,7 +1262,7 @@
       <title>[ProsperoStore] Chromium PS5</title>
       <link>https://github.com/MounirHero/Chromium-PS5</link>
       <description>Real Chromium (Debian's x86-64 build) running natively on the PS5: tabs, WebGL and WebGPU on the console GPU, Google sign-in, extensions, translate, downloads and file uploads.</description>
-      <pubDate>1.0-b70</pubDate>
+      <pubDate>1.0-b72</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] Cyberworld Endless</title>
@@ -1274,13 +1274,13 @@
       <title>[ProsperoStore] FruityStation</title>
       <link>https://github.com/luvmyrice/FruityStation</link>
       <description>Runs the official Windows version of FL Studio 2026: free trial or your own license. Guided setup and controller wheels. Unofficial, not affiliated with Image-Line or Sony.</description>
-      <pubDate>0.7.0-beta</pubDate>
+      <pubDate>0.7.1-beta</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] Playden</title>
       <link>https://github.com/leolobato/playden-ps5</link>
       <description>Plays your Steam games on the PS5: sign in to Steam, download your Windows games and run each one through Wine as its own title.</description>
-      <pubDate>0.15.0-beta.2</pubDate>
+      <pubDate>0.15.0-beta.3</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] Playmuth</title>
@@ -1298,7 +1298,7 @@
       <title>[ProsperoStore] PS5Upload Play</title>
       <link>https://github.com/phantomptr/ps5upload</link>
       <description>Play a friend's PS5 game on your own PS5 with your controller. Open or join Play Rooms, chat and talk with the room, and set up Remote Play from the couch.</description>
-      <pubDate>14.0.21</pubDate>
+      <pubDate>14.0.26</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] Zork I-II-III</title>
@@ -1317,6 +1317,12 @@
       <link>https://github.com/Marice/ps5-elivier-explorer</link>
       <description>A dual-pane file explorer for the controller: copy, move and delete with a safety net, and viewers for text, pictures (also DDS), hex and MP3 with playlists.</description>
       <pubDate>00.003.000</pubDate>
+    </item>
+    <item>
+      <title>[ProsperoStore] Music Player</title>
+      <link>https://github.com/spacealtctrl/music-player-ps5</link>
+      <description>Listen to the music from your own Navidrome server, on your PS5. Keeps playing in the background while you play games, with controls in the PS menu.</description>
+      <pubDate>1.0.1</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] Navi5</title>
@@ -1376,7 +1382,7 @@
       <title>[ProsperoStore] PC5</title>
       <link>https://github.com/bornaradusin/PC5</link>
       <description>Launcher for your own PC games via Wine, DXVK and VKD3D-Proton: console or USB installs, Steam emulator, covers, DualSense, up to four players, web page, crash reports and updates.</description>
-      <pubDate>2.7.5</pubDate>
+      <pubDate>2.7.6</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] Home5</title>
@@ -1388,7 +1394,7 @@
       <title>[ProsperoStore] BlackBox</title>
       <link>https://github.com/D3ATHLY/blackbox</link>
       <description>BlackBox is a homebrew storefront and download manager developed for PS5 consoles.</description>
-      <pubDate>2.3.0</pubDate>
+      <pubDate>2.3.1</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] NextPort Store</title>
@@ -1544,7 +1550,7 @@
       <title>[ProsperoStore] KamTape for PS5</title>
       <link>https://github.com/Richie133/Kamtape-PS5</link>
       <description>Kamtape is a retro YouTube clone. Now on ps5</description>
-      <pubDate>0.4.0-beta</pubDate>
+      <pubDate>0.5.0-beta</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] Codename Engine (PS5 port)</title>
@@ -1664,7 +1670,7 @@
       <title>[ProsperoStore] MCVR</title>
       <link>https://github.com/Shadow1363/MCVR</link>
       <description>Minecraft Java on PS5 with up to four players in local or online split screen, native PS VR2 and Sense controllers, up to 120 fps and shaders. Requires Java Edition.</description>
-      <pubDate>1.20</pubDate>
+      <pubDate>1.23</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] Stremio Plus</title>
@@ -1677,6 +1683,12 @@
       <link>https://github.com/LoZazaMastro/TheSimpsonsGame-PS5-Builder</link>
       <description>Create a PS5-ready The Simpsons Game folder from your Xbox 360 game files, with graphics settings and optional frame generation.</description>
       <pubDate>3.10.6</pubDate>
+    </item>
+    <item>
+      <title>[ProsperoStore] Lmkg TV</title>
+      <link>https://github.com/cptlamarca/lmkg-tv</link>
+      <description>IPTV player for your own Xtream and M3U lists: live TV, movies, series, TV guide and subtitles. No channels or lists included.</description>
+      <pubDate>v1.2.1</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] Jewel Case</title>
@@ -1763,6 +1775,18 @@
       <pubDate>01.00</pubDate>
     </item>
     <item>
+      <title>[ProsperoStore] Majora's Mask 3D Recompiled</title>
+      <link>https://github.com/Aykoth/majoras-mask-3d-recompiled-ps5</link>
+      <description>Unofficial PS5 port of Majora's Mask 3D, based on TriAevum (Moonfall Curse), with DualSense controls and one-screen play. Requires your own European copy of the game and a Windows PC.</description>
+      <pubDate>v0.9.2</pubDate>
+    </item>
+    <item>
+      <title>[ProsperoStore] Ocarina of Time 3D Recompiled</title>
+      <link>https://github.com/Aykoth/ocarina-of-time-3d-recompiled-ps5</link>
+      <description>Unofficial PS5 port of Ocarina of Time 3D, based on TriAevum (Echoes of Time), with DualSense controls and one-screen play. Requires your own American or European copy of the game and a Windows PC.</description>
+      <pubDate>v0.9.0</pubDate>
+    </item>
+    <item>
       <title>[ProsperoStore] TrinityX360</title>
       <link>https://github.com/grzegorz2047/TrinityX360</link>
       <description>Xbox 360 emulator for PS5 on Xenia Canary, built from BrinooTk's PS5X360 source, adding Kinect for more games via a phone, 2x resolution, anti-aliasing and game fixes.</description>
@@ -1772,7 +1796,7 @@
       <title>[ProsperoStore] TrinityXSX</title>
       <link>https://github.com/grzegorz2047/TrinityXSX</link>
       <description>Standalone Xbox Series X|S (GDK), preliminary Xbox One &amp; PC/GOG game library/runtime for PS5: GOG installer, Wine Mono, Touchpad HUD, Mouse+KB toggle, LAN input, Web Companion &amp; FrameGen.</description>
-      <pubDate>v0.3.1</pubDate>
+      <pubDate>v0.3.2</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] PS5Buddy</title>
@@ -1784,7 +1808,7 @@
       <title>[ProsperoStore] Debrid Manager</title>
       <link>https://github.com/JohninNL1/Debrid-Manager</link>
       <description>Debrid Manager: TorBox, Real-Debrid and Premiumize on the PS5 as a native full-screen app</description>
-      <pubDate>2.5.1</pubDate>
+      <pubDate>2.6.0</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] FLEX</title>
@@ -1813,20 +1837,20 @@
     <item>
       <title>[ProsperoStore] ApazPlayer</title>
       <link>https://github.com/apazplayertv/apazplayer-ps5</link>
-      <description>Fast native 4K 60fps IPTV player (M3U/Xtream) for PS5 (FW 4.xx–14.42) — 2-panel Movies/Series &amp; Live-TV browsing, unified search, 13 languages, 8 themes, EPG, 1-scan QR setup &amp; 1-click auto-update.</description>
-      <pubDate>1.0.78</pubDate>
+      <description>Fast native 4K 60fps IPTV player (M3U/Xtream) for PS5 (FW 4.xx–14.42) — 2-panel Movies/Series &amp; Live-TV browsing, unified search, 13 languages, 8 themes, EPG &amp; 1-scan QR setup.</description>
+      <pubDate>1.0.82</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] GNU FreeDink</title>
       <link>https://github.com/Aykoth/freedink-ps5</link>
       <description>Native PS5 port of GNU FreeDink, the free engine for Dink Smallwood, with HD menus, add-on quests and separate saves. Requires your own copy of the game.</description>
-      <pubDate>v1.0.0</pubDate>
+      <pubDate>v1.0.1</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] ProsperoBlox</title>
       <link>https://github.com/donoigabriel6-a11y/ProsperoBlox</link>
       <description>Runs Roblox natively on a jailbroken PS5, with Roblox's own x86-64 library and an ARM64 fallback, from your own APK or XAPK (not included), with keyboard, mouse, an FPS counter and full 1080p...</description>
-      <pubDate>v1.1.5</pubDate>
+      <pubDate>v1.1.6</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] Call of Duty 3</title>
@@ -1928,13 +1952,19 @@
       <title>[ProsperoStore] Conker's Bad Fur Day Recompiled</title>
       <link>https://github.com/DevOldSchool/conkers-bfd-recomp-ps</link>
       <description>Native recompilation of Conker’s Bad Fur Day for PS5, with widescreen, online multiplayer, and more. Requires your own ROM.</description>
-      <pubDate>00.001.005</pubDate>
+      <pubDate>00.001.006</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] Capy Mobile</title>
       <link>https://github.com/khalifa007/CapyMobile</link>
       <description>Java phone games (J2ME) on the PS5: a native homebrew emulator app</description>
       <pubDate>0.5.0</pubDate>
+    </item>
+    <item>
+      <title>[ProsperoStore] J2Play</title>
+      <link>https://github.com/Lesego-ai/PS5-J2Play</link>
+      <description>A fork of Capy Mobile. Java phone games (J2ME) on the PS5.</description>
+      <pubDate>1.1</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] Breeze</title>
@@ -2012,7 +2042,7 @@
       <title>[ProsperoStore] SmashStation Ultimate</title>
       <link>https://github.com/geeohgeesus/SmashStation-Ultimate</link>
       <description>Build and play your own Super Smash Bros. Ultimate backup on PS5 with OpenSmash online play and a GameBanana mod browser.</description>
-      <pubDate>1.0.8</pubDate>
+      <pubDate>1.0.9</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] GridClash</title>
@@ -2024,7 +2054,7 @@
       <title>[ProsperoStore] PS5VR</title>
       <link>https://github.com/theghostonline1/PS5VR</link>
       <description>A VR video player for PS VR2: 180, 360, 3D and up to 8K.</description>
-      <pubDate>1.3.42</pubDate>
+      <pubDate>1.4.0</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] XPSemu</title>
@@ -2036,7 +2066,7 @@
       <title>[ProsperoStore] TyzenTube</title>
       <link>https://github.com/vexashen/TyzenTube</link>
       <description>A native premium YouTube client for PS5 homebrew featuring personalized profiles, SponsorBlock, a floating video player and an audio visualizer for music and podcast streaming. Inspired by SmartTube.</description>
-      <pubDate>1.36.4</pubDate>
+      <pubDate>1.38.0</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] PSXS5</title>
@@ -2150,7 +2180,7 @@
       <title>[ProsperoStore] YmirPS5</title>
       <link>https://github.com/Wamphyre/YmirPS5</link>
       <description>Play Sega Saturn games on PS5 with original CD support via an external USB optical drive, Vulkan rendering, FSR 1 upscaling, FSR 3 frame generation, built-in cheats, RAM expansion, and save states.</description>
-      <pubDate>0.7.7</pubDate>
+      <pubDate>0.7.8</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] Daytona USA</title>
@@ -2198,13 +2228,13 @@
       <title>[ProsperoStore] ChihiroStation</title>
       <link>https://github.com/JJBurtenshaw/ChihiroStation-PS5</link>
       <description>Sega Chihiro arcade games on a jailbroken PS5, with xbased</description>
-      <pubDate>1.0.0</pubDate>
+      <pubDate>1.2.0</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] Ultimate IPTV</title>
       <link>https://github.com/larsoss/ultimateiptv-ps5</link>
       <description>IPTV player for your own M3U or Xtream playlist, with TV guide, catch-up and Trakt sync across devices. Contains no channels. Free for 3 days, then a paid licence.</description>
-      <pubDate>0.6.12</pubDate>
+      <pubDate>0.6.13</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] Breath of the Wild VR</title>
@@ -2357,12 +2387,6 @@
       <pubDate>0.14.5</pubDate>
     </item>
     <item>
-      <title>[ProsperoStore] Noble Quran PS5</title>
-      <link>https://github.com/jet2230/ps5-al-quran</link>
-      <description>Read and recite the complete Quran on your TV: 114 surahs in Arabic, 111 translations in 44 languages, word-by-word recitation highlighting, search, bookmarks and day/night themes.</description>
-      <pubDate>01.000.015</pubDate>
-    </item>
-    <item>
       <title>[ProsperoStore] Homebrew UI Lab</title>
       <link>https://github.com/BlackBearRevived/ps5-homebrew-ui</link>
       <description>Explore themes and animated widgets for PS5 homebrew apps with your controller, from browsing the Cinema Library shelves to picking a country on the World Atlas.</description>
@@ -2378,7 +2402,7 @@
       <title>[ProsperoStore] Padrino Store</title>
       <link>https://github.com/B4ckd0orl/Padrino-Store</link>
       <description>Padrino Store es una aplicación homebrew para PS5.</description>
-      <pubDate>1.90</pubDate>
+      <pubDate>1.91</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] EarthRitu</title>
@@ -2389,14 +2413,14 @@
     <item>
       <title>[ProsperoStore] Spot5</title>
       <link>https://github.com/abhi245y/spot5</link>
-      <description>Unofficial native Spotify player, not affiliated with Spotify: Home, Your Library, playlists, artists, Now Playing and more, with Spotify Connect. Needs Premium.</description>
-      <pubDate>1.2.0</pubDate>
+      <description>Unofficial native Spotify player, not affiliated with Spotify: Home, Your Library, playlists, artists, Now Playing and more, with Spotify Connect. Works with Spotify Free and Premium.</description>
+      <pubDate>1.3.0</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] ORION Media Center</title>
       <link>https://github.com/XeN-Made/Orion-Media-Center</link>
       <description>A launcher that shows your PS5 and PS4 games, homebrew, media apps and emulated games in one library, with box art, tabs, themes and autoboot.</description>
-      <pubDate>01.401.000</pubDate>
+      <pubDate>01.402.000</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] Mupen64Plus PS5</title>
@@ -2414,7 +2438,7 @@
       <title>[ProsperoStore] wiliwili</title>
       <link>https://github.com/carlchina/wiliwili</link>
       <description>Bilibili client for PS5 with 1080P/4K playback, danmaku and DLNA casting.</description>
-      <pubDate>1.6.0.8</pubDate>
+      <pubDate>1.6.0.9</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] Codex PS5 - Prototype</title>
@@ -2445,6 +2469,12 @@
       <link>https://github.com/mortaljinx/Seedee5</link>
       <description>A Philips CD-i emulator (SAME_CDI) with a cover-wheel library, NAS support, 4K picture filters and game info; bring your own BIOS and games.</description>
       <pubDate>1.24</pubDate>
+    </item>
+    <item>
+      <title>[ProsperoStore] Minecraft Dungeons II Online Launcher</title>
+      <link>https://github.com/bizkut/mcd2-launcher</link>
+      <description>Unofficial launcher for your own copy of Minecraft Dungeons II (01.100.100): starts the mcd2-server community multiplayer payload, then the game. Needs a payload loader on port 9021.</description>
+      <pubDate>01.000.000</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] RetroArch</title>
@@ -2546,7 +2576,7 @@
       <title>[ProsperoStore] OGBox</title>
       <link>https://github.com/Press5elect/OGBox</link>
       <description>XBOX emulator for PS5</description>
-      <pubDate>1.1.8</pubDate>
+      <pubDate>1.1.9</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] PS5 Browser</title>
@@ -2558,7 +2588,7 @@
       <title>[ProsperoStore] BattleShip Remix</title>
       <link>https://github.com/lucasliet/BattleShip-remix</link>
       <description>Native PS5 port of Smash Remix, the Super Smash Bros. 64 mod, built on the SSB64 decompilation and libultraship. Bring your own Smash Remix ROM.</description>
-      <pubDate>v2.0.1-port.20</pubDate>
+      <pubDate>v2.0.1-port.21</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] PSGopher</title>
@@ -2725,8 +2755,8 @@
     <item>
       <title>[ProsperoStore] PRISM</title>
       <link>https://github.com/m7md301/PRISM</link>
-      <description>PRISM: local AI image studio on the PS5 GPU — Stable Diffusion, SDXL, FLUX, NVIDIA Nemotron-Labs-Image 30B, Ideogram 4.6, Qwen-Image 2.1, Ming-Image 0.2; web UI, API, tiled upscale.</description>
-      <pubDate>2.2.13</pubDate>
+      <description>PRISM: local AI image studio on the PS5 GPU — Stable Diffusion, SDXL, FLUX, Nemotron, Ideogram 4.6, Qwen-Image 2.1, Ming-Image 0.2; web UI, API, tiled upscale, edit-aware Enhance.</description>
+      <pubDate>2.2.14</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] NFS Black Box</title>
@@ -2759,28 +2789,16 @@
       <pubDate>22.000.004</pubDate>
     </item>
     <item>
-      <title>[ProsperoStore] ActionSTORE PS2</title>
-      <link>https://github.com/DoctorXGR/ps2-store</link>
-      <description>ActionSTORE PS2: PS2 game store for PS5.</description>
-      <pubDate>0.3.0</pubDate>
-    </item>
-    <item>
-      <title>[ProsperoStore] ActionSTORE Switch</title>
-      <link>https://github.com/DoctorXGR/switch-store</link>
-      <description>A Switch storefront for PS5.</description>
-      <pubDate>2.9.26</pubDate>
-    </item>
-    <item>
       <title>[ProsperoStore] Kid Icarus Uprising</title>
       <link>https://github.com/KongaTime/Kid-Icarus-Uprising-PS5-Port</link>
       <description>Kid Icarus: Uprising on a homebrew-enabled PS5 at 4K and 60 FPS, from your own copy of the game. Unofficial fan port built on UprisingHack.</description>
       <pubDate>1.2</pubDate>
     </item>
     <item>
-      <title>[ProsperoStore] ActionSTORE PS3</title>
-      <link>https://github.com/DoctorXGR/ps3-store</link>
-      <description>ActionSTORE PS3: PS3 PSN store for PS5.</description>
-      <pubDate>0.4.0</pubDate>
+      <title>[ProsperoStore] ActionSTORE</title>
+      <link>https://github.com/DoctorXGR/actionstore</link>
+      <description>ActionSTORE Unified - one PS5 homebrew app for PS1, PS2, PS3 and Switch.</description>
+      <pubDate>1.0.70</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] Couchcord</title>
@@ -2840,7 +2858,7 @@
       <title>[ProsperoStore] Ghost VR</title>
       <link>https://github.com/theghostonline1/Ghost-VR</link>
       <description>PS4 PS VR, PC VR, flat PC and Quest games on PS VR2, from one app on the PS5.</description>
-      <pubDate>1.5.5</pubDate>
+      <pubDate>1.5.7</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] Ghost Launcher</title>
@@ -2939,6 +2957,12 @@
       <pubDate>0.8.4</pubDate>
     </item>
     <item>
+      <title>[ProsperoStore] PS5LM Strata</title>
+      <link>https://github.com/drix93/ps5-strata-lm</link>
+      <description>Runs local GGUF LLMs (Qwen4, Gemma 4, Inkling 2, Qwen3.6/3.8) on PS5 GPU with Strata NVMe MoE &amp; disk PLE, :8082 web dashboard, Headless Boot, benchmarks, and 12-conn downloads.</description>
+      <pubDate>0.10.14</pubDate>
+    </item>
+    <item>
       <title>[ProsperoStore] PS5 PC Game Launcher</title>
       <link>https://github.com/sysophelper-droid/ps5pcgl</link>
       <description>Launches your Steam, Epic, GOG and local Windows PC games natively on a jailbroken PS5, with QR sign-in, a private library and DualSense controls.</description>
@@ -2984,13 +3008,13 @@
       <title>[ProsperoStore] Ship of Harkinian (Ocarina of Time)</title>
       <link>https://github.com/mshivam019/oot64-ps5</link>
       <description>Native PS5 port of Ship of Harkinian for Ocarina of Time; requires your own game assets.</description>
-      <pubDate>v1.2.2</pubDate>
+      <pubDate>v1.3.0</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] 2 Ship 2 Harkinian (Majora's Mask)</title>
       <link>https://github.com/mshivam019/tmm64-ps5</link>
       <description>Native PS5 port of 2 Ship 2 Harkinian for Majora's Mask; requires your own game assets.</description>
-      <pubDate>v1.1.2</pubDate>
+      <pubDate>v1.2.0</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] Morrowind (OpenMW)</title>
@@ -3020,7 +3044,7 @@
       <title>[ProsperoStore] New Super Mario Forever 2012 for PS5</title>
       <link>https://github.com/mshivam019/NSMF2012-PS5</link>
       <description>Native PS5 port of the fan game New Super Mario Forever 2012, with widescreen. Needs the game's own files; the setup guide links the safe source.</description>
-      <pubDate>v1.0.0</pubDate>
+      <pubDate>v1.1.0</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] Animal Crossing for PS5</title>
@@ -3074,7 +3098,7 @@
       <title>[ProsperoStore] Punktfunk</title>
       <link>https://github.com/punktfunk/client-ps5</link>
       <description>Low-latency game and desktop streaming from a Punktfunk host, up to 4K at 120 Hz with HDR10 and DualSense rumble and adaptive triggers.</description>
-      <pubDate>0.3.1</pubDate>
+      <pubDate>0.4.0</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] OpenRCT2 Native Port</title>
@@ -3105,6 +3129,12 @@
       <link>https://github.com/PlayerCloudConnect/PCC</link>
       <description>Stream games you already own to a jailbroken PS5: PlayStation Remote Play, Steam Remote Play, and Xbox Cloud Gaming, behind one interface. Nothing is downloaded, decrypted or installed on the console.</description>
       <pubDate>1.18.0</pubDate>
+    </item>
+    <item>
+      <title>[ProsperoStore] Project Ura</title>
+      <link>https://github.com/ProjectUra/PS5_ProjectUra</link>
+      <description>Ocarina of Time (Switch 2 remake) on PS5, based on PS5 Longshot Plus. Builds itself on the console from your own dump, no PC needed. No game files included.</description>
+      <pubDate>1.0.0</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] PICO-8 for PS5</title>
@@ -3159,6 +3189,12 @@
       <link>https://github.com/GUMMIBRI/RingOut-PS5</link>
       <description>RingOut 1.1 Beta updates combat audio and Vulkan. Prepare your US GameCube disc on Windows for Link. Add Xbox and US PS2 discs during setup for Spawn and Heihachi. Existing players can keep their...</description>
       <pubDate>1.1.0-beta</pubDate>
+    </item>
+    <item>
+      <title>[ProsperoStore] Exiled Kingdoms Recompiled</title>
+      <link>https://github.com/Aykoth/Exiled-Kingdoms-Recompiled</link>
+      <description>Unofficial PS5 port of the role-playing game Exiled Kingdoms, with controller support, 4K and optional enhanced art. Beta. Requires your own Steam copy and a PC.</description>
+      <pubDate>v0.9.2</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] MHGURecomp PS5</title>
@@ -3272,7 +3308,7 @@
       <title>[ProsperoStore] Nuvio Pro</title>
       <link>https://github.com/speed-y/nuvio-pro-ps5</link>
       <description>Nuvio Pro is a controller-first streaming app for jailbroken PS5s, with EVO Player playback, PS5 keyboard search, profiles and resume support. The console hosts its own UI. Tested on firmware 12.70.</description>
-      <pubDate>0.3.0-alpha.2</pubDate>
+      <pubDate>0.3.0-alpha.3</pubDate>
     </item>
     <item>
       <title>[ProsperoStore] Nuvio PS5</title>
